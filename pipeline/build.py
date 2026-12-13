@@ -15,14 +15,30 @@ def _load(name):
         return None
 
 
-def _best(rows, key):
-    best = {}
+def _best(rows, key, date_key=None):
+    """Best row per lab. Exact ties are kept: the model label lists every tied model, newest first."""
+    top = {}
     for r in rows:
         if r.get(key) is None:
             continue
-        cur = best.get(r["lab"])
-        if cur is None or r[key] > cur[key]:
-            best[r["lab"]] = r
+        cur = top.get(r["lab"])
+        if cur is None or r[key] > cur[0][key]:
+            top[r["lab"]] = [r]
+        elif r[key] == cur[0][key]:
+            cur.append(r)
+    best = {}
+    for lab, tied in top.items():
+        if date_key:
+            tied = sorted(tied, key=lambda r: r.get(date_key) or "", reverse=True)
+        row = dict(tied[0])
+        if len(tied) > 1:
+            names = []
+            for r in tied:
+                if r["model"] not in names:
+                    names.append(r["model"])
+            row["model"] = " = ".join(names)
+            row["tied"] = len(names)
+        best[lab] = row
     return best
 
 
@@ -31,15 +47,15 @@ def build_table(cfg, src):
 
     bench = src.get("epoch_benchmarks")
     if bench:
-        for lab, r in _best(bench["eci"], "eci").items():
+        for lab, r in _best(bench["eci"], "eci", "date").items():
             labs[lab]["eci"] = {"value": r["eci"], "model": r["model"], "ci": [r["ci_low"], r["ci_high"]], "date": r["date"]}
         for key, b in bench["benchmarks"].items():
-            for lab, r in _best(b["rows"], "score").items():
+            for lab, r in _best(b["rows"], "score", "release_date").items():
                 labs[lab][key] = {"value": r["score"], "model": r["model"], "date": r["release_date"]}
 
     arena = src.get("arena")
     if arena:
-        for lab, r in _best(arena["rows"], "rating").items():
+        for lab, r in _best(arena["rows"], "rating", "date").items():
             labs[lab]["arena"] = {"value": r["rating"], "rank": r["rank"], "model": r["model"],
                                   "ci": [r["rating_lower"], r["rating_upper"]], "date": r["date"]}
 
@@ -91,7 +107,7 @@ HISTORY_KPIS = {
     "eci": lambda l: l.get("eci", {}).get("value"),
     "arena": lambda l: l.get("arena", {}).get("value"),
     "gpqa_diamond": lambda l: l.get("gpqa_diamond", {}).get("value"),
-    "frontiermath": lambda l: l.get("frontiermath", {}).get("value"),
+    "frontiermath_t4": lambda l: l.get("frontiermath", {}).get("value"),
     "releases_12m": lambda l: l.get("releases_12m", {}).get("value"),
     "price_input": lambda l: l.get("price", {}).get("input"),
     "price_output": lambda l: l.get("price", {}).get("output"),

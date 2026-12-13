@@ -62,7 +62,7 @@
     var node = document.getElementById(target);
     node.textContent = "";
     var rows = labs.map(function (l) { return { lab: l, v: get(l) }; });
-    var have = rows.filter(function (r) { return r.v && r.v.value != null; }).sort(function (a, b) { return b.v.value - a.v.value; });
+    var have = rows.filter(function (r) { return r.v && r.v.value != null; }).sort(function (a, b) { return (b.v.value - a.v.value) || a.lab.name.localeCompare(b.lab.name); });
     var missing = rows.filter(function (r) { return !(r.v && r.v.value != null); });
     var all = have.concat(opts.hideMissing ? [] : missing);
     var W = 348, labelW = 114, valW = 62, rowH = 28, barH = 16, top = 4;
@@ -237,7 +237,7 @@
       ["ECI", function (l) { return l.eci; }, fmt.eci],
       ["Arena", function (l) { return l.arena; }, function (v) { return Math.round(v); }],
       ["GPQA Diamond", function (l) { return l.gpqa_diamond; }, fmt.pct],
-      ["FrontierMath", function (l) { return l.frontiermath; }, fmt.pct],
+      ["FrontierMath T4", function (l) { return l.frontiermath; }, fmt.pct],
       ["Releases, 12 mo", function (l) { return l.releases_12m; }, fmt.int],
       ["Price in / out, $/M", function (l) { return l.price ? { value: l.price.output, model: l.price.key, text: fmt.price(l.price.input) + " / " + fmt.price(l.price.output) } : null; }, null],
       ["SDK downloads, 7 d", function (l) { return l.sdk_week; }, fmt.num],

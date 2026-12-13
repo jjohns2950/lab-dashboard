@@ -2,7 +2,7 @@ date,lab,kpi,value
 2026-12-13,openai,eci,170.77
 2026-12-13,openai,arena,1485.180311561821
 2026-12-13,openai,gpqa_diamond,0.9684343434343434
-2026-12-13,openai,frontiermath,0.9368421052631579
+2026-12-13,openai,frontiermath_t4,1.0
 2026-12-13,openai,releases_12m,21
 2026-12-13,openai,price_input,8.0
 2026-12-13,openai,price_output,40.0
@@ -13,7 +13,7 @@ date,lab,kpi,value
 2026-12-13,anthropic,eci,172.35
 2026-12-13,anthropic,arena,1507.0327466262702
 2026-12-13,anthropic,gpqa_diamond,0.9558080808080808
-2026-12-13,anthropic,frontiermath,0.9508771929824561
+2026-12-13,anthropic,frontiermath_t4,1.0
 2026-12-13,anthropic,releases_12m,11
 2026-12-13,anthropic,price_input,8.0
 2026-12-13,anthropic,price_output,40.0
@@ -23,7 +23,7 @@ date,lab,kpi,value
 2026-12-13,google,eci,170.75
 2026-12-13,google,arena,1526.543936260111
 2026-12-13,google,gpqa_diamond,0.9678030303030303
-2026-12-13,google,frontiermath,0.9122807017543859
+2026-12-13,google,frontiermath_t4,0.975609756097561
 2026-12-13,google,releases_12m,7
 2026-12-13,google,price_input,3.0
 2026-12-13,google,price_output,15.0
@@ -32,7 +32,7 @@ date,lab,kpi,value
 2026-12-13,meta,eci,161.59
 2026-12-13,meta,arena,1511.8985659708128
 2026-12-13,meta,gpqa_diamond,0.922979797979798
-2026-12-13,meta,frontiermath,0.8210526315789474
+2026-12-13,meta,frontiermath_t4,0.7073170731707317
 2026-12-13,meta,releases_12m,5
 2026-12-13,meta,price_input,4.0
 2026-12-13,meta,price_output,20.0
@@ -41,7 +41,7 @@ date,lab,kpi,value
 2026-12-13,xai,eci,157.75
 2026-12-13,xai,arena,1474.7327203184918
 2026-12-13,xai,gpqa_diamond,0.9400252525252525
-2026-12-13,xai,frontiermath,0.6596491228070176
+2026-12-13,xai,frontiermath_t4,0.3170731707317073
 2026-12-13,xai,releases_12m,3
 2026-12-13,xai,price_input,2.0
 2026-12-13,xai,price_output,6.0
@@ -52,7 +52,7 @@ date,lab,kpi,value
 2026-12-13,mistral,eci,154.93
 2026-12-13,mistral,arena,1426.3294205002499
 2026-12-13,mistral,gpqa_diamond,0.9015151515151515
-2026-12-13,mistral,frontiermath,0.5859649122807018
+2026-12-13,mistral,frontiermath_t4,0.2682926829268293
 2026-12-13,mistral,releases_12m,2
 2026-12-13,mistral,price_input,0.7
 2026-12-13,mistral,price_output,2.1
@@ -63,7 +63,7 @@ date,lab,kpi,value
 2026-12-13,deepseek,eci,158.85
 2026-12-13,deepseek,arena,1474.3740737650662
 2026-12-13,deepseek,gpqa_diamond,0.9318181818181818
-2026-12-13,deepseek,frontiermath,0.712280701754386
+2026-12-13,deepseek,frontiermath_t4,0.4634146341463415
 2026-12-13,deepseek,releases_12m,4
 2026-12-13,deepseek,price_input,0.3
 2026-12-13,deepseek,price_output,1.2
@@ -73,7 +73,7 @@ date,lab,kpi,value
 2026-12-13,alibaba,eci,159.81
 2026-12-13,alibaba,arena,1483.516538192489
 2026-12-13,alibaba,gpqa_diamond,0.9400252525252525
-2026-12-13,alibaba,frontiermath,0.7859649122807018
+2026-12-13,alibaba,frontiermath_t4,0.5365853658536586
 2026-12-13,alibaba,releases_12m,11
 2026-12-13,alibaba,price_input,1.5
 2026-12-13,alibaba,price_output,4.5

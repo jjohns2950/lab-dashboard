@@ -16,7 +16,7 @@ CREDIT = "Epoch AI, Data on AI (epoch.ai/data)"
 
 BENCHMARKS = {
     "gpqa_diamond": ("gpqa_diamond.csv", "GPQA Diamond"),
-    "frontiermath": ("frontiermath_tiers_1_3_v2.csv", "FrontierMath Tiers 1-3 (v2)"),
+    "frontiermath": ("frontiermath_tier_4_v2.csv", "FrontierMath Tier 4 (v2)"),
 }
 
 

@@ -9,7 +9,7 @@ The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` fold
 | KPI | Source | License |
 |---|---|---|
 | Epoch Capabilities Index (best model per lab, with confidence interval; frontier over time) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
-| GPQA Diamond, FrontierMath tiers 1–3 (Epoch's own runs) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
+| GPQA Diamond, FrontierMath Tier 4 (Epoch's own runs) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
 | Arena text rating and rank (style control, overall) | [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) | CC BY 4.0 |
 | Notable model releases, last 12 months | [Epoch AI models data](https://epoch.ai/data/ai-models) | CC BY 4.0 |
 | Valuation, annualized revenue, equity raised (private labs) | [Epoch AI companies data](https://epoch.ai/data) | CC BY 4.0 |
@@ -23,7 +23,7 @@ Definitions and caveats:
 - **Company figures** (valuation, revenue, equity raised) are compiled by Epoch from company statements and media reports. They are reported, not audited. For a lab that has listed (Anthropic, November 2026), valuation is its value at the IPO price and equity raised includes IPO proceeds. Figures more than six months old show their date on the chart.
 - **API prices** come from a third-party price file, not the labs' own pricing pages. The flagship model for each lab is the first entry from `price_keys` in `config/labs.json` that exists in the file.
 - **SEC quarters**: 10-Q cash-flow lines are year-to-date, so single-quarter capex is often calculated as one year-to-date figure minus the previous one. The page marks these quarters as calculated.
-- **Benchmark scores** are Epoch's own runs (`mean_score`), excluding runs where a fallback model answers filtered questions. Models that Epoch lists without an organization are not attributed to any lab.
+- **Benchmark scores** are Epoch's own runs (`mean_score`), excluding runs where a fallback model answers filtered questions. Models that Epoch lists without an organization are not attributed to any lab. When several of a lab's models tie exactly on its best score, all are named, newest first; labs that tie with each other are listed alphabetically. FrontierMath uses Tier 4 (v2), the variant Epoch's FrontierMath page shows by default.
 - **Hugging Face downloads** sum every public model under the organizations listed in `config/labs.json`, research organizations included (for Meta, `meta-llama` and `facebook`; for Alibaba, `Qwen` and `Alibaba-NLP`).
 - **SDK downloads** count only the official packages listed in `config/labs.json`. DeepSeek has none.
 

@@ -4,7 +4,7 @@
   "url": "https://epoch.ai/data/benchmark_data.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-  "fetched_at": "2026-12-13T18:10:07+00:00",
+  "fetched_at": "2026-12-13T18:35:57+00:00",
   "as_of": "2026-12-13",
   "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
  },
@@ -3773,847 +3773,567 @@
    ]
   },
   "frontiermath": {
-   "label": "FrontierMath Tiers 1-3 (v2)",
-   "file": "frontiermath_tiers_1_3_v2.csv",
+   "label": "FrontierMath Tier 4 (v2)",
+   "file": "frontiermath_tier_4_v2.csv",
    "rows": [
     {
      "lab": "meta",
      "model": "muse-ember-1.1_max",
-     "score": 0.8,
-     "stderr": 0.023735633163877067,
+     "score": 0.6585365853658537,
+     "stderr": 0.07497768853141171,
      "release_date": "2026-12-08"
     },
     {
      "lab": "alibaba",
      "model": "Qwen4-35B-A3B_xhigh",
-     "score": 0.49473684210526314,
-     "stderr": 0.029667897667401934,
+     "score": 0.14634146341463414,
+     "stderr": 0.055885069450680974,
      "release_date": "2026-12-04"
     },
     {
      "lab": "meta",
      "model": "muse-ember-1.0_max",
-     "score": 0.7263157894736842,
-     "stderr": 0.026456259638629187,
+     "score": 0.43902439024390244,
+     "stderr": 0.07846686801046544,
      "release_date": "2026-11-09"
     },
     {
      "lab": "openai",
      "model": "gpt-6.2-sol_max",
-     "score": 0.9263157894736842,
-     "stderr": 0.015502708491824831,
+     "score": 0.9512195121951219,
+     "stderr": 0.03405912205797303,
      "release_date": "2026-11-17"
     },
     {
      "lab": "alibaba",
      "model": "qwen4-max_xhigh",
-     "score": 0.7859649122807018,
-     "stderr": 0.02433800055326239,
+     "score": 0.5365853658536586,
+     "stderr": 0.07884502378168105,
      "release_date": "2026-11-16"
     },
     {
      "lab": "google",
      "model": "gemini-4-neon_xhigh",
-     "score": 0.9122807017543859,
-     "stderr": 0.016786209858442095,
+     "score": 0.975609756097561,
+     "stderr": 0.024390243902439025,
      "release_date": "2026-11-18"
     },
     {
      "lab": "google",
      "model": "gemini-4-hydrogen_xhigh",
-     "score": 0.8807017543859649,
-     "stderr": 0.019234118582140972,
+     "score": 0.8780487804878049,
+     "stderr": 0.051739520574625435,
      "release_date": "2026-11-12"
     },
     {
      "lab": "anthropic",
      "model": "claude-fable-5-2_max",
-     "score": 0.9508771929824561,
-     "stderr": 0.012824623769055387,
+     "score": 1.0,
+     "stderr": 0.0,
      "release_date": "2026-11-09"
     },
     {
      "lab": "google",
      "model": "gemini-4-carbon_high",
-     "score": 0.9052631578947369,
-     "stderr": 0.017377516319276178,
+     "score": 0.9512195121951219,
+     "stderr": 0.03405912205797303,
      "release_date": "2026-11-10"
     },
     {
      "lab": "openai",
      "model": "gpt-6.2-astra_max",
-     "score": 0.9263157894736842,
-     "stderr": 0.015502708491824831,
+     "score": 1.0,
+     "stderr": 0.0,
      "release_date": "2026-11-17"
     },
     {
      "lab": "openai",
      "model": "gpt-6.1-terra_max",
-     "score": 0.9087719298245615,
-     "stderr": 0.017085690144166794,
+     "score": 0.926829268292683,
+     "stderr": 0.04117547077105886,
      "release_date": "2026-10-26"
     },
     {
      "lab": "deepseek",
      "model": "deepseek-v4.1-flash-1017_max",
-     "score": 0.712280701754386,
-     "stderr": 0.02686277751301251,
+     "score": 0.4634146341463415,
+     "stderr": 0.07884502378168105,
      "release_date": "2026-10-17"
     },
     {
      "lab": "meta",
      "model": "Muse-Spark-Open-816B-A42B_xhigh",
-     "score": 0.6982456140350877,
-     "stderr": 0.027237781633151586,
+     "score": 0.3170731707317073,
+     "stderr": 0.07357611282438223,
      "release_date": "2026-10-15"
     },
     {
      "lab": "google",
      "model": "gemini-4-argon_high",
-     "score": 0.8596491228070176,
-     "stderr": 0.020611471958164294,
+     "score": 0.7804878048780488,
+     "stderr": 0.06544589202438408,
      "release_date": "2026-10-13"
     },
     {
      "lab": "mistral",
      "model": "mistral-large-4-0_high",
-     "score": 0.5859649122807018,
-     "stderr": 0.02922773823944577,
+     "score": 0.2682926829268293,
+     "stderr": 0.07005564203095158,
      "release_date": "2026-10-06"
     },
     {
      "lab": "meta",
      "model": "muse-wonder-1.0_max",
-     "score": 0.8210526315789474,
-     "stderr": 0.02274515950332741,
+     "score": 0.7073170731707317,
+     "stderr": 0.07194088392074452,
      "release_date": "2026-10-12"
     },
     {
      "lab": "deepseek",
      "model": "deepseek-v4.1-flash_max",
-     "score": 0.6736842105263158,
-     "stderr": 0.027821981570324446,
+     "score": 0.2682926829268293,
+     "stderr": 0.07005564203095158,
      "release_date": "2026-09-09"
     },
     {
      "lab": "anthropic",
      "model": "claude-haiku-5-5_max",
-     "score": 0.7508771929824561,
-     "stderr": 0.02566445410232946,
+     "score": 0.4634146341463415,
+     "stderr": 0.07884502378168105,
      "release_date": "2026-10-07"
     },
     {
      "lab": "openai",
      "model": "gpt-6.1-sol_max",
-     "score": 0.9368421052631579,
-     "stderr": 0.014434038295343787,
+     "score": 1.0,
+     "stderr": 0.0,
      "release_date": "2026-09-29"
     },
     {
      "lab": "anthropic",
      "model": "claude-sonnet-5-5_max",
-     "score": 0.887719298245614,
-     "stderr": 0.018734030360524248,
+     "score": 0.8048780487804879,
+     "stderr": 0.06265967111543964,
      "release_date": "2026-09-28"
     },
     {
      "lab": "openai",
      "model": "gpt-6-luna_max",
-     "score": 0.7894736842105263,
-     "stderr": 0.024191503146153773,
+     "score": 0.5609756097560976,
+     "stderr": 0.07846686801046543,
      "release_date": "2026-09-22"
     },
     {
      "lab": "xai",
      "model": "grok-4.7_xhigh",
-     "score": 0.5298245614035088,
-     "stderr": 0.029616712041900365,
+     "score": 0.17073170731707318,
+     "stderr": 0.05949419959829495,
      "release_date": "2026-09-21"
     },
     {
      "lab": "openai",
      "model": "gpt-6-sol_max",
-     "score": 0.8982456140350877,
-     "stderr": 0.01793969072128637,
+     "score": 0.9,
+     "stderr": 0.051739520574625435,
      "release_date": "2026-09-22"
     },
     {
      "lab": "anthropic",
      "model": "claude-opus-5-5_max",
-     "score": 0.9122807017543859,
-     "stderr": 0.016786209858442095,
+     "score": 0.95,
+     "stderr": 0.041175470771058854,
      "release_date": "2026-09-22"
     },
     {
      "lab": "meta",
      "model": "muse-spark-1.3_max",
-     "score": 0.7403508771929824,
-     "stderr": 0.026016750822385526,
+     "score": 0.4634146341463415,
+     "stderr": 0.07884502378168105,
      "release_date": "2026-09-02"
     },
     {
      "lab": "meta",
      "model": "muse-spark-1.3_xhigh",
-     "score": 0.743859649122807,
-     "stderr": 0.025901524747773286,
+     "score": 0.4146341463414634,
+     "stderr": 0.07789619230571372,
      "release_date": "2026-09-02"
     },
     {
      "lab": "alibaba",
      "model": "qwen3.8-max-0902_xhigh",
-     "score": 0.656140350877193,
-     "stderr": 0.02818576398907258,
+     "score": 0.34146341463414637,
+     "stderr": 0.07497768853141171,
      "release_date": "2026-09-01"
     },
     {
      "lab": "google",
      "model": "gemini-3.8-flash_high",
-     "score": 0.6842105263157895,
-     "stderr": 0.027582557383453006,
+     "score": 0.21951219512195122,
+     "stderr": 0.06544589202438408,
      "release_date": "2026-09-02"
     },
     {
      "lab": "anthropic",
      "model": "claude-fable-5-1_max",
-     "score": 0.9017543859649123,
-     "stderr": 0.017662067789031757,
+     "score": 0.8780487804878049,
+     "stderr": 0.051739520574625435,
      "release_date": "2026-09-01"
     },
     {
-     "lab": "google",
-     "model": "gemini-3.1-flash-lite_low",
-     "score": 0.22456140350877193,
-     "stderr": 0.024761793289496806,
-     "release_date": "2026-03-03"
+     "lab": "openai",
+     "model": "gpt-6-astra_none",
+     "score": 0.8292682926829268,
+     "stderr": 0.05949419959829497,
+     "release_date": "2026-09-03"
     },
     {
-     "lab": "google",
-     "model": "gemini-3.1-flash-lite_high",
-     "score": 0.2771929824561403,
-     "stderr": 0.026560920735701255,
-     "release_date": "2026-03-03"
+     "lab": "openai",
+     "model": "gpt-6-astra_low",
+     "score": 0.8780487804878049,
+     "stderr": 0.051739520574625435,
+     "release_date": "2026-09-03"
     },
     {
-     "lab": "alibaba",
-     "model": "qwen3.6-35b-a3b_none",
-     "score": 0.20350877192982456,
-     "stderr": 0.02389037106974561,
-     "release_date": "2026-04-14"
+     "lab": "openai",
+     "model": "gpt-6-astra_medium",
+     "score": 0.975609756097561,
+     "stderr": 0.024390243902439022,
+     "release_date": "2026-09-03"
     },
     {
-     "lab": "alibaba",
-     "model": "qwen3.6-plus",
-     "score": 0.3824561403508772,
-     "stderr": 0.028838027580159496,
-     "release_date": "2026-03-31"
+     "lab": "openai",
+     "model": "gpt-6-astra_high",
+     "score": 0.976,
+     "stderr": 0.024,
+     "release_date": "2026-09-03"
     },
     {
-     "lab": "alibaba",
-     "model": "qwen3.5-397b-a17b_none",
-     "score": 0.312280701754386,
-     "stderr": 0.027499133473298815,
-     "release_date": "2026-02-13"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3-max-2025-09-23",
-     "score": 0.18947368421052632,
-     "stderr": 0.023254062737737245,
-     "release_date": "2025-09-24"
+     "lab": "openai",
+     "model": "gpt-6-astra_xhigh",
+     "score": 0.976,
+     "stderr": 0.024,
+     "release_date": "2026-09-03"
     },
     {
      "lab": "openai",
      "model": "gpt-6-astra_max",
-     "score": 0.9368421052631579,
-     "stderr": 0.014434038295343787,
+     "score": 0.976,
+     "stderr": 0.024,
      "release_date": "2026-09-03"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.7-flash_none",
-     "score": 0.19298245614035087,
-     "stderr": 0.02341753795065531,
-     "release_date": "2026-07-27"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.7-flash",
-     "score": 0.19298245614035087,
-     "stderr": 0.023417537950655314,
-     "release_date": "2026-07-27"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.6-luna_none",
-     "score": 0.39649122807017545,
-     "stderr": 0.029026817016410068,
-     "release_date": "2026-07-09"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.7-plus_none",
-     "score": 0.34385964912280703,
-     "stderr": 0.028185763989072583,
-     "release_date": "2026-06-02"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.6-luna_low",
-     "score": 0.41403508771929826,
-     "stderr": 0.029227738239445765,
-     "release_date": "2026-07-09"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.6-flash",
-     "score": 0.17192982456140352,
-     "stderr": 0.022389789548206734,
-     "release_date": "2026-04-27"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.6-flash_none",
-     "score": 0.22456140350877193,
-     "stderr": 0.024761793289496806,
-     "release_date": "2026-04-27"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.6-plus_none",
-     "score": 0.32280701754385965,
-     "stderr": 0.02774396565327428,
-     "release_date": "2026-03-31"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.6-35b-a3b",
-     "score": 0.17543859649122806,
-     "stderr": 0.022569134425265196,
-     "release_date": "2026-04-14"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.6-27b_none",
-     "score": 0.34035087719298246,
-     "stderr": 0.028116467881852295,
-     "release_date": "2026-04-22"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-3.1-flash-lite_minimal",
-     "score": 0.21403508771929824,
-     "stderr": 0.02433800055326239,
-     "release_date": "2026-03-03"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.6-27b",
-     "score": 0.3508771929824561,
-     "stderr": 0.028319255656547093,
-     "release_date": "2026-04-22"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.4-nano-2026-03-17_none",
-     "score": 0.0456140350877193,
-     "stderr": 0.012380896644748405,
-     "release_date": "2026-03-17"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.4-mini-2026-03-17_none",
-     "score": 0.17192982456140352,
-     "stderr": 0.022389789548206734,
-     "release_date": "2026-03-17"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.4-nano-2026-03-17_low",
-     "score": 0.20350877192982456,
-     "stderr": 0.02389037106974561,
-     "release_date": "2026-03-17"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.4-mini-2026-03-17_low",
-     "score": 0.24561403508771928,
-     "stderr": 0.0255425481026507,
-     "release_date": "2026-03-17"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.5-flash_none",
-     "score": 0.1824561403508772,
-     "stderr": 0.022917941277334045,
-     "release_date": "2026-02-25"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.5-flash",
-     "score": 0.09473684210526316,
-     "stderr": 0.017377516319276178,
-     "release_date": "2026-02-25"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.5-397b-a17b",
-     "score": 0.29473684210526313,
-     "stderr": 0.02705413430767295,
-     "release_date": "2026-02-13"
-    },
-    {
-     "lab": "openai",
-     "model": "o1-2024-12-17_high",
-     "score": 0.14736842105263157,
-     "stderr": 0.021034091168852485,
-     "release_date": "2024-12-17"
-    },
-    {
-     "lab": "openai",
-     "model": "o1-2024-12-17_low",
-     "score": 0.08421052631578947,
-     "stderr": 0.016478658153935063,
-     "release_date": "2024-12-17"
-    },
-    {
-     "lab": "openai",
-     "model": "o1-2024-12-17_medium",
-     "score": 0.10175438596491228,
-     "stderr": 0.01793969072128637,
-     "release_date": "2024-12-17"
-    },
-    {
-     "lab": "openai",
-     "model": "o3-2025-04-16_high",
-     "score": 0.3333333333333333,
-     "stderr": 0.02797271194322297,
-     "release_date": "2025-04-16"
-    },
-    {
-     "lab": "openai",
-     "model": "o3-2025-04-16_medium",
-     "score": 0.2982456140350877,
-     "stderr": 0.027146911721220194,
-     "release_date": "2025-04-16"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-2025-08-07_low",
-     "score": 0.3719298245614035,
-     "stderr": 0.028679753751074614,
-     "release_date": "2025-08-07"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-4.1-mini-2025-04-14",
-     "score": 0.06666666666666667,
-     "stderr": 0.014801767859562859,
-     "release_date": "2025-04-14"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-3.5-turbo-0125",
-     "score": 0.0,
-     "stderr": 0.0,
-     "release_date": "2024-01-25"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-4o-mini-2024-07-18",
-     "score": 0.007017543859649123,
-     "stderr": 0.004953408961963604,
-     "release_date": "2024-07-18"
-    },
-    {
-     "lab": "openai",
-     "model": "o3-2025-04-16_low",
-     "score": 0.19298245614035087,
-     "stderr": 0.023417537950655314,
-     "release_date": "2025-04-16"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-4.1-2025-04-14",
-     "score": 0.05964912280701754,
-     "stderr": 0.014053607746337793,
-     "release_date": "2025-04-14"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-4-turbo-2024-04-09",
-     "score": 0.007017543859649123,
-     "stderr": 0.004953408961963604,
-     "release_date": "2024-04-09"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-4o-2024-08-06",
-     "score": 0.0035087719298245615,
-     "stderr": 0.0035087719298245615,
-     "release_date": "2024-08-06"
-    },
-    {
-     "lab": "openai",
-     "model": "o4-mini-2025-04-16_low",
-     "score": 0.16140350877192983,
-     "stderr": 0.021831010387413353,
-     "release_date": "2025-04-16"
-    },
-    {
-     "lab": "openai",
-     "model": "o4-mini-2025-04-16_medium",
-     "score": 0.28771929824561404,
-     "stderr": 0.02686277751301251,
-     "release_date": "2025-04-16"
-    },
-    {
-     "lab": "openai",
-     "model": "o3-mini-2025-01-31_medium",
-     "score": 0.10526315789473684,
-     "stderr": 0.01821070199635025,
-     "release_date": "2025-01-31"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-mini-2025-08-07_minimal",
-     "score": 0.05964912280701754,
-     "stderr": 0.014053607746337795,
-     "release_date": "2025-08-07"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-2025-08-07_minimal",
-     "score": 0.1824561403508772,
-     "stderr": 0.022917941277334045,
-     "release_date": "2025-08-07"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-mini-2025-08-07_low",
-     "score": 0.1824561403508772,
-     "stderr": 0.022917941277334045,
-     "release_date": "2025-08-07"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-nano-2025-08-07_minimal",
-     "score": 0.017543859649122806,
-     "stderr": 0.00779040413661203,
-     "release_date": "2025-08-07"
-    },
-    {
-     "lab": "openai",
-     "model": "o3-mini-2025-01-31_low",
-     "score": 0.03859649122807018,
-     "stderr": 0.011430562271752924,
-     "release_date": "2025-01-31"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-nano-2025-08-07_low",
-     "score": 0.05964912280701754,
-     "stderr": 0.014053607746337795,
-     "release_date": "2025-08-07"
     },
     {
      "lab": "deepseek",
      "model": "deepseek-v4-pro-0813_max",
-     "score": 0.6456140350877193,
-     "stderr": 0.028383475205435625,
+     "score": 0.2682926829268293,
+     "stderr": 0.07005564203095158,
      "release_date": "2026-08-13"
     },
     {
      "lab": "google",
      "model": "gemini-3.7-flash_high",
-     "score": 0.7157894736842105,
-     "stderr": 0.026764156649364653,
+     "score": 0.36585365853658536,
+     "stderr": 0.07615851217559022,
      "release_date": "2026-08-13"
     },
     {
      "lab": "xai",
      "model": "grok-4.6_xhigh",
-     "score": 0.6596491228070176,
-     "stderr": 0.028116467881852295,
+     "score": 0.3170731707317073,
+     "stderr": 0.07357611282438223,
      "release_date": "2026-08-12"
     },
     {
      "lab": "alibaba",
      "model": "qwen3.8-max_xhigh",
-     "score": 0.7473684210526316,
-     "stderr": 0.0257841025556124,
+     "score": 0.4634146341463415,
+     "stderr": 0.07884502378168105,
      "release_date": "2026-08-02"
     },
     {
      "lab": "openai",
      "model": "gpt-5.5-instant",
-     "score": 0.2631578947368421,
-     "stderr": 0.026129809832490088,
+     "score": 0.024390243902439025,
+     "stderr": 0.024390243902439022,
      "release_date": "2026-05-05"
     },
     {
      "lab": "deepseek",
      "model": "deepseek-v4-flash-0731_max",
-     "score": 0.5754385964912281,
-     "stderr": 0.029329899789943818,
+     "score": 0.24390243902439024,
+     "stderr": 0.06789956540036612,
      "release_date": "2026-07-31"
     },
     {
      "lab": "google",
      "model": "gemini-3.5-flash-lite_high",
-     "score": 0.2596491228070175,
-     "stderr": 0.02601675082238553,
+     "score": 0.0,
+     "stderr": 0.0,
      "release_date": "2026-07-21"
     },
     {
      "lab": "google",
      "model": "gemini-3.6-flash_high",
-     "score": 0.5894736842105263,
-     "stderr": 0.02919063494391404,
+     "score": 0.21951219512195122,
+     "stderr": 0.06544589202438408,
      "release_date": "2026-07-21"
     },
     {
      "lab": "anthropic",
      "model": "claude-opus-5_max",
-     "score": 0.856140350877193,
-     "stderr": 0.020824894575343943,
+     "score": 0.7317073170731707,
+     "stderr": 0.07005564203095158,
      "release_date": "2026-07-24"
     },
     {
      "lab": "xai",
      "model": "grok-4.20-0309-reasoning",
-     "score": 0.44912280701754387,
-     "stderr": 0.029515543245521678,
+     "score": 0.17073170731707318,
+     "stderr": 0.05949419959829495,
      "release_date": "2026-02-17"
     },
     {
      "lab": "openai",
+     "model": "gpt-5.6-sol_promax",
+     "score": 0.8048780487804879,
+     "stderr": 0.06265967111543964,
+     "release_date": "2026-07-09"
+    },
+    {
+     "lab": "openai",
      "model": "gpt-5.6-terra_max",
-     "score": 0.8596491228070176,
-     "stderr": 0.020611471958164294,
+     "score": 0.7073170731707317,
+     "stderr": 0.07194088392074452,
      "release_date": "2026-07-09"
     },
     {
      "lab": "openai",
      "model": "gpt-5.6-luna_max",
-     "score": 0.8210526315789474,
-     "stderr": 0.02274515950332741,
+     "score": 0.6097560975609756,
+     "stderr": 0.07712872341874097,
      "release_date": "2026-07-09"
     },
     {
      "lab": "openai",
      "model": "gpt-5.6-sol_max",
-     "score": 0.8912280701754386,
-     "stderr": 0.018475392571140503,
+     "score": 0.8292682926829268,
+     "stderr": 0.05949419959829497,
      "release_date": "2026-07-09"
     },
     {
      "lab": "xai",
      "model": "grok-4.5_high",
-     "score": 0.5719298245614035,
-     "stderr": 0.029360921879029937,
+     "score": 0.24390243902439024,
+     "stderr": 0.06789956540036612,
      "release_date": "2026-07-08"
     },
     {
      "lab": "anthropic",
      "model": "claude-sonnet-5_max",
-     "score": 0.656140350877193,
-     "stderr": 0.02818576398907258,
+     "score": 0.2926829268292683,
+     "stderr": 0.07194088392074452,
      "release_date": "2026-06-30"
     },
     {
      "lab": "xai",
      "model": "grok-4.3_high",
-     "score": 0.4280701754385965,
-     "stderr": 0.029360921879029937,
+     "score": 0.14634146341463414,
+     "stderr": 0.055885069450680974,
      "release_date": "2026-04-17"
     },
     {
      "lab": "deepseek",
      "model": "deepseek-v4-pro_max",
-     "score": 0.45263157894736844,
-     "stderr": 0.029536098269922092,
+     "score": 0.024390243902439025,
+     "stderr": 0.024390243902439025,
      "release_date": "2026-04-24"
     },
     {
      "lab": "alibaba",
      "model": "qwen3.7-max",
-     "score": 0.6456140350877193,
-     "stderr": 0.02838347520543562,
+     "score": 0.34146341463414637,
+     "stderr": 0.07497768853141171,
      "release_date": "2026-05-19"
     },
     {
      "lab": "openai",
      "model": "gpt-5.4-pro-2026-03-05_xhigh",
-     "score": 0.8245614035087719,
-     "stderr": 0.022569134425265196,
+     "score": 0.5853658536585366,
+     "stderr": 0.07789619230571372,
      "release_date": "2026-03-05"
     },
     {
      "lab": "openai",
      "model": "gpt-5.2-pro-2025-12-11_xhigh",
-     "score": 0.74,
-     "stderr": 0.026349537704451795,
+     "score": 0.46,
+     "stderr": 0.07789619230571372,
      "release_date": "2025-12-11"
     },
     {
      "lab": "openai",
      "model": "gpt-5.5-pro_xhigh",
-     "score": 0.8771929824561403,
-     "stderr": 0.019476010341530077,
+     "score": 0.7804878048780488,
+     "stderr": 0.06544589202438408,
      "release_date": "2026-04-23"
     },
     {
      "lab": "openai",
      "model": "gpt-5-pro-2025-10-06_high",
-     "score": 0.5578947368421052,
-     "stderr": 0.029469977528223976,
+     "score": 0.1951219512195122,
+     "stderr": 0.06265967111543964,
      "release_date": "2025-10-07"
     },
     {
      "lab": "openai",
      "model": "gpt-5-mini-2025-08-07_high",
-     "score": 0.4666666666666667,
-     "stderr": 0.029603535719125714,
+     "score": 0.12195121951219512,
+     "stderr": 0.051739520574625435,
      "release_date": "2025-08-07"
     },
     {
      "lab": "openai",
      "model": "gpt-5.4-nano-2026-03-17_high",
-     "score": 0.44912280701754387,
-     "stderr": 0.029515543245521678,
+     "score": 0.12195121951219512,
+     "stderr": 0.051739520574625435,
      "release_date": "2026-03-17"
     },
     {
      "lab": "openai",
      "model": "gpt-5-nano-2025-08-07_high",
-     "score": 0.2,
-     "stderr": 0.023735633163877067,
+     "score": 0.024390243902439025,
+     "stderr": 0.024390243902439025,
      "release_date": "2025-08-07"
     },
     {
      "lab": "openai",
      "model": "gpt-5.4-mini-2026-03-17_xhigh",
-     "score": 0.512280701754386,
-     "stderr": 0.02966059084324674,
+     "score": 0.0975609756097561,
+     "stderr": 0.04691557088212523,
      "release_date": "2026-03-17"
     },
     {
      "lab": "google",
+     "model": "gdm-ai-co-mathematician",
+     "score": 0.756,
+     "stderr": 0.067,
+     "release_date": "2026-05-08"
+    },
+    {
+     "lab": "google",
      "model": "gemini-2.5-pro",
-     "score": 0.24561403508771928,
-     "stderr": 0.0255425481026507,
+     "score": 0.0,
+     "stderr": 0.0,
      "release_date": "2025-06-17"
     },
     {
      "lab": "google",
      "model": "gemini-3-flash-preview",
-     "score": 0.512280701754386,
-     "stderr": 0.02966059084324674,
+     "score": 0.17073170731707318,
+     "stderr": 0.05949419959829497,
      "release_date": "2025-12-17"
     },
     {
      "lab": "google",
      "model": "gemini-3.1-pro-preview",
-     "score": 0.5964912280701754,
-     "stderr": 0.02911181956525014,
+     "score": 0.2682926829268293,
+     "stderr": 0.07005564203095158,
      "release_date": "2026-02-19"
     },
     {
      "lab": "anthropic",
      "model": "claude-opus-4-1-20250805_32K",
-     "score": 0.12631578947368421,
-     "stderr": 0.0197127354633578,
+     "score": 0.024390243902439025,
+     "stderr": 0.024390243902439022,
      "release_date": "2025-08-05"
     },
     {
      "lab": "anthropic",
      "model": "claude-sonnet-4-5-20250929_32K",
-     "score": 0.23859649122807017,
-     "stderr": 0.02529183228411416,
+     "score": 0.024390243902439025,
+     "stderr": 0.024390243902439022,
      "release_date": "2025-09-29"
     },
     {
      "lab": "openai",
      "model": "gpt-5.4-2026-03-05_xhigh",
-     "score": 0.7859649122807018,
-     "stderr": 0.024338000553262393,
+     "score": 0.49,
+     "stderr": 0.08,
      "release_date": "2026-03-05"
     },
     {
      "lab": "openai",
      "model": "gpt-5.5_xhigh",
-     "score": 0.8526315789473684,
-     "stderr": 0.021034091168852485,
+     "score": 0.725,
+     "stderr": 0.07149950690165274,
      "release_date": "2026-04-23"
     },
     {
      "lab": "openai",
-     "model": "o4-mini-2025-04-16_high",
-     "score": 0.36140350877192984,
-     "stderr": 0.028506918644975,
-     "release_date": "2025-04-16"
+     "model": "gpt-5.2-2025-12-11_xhigh",
+     "score": 0.317,
+     "stderr": 0.073,
+     "release_date": "2025-12-11"
     },
     {
      "lab": "openai",
      "model": "o3-mini-2025-01-31_high",
-     "score": 0.18596491228070175,
-     "stderr": 0.023087552563757593,
+     "score": 0.0,
+     "stderr": 0.0,
      "release_date": "2025-01-31"
     },
     {
      "lab": "openai",
-     "model": "gpt-5.2-2025-12-11_xhigh",
-     "score": 0.674,
-     "stderr": 0.028,
-     "release_date": "2025-12-11"
+     "model": "o4-mini-2025-04-16_high",
+     "score": 0.04878048780487805,
+     "stderr": 0.03405912205797303,
+     "release_date": "2025-04-16"
     },
     {
      "lab": "anthropic",
      "model": "claude-opus-4-5-20251101_32K",
-     "score": 0.34385964912280703,
-     "stderr": 0.028185763989072587,
+     "score": 0.04878048780487805,
+     "stderr": 0.03405912205797303,
      "release_date": "2025-11-24"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5-2025-08-07_high",
+     "score": 0.21951219512195122,
+     "stderr": 0.06544589202438408,
+     "release_date": "2025-08-07"
     },
     {
      "lab": "anthropic",
      "model": "claude-opus-4-6_max",
-     "score": 0.6596491228070176,
-     "stderr": 0.028116467881852295,
+     "score": 0.2682926829268293,
+     "stderr": 0.07005564203095158,
      "release_date": "2026-02-05"
     },
     {
      "lab": "anthropic",
      "model": "claude-opus-4-7_max",
-     "score": 0.7017543859649122,
-     "stderr": 0.027146911721220194,
+     "score": 0.3170731707317073,
+     "stderr": 0.07357611282438223,
      "release_date": "2026-04-16"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-2025-08-07_high",
-     "score": 0.5543859649122806,
-     "stderr": 0.029493504108183504,
-     "release_date": "2025-08-07"
     },
     {
      "lab": "google",
      "model": "gemini-3.5-flash_high",
-     "score": 0.6280701754385964,
-     "stderr": 0.028679753751074618,
+     "score": 0.2682926829268293,
+     "stderr": 0.07005564203095158,
      "release_date": "2026-05-19"
     },
     {
      "lab": "anthropic",
      "model": "claude-opus-4-8_max",
-     "score": 0.8,
-     "stderr": 0.023735633163877067,
+     "score": 0.5609756097560976,
+     "stderr": 0.07846686801046543,
      "release_date": "2026-05-28"
     },
     {
      "lab": "anthropic",
      "model": "claude-fable-5_max",
-     "score": 0.8701754385964913,
-     "stderr": 0.019944477920133024,
+     "score": 0.902,
+     "stderr": 0.046,
      "release_date": "2026-06-09"
     }
    ]
