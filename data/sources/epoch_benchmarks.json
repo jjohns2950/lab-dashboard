@@ -4,7 +4,7 @@
   "url": "https://epoch.ai/data/benchmark_data.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-  "fetched_at": "2026-12-13T18:35:57+00:00",
+  "fetched_at": "2026-12-13T18:37:17+00:00",
   "as_of": "2026-12-13",
   "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
  },

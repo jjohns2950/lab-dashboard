@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:35:57+00:00",
+ "generated_at": "2026-12-13T18:37:21+00:00",
  "labs": [
   {
    "id": "openai",
@@ -77,7 +77,7 @@
    "hf_30d": {
     "value": 50951632,
     "models": 39,
-    "likes": 31948,
+    "likes": 31951,
     "orgs": [
      "openai"
     ],
@@ -252,7 +252,7 @@
    "hf_30d": {
     "value": 56089564,
     "models": 1140,
-    "likes": 89560,
+    "likes": 89567,
     "orgs": [
      "google"
     ],
@@ -322,7 +322,7 @@
    "hf_30d": {
     "value": 60232512,
     "models": 2435,
-    "likes": 128678,
+    "likes": 128681,
     "orgs": [
      "meta-llama",
      "facebook"
@@ -552,7 +552,7 @@
    "hf_30d": {
     "value": 26683821,
     "models": 106,
-    "likes": 85735,
+    "likes": 85736,
     "orgs": [
      "deepseek-ai"
     ],
@@ -644,7 +644,7 @@
    "hf_30d": {
     "value": 211793071,
     "models": 545,
-    "likes": 166890,
+    "likes": 166900,
     "orgs": [
      "Qwen",
      "Alibaba-NLP"
@@ -4605,7 +4605,7 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-13T18:35:57+00:00",
+   "fetched_at": "2026-12-13T18:37:17+00:00",
    "as_of": "2026-12-13",
    "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
   },
@@ -4614,7 +4614,7 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-13T18:10:07+00:00",
+   "fetched_at": "2026-12-13T18:37:17+00:00",
    "as_of": "2026-12-13",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
@@ -4623,7 +4623,7 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-13T18:10:07+00:00",
+   "fetched_at": "2026-12-13T18:37:17+00:00",
    "as_of": "2026-12-13",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
@@ -4632,7 +4632,7 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-13T18:10:07+00:00",
+   "fetched_at": "2026-12-13T18:37:18+00:00",
    "as_of": "2026-11-22",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
@@ -4641,7 +4641,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-13T18:10:08+00:00",
+   "fetched_at": "2026-12-13T18:37:18+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
   },
@@ -4650,7 +4650,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-13T18:10:08+00:00",
+   "fetched_at": "2026-12-13T18:37:18+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -4659,7 +4659,7 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-13T18:10:08+00:00",
+   "fetched_at": "2026-12-13T18:37:20+00:00",
    "as_of": "2026-12-12",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
@@ -4668,58 +4668,58 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-13T18:10:09+00:00",
+   "fetched_at": "2026-12-13T18:37:21+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-13T18:35:56+00:00",
+   "last_attempt": "2026-12-13T18:37:16+00:00",
    "ok": true,
-   "last_success": "2026-12-13T18:35:56+00:00",
+   "last_success": "2026-12-13T18:37:16+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-13T18:10:07+00:00",
+   "last_attempt": "2026-12-13T18:37:17+00:00",
    "ok": true,
-   "last_success": "2026-12-13T18:10:07+00:00",
+   "last_success": "2026-12-13T18:37:17+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-13T18:10:07+00:00",
+   "last_attempt": "2026-12-13T18:37:17+00:00",
    "ok": true,
-   "last_success": "2026-12-13T18:10:07+00:00",
+   "last_success": "2026-12-13T18:37:17+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-13T18:10:07+00:00",
+   "last_attempt": "2026-12-13T18:37:17+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-13T18:10:07+00:00"
+   "last_success": "2026-12-13T18:37:17+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-13T18:10:07+00:00",
+   "last_attempt": "2026-12-13T18:37:18+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-13T18:10:07+00:00"
+   "last_success": "2026-12-13T18:37:18+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-13T18:10:08+00:00",
+   "last_attempt": "2026-12-13T18:37:18+00:00",
    "ok": true,
-   "last_success": "2026-12-13T18:10:08+00:00",
+   "last_success": "2026-12-13T18:37:18+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-13T18:10:08+00:00",
+   "last_attempt": "2026-12-13T18:37:18+00:00",
    "ok": true,
-   "last_success": "2026-12-13T18:10:08+00:00",
+   "last_success": "2026-12-13T18:37:18+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-13T18:10:08+00:00",
+   "last_attempt": "2026-12-13T18:37:20+00:00",
    "ok": true,
-   "last_success": "2026-12-13T18:10:08+00:00",
+   "last_success": "2026-12-13T18:37:20+00:00",
    "error": null
   }
  }
