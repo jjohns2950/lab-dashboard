@@ -1,0 +1,54 @@
+# AI Lab Monitor
+
+A static dashboard of performance, economic and adoption KPIs for eight AI labs (OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral AI, DeepSeek, Alibaba/Qwen). It is built from open data only and refreshed daily by scripts in GitHub Actions. No AI agent fetches or edits the data.
+
+The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` folder). It reads one file, `docs/data/kpis.json`.
+
+## KPIs and sources
+
+| KPI | Source | License |
+|---|---|---|
+| Epoch Capabilities Index (best model per lab, with confidence interval; frontier over time) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
+| GPQA Diamond, FrontierMath tiers 1–3 (Epoch's own runs) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
+| Arena text rating and rank (style control, overall) | [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) | CC BY 4.0 |
+| Notable model releases, last 12 months | [Epoch AI models data](https://epoch.ai/data/ai-models) | CC BY 4.0 |
+| Valuation, annualized revenue, equity raised (private labs) | [Epoch AI companies data](https://epoch.ai/data) | CC BY 4.0 |
+| Flagship API price per million tokens | [LiteLLM price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | MIT |
+| Quarterly revenue and capex of parents and backers | [SEC EDGAR XBRL company facts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Public domain |
+| SDK downloads, last 7 days | [pypistats.org](https://pypistats.org/), [npm downloads API](https://github.com/npm/registry/blob/main/docs/download-counts.md) | No license published |
+| Open-weight model downloads, last 30 days | [Hugging Face Hub API](https://huggingface.co/docs/hub/api) | No license published |
+
+Definitions and caveats:
+
+- **Company figures** (valuation, revenue, equity raised) are compiled by Epoch from company statements and media reports. They are reported, not audited. For a lab that has listed (Anthropic, November 2026), valuation is its value at the IPO price and equity raised includes IPO proceeds. Figures more than six months old show their date on the chart.
+- **API prices** come from a third-party price file, not the labs' own pricing pages. The flagship model for each lab is the first entry from `price_keys` in `config/labs.json` that exists in the file.
+- **SEC quarters**: 10-Q cash-flow lines are year-to-date, so single-quarter capex is often calculated as one year-to-date figure minus the previous one. The page marks these quarters as calculated.
+- **Benchmark scores** are Epoch's own runs (`mean_score`), excluding runs where a fallback model answers filtered questions. Models that Epoch lists without an organization are not attributed to any lab.
+- **Hugging Face downloads** sum every public model under the organizations listed in `config/labs.json`, research organizations included (for Meta, `meta-llama` and `facebook`; for Alibaba, `Qwen` and `Alibaba-NLP`).
+- **SDK downloads** count only the official packages listed in `config/labs.json`. DeepSeek has none.
+
+Not covered, because no openly licensed source was found: latency and output speed, context length across labs, and independent token-share data.
+
+## How it updates
+
+`.github/workflows/update.yml` runs daily at 18:23 UTC, on manual dispatch, and when the pipeline or config changes. It runs `python -m pipeline.run_all`, which:
+
+1. Runs one fetcher per source (`pipeline/fetch_*.py`) and writes `data/sources/<name>.json`.
+2. Checks each fetch for expected coverage (labs, rows, packages, organizations) before it replaces the last good file. If a source fails or fails the check, the last good file stays, the failure is recorded in `data/sources/_status.json`, and the page shows a "Stale" or "Missing" notice for that source. Error messages are scrubbed of secret values and email addresses before they are written.
+3. Builds `docs/data/kpis.json` and appends the day's values to `data/history/kpis.csv`, so the dashboard keeps its own history.
+
+The SEC requires a contact in the User-Agent. Set it as the repository secret `SEC_USER_AGENT` (for example `lab-dashboard name@example.com`).
+
+## Run locally
+
+```bash
+pip install -r requirements.txt
+SEC_USER_AGENT="lab-dashboard name@example.com" python -m pipeline.run_all
+python -m http.server -d docs 8000   # then open http://localhost:8000
+```
+
+`python -m pipeline.run_all --only prices,downloads` runs a subset.
+
+## Credits
+
+Epoch AI, "Data on AI" (CC BY 4.0). Arena (lmarena-ai) leaderboard dataset (CC BY 4.0). BerriAI/litellm contributors (MIT). U.S. Securities and Exchange Commission, EDGAR. pypistats.org. npm, Inc. Hugging Face.

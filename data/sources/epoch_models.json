@@ -1,0 +1,1993 @@
+{
+ "source": {
+  "name": "Epoch AI, Notable AI Models",
+  "url": "https://epoch.ai/data/ai_models.zip",
+  "license": "CC BY 4.0",
+  "credit": "Epoch AI, Data on AI (epoch.ai/data)",
+  "fetched_at": "2026-12-13T18:10:07+00:00",
+  "as_of": "2026-12-13",
+  "notes": "Models that meet Epoch's notability criteria, by publication date."
+ },
+ "releases": [
+  {
+   "lab": "google",
+   "model": "Gemini 4 Carbon",
+   "date": "2026-11-10"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Mythos 5.2",
+   "date": "2026-11-09"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5.2",
+   "date": "2026-11-09"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek V4.1 Flash 1017",
+   "date": "2026-10-17"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok Voice 3.0",
+   "date": "2026-10-14"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 4 Argon",
+   "date": "2026-10-13"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Wonder Full",
+   "date": "2026-10-12"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Wonder",
+   "date": "2026-10-12"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large 4",
+   "date": "2026-10-06"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6.1 Sol",
+   "date": "2026-09-29"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 5.5",
+   "date": "2026-09-28"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Sol",
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Luna Decisions",
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Luna",
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 5.5",
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.7",
+   "date": "2026-09-21"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek V4.1 Flash",
+   "date": "2026-09-09"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-Image-2.5 Sunburst",
+   "date": "2026-09-08"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-Image-2.5 Flare",
+   "date": "2026-09-08"
+  },
+  {
+   "lab": "openai",
+   "model": "ChatGPT Images 2.5",
+   "date": "2026-09-08"
+  },
+  {
+   "lab": "google",
+   "model": "WeatherNext 3",
+   "date": "2026-09-03"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Astra",
+   "date": "2026-09-03"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark 1.3",
+   "date": "2026-09-02"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.8 Flash",
+   "date": "2026-09-02"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5.1",
+   "date": "2026-09-01"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.6 Cyber",
+   "date": "2026-08-11"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.8-2.4T-A95B",
+   "date": "2026-08-08"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark 1.2",
+   "date": "2026-08-05"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 5",
+   "date": "2026-07-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.8 Max",
+   "date": "2026-07-19"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Mythos 5",
+   "date": "2026-06-09"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5",
+   "date": "2026-06-09"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.7-Plus",
+   "date": "2026-06-03"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.8",
+   "date": "2026-05-28"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.5 Flash",
+   "date": "2026-05-19"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5 Cyber",
+   "date": "2026-05-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5 Instant",
+   "date": "2026-05-05"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Medium 3.5",
+   "date": "2026-04-29"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V4-Pro",
+   "date": "2026-04-24"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V4-Flash",
+   "date": "2026-04-24"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5 Pro",
+   "date": "2026-04-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5",
+   "date": "2026-04-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT Image 2",
+   "date": "2026-04-21"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.7",
+   "date": "2026-04-16"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Flash 3.1 TTS",
+   "date": "2026-04-15"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4-Cyber",
+   "date": "2026-04-14"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark",
+   "date": "2026-04-08"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Mythos Preview",
+   "date": "2026-04-07"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.6 Plus",
+   "date": "2026-04-01"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-Omni-Plus",
+   "date": "2026-03-29"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-Omni-Flash",
+   "date": "2026-03-29"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4 Pro",
+   "date": "2026-03-05"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4",
+   "date": "2026-03-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.0 Flash-lite",
+   "date": "2026-03-03"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-122B-A10B",
+   "date": "2026-02-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-35B-A3B",
+   "date": "2026-02-24"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.20",
+   "date": "2026-02-17"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5 397B-A17B",
+   "date": "2026-02-15"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.3-Codex-Spark",
+   "date": "2026-02-12"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.3 Codex",
+   "date": "2026-02-05"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Coder-Next",
+   "date": "2026-02-02"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Max-Thinking",
+   "date": "2026-01-25"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2 Codex",
+   "date": "2025-12-18"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT Image 1.5",
+   "date": "2025-12-16"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2 Pro",
+   "date": "2025-12-11"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2",
+   "date": "2025-12-11"
+  },
+  {
+   "lab": "google",
+   "model": "SIMA 2",
+   "date": "2025-12-04"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeekMath-V2",
+   "date": "2025-11-27"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.5",
+   "date": "2025-11-24"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3 Pro Image (Nano Banana Pro)",
+   "date": "2025-11-20"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.1 Fast",
+   "date": "2025-11-19"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1-Codex-Max",
+   "date": "2025-11-19"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3 Pro",
+   "date": "2025-11-18"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3 Deep Think",
+   "date": "2025-11-18"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.1",
+   "date": "2025-11-17"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1 Instant",
+   "date": "2025-11-13"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1",
+   "date": "2025-11-13"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1-Codex",
+   "date": "2025-11-12"
+  },
+  {
+   "lab": "meta",
+   "model": "Meta's Generative Ads Model (GEM)",
+   "date": "2025-11-10"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Tongyi DeepResearch",
+   "date": "2025-10-28"
+  },
+  {
+   "lab": "google",
+   "model": "Veo 3.1",
+   "date": "2025-10-15"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Haiku 4.5",
+   "date": "2025-10-15"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 Pro",
+   "date": "2025-10-07"
+  },
+  {
+   "lab": "openai",
+   "model": "Sora 2.0",
+   "date": "2025-09-30"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4.5",
+   "date": "2025-09-29"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Robotics-ER 1.5",
+   "date": "2025-09-25"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-VL-235B-A22B",
+   "date": "2025-09-23"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Omni-30B-A3B",
+   "date": "2025-09-22"
+  },
+  {
+   "lab": "alibaba",
+   "model": "AgentFounder-30B",
+   "date": "2025-09-16"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Max",
+   "date": "2025-09-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash Image (Nano Banana)",
+   "date": "2025-08-26"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 nano",
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 mini",
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5",
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "gpt-oss-120b",
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "openai",
+   "model": "gpt-oss-20b",
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.1",
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen Image",
+   "date": "2025-08-04"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Deep Think",
+   "date": "2025-08-01"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+   "date": "2025-07-25"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B (Jul 2025)",
+   "date": "2025-07-25"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Coder-480B-A35B",
+   "date": "2025-07-22"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Embedding",
+   "date": "2025-07-14"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4 Heavy",
+   "date": "2025-07-10"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4",
+   "date": "2025-07-09"
+  },
+  {
+   "lab": "google",
+   "model": "FGN",
+   "date": "2025-06-12"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3 Embedding",
+   "date": "2025-06-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (Jun 2025)",
+   "date": "2025-06-05"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-R1 (May 2025)",
+   "date": "2025-05-28"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4",
+   "date": "2025-05-22"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4",
+   "date": "2025-05-22"
+  },
+  {
+   "lab": "google",
+   "model": "Veo 3",
+   "date": "2025-05-21"
+  },
+  {
+   "lab": "google",
+   "model": "Imagen 4",
+   "date": "2025-05-20"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (May 2025)",
+   "date": "2025-05-06"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B",
+   "date": "2025-04-29"
+  },
+  {
+   "lab": "openai",
+   "model": "gpt-image-1",
+   "date": "2025-04-23"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 4 Scout",
+   "date": "2025-04-05"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 4 Maverick",
+   "date": "2025-04-05"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 4 Behemoth (preview)",
+   "date": "2025-04-05"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Mar 2025)",
+   "date": "2025-03-27"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (Mar 2025)",
+   "date": "2025-03-25"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3 (Mar 2025)",
+   "date": "2025-03-24"
+  },
+  {
+   "lab": "openai",
+   "model": "o1-pro",
+   "date": "2025-03-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "QwQ-32B",
+   "date": "2025-03-06"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral OCR",
+   "date": "2025-03-06"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4.5",
+   "date": "2025-02-27"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.7 Sonnet",
+   "date": "2025-02-24"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 3",
+   "date": "2025-02-17"
+  },
+  {
+   "lab": "openai",
+   "model": "o3-mini",
+   "date": "2025-01-31"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Jan 2025)",
+   "date": "2025-01-29"
+  },
+  {
+   "lab": "openai",
+   "model": "Computer-Using Agent (CUA)",
+   "date": "2025-01-23"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-R1",
+   "date": "2025-01-20"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3",
+   "date": "2024-12-24"
+  },
+  {
+   "lab": "openai",
+   "model": "o3",
+   "date": "2024-12-20"
+  },
+  {
+   "lab": "google",
+   "model": "Veo 2",
+   "date": "2024-12-16"
+  },
+  {
+   "lab": "meta",
+   "model": "Apollo 7B",
+   "date": "2024-12-13"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.0 Pro",
+   "date": "2024-12-11"
+  },
+  {
+   "lab": "openai",
+   "model": "Sora Turbo",
+   "date": "2024-12-09"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.3 70B",
+   "date": "2024-12-06"
+  },
+  {
+   "lab": "openai",
+   "model": "o1",
+   "date": "2024-12-05"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Nov 2024)",
+   "date": "2024-11-20"
+  },
+  {
+   "lab": "mistral",
+   "model": "Pixtral Large",
+   "date": "2024-11-18"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini-Exp-1114",
+   "date": "2024-11-15"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.5 Sonnet (October 2024)",
+   "date": "2024-10-22"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama-3.1-Nemotron-70B-Instruct",
+   "date": "2024-10-12"
+  },
+  {
+   "lab": "meta",
+   "model": "Movie Gen Video",
+   "date": "2024-10-04"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.2 11B",
+   "date": "2024-09-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-72B",
+   "date": "2024-09-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5 Instruct (72B)",
+   "date": "2024-09-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-32B",
+   "date": "2024-09-17"
+  },
+  {
+   "lab": "openai",
+   "model": "o1-preview",
+   "date": "2024-09-12"
+  },
+  {
+   "lab": "openai",
+   "model": "o1-mini",
+   "date": "2024-09-12"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V2.5",
+   "date": "2024-09-06"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaProteo",
+   "date": "2024-09-05"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok-2",
+   "date": "2024-08-13"
+  },
+  {
+   "lab": "google",
+   "model": "Table Tennis Agent",
+   "date": "2024-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Aug 2024)",
+   "date": "2024-08-06"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large 2",
+   "date": "2024-07-24"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.1-405B",
+   "date": "2024-07-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o mini",
+   "date": "2024-07-18"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mathstral",
+   "date": "2024-07-16"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.5 Sonnet",
+   "date": "2024-06-20"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-Coder-V2 236B",
+   "date": "2024-06-17"
+  },
+  {
+   "lab": "google",
+   "model": "OpenVLA",
+   "date": "2024-06-13"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2-72B",
+   "date": "2024-06-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o",
+   "date": "2024-05-13"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaFold 3",
+   "date": "2024-05-08"
+  },
+  {
+   "lab": "google",
+   "model": "GenCast",
+   "date": "2024-05-01"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3-70B",
+   "date": "2024-04-18"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 Turbo (Apr 2024)",
+   "date": "2024-04-09"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3 Sonnet",
+   "date": "2024-03-04"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3 Opus",
+   "date": "2024-03-04"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large",
+   "date": "2024-02-26"
+  },
+  {
+   "lab": "openai",
+   "model": "Sora",
+   "date": "2024-02-15"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.5 Pro",
+   "date": "2024-02-15"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen1.5-72B",
+   "date": "2024-02-04"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-VL-Max",
+   "date": "2024-01-25"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaGeometry",
+   "date": "2024-01-17"
+  },
+  {
+   "lab": "google",
+   "model": "GQA-8-XXL",
+   "date": "2023-12-23"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Nano-2",
+   "date": "2023-12-19"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Nano-1",
+   "date": "2023-12-19"
+  },
+  {
+   "lab": "google",
+   "model": "FunSearch",
+   "date": "2023-12-14"
+  },
+  {
+   "lab": "google",
+   "model": "W.A.L.T",
+   "date": "2023-12-11"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mixtral 8x7B",
+   "date": "2023-12-11"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama Guard",
+   "date": "2023-12-07"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.0 Ultra",
+   "date": "2023-12-06"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.0 Pro",
+   "date": "2023-12-06"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-72B",
+   "date": "2023-11-30"
+  },
+  {
+   "lab": "google",
+   "model": "GNoME for crystal discovery",
+   "date": "2023-11-29"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 2.1",
+   "date": "2023-11-21"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-Audio-Chat",
+   "date": "2023-11-14"
+  },
+  {
+   "lab": "google",
+   "model": "GraphCast",
+   "date": "2023-11-14"
+  },
+  {
+   "lab": "meta",
+   "model": "MultiBand Diffusion",
+   "date": "2023-11-08"
+  },
+  {
+   "lab": "alibaba",
+   "model": "mPLUG-Owl2",
+   "date": "2023-11-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 Turbo (Nov 2023)",
+   "date": "2023-11-06"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok-1",
+   "date": "2023-11-04"
+  },
+  {
+   "lab": "google",
+   "model": "RT-Trajectory",
+   "date": "2023-11-03"
+  },
+  {
+   "lab": "openai",
+   "model": "DALL\u00b7E 3",
+   "date": "2023-10-19"
+  },
+  {
+   "lab": "google",
+   "model": "PaLI-3",
+   "date": "2023-10-17"
+  },
+  {
+   "lab": "google",
+   "model": "RT-2-X",
+   "date": "2023-10-13"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo Instruct",
+   "date": "2023-09-28"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4V",
+   "date": "2023-09-25"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaMissense",
+   "date": "2023-09-22"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-VL",
+   "date": "2023-08-24"
+  },
+  {
+   "lab": "google",
+   "model": "RT-2",
+   "date": "2023-07-28"
+  },
+  {
+   "lab": "google",
+   "model": "AudioLM",
+   "date": "2023-07-26"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 2-70B",
+   "date": "2023-07-18"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 2-7B",
+   "date": "2023-07-18"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 2",
+   "date": "2023-07-11"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 (Jun 2023)",
+   "date": "2023-06-13"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo",
+   "date": "2023-06-13"
+  },
+  {
+   "lab": "meta",
+   "model": "MusicGen",
+   "date": "2023-06-08"
+  },
+  {
+   "lab": "google",
+   "model": "PaLI-X",
+   "date": "2023-05-29"
+  },
+  {
+   "lab": "alibaba",
+   "model": "ONE-PEACE",
+   "date": "2023-05-18"
+  },
+  {
+   "lab": "google",
+   "model": "Med-PaLM 2",
+   "date": "2023-05-16"
+  },
+  {
+   "lab": "google",
+   "model": "PaLM 2",
+   "date": "2023-05-10"
+  },
+  {
+   "lab": "meta",
+   "model": "ImageBind",
+   "date": "2023-05-09"
+  },
+  {
+   "lab": "google",
+   "model": "Agile Soccer Robot",
+   "date": "2023-04-26"
+  },
+  {
+   "lab": "meta",
+   "model": "Segment Anything Model",
+   "date": "2023-04-05"
+  },
+  {
+   "lab": "google",
+   "model": "SigLIP 400M",
+   "date": "2023-03-27"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 (Mar 2023)",
+   "date": "2023-03-15"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude",
+   "date": "2023-03-14"
+  },
+  {
+   "lab": "google",
+   "model": "PaLM-E",
+   "date": "2023-03-06"
+  },
+  {
+   "lab": "meta",
+   "model": "AudioGen",
+   "date": "2023-03-05"
+  },
+  {
+   "lab": "meta",
+   "model": "LLaMA-65B",
+   "date": "2023-02-24"
+  },
+  {
+   "lab": "google",
+   "model": "BASIC-L + Lion",
+   "date": "2023-02-13"
+  },
+  {
+   "lab": "google",
+   "model": "ViT-22B",
+   "date": "2023-02-10"
+  },
+  {
+   "lab": "google",
+   "model": "MusicLM",
+   "date": "2023-01-26"
+  },
+  {
+   "lab": "google",
+   "model": "RT-1",
+   "date": "2022-12-13"
+  },
+  {
+   "lab": "meta",
+   "model": "CICERO",
+   "date": "2022-11-22"
+  },
+  {
+   "lab": "alibaba",
+   "model": "AR-LDM",
+   "date": "2022-11-20"
+  },
+  {
+   "lab": "meta",
+   "model": "Galactica",
+   "date": "2022-11-16"
+  },
+  {
+   "lab": "meta",
+   "model": "EnCodec",
+   "date": "2022-10-24"
+  },
+  {
+   "lab": "google",
+   "model": "U-PaLM (540B)",
+   "date": "2022-10-20"
+  },
+  {
+   "lab": "google",
+   "model": "LMSI-Palm",
+   "date": "2022-10-20"
+  },
+  {
+   "lab": "google",
+   "model": "Flan-PaLM 540B",
+   "date": "2022-10-20"
+  },
+  {
+   "lab": "meta",
+   "model": "Diplodocus",
+   "date": "2022-10-11"
+  },
+  {
+   "lab": "google",
+   "model": "Phenaki",
+   "date": "2022-10-05"
+  },
+  {
+   "lab": "meta",
+   "model": "Make-A-Video",
+   "date": "2022-09-29"
+  },
+  {
+   "lab": "openai",
+   "model": "Whisper",
+   "date": "2022-09-21"
+  },
+  {
+   "lab": "google",
+   "model": "PaLI",
+   "date": "2022-09-14"
+  },
+  {
+   "lab": "meta",
+   "model": "BlenderBot 3",
+   "date": "2022-08-10"
+  },
+  {
+   "lab": "meta",
+   "model": "ESM2-15B",
+   "date": "2022-07-21"
+  },
+  {
+   "lab": "meta",
+   "model": "NLLB",
+   "date": "2022-07-06"
+  },
+  {
+   "lab": "google",
+   "model": "Minerva (540B)",
+   "date": "2022-06-29"
+  },
+  {
+   "lab": "google",
+   "model": "Parti",
+   "date": "2022-06-22"
+  },
+  {
+   "lab": "google",
+   "model": "CoCa",
+   "date": "2022-06-14"
+  },
+  {
+   "lab": "google",
+   "model": "Imagen",
+   "date": "2022-05-23"
+  },
+  {
+   "lab": "google",
+   "model": "UL2",
+   "date": "2022-05-10"
+  },
+  {
+   "lab": "meta",
+   "model": "OPT-175B",
+   "date": "2022-05-02"
+  },
+  {
+   "lab": "google",
+   "model": "XMC-GAN",
+   "date": "2022-04-14"
+  },
+  {
+   "lab": "meta",
+   "model": "Sparse all-MLP",
+   "date": "2022-04-14"
+  },
+  {
+   "lab": "openai",
+   "model": "DALL\u00b7E 2",
+   "date": "2022-04-06"
+  },
+  {
+   "lab": "google",
+   "model": "PaLM (540B)",
+   "date": "2022-04-04"
+  },
+  {
+   "lab": "meta",
+   "model": "Make-A-Scene",
+   "date": "2022-03-24"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 (davinci-002)",
+   "date": "2022-03-15"
+  },
+  {
+   "lab": "google",
+   "model": "ViT-G (model soup)",
+   "date": "2022-03-10"
+  },
+  {
+   "lab": "openai",
+   "model": "Statement Curriculum Learning",
+   "date": "2022-03-02"
+  },
+  {
+   "lab": "google",
+   "model": "ST-MoE",
+   "date": "2022-02-17"
+  },
+  {
+   "lab": "google",
+   "model": "LaMDA",
+   "date": "2022-02-10"
+  },
+  {
+   "lab": "google",
+   "model": "MaskGIT (ImageNet)",
+   "date": "2022-02-08"
+  },
+  {
+   "lab": "openai",
+   "model": "InstructGPT 175B",
+   "date": "2022-01-27"
+  },
+  {
+   "lab": "openai",
+   "model": "InstructGPT 6B",
+   "date": "2022-01-27"
+  },
+  {
+   "lab": "openai",
+   "model": "InstructGPT 1.3B",
+   "date": "2022-01-27"
+  },
+  {
+   "lab": "meta",
+   "model": "data2vec (vision)",
+   "date": "2022-01-20"
+  },
+  {
+   "lab": "meta",
+   "model": "data2vec (speech)",
+   "date": "2022-01-20"
+  },
+  {
+   "lab": "meta",
+   "model": "data2vec (language)",
+   "date": "2022-01-20"
+  },
+  {
+   "lab": "meta",
+   "model": "Detic",
+   "date": "2022-01-07"
+  },
+  {
+   "lab": "meta",
+   "model": "XGLM-7.5B",
+   "date": "2021-12-20"
+  },
+  {
+   "lab": "meta",
+   "model": "Contriever",
+   "date": "2021-12-16"
+  },
+  {
+   "lab": "google",
+   "model": "LongT5",
+   "date": "2021-12-15"
+  },
+  {
+   "lab": "google",
+   "model": "GLaM",
+   "date": "2021-12-13"
+  },
+  {
+   "lab": "google",
+   "model": "BASIC-L",
+   "date": "2021-11-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "AliceMind-MMU",
+   "date": "2021-11-17"
+  },
+  {
+   "lab": "google",
+   "model": "ViT-G/14 (LiT)",
+   "date": "2021-11-15"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaFold-Multimer",
+   "date": "2021-10-04"
+  },
+  {
+   "lab": "google",
+   "model": "FLAN 137B",
+   "date": "2021-09-03"
+  },
+  {
+   "lab": "google",
+   "model": "W2v-BERT",
+   "date": "2021-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "Codex",
+   "date": "2021-07-07"
+  },
+  {
+   "lab": "google",
+   "model": "EfficientNetV2-XL",
+   "date": "2021-06-23"
+  },
+  {
+   "lab": "google",
+   "model": "ALIGN",
+   "date": "2021-06-11"
+  },
+  {
+   "lab": "google",
+   "model": "CoAtNet",
+   "date": "2021-06-09"
+  },
+  {
+   "lab": "google",
+   "model": "ViT-G/14",
+   "date": "2021-06-08"
+  },
+  {
+   "lab": "google",
+   "model": "ByT5-XXL",
+   "date": "2021-05-28"
+  },
+  {
+   "lab": "google",
+   "model": "Transformer local-attention (NesT-B)",
+   "date": "2021-05-26"
+  },
+  {
+   "lab": "alibaba",
+   "model": "CogView",
+   "date": "2021-05-26"
+  },
+  {
+   "lab": "openai",
+   "model": "ADM",
+   "date": "2021-05-11"
+  },
+  {
+   "lab": "google",
+   "model": "ProtT5-XL-U50",
+   "date": "2021-05-04"
+  },
+  {
+   "lab": "google",
+   "model": "ProtBERT-BFD",
+   "date": "2021-05-04"
+  },
+  {
+   "lab": "alibaba",
+   "model": "PLUG",
+   "date": "2021-04-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "M6-T",
+   "date": "2021-03-05"
+  },
+  {
+   "lab": "google",
+   "model": "Meta Pseudo Labels",
+   "date": "2021-03-01"
+  },
+  {
+   "lab": "meta",
+   "model": "DeiT-B",
+   "date": "2021-01-15"
+  },
+  {
+   "lab": "google",
+   "model": "Switch",
+   "date": "2021-01-11"
+  },
+  {
+   "lab": "google",
+   "model": "BigSSL",
+   "date": "2021-01-10"
+  },
+  {
+   "lab": "openai",
+   "model": "DALL-E",
+   "date": "2021-01-05"
+  },
+  {
+   "lab": "openai",
+   "model": "CLIP (ViT L/14@336px)",
+   "date": "2021-01-05"
+  },
+  {
+   "lab": "openai",
+   "model": "CLIP (ResNet-50)",
+   "date": "2021-01-05"
+  },
+  {
+   "lab": "google",
+   "model": "CT-MoS (WT2)",
+   "date": "2020-12-25"
+  },
+  {
+   "lab": "google",
+   "model": "ViT-Huge/14",
+   "date": "2020-10-22"
+  },
+  {
+   "lab": "google",
+   "model": "ViT-Base/32",
+   "date": "2020-10-22"
+  },
+  {
+   "lab": "google",
+   "model": "mT5-XXL",
+   "date": "2020-10-20"
+  },
+  {
+   "lab": "google",
+   "model": "Conformer + Wav2vec 2.0 + Noisy Student",
+   "date": "2020-10-20"
+  },
+  {
+   "lab": "google",
+   "model": "EfficientDet",
+   "date": "2020-07-27"
+  },
+  {
+   "lab": "google",
+   "model": "GShard (dense)",
+   "date": "2020-06-30"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3 175B (davinci)",
+   "date": "2020-05-28"
+  },
+  {
+   "lab": "google",
+   "model": "Conformer",
+   "date": "2020-05-16"
+  },
+  {
+   "lab": "google",
+   "model": "ContextNet",
+   "date": "2020-05-07"
+  },
+  {
+   "lab": "openai",
+   "model": "Go-explore",
+   "date": "2020-04-27"
+  },
+  {
+   "lab": "google",
+   "model": "MetNet",
+   "date": "2020-03-24"
+  },
+  {
+   "lab": "google",
+   "model": "ELECTRA",
+   "date": "2020-03-23"
+  },
+  {
+   "lab": "google",
+   "model": "Routing Transformer (WT-103)",
+   "date": "2020-03-12"
+  },
+  {
+   "lab": "google",
+   "model": "FFN SwiGLU",
+   "date": "2020-02-14"
+  },
+  {
+   "lab": "google",
+   "model": "SimCLR",
+   "date": "2020-02-13"
+  },
+  {
+   "lab": "google",
+   "model": "ALBERT-xxlarge",
+   "date": "2020-02-09"
+  },
+  {
+   "lab": "google",
+   "model": "Meena",
+   "date": "2020-01-28"
+  },
+  {
+   "lab": "google",
+   "model": "ContextNet + Noisy Student",
+   "date": "2020-01-19"
+  },
+  {
+   "lab": "google",
+   "model": "Big Transfer (BiT-L)",
+   "date": "2019-12-24"
+  },
+  {
+   "lab": "openai",
+   "model": "OpenAI Five Rerun",
+   "date": "2019-12-13"
+  },
+  {
+   "lab": "openai",
+   "model": "OpenAI Five",
+   "date": "2019-12-13"
+  },
+  {
+   "lab": "google",
+   "model": "Noisy Student (L2)",
+   "date": "2019-11-11"
+  },
+  {
+   "lab": "google",
+   "model": "T5-11B",
+   "date": "2019-10-23"
+  },
+  {
+   "lab": "google",
+   "model": "T5-3B",
+   "date": "2019-10-23"
+  },
+  {
+   "lab": "google",
+   "model": "M4-50B",
+   "date": "2019-10-11"
+  },
+  {
+   "lab": "google",
+   "model": "ALBERT",
+   "date": "2019-09-26"
+  },
+  {
+   "lab": "google",
+   "model": "BigBiGAN",
+   "date": "2019-07-04"
+  },
+  {
+   "lab": "google",
+   "model": "Walking Minotaur robot",
+   "date": "2019-06-19"
+  },
+  {
+   "lab": "google",
+   "model": "XLNet",
+   "date": "2019-06-01"
+  },
+  {
+   "lab": "google",
+   "model": "EfficientNet-L2",
+   "date": "2019-05-28"
+  },
+  {
+   "lab": "openai",
+   "model": "MuseNet",
+   "date": "2019-04-25"
+  },
+  {
+   "lab": "google",
+   "model": "NMT Transformer 437M",
+   "date": "2019-02-28"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-2 (1.5B)",
+   "date": "2019-02-14"
+  },
+  {
+   "lab": "google",
+   "model": "SDE",
+   "date": "2019-02-09"
+  },
+  {
+   "lab": "google",
+   "model": "Hanabi 4 player",
+   "date": "2019-02-01"
+  },
+  {
+   "lab": "google",
+   "model": "Transformer-XL (257M)",
+   "date": "2019-01-09"
+  },
+  {
+   "lab": "google",
+   "model": "SPN (ImageNet 128)",
+   "date": "2018-12-04"
+  },
+  {
+   "lab": "google",
+   "model": "GPipe (Transformer)",
+   "date": "2018-11-16"
+  },
+  {
+   "lab": "google",
+   "model": "Mesh-TensorFlow Transformer 4.9B (language)",
+   "date": "2018-11-05"
+  },
+  {
+   "lab": "google",
+   "model": "Mesh-TensorFlow Transformer 2.9B (translation)",
+   "date": "2018-11-05"
+  },
+  {
+   "lab": "google",
+   "model": "MetaMimic",
+   "date": "2018-10-11"
+  },
+  {
+   "lab": "google",
+   "model": "BERT-Large",
+   "date": "2018-10-11"
+  },
+  {
+   "lab": "google",
+   "model": "Transformer + Simple Recurrent Unit",
+   "date": "2018-09-17"
+  },
+  {
+   "lab": "google",
+   "model": "Big Transformer for Back-Translation",
+   "date": "2018-08-28"
+  },
+  {
+   "lab": "google",
+   "model": "MobileNetV2",
+   "date": "2018-06-18"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-1",
+   "date": "2018-06-01"
+  },
+  {
+   "lab": "google",
+   "model": "DeepLabV3+",
+   "date": "2018-02-07"
+  },
+  {
+   "lab": "google",
+   "model": "T-DMCA",
+   "date": "2018-01-30"
+  },
+  {
+   "lab": "openai",
+   "model": "OpenAI TI7 DOTA 1v1",
+   "date": "2017-08-11"
+  },
+  {
+   "lab": "meta",
+   "model": "ConvS2S (ensemble of 8 models)",
+   "date": "2017-07-25"
+  },
+  {
+   "lab": "google",
+   "model": "NASNet-A",
+   "date": "2017-07-21"
+  },
+  {
+   "lab": "google",
+   "model": "JFT",
+   "date": "2017-07-10"
+  },
+  {
+   "lab": "google",
+   "model": "DeepLabV3",
+   "date": "2017-06-17"
+  },
+  {
+   "lab": "google",
+   "model": "Transformer",
+   "date": "2017-06-12"
+  },
+  {
+   "lab": "google",
+   "model": "DeepLab (2017)",
+   "date": "2017-04-27"
+  },
+  {
+   "lab": "google",
+   "model": "MobileNet",
+   "date": "2017-04-17"
+  },
+  {
+   "lab": "google",
+   "model": "MoE-Multi",
+   "date": "2017-01-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GAN-Advancer",
+   "date": "2016-12-05"
+  },
+  {
+   "lab": "google",
+   "model": "NASv3 (CIFAR-10)",
+   "date": "2016-11-05"
+  },
+  {
+   "lab": "google",
+   "model": "NAS with base 8 and shared embeddings",
+   "date": "2016-11-05"
+  },
+  {
+   "lab": "google",
+   "model": "Xception",
+   "date": "2016-10-07"
+  },
+  {
+   "lab": "google",
+   "model": "GNMT",
+   "date": "2016-09-26"
+  },
+  {
+   "lab": "google",
+   "model": "Youtube recommendation model",
+   "date": "2016-09-15"
+  },
+  {
+   "lab": "google",
+   "model": "WaveNet",
+   "date": "2016-09-12"
+  },
+  {
+   "lab": "google",
+   "model": "PixelCNN",
+   "date": "2016-06-16"
+  },
+  {
+   "lab": "google",
+   "model": "Dueling DQN",
+   "date": "2016-04-05"
+  },
+  {
+   "lab": "google",
+   "model": "Double DQN",
+   "date": "2016-03-02"
+  },
+  {
+   "lab": "google",
+   "model": "Inceptionv4",
+   "date": "2016-02-23"
+  },
+  {
+   "lab": "google",
+   "model": "Inception-ResNet-V2",
+   "date": "2016-02-23"
+  },
+  {
+   "lab": "google",
+   "model": "A3C FF hs",
+   "date": "2016-02-04"
+  },
+  {
+   "lab": "google",
+   "model": "Advantage Learning",
+   "date": "2015-12-15"
+  },
+  {
+   "lab": "google",
+   "model": "Inception v3",
+   "date": "2015-12-02"
+  },
+  {
+   "lab": "google",
+   "model": "Deep Deterministic Policy Gradients",
+   "date": "2015-09-09"
+  },
+  {
+   "lab": "google",
+   "model": "BatchNorm",
+   "date": "2015-06-15"
+  },
+  {
+   "lab": "google",
+   "model": "DQN-2015",
+   "date": "2015-02-25"
+  },
+  {
+   "lab": "openai",
+   "model": "ADAM (CIFAR-10)",
+   "date": "2014-12-22"
+  },
+  {
+   "lab": "google",
+   "model": "SNM-skip",
+   "date": "2014-12-03"
+  },
+  {
+   "lab": "google",
+   "model": "GoogLeNet / InceptionV1",
+   "date": "2014-09-17"
+  },
+  {
+   "lab": "google",
+   "model": "Seq2Seq LSTM",
+   "date": "2014-09-10"
+  },
+  {
+   "lab": "google",
+   "model": "Multiresolution CNN",
+   "date": "2014-06-23"
+  },
+  {
+   "lab": "google",
+   "model": "Paragraph Vector",
+   "date": "2014-05-14"
+  },
+  {
+   "lab": "google",
+   "model": "RNN for 1B words",
+   "date": "2013-12-11"
+  },
+  {
+   "lab": "google",
+   "model": "TransE",
+   "date": "2013-12-05"
+  },
+  {
+   "lab": "google",
+   "model": "DeViSE",
+   "date": "2013-12-05"
+  },
+  {
+   "lab": "google",
+   "model": "Word2Vec (small)",
+   "date": "2013-10-16"
+  },
+  {
+   "lab": "google",
+   "model": "Word2Vec (large)",
+   "date": "2013-10-16"
+  },
+  {
+   "lab": "google",
+   "model": "ReLU-Speech",
+   "date": "2013-05-26"
+  },
+  {
+   "lab": "google",
+   "model": "Multilingual DNN",
+   "date": "2013-05-26"
+  },
+  {
+   "lab": "google",
+   "model": "DistBelief NNLM",
+   "date": "2013-01-16"
+  },
+  {
+   "lab": "google",
+   "model": "DistBelief Vision",
+   "date": "2012-12-03"
+  },
+  {
+   "lab": "google",
+   "model": "DistBelief Speech",
+   "date": "2012-12-03"
+  },
+  {
+   "lab": "google",
+   "model": "Unsupervised High-level Feature Learner",
+   "date": "2012-07-12"
+  },
+  {
+   "lab": "google",
+   "model": "Adaptive Subgrad",
+   "date": "2011-10-03"
+  },
+  {
+   "lab": "google",
+   "model": "Cross-Lingual POS Tagger",
+   "date": "2011-06-19"
+  },
+  {
+   "lab": "google",
+   "model": "YouTube Video Recommendation System",
+   "date": "2010-09-26"
+  },
+  {
+   "lab": "google",
+   "model": "SB-LM",
+   "date": "2007-06-22"
+  },
+  {
+   "lab": "google",
+   "model": "KN-LM",
+   "date": "2007-06-22"
+  }
+ ]
+}

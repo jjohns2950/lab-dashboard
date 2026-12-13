@@ -1,0 +1,77 @@
+{
+ "source": {
+  "name": "LiteLLM model price file",
+  "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+  "license": "MIT",
+  "credit": "BerriAI/litellm contributors",
+  "fetched_at": "2026-12-13T18:10:08+00:00",
+  "as_of": null,
+  "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
+ },
+ "rows": [
+  {
+   "lab": "openai",
+   "key": "gpt-6.2-astra",
+   "provider": "openai",
+   "input_per_m": 8.0,
+   "output_per_m": 40.0,
+   "context_tokens": 922000
+  },
+  {
+   "lab": "anthropic",
+   "key": "claude-fable-5-2",
+   "provider": "anthropic",
+   "input_per_m": 8.0,
+   "output_per_m": 40.0,
+   "context_tokens": 1000000
+  },
+  {
+   "lab": "google",
+   "key": "gemini/gemini-4-neon",
+   "provider": "gemini",
+   "input_per_m": 3.0,
+   "output_per_m": 15.0,
+   "context_tokens": 1048576
+  },
+  {
+   "lab": "meta",
+   "key": "meta/muse-wonder-1.0",
+   "provider": "meta",
+   "input_per_m": 4.0,
+   "output_per_m": 20.0,
+   "context_tokens": 1048576
+  },
+  {
+   "lab": "xai",
+   "key": "xai/grok-4.6",
+   "provider": "xai",
+   "input_per_m": 2.0,
+   "output_per_m": 6.0,
+   "context_tokens": 500000
+  },
+  {
+   "lab": "mistral",
+   "key": "mistral/mistral-large-4",
+   "provider": "mistral",
+   "input_per_m": 0.7,
+   "output_per_m": 2.1,
+   "context_tokens": 1048576
+  },
+  {
+   "lab": "deepseek",
+   "key": "deepseek/deepseek-v4-flash",
+   "provider": "deepseek",
+   "input_per_m": 0.3,
+   "output_per_m": 1.2,
+   "context_tokens": 1000000
+  },
+  {
+   "lab": "alibaba",
+   "key": "dashscope/qwen4-max",
+   "provider": "dashscope",
+   "input_per_m": 1.5,
+   "output_per_m": 4.5,
+   "context_tokens": 991808
+  }
+ ]
+}

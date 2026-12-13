@@ -1,0 +1,4726 @@
+{
+ "generated_at": "2026-12-13T18:10:09+00:00",
+ "labs": [
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "eci": {
+    "value": 170.77,
+    "model": "GPT-6.2 Astra",
+    "ci": [
+     167.75,
+     174.29
+    ],
+    "date": "2026-11-17"
+   },
+   "gpqa_diamond": {
+    "value": 0.9684343434343434,
+    "model": "gpt-6.2-astra_max",
+    "date": "2026-11-17"
+   },
+   "frontiermath": {
+    "value": 0.9368421052631579,
+    "model": "gpt-6.1-sol_max",
+    "date": "2026-09-29"
+   },
+   "arena": {
+    "value": 1485.180311561821,
+    "rank": 25,
+    "model": "GPT-5.6 Sol (xHigh)",
+    "ci": [
+     1480.927187815374,
+     1489.4334353082681
+    ],
+    "date": "2026-11-22"
+   },
+   "releases_12m": {
+    "value": 21,
+    "models": [
+     "GPT-6.1 Sol",
+     "GPT-6 Sol",
+     "GPT-6 Luna Decisions",
+     "GPT-6 Luna",
+     "GPT-Image-2.5 Sunburst",
+     "GPT-Image-2.5 Flare",
+     "ChatGPT Images 2.5",
+     "GPT-6 Astra",
+     "GPT-5.6 Cyber",
+     "GPT-5.5 Cyber",
+     "GPT-5.5 Instant",
+     "GPT-5.5 Pro",
+     "GPT-5.5",
+     "GPT Image 2",
+     "GPT-5.4-Cyber",
+     "GPT-5.4 Pro",
+     "GPT-5.4",
+     "GPT-5.3-Codex-Spark",
+     "GPT-5.3 Codex",
+     "GPT-5.2 Codex",
+     "GPT Image 1.5"
+    ]
+   },
+   "price": {
+    "input": 8.0,
+    "output": 40.0,
+    "key": "gpt-6.2-astra",
+    "provider": "openai"
+   },
+   "sdk_week": {
+    "value": 168717838,
+    "pypi": {
+     "openai": 99159712
+    },
+    "npm": {
+     "openai": 69558126
+    }
+   },
+   "hf_30d": {
+    "value": 50951632,
+    "models": 39,
+    "likes": 31948,
+    "orgs": [
+     "openai"
+    ],
+    "top": {
+     "id": "openai/clip-vit-base-patch32",
+     "downloads": 15732667
+    }
+   },
+   "valuation": {
+    "value": 1250000000000.0,
+    "date": "2026-11-12",
+    "confidence": "Likely",
+    "kind": "Private round",
+    "source_url": "https://www.cnbc.com/video/2026/11/12/openai-raises-15b-at-a-1-point-25t-valuation-what-it-means-for-the-ipo.html"
+   },
+   "funding": {
+    "value": 197750000000.0,
+    "ipo": null
+   },
+   "revenue": {
+    "value": 50000000000.0,
+    "date": "2026-11-30",
+    "type": "Annualized run rate",
+    "confidence": "Likely",
+    "source_url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+   }
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "eci": {
+    "value": 172.35,
+    "model": "Claude Fable 5.2",
+    "ci": [
+     169.23,
+     175.91
+    ],
+    "date": "2026-11-09"
+   },
+   "gpqa_diamond": {
+    "value": 0.9558080808080808,
+    "model": "claude-sonnet-5-5_max",
+    "date": "2026-09-28"
+   },
+   "frontiermath": {
+    "value": 0.9508771929824561,
+    "model": "claude-fable-5-2_max",
+    "date": "2026-11-09"
+   },
+   "arena": {
+    "value": 1507.0327466262702,
+    "rank": 5,
+    "model": "Claude Opus 5.5 (High)",
+    "ci": [
+     1501.3952675943697,
+     1512.6702256581707
+    ],
+    "date": "2026-11-22"
+   },
+   "releases_12m": {
+    "value": 11,
+    "models": [
+     "Claude Mythos 5.2",
+     "Claude Fable 5.2",
+     "Claude Sonnet 5.5",
+     "Claude Opus 5.5",
+     "Claude Fable 5.1",
+     "Claude Opus 5",
+     "Claude Mythos 5",
+     "Claude Fable 5",
+     "Claude Opus 4.8",
+     "Claude Opus 4.7",
+     "Claude Mythos Preview"
+    ]
+   },
+   "price": {
+    "input": 8.0,
+    "output": 40.0,
+    "key": "claude-fable-5-2",
+    "provider": "anthropic"
+   },
+   "sdk_week": {
+    "value": 137532337,
+    "pypi": {
+     "anthropic": 53032022
+    },
+    "npm": {
+     "@anthropic-ai/sdk": 84500315
+    }
+   },
+   "valuation": {
+    "value": 1500000000000.0,
+    "date": "2026-11-19",
+    "confidence": "Confident",
+    "kind": "IPO",
+    "source_url": "https://www.anthropic.com/news/ipo-close"
+   },
+   "funding": {
+    "value": 230982162382.0,
+    "ipo": {
+     "date": "2026-11-19",
+     "proceeds": 91578162382.0
+    }
+   },
+   "revenue": {
+    "value": 81000000000.0,
+    "date": "2026-10-31",
+    "type": "Annualized run rate",
+    "confidence": "Confident",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+   }
+  },
+  {
+   "id": "google",
+   "name": "Google DeepMind",
+   "eci": {
+    "value": 170.75,
+    "model": "Gemini 4 Neon",
+    "ci": [
+     167.7,
+     174.28
+    ],
+    "date": "2026-11-18"
+   },
+   "gpqa_diamond": {
+    "value": 0.9678030303030303,
+    "model": "gemini-4-hydrogen_xhigh",
+    "date": "2026-11-12"
+   },
+   "frontiermath": {
+    "value": 0.9122807017543859,
+    "model": "gemini-4-neon_xhigh",
+    "date": "2026-11-18"
+   },
+   "arena": {
+    "value": 1526.543936260111,
+    "rank": 1,
+    "model": "Gemini 4 Carbon (High)",
+    "ci": [
+     1516.9230780950577,
+     1536.1647944251642
+    ],
+    "date": "2026-11-22"
+   },
+   "releases_12m": {
+    "value": 7,
+    "models": [
+     "Gemini 4 Carbon",
+     "Gemini 4 Argon",
+     "WeatherNext 3",
+     "Gemini 3.8 Flash",
+     "Gemini 3.5 Flash",
+     "Gemini Flash 3.1 TTS",
+     "Gemini 3.0 Flash-lite"
+    ]
+   },
+   "price": {
+    "input": 3.0,
+    "output": 15.0,
+    "key": "gemini/gemini-4-neon",
+    "provider": "gemini"
+   },
+   "sdk_week": {
+    "value": 81499210,
+    "pypi": {
+     "google-genai": 41648511
+    },
+    "npm": {
+     "@google/genai": 39850699
+    }
+   },
+   "hf_30d": {
+    "value": 56089564,
+    "models": 1140,
+    "likes": 89560,
+    "orgs": [
+     "google"
+    ],
+    "top": {
+     "id": "google/vit-base-patch16-224",
+     "downloads": 7250758
+    }
+   }
+  },
+  {
+   "id": "meta",
+   "name": "Meta",
+   "eci": {
+    "value": 161.59,
+    "model": "Muse Wonder",
+    "ci": [
+     159.49,
+     164.11
+    ],
+    "date": "2026-10-12"
+   },
+   "gpqa_diamond": {
+    "value": 0.922979797979798,
+    "model": "muse-ember-1.1_max",
+    "date": "2026-12-08"
+   },
+   "frontiermath": {
+    "value": 0.8210526315789474,
+    "model": "muse-wonder-1.0_max",
+    "date": "2026-10-12"
+   },
+   "arena": {
+    "value": 1511.8985659708128,
+    "rank": 4,
+    "model": "Muse Wonder (Max)",
+    "ci": [
+     1506.2153571314414,
+     1517.581774810184
+    ],
+    "date": "2026-11-22"
+   },
+   "releases_12m": {
+    "value": 5,
+    "models": [
+     "Muse Wonder Full",
+     "Muse Wonder",
+     "Muse Spark 1.3",
+     "Muse Spark 1.2",
+     "Muse Spark"
+    ]
+   },
+   "price": {
+    "input": 4.0,
+    "output": 20.0,
+    "key": "meta/muse-wonder-1.0",
+    "provider": "meta"
+   },
+   "sdk_week": {
+    "value": 92743,
+    "pypi": {
+     "llama-api-client": 91562
+    },
+    "npm": {
+     "llama-api-client": 1181
+    }
+   },
+   "hf_30d": {
+    "value": 60232512,
+    "models": 2435,
+    "likes": 128678,
+    "orgs": [
+     "meta-llama",
+     "facebook"
+    ],
+    "top": {
+     "id": "facebook/contriever",
+     "downloads": 8247301
+    }
+   }
+  },
+  {
+   "id": "xai",
+   "name": "xAI",
+   "eci": {
+    "value": 157.75,
+    "model": "Grok 4.6",
+    "ci": [
+     155.91,
+     159.85
+    ],
+    "date": "2026-08-12"
+   },
+   "gpqa_diamond": {
+    "value": 0.9400252525252525,
+    "model": "grok-4.6_high",
+    "date": "2026-08-12"
+   },
+   "frontiermath": {
+    "value": 0.6596491228070176,
+    "model": "grok-4.6_xhigh",
+    "date": "2026-08-12"
+   },
+   "arena": {
+    "value": 1474.7327203184918,
+    "rank": 42,
+    "model": "Grok 4.20 Beta 1",
+    "ci": [
+     1470.1429022979432,
+     1479.3225383390404
+    ],
+    "date": "2026-11-22"
+   },
+   "releases_12m": {
+    "value": 3,
+    "models": [
+     "Grok Voice 3.0",
+     "Grok 4.7",
+     "Grok 4.20"
+    ]
+   },
+   "price": {
+    "input": 2.0,
+    "output": 6.0,
+    "key": "xai/grok-4.6",
+    "provider": "xai"
+   },
+   "sdk_week": {
+    "value": 850361,
+    "pypi": {
+     "xai-sdk": 850361
+    },
+    "npm": {}
+   },
+   "hf_30d": {
+    "value": 4809,
+    "models": 2,
+    "likes": 3679,
+    "orgs": [
+     "xai-org"
+    ],
+    "top": {
+     "id": "xai-org/grok-2",
+     "downloads": 3244
+    }
+   },
+   "valuation": {
+    "value": 230000000000.0,
+    "date": "2026-01-06",
+    "confidence": "Likely",
+    "kind": "Private round",
+    "source_url": "https://x.ai/news/series-e"
+   },
+   "funding": {
+    "value": 37000000000.0,
+    "ipo": null
+   },
+   "revenue": {
+    "value": 428000000.0,
+    "date": "2025-09-30",
+    "type": "Period interpolation",
+    "confidence": "Likely",
+    "source_url": "https://www.bloomberg.com/news/articles/2026-01-09/musk-s-xai-reports-higher-quarterly-loss-plans-to-power-optimus"
+   }
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral AI",
+   "eci": {
+    "value": 154.93,
+    "model": "Mistral Large 4",
+    "ci": [
+     152.52,
+     157.54
+    ],
+    "date": "2026-10-29"
+   },
+   "gpqa_diamond": {
+    "value": 0.9015151515151515,
+    "model": "mistral-large-4-0-oss_high",
+    "date": "2026-10-29"
+   },
+   "frontiermath": {
+    "value": 0.5859649122807018,
+    "model": "mistral-large-4-0_high",
+    "date": "2026-10-06"
+   },
+   "arena": {
+    "value": 1426.3294205002499,
+    "rank": 127,
+    "model": "Mistral Medium 3.5",
+    "ci": [
+     1419.906602864501,
+     1432.7522381359986
+    ],
+    "date": "2026-11-22"
+   },
+   "releases_12m": {
+    "value": 2,
+    "models": [
+     "Mistral Large 4",
+     "Mistral Medium 3.5"
+    ]
+   },
+   "price": {
+    "input": 0.7,
+    "output": 2.1,
+    "key": "mistral/mistral-large-4",
+    "provider": "mistral"
+   },
+   "sdk_week": {
+    "value": 8787648,
+    "pypi": {
+     "mistralai": 3325725
+    },
+    "npm": {
+     "@mistralai/mistralai": 5461923
+    }
+   },
+   "hf_30d": {
+    "value": 8328359,
+    "models": 86,
+    "likes": 46252,
+    "orgs": [
+     "mistralai"
+    ],
+    "top": {
+     "id": "mistralai/Mistral-7B-Instruct-v0.3",
+     "downloads": 1520523
+    }
+   },
+   "valuation": {
+    "value": 24000000000.0,
+    "date": "2026-09-15",
+    "confidence": "Confident",
+    "kind": "Private round",
+    "source_url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+   },
+   "funding": {
+    "value": 6494300000.0,
+    "ipo": null
+   },
+   "revenue": {
+    "value": 1000000000.0,
+    "date": "2026-09-08",
+    "type": "Annual recurring revenue (ARR)",
+    "confidence": "Confident",
+    "source_url": "https://www.wsj.com/tech/ai/mistral-ai-exceeds-24-billion-valuation-after-samsung-led-investment-round-ea377b82"
+   }
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "eci": {
+    "value": 158.85,
+    "model": "DeepSeek V4.1 Flash 1017",
+    "ci": [
+     156.75,
+     161.13
+    ],
+    "date": "2026-10-17"
+   },
+   "gpqa_diamond": {
+    "value": 0.9318181818181818,
+    "model": "deepseek-v4.1-flash-1017_max",
+    "date": "2026-10-17"
+   },
+   "frontiermath": {
+    "value": 0.712280701754386,
+    "model": "deepseek-v4.1-flash-1017_max",
+    "date": "2026-10-17"
+   },
+   "arena": {
+    "value": 1474.3740737650662,
+    "rank": 43,
+    "model": "DeepSeek-V4.1-Flash-20260910 (Max)",
+    "ci": [
+     1468.2218566237143,
+     1480.5262909064184
+    ],
+    "date": "2026-11-22"
+   },
+   "releases_12m": {
+    "value": 4,
+    "models": [
+     "DeepSeek V4.1 Flash 1017",
+     "DeepSeek V4.1 Flash",
+     "DeepSeek-V4-Pro",
+     "DeepSeek-V4-Flash"
+    ]
+   },
+   "price": {
+    "input": 0.3,
+    "output": 1.2,
+    "key": "deepseek/deepseek-v4-flash",
+    "provider": "deepseek"
+   },
+   "hf_30d": {
+    "value": 26683821,
+    "models": 106,
+    "likes": 85735,
+    "orgs": [
+     "deepseek-ai"
+    ],
+    "top": {
+     "id": "deepseek-ai/DeepSeek-V3.2",
+     "downloads": 15009160
+    }
+   },
+   "valuation": {
+    "value": 90000000000.0,
+    "date": "2026-10-22",
+    "confidence": "Likely",
+    "kind": "Private round",
+    "source_url": "https://www.wsj.com/tech/ai/chinese-ai-startup-deekseek-raises-15-billion-ahead-of-potential-ipo-f7fe3a49"
+   },
+   "funding": {
+    "value": 23400000000.0,
+    "ipo": null
+   },
+   "revenue": {
+    "value": 1000000000.0,
+    "date": "2026-09-24",
+    "type": "Annualized run rate",
+    "confidence": "Likely",
+    "source_url": "https://www.theinformation.com/articles/deepseeks-annualized-revenue-hits-1-billion-startup-finalizes-7-5-billion-fundraising?rc=9mzoog"
+   }
+  },
+  {
+   "id": "alibaba",
+   "name": "Alibaba (Qwen)",
+   "eci": {
+    "value": 159.81,
+    "model": "Qwen4-Max",
+    "ci": [
+     157.73,
+     162.27
+    ],
+    "date": "2026-11-16"
+   },
+   "gpqa_diamond": {
+    "value": 0.9400252525252525,
+    "model": "qwen4-max_xhigh",
+    "date": "2026-11-16"
+   },
+   "frontiermath": {
+    "value": 0.7859649122807018,
+    "model": "qwen4-max_xhigh",
+    "date": "2026-11-16"
+   },
+   "arena": {
+    "value": 1483.516538192489,
+    "rank": 26,
+    "model": "Qwen3.8-Max",
+    "ci": [
+     1479.1075211352822,
+     1487.9255552496954
+    ],
+    "date": "2026-11-22"
+   },
+   "releases_12m": {
+    "value": 11,
+    "models": [
+     "Qwen3.8-2.4T-A95B",
+     "Qwen 3.8 Max",
+     "Qwen3.7-Plus",
+     "Qwen 3.6 Plus",
+     "Qwen3.5-Omni-Plus",
+     "Qwen3.5-Omni-Flash",
+     "Qwen3.5-122B-A10B",
+     "Qwen3.5-35B-A3B",
+     "Qwen3.5 397B-A17B",
+     "Qwen3-Coder-Next",
+     "Qwen3-Max-Thinking"
+    ]
+   },
+   "price": {
+    "input": 1.5,
+    "output": 4.5,
+    "key": "dashscope/qwen4-max",
+    "provider": "dashscope"
+   },
+   "sdk_week": {
+    "value": 317932,
+    "pypi": {
+     "dashscope": 317932
+    },
+    "npm": {}
+   },
+   "hf_30d": {
+    "value": 211793071,
+    "models": 545,
+    "likes": 166890,
+    "orgs": [
+     "Qwen",
+     "Alibaba-NLP"
+    ],
+    "top": {
+     "id": "Qwen/Qwen3-4B-Instruct-2507",
+     "downloads": 16903175
+    }
+   }
+  }
+ ],
+ "eci_series": [
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5.2",
+   "eci": 172.35,
+   "ci_low": 169.23,
+   "ci_high": 175.91,
+   "date": "2026-11-09"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6.2 Astra",
+   "eci": 170.77,
+   "ci_low": 167.75,
+   "ci_high": 174.29,
+   "date": "2026-11-17"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 4 Neon",
+   "eci": 170.75,
+   "ci_low": 167.7,
+   "ci_high": 174.28,
+   "date": "2026-11-18"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Astra",
+   "eci": 168.5,
+   "ci_low": 165.84,
+   "ci_high": 171.53,
+   "date": "2026-09-03"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 4 Carbon",
+   "eci": 168.45,
+   "ci_low": 165.69,
+   "ci_high": 171.67,
+   "date": "2026-11-10"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6.1 Sol",
+   "eci": 167.96,
+   "ci_low": 165.22,
+   "ci_high": 171.05,
+   "date": "2026-09-29"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 5.5",
+   "eci": 167.89,
+   "ci_low": 165.29,
+   "ci_high": 170.88,
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6.2 Sol",
+   "eci": 167.58,
+   "ci_low": 164.86,
+   "ci_high": 170.73,
+   "date": "2026-11-17"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6.1 Terra",
+   "eci": 166.79,
+   "ci_low": 164.14,
+   "ci_high": 169.84,
+   "date": "2026-10-26"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5.1",
+   "eci": 166.37,
+   "ci_low": 163.97,
+   "ci_high": 169.13,
+   "date": "2026-09-01"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 4 Hydrogen",
+   "eci": 166.06,
+   "ci_low": 163.46,
+   "ci_high": 169.14,
+   "date": "2026-11-12"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 4 Argon",
+   "eci": 165.89,
+   "ci_low": 163.45,
+   "ci_high": 168.7,
+   "date": "2026-10-13"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 5.5",
+   "eci": 165.86,
+   "ci_low": 163.44,
+   "ci_high": 168.71,
+   "date": "2026-09-28"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 5",
+   "eci": 164.16,
+   "ci_low": 161.92,
+   "ci_high": 166.81,
+   "date": "2026-07-24"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5",
+   "eci": 163.76,
+   "ci_low": 161.51,
+   "ci_high": 166.37,
+   "date": "2026-06-09"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Sol",
+   "eci": 163.54,
+   "ci_low": 161.26,
+   "ci_high": 166.15,
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.6 Sol",
+   "eci": 162.72,
+   "ci_low": 160.58,
+   "ci_high": 165.21,
+   "date": "2026-07-09"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5 Pro",
+   "eci": 162.65,
+   "ci_low": 160.05,
+   "ci_high": 165.63,
+   "date": "2026-04-23"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Wonder",
+   "eci": 161.59,
+   "ci_low": 159.49,
+   "ci_high": 164.11,
+   "date": "2026-10-12"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.6 Terra",
+   "eci": 160.66,
+   "ci_low": 158.48,
+   "ci_high": 162.97,
+   "date": "2026-07-09"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Ember 1.1",
+   "eci": 160.3,
+   "ci_low": 157.86,
+   "ci_high": 162.95,
+   "date": "2026-12-08"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4 Pro",
+   "eci": 160.17,
+   "ci_low": 157.84,
+   "ci_high": 162.75,
+   "date": "2026-03-05"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Haiku 5.5",
+   "eci": 160.1,
+   "ci_low": 158.11,
+   "ci_high": 162.3,
+   "date": "2026-10-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5",
+   "eci": 159.97,
+   "ci_low": 158.06,
+   "ci_high": 162.16,
+   "date": "2026-04-23"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen4-Max",
+   "eci": 159.81,
+   "ci_low": 157.73,
+   "ci_high": 162.27,
+   "date": "2026-11-16"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.8",
+   "eci": 159.67,
+   "ci_low": 157.79,
+   "ci_high": 161.81,
+   "date": "2026-05-28"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek V4.1 Flash 1017",
+   "eci": 158.85,
+   "ci_low": 156.75,
+   "ci_high": 161.13,
+   "date": "2026-10-17"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.8 Flash",
+   "eci": 158.6,
+   "ci_low": 156.72,
+   "ci_high": 160.71,
+   "date": "2026-09-02"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark 1.3",
+   "eci": 158.33,
+   "ci_low": 156.36,
+   "ci_high": 160.54,
+   "date": "2026-09-02"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Ember",
+   "eci": 158.27,
+   "ci_low": 156.15,
+   "ci_high": 160.64,
+   "date": "2026-11-09"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.7 Flash",
+   "eci": 158.15,
+   "ci_low": 156.3,
+   "ci_high": 160.23,
+   "date": "2026-08-13"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.6",
+   "eci": 157.75,
+   "ci_low": 155.91,
+   "ci_high": 159.85,
+   "date": "2026-08-12"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4",
+   "eci": 157.75,
+   "ci_low": 156.04,
+   "ci_high": 159.68,
+   "date": "2026-03-05"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.8 Max",
+   "eci": 157.43,
+   "ci_low": 155.48,
+   "ci_high": 159.64,
+   "date": "2026-08-02"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2 Pro",
+   "eci": 157.34,
+   "ci_low": 155.13,
+   "ci_high": 159.72,
+   "date": "2025-12-11"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.7",
+   "eci": 157.31,
+   "ci_low": 155.58,
+   "ci_high": 159.32,
+   "date": "2026-04-16"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek V4.1 Flash",
+   "eci": 156.84,
+   "ci_low": 155.07,
+   "ci_high": 158.83,
+   "date": "2026-09-09"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.6 Luna",
+   "eci": 156.8,
+   "ci_low": 155.04,
+   "ci_high": 158.77,
+   "date": "2026-07-09"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 5",
+   "eci": 156.74,
+   "ci_low": 154.84,
+   "ci_high": 158.91,
+   "date": "2026-06-30"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Luna",
+   "eci": 156.74,
+   "ci_low": 154.95,
+   "ci_high": 158.74,
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.7",
+   "eci": 156.46,
+   "ci_low": 154.65,
+   "ci_high": 158.43,
+   "date": "2026-09-21"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.6",
+   "eci": 156.16,
+   "ci_low": 154.5,
+   "ci_high": 158.02,
+   "date": "2026-02-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.1 Pro",
+   "eci": 156.07,
+   "ci_low": 154.38,
+   "ci_high": 157.89,
+   "date": "2026-02-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.8 Max (0902)",
+   "eci": 155.93,
+   "ci_low": 153.99,
+   "ci_high": 158.11,
+   "date": "2026-09-01"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek V4 Pro 0813",
+   "eci": 155.86,
+   "ci_low": 154.15,
+   "ci_high": 157.81,
+   "date": "2026-08-13"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark Open",
+   "eci": 155.52,
+   "ci_low": 153.54,
+   "ci_high": 157.65,
+   "date": "2026-10-15"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.5 Flash",
+   "eci": 155.28,
+   "ci_low": 153.57,
+   "ci_high": 157.16,
+   "date": "2026-05-19"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.6 Flash",
+   "eci": 155.12,
+   "ci_low": 153.4,
+   "ci_high": 157.0,
+   "date": "2026-07-21"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large 4",
+   "eci": 154.93,
+   "ci_low": 152.52,
+   "ci_high": 157.54,
+   "date": "2026-10-29"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.5",
+   "eci": 154.91,
+   "ci_low": 153.21,
+   "ci_high": 156.77,
+   "date": "2026-07-08"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark 1.2",
+   "eci": 154.87,
+   "ci_low": 152.58,
+   "ci_high": 157.3,
+   "date": "2026-08-05"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark 1.1",
+   "eci": 154.78,
+   "ci_low": 152.21,
+   "ci_high": 157.51,
+   "date": "2026-07-09"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2",
+   "eci": 154.49,
+   "ci_low": 152.93,
+   "ci_high": 156.21,
+   "date": "2025-12-11"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.7-Max",
+   "eci": 154.44,
+   "ci_low": 152.53,
+   "ci_high": 156.41,
+   "date": "2026-05-19"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek V4 Flash 0731",
+   "eci": 154.33,
+   "ci_low": 152.54,
+   "ci_high": 156.33,
+   "date": "2026-07-31"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark",
+   "eci": 153.08,
+   "ci_low": 150.99,
+   "ci_high": 155.25,
+   "date": "2026-04-08"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3 Pro",
+   "eci": 152.99,
+   "ci_low": 151.4,
+   "ci_high": 154.8,
+   "date": "2025-11-18"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large 4 Preview",
+   "eci": 152.98,
+   "ci_low": 151.34,
+   "ci_high": 154.72,
+   "date": "2026-10-06"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4.6",
+   "eci": 152.77,
+   "ci_low": 151.13,
+   "ci_high": 154.46,
+   "date": "2026-02-17"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3 Flash",
+   "eci": 152.3,
+   "ci_low": 150.74,
+   "ci_high": 153.99,
+   "date": "2025-12-17"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.20",
+   "eci": 152.21,
+   "ci_low": 150.53,
+   "ci_high": 153.96,
+   "date": "2026-02-17"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.5",
+   "eci": 151.74,
+   "ci_low": 150.26,
+   "ci_high": 153.33,
+   "date": "2025-11-24"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 Pro",
+   "eci": 151.4,
+   "ci_low": 149.51,
+   "ci_high": 153.42,
+   "date": "2025-10-07"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.8 27B",
+   "eci": 151.34,
+   "ci_low": 149.62,
+   "ci_high": 153.15,
+   "date": "2026-08-14"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen4-35B-A3B",
+   "eci": 151.26,
+   "ci_low": 149.34,
+   "ci_high": 153.3,
+   "date": "2026-12-04"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1",
+   "eci": 150.92,
+   "ci_low": 149.37,
+   "ci_high": 152.59,
+   "date": "2025-11-13"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V4-Pro",
+   "eci": 150.21,
+   "ci_low": 148.49,
+   "ci_high": 151.96,
+   "date": "2026-04-24"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.3 Beta",
+   "eci": 150.01,
+   "ci_low": 148.14,
+   "ci_high": 151.93,
+   "date": "2026-04-17"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5",
+   "eci": 150.0,
+   "ci_low": null,
+   "ci_high": null,
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.6 Max (Preview)",
+   "eci": 149.78,
+   "ci_low": 147.83,
+   "ci_high": 151.88,
+   "date": "2026-04-20"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4 Mini",
+   "eci": 149.47,
+   "ci_low": 147.82,
+   "ci_high": 151.12,
+   "date": "2026-03-17"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.6 Plus",
+   "eci": 148.93,
+   "ci_low": 146.95,
+   "ci_high": 150.98,
+   "date": "2026-03-31"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.7-Plus",
+   "eci": 147.99,
+   "ci_low": 146.02,
+   "ci_high": 150.08,
+   "date": "2026-06-02"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5 397B-A17B",
+   "eci": 147.93,
+   "ci_low": 145.89,
+   "ci_high": 150.02,
+   "date": "2026-02-13"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4.5",
+   "eci": 147.52,
+   "ci_low": 146.06,
+   "ci_high": 148.93,
+   "date": "2025-09-29"
+  },
+  {
+   "lab": "openai",
+   "model": "o3-pro",
+   "eci": 147.41,
+   "ci_low": 145.55,
+   "ci_high": 149.26,
+   "date": "2025-06-10"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
+   "eci": 147.32,
+   "ci_low": 145.46,
+   "ci_high": 149.16,
+   "date": "2026-02-16"
+  },
+  {
+   "lab": "openai",
+   "model": "o3",
+   "eci": 147.03,
+   "ci_low": 145.59,
+   "ci_high": 148.49,
+   "date": "2025-04-16"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4",
+   "eci": 146.89,
+   "ci_low": 145.44,
+   "ci_high": 148.39,
+   "date": "2025-07-09"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V4-Flash",
+   "eci": 146.88,
+   "ci_low": 143.68,
+   "ci_high": 150.08,
+   "date": "2026-04-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.6 27B",
+   "eci": 146.83,
+   "ci_low": 144.73,
+   "ci_high": 148.88,
+   "date": "2026-04-22"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4 Nano",
+   "eci": 146.5,
+   "ci_low": 144.88,
+   "ci_high": 148.15,
+   "date": "2026-03-17"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3.2",
+   "eci": 146.24,
+   "ci_low": 144.77,
+   "ci_high": 147.73,
+   "date": "2025-12-01"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 mini",
+   "eci": 146.12,
+   "ci_low": 144.54,
+   "ci_high": 147.69,
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.5 Flash-Lite",
+   "eci": 145.5,
+   "ci_low": 143.93,
+   "ci_high": 147.11,
+   "date": "2026-07-21"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 4 31B IT",
+   "eci": 145.5,
+   "ci_low": 143.52,
+   "ci_high": 147.45,
+   "date": "2026-04-02"
+  },
+  {
+   "lab": "openai",
+   "model": "o4-mini",
+   "eci": 145.3,
+   "ci_low": 143.77,
+   "ci_high": 146.82,
+   "date": "2025-04-16"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (Jun 2025)",
+   "eci": 144.93,
+   "ci_low": 143.51,
+   "ci_high": 146.34,
+   "date": "2025-06-05"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.1",
+   "eci": 144.66,
+   "ci_low": 142.87,
+   "ci_high": 146.38,
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.1 Flash-Lite",
+   "eci": 144.59,
+   "ci_low": 142.62,
+   "ci_high": 146.51,
+   "date": "2026-03-03"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3.2-Exp",
+   "eci": 144.4,
+   "ci_low": 142.14,
+   "ci_high": 146.66,
+   "date": "2025-09-29"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4 Fast",
+   "eci": 144.27,
+   "ci_low": 142.12,
+   "ci_high": 146.36,
+   "date": "2025-09-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.6 35B-A3B",
+   "eci": 144.21,
+   "ci_low": 142.3,
+   "ci_high": 146.07,
+   "date": "2026-04-14"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (Mar 2025)",
+   "eci": 144.03,
+   "ci_low": 142.13,
+   "ci_high": 145.99,
+   "date": "2025-03-31"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-35B-A3B",
+   "eci": 144.02,
+   "ci_low": 141.5,
+   "ci_high": 146.55,
+   "date": "2026-02-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
+   "eci": 143.97,
+   "ci_low": 142.08,
+   "ci_high": 145.86,
+   "date": "2026-02-25"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.6 Flash",
+   "eci": 143.9,
+   "ci_low": 142.01,
+   "ci_high": 145.78,
+   "date": "2026-04-27"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+   "eci": 143.32,
+   "ci_low": 141.49,
+   "ci_high": 145.08,
+   "date": "2025-07-25"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4",
+   "eci": 142.76,
+   "ci_low": 141.2,
+   "ci_high": 144.26,
+   "date": "2025-05-22"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Max",
+   "eci": 142.46,
+   "ci_low": 140.44,
+   "ci_high": 144.43,
+   "date": "2025-09-24"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Haiku 4.5",
+   "eci": 142.02,
+   "ci_low": 140.29,
+   "ci_high": 143.59,
+   "date": "2025-10-15"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash (Sep 2025)",
+   "eci": 141.9,
+   "ci_low": 139.2,
+   "ci_high": 144.46,
+   "date": "2025-09-25"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4",
+   "eci": 141.82,
+   "ci_low": 140.32,
+   "ci_high": 143.34,
+   "date": "2025-05-22"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 4 26B A4B",
+   "eci": 141.77,
+   "ci_low": 139.59,
+   "ci_high": 143.98,
+   "date": "2026-04-02"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash (May 2025)",
+   "eci": 141.55,
+   "ci_low": 139.48,
+   "ci_high": 143.56,
+   "date": "2025-05-20"
+  },
+  {
+   "lab": "openai",
+   "model": "o1",
+   "eci": 141.23,
+   "ci_low": 139.57,
+   "ci_high": 142.81,
+   "date": "2024-12-17"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.7 Sonnet",
+   "eci": 141.02,
+   "ci_low": 139.43,
+   "ci_high": 142.53,
+   "date": "2025-02-24"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3.1",
+   "eci": 140.87,
+   "ci_low": 137.6,
+   "ci_high": 143.9,
+   "date": "2025-08-21"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash (Jun 2025)",
+   "eci": 140.8,
+   "ci_low": 138.33,
+   "ci_high": 142.99,
+   "date": "2025-06-17"
+  },
+  {
+   "lab": "openai",
+   "model": "o3-mini",
+   "eci": 140.77,
+   "ci_low": 139.13,
+   "ci_high": 142.34,
+   "date": "2025-01-31"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash (Apr 2025)",
+   "eci": 140.76,
+   "ci_low": 138.39,
+   "ci_high": 143.01,
+   "date": "2025-04-17"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-R1 (May 2025)",
+   "eci": 140.74,
+   "ci_low": 139.02,
+   "ci_high": 142.41,
+   "date": "2025-05-28"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (May 2025)",
+   "eci": 140.56,
+   "ci_low": 138.15,
+   "ci_high": 142.92,
+   "date": "2025-05-06"
+  },
+  {
+   "lab": "openai",
+   "model": "gpt-oss-120b",
+   "eci": 140.24,
+   "ci_low": 138.36,
+   "ci_high": 142.03,
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Medium 3.5",
+   "eci": 140.22,
+   "ci_low": 137.29,
+   "ci_high": 143.02,
+   "date": "2026-04-28"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok-3 mini",
+   "eci": 139.97,
+   "ci_low": 138.13,
+   "ci_high": 141.71,
+   "date": "2025-06-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-9B",
+   "eci": 139.58,
+   "ci_low": 137.4,
+   "ci_high": 141.68,
+   "date": "2026-02-24"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 nano",
+   "eci": 139.26,
+   "ci_low": 137.42,
+   "ci_high": 141.03,
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-R1",
+   "eci": 138.61,
+   "ci_low": 136.7,
+   "ci_high": 140.42,
+   "date": "2025-01-20"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+   "eci": 138.48,
+   "ci_low": 135.96,
+   "ci_high": 140.9,
+   "date": "2025-07-30"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B",
+   "eci": 138.42,
+   "ci_low": 136.06,
+   "ci_high": 140.7,
+   "date": "2025-04-28"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B-Instruct (Jul 2025)",
+   "eci": 138.02,
+   "ci_low": 135.74,
+   "ci_high": 140.27,
+   "date": "2025-07-25"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 3",
+   "eci": 137.62,
+   "ci_low": 135.68,
+   "ci_high": 139.44,
+   "date": "2025-04-09"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-32B",
+   "eci": 136.96,
+   "ci_low": 134.55,
+   "ci_high": 139.27,
+   "date": "2025-04-29"
+  },
+  {
+   "lab": "alibaba",
+   "model": "QwQ-32B",
+   "eci": 136.58,
+   "ci_low": 133.87,
+   "ci_high": 139.17,
+   "date": "2025-03-05"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4.5",
+   "eci": 136.45,
+   "ci_low": 134.3,
+   "ci_high": 138.38,
+   "date": "2025-02-27"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-14B",
+   "eci": 136.22,
+   "ci_low": 133.53,
+   "ci_high": 138.74,
+   "date": "2025-04-29"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4.1",
+   "eci": 136.18,
+   "ci_low": 134.31,
+   "ci_high": 137.92,
+   "date": "2025-04-14"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.0 Pro",
+   "eci": 135.47,
+   "ci_low": 132.79,
+   "ci_high": 137.97,
+   "date": "2025-02-05"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3 (Mar 2025)",
+   "eci": 135.32,
+   "ci_low": 133.22,
+   "ci_high": 137.3,
+   "date": "2025-03-24"
+  },
+  {
+   "lab": "openai",
+   "model": "o1-mini",
+   "eci": 135.31,
+   "ci_low": 133.14,
+   "ci_high": 137.29,
+   "date": "2024-09-12"
+  },
+  {
+   "lab": "openai",
+   "model": "gpt-oss-20b",
+   "eci": 135.06,
+   "ci_low": 132.5,
+   "ci_high": 137.43,
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
+   "eci": 134.95,
+   "ci_low": 132.14,
+   "ci_high": 137.68,
+   "date": "2025-07-29"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4.1 mini",
+   "eci": 134.39,
+   "ci_low": 132.21,
+   "ci_high": 136.38,
+   "date": "2025-04-14"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-30B-A3B",
+   "eci": 134.36,
+   "ci_low": 131.71,
+   "ci_high": 136.94,
+   "date": "2025-04-29"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.0 Flash (Feb 2025)",
+   "eci": 134.07,
+   "ci_low": 131.81,
+   "ci_high": 136.16,
+   "date": "2025-02-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.0 Flash Thinking (Jan 2025)",
+   "eci": 133.8,
+   "ci_low": 130.89,
+   "ci_high": 136.48,
+   "date": "2025-01-21"
+  },
+  {
+   "lab": "openai",
+   "model": "o1-preview",
+   "eci": 133.51,
+   "ci_low": 131.09,
+   "ci_high": 135.81,
+   "date": "2024-09-12"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.5 Sonnet (October 2024)",
+   "eci": 133.22,
+   "ci_low": 131.0,
+   "ci_high": 135.3,
+   "date": "2024-10-22"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash-Lite (Jun 2025)",
+   "eci": 133.06,
+   "ci_low": 129.18,
+   "ci_high": 136.67,
+   "date": "2025-06-17"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Medium 3",
+   "eci": 132.88,
+   "ci_low": 130.33,
+   "ci_high": 135.29,
+   "date": "2025-05-07"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-8B",
+   "eci": 132.32,
+   "ci_low": 129.35,
+   "ci_high": 135.06,
+   "date": "2025-04-28"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 4 Maverick",
+   "eci": 132.28,
+   "ci_low": 130.02,
+   "ci_high": 134.41,
+   "date": "2025-04-06"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3",
+   "eci": 131.66,
+   "ci_low": 129.13,
+   "ci_high": 134.02,
+   "date": "2024-12-26"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-Max",
+   "eci": 131.2,
+   "ci_low": 128.53,
+   "ci_high": 133.66,
+   "date": "2025-01-25"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.5 Pro (Sept 2024)",
+   "eci": 130.56,
+   "ci_low": 127.93,
+   "ci_high": 132.99,
+   "date": "2024-09-24"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.5 Sonnet",
+   "eci": 130.0,
+   "ci_low": null,
+   "ci_high": null,
+   "date": "2024-06-20"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok-2 (Dec 2024)",
+   "eci": 129.8,
+   "ci_low": 127.03,
+   "ci_high": 132.23,
+   "date": "2024-12-12"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Nov 2024)",
+   "eci": 128.75,
+   "ci_low": 126.23,
+   "ci_high": 131.16,
+   "date": "2024-11-20"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (May 2024)",
+   "eci": 128.12,
+   "ci_low": 125.42,
+   "ci_high": 130.61,
+   "date": "2024-05-13"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.1-405B",
+   "eci": 127.95,
+   "ci_low": 125.11,
+   "ci_high": 130.56,
+   "date": "2024-07-23"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 4 Scout",
+   "eci": 127.76,
+   "ci_low": 124.89,
+   "ci_high": 130.26,
+   "date": "2025-04-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 3 27B",
+   "eci": 127.7,
+   "ci_low": 124.66,
+   "ci_high": 130.46,
+   "date": "2025-03-12"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-72B",
+   "eci": 127.3,
+   "ci_low": 124.52,
+   "ci_high": 129.8,
+   "date": "2024-09-19"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Aug 2024)",
+   "eci": 127.19,
+   "ci_low": 124.27,
+   "ci_high": 129.82,
+   "date": "2024-08-06"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.5 Flash (Sep 2024)",
+   "eci": 127.11,
+   "ci_low": 123.93,
+   "ci_high": 129.87,
+   "date": "2024-09-24"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4.1 nano",
+   "eci": 127.03,
+   "ci_low": 124.05,
+   "ci_high": 129.6,
+   "date": "2025-04-14"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large 2 (Jul 2024)",
+   "eci": 126.49,
+   "ci_low": 123.39,
+   "ci_high": 129.33,
+   "date": "2024-07-24"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.3 70B",
+   "eci": 126.21,
+   "ci_low": 123.27,
+   "ci_high": 128.96,
+   "date": "2024-12-06"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 Turbo (Apr 2024)",
+   "eci": 125.91,
+   "ci_low": 122.89,
+   "ci_high": 128.53,
+   "date": "2024-04-09"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3 Opus",
+   "eci": 125.69,
+   "ci_low": 122.76,
+   "ci_high": 128.31,
+   "date": "2024-02-29"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.5 Pro (May 2024)",
+   "eci": 125.47,
+   "ci_low": 122.29,
+   "ci_high": 128.34,
+   "date": "2024-05-14"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 Turbo (Nov 2023)",
+   "eci": 124.84,
+   "ci_low": 121.62,
+   "ci_high": 127.74,
+   "date": "2024-01-25"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.5 Haiku",
+   "eci": 124.8,
+   "ci_low": 121.75,
+   "ci_high": 127.59,
+   "date": "2024-10-22"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.1-70B",
+   "eci": 124.78,
+   "ci_low": 121.68,
+   "ci_high": 127.57,
+   "date": "2024-07-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o mini",
+   "eci": 123.95,
+   "ci_low": 120.79,
+   "ci_high": 126.73,
+   "date": "2024-07-18"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.2 90B",
+   "eci": 123.01,
+   "ci_low": 119.4,
+   "ci_high": 126.18,
+   "date": "2024-09-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2-72B",
+   "eci": 122.49,
+   "ci_low": 118.91,
+   "ci_high": 125.67,
+   "date": "2024-06-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 (Mar 2023)",
+   "eci": 121.58,
+   "ci_low": 117.85,
+   "ci_high": 124.9,
+   "date": "2023-03-14"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3-70B",
+   "eci": 121.49,
+   "ci_low": 117.91,
+   "ci_high": 124.8,
+   "date": "2024-04-18"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V2 (MoE-236B, May 2024)",
+   "eci": 120.84,
+   "ci_low": 114.12,
+   "ci_high": 127.42,
+   "date": "2024-05-07"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.5 Flash (May 2024)",
+   "eci": 120.75,
+   "ci_low": 116.86,
+   "ci_high": 124.2,
+   "date": "2024-05-23"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large",
+   "eci": 120.13,
+   "ci_low": 116.18,
+   "ci_high": 123.68,
+   "date": "2024-02-26"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 (Jun 2023)",
+   "eci": 119.91,
+   "ci_low": 116.3,
+   "ci_high": 123.18,
+   "date": "2023-06-13"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3 Sonnet",
+   "eci": 119.82,
+   "ci_low": 115.99,
+   "ci_high": 123.28,
+   "date": "2024-02-29"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mixtral 8x22B",
+   "eci": 118.83,
+   "ci_low": 114.7,
+   "ci_high": 122.64,
+   "date": "2024-04-17"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 2 27B",
+   "eci": 118.81,
+   "ci_low": 114.67,
+   "ci_high": 122.37,
+   "date": "2024-06-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-Coder-32B",
+   "eci": 118.76,
+   "ci_low": 109.96,
+   "ci_high": 127.17,
+   "date": "2024-09-18"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3 Haiku",
+   "eci": 117.91,
+   "ci_low": 113.84,
+   "ci_high": 121.48,
+   "date": "2024-03-07"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 2",
+   "eci": 117.32,
+   "ci_low": 112.78,
+   "ci_high": 121.2,
+   "date": "2023-07-11"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Instant",
+   "eci": 114.2,
+   "ci_low": 107.49,
+   "ci_high": 120.22,
+   "date": "2023-08-09"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral NeMo",
+   "eci": 114.01,
+   "ci_low": 109.03,
+   "ci_high": 118.42,
+   "date": "2024-07-18"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mixtral 8x7B",
+   "eci": 113.31,
+   "ci_low": 108.37,
+   "ci_high": 117.67,
+   "date": "2023-12-11"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo (Jan 2024)",
+   "eci": 113.0,
+   "ci_low": 108.23,
+   "ci_high": 117.28,
+   "date": "2024-01-25"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo (Nov 2023)",
+   "eci": 112.79,
+   "ci_low": 107.77,
+   "ci_high": 117.2,
+   "date": "2023-11-06"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 2 9B",
+   "eci": 112.56,
+   "ci_low": 107.09,
+   "ci_high": 117.58,
+   "date": "2024-06-24"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.1-8B",
+   "eci": 111.04,
+   "ci_low": 105.41,
+   "ci_high": 115.98,
+   "date": "2024-07-23"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3-8B",
+   "eci": 109.29,
+   "ci_low": 103.69,
+   "ci_high": 114.13,
+   "date": "2024-04-18"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-Coder (7B)",
+   "eci": 107.84,
+   "ci_low": 98.36,
+   "ci_high": 116.11,
+   "date": "2024-09-18"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo (Jun 2023)",
+   "eci": 106.37,
+   "ci_low": 98.13,
+   "ci_high": 113.57,
+   "date": "2023-06-13"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 2-70B",
+   "eci": 106.03,
+   "ci_low": 100.24,
+   "ci_high": 111.26,
+   "date": "2023-07-18"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 7B",
+   "eci": 103.59,
+   "ci_low": 95.9,
+   "ci_high": 110.26,
+   "date": "2024-02-21"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral 7B v0.1",
+   "eci": 103.2,
+   "ci_low": 95.93,
+   "ci_high": 109.73,
+   "date": "2023-09-27"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-14B",
+   "eci": 102.16,
+   "ci_low": 93.77,
+   "ci_high": 109.62,
+   "date": "2023-09-24"
+  },
+  {
+   "lab": "meta",
+   "model": "LLaMA-65B",
+   "eci": 102.01,
+   "ci_low": 93.9,
+   "ci_high": 109.1,
+   "date": "2023-02-24"
+  },
+  {
+   "lab": "meta",
+   "model": "LLaMA-33B",
+   "eci": 97.03,
+   "ci_low": 87.77,
+   "ci_high": 104.89,
+   "date": "2023-02-24"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 2-13B",
+   "eci": 96.98,
+   "ci_low": 88.15,
+   "ci_high": 104.76,
+   "date": "2023-07-18"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 2-34B",
+   "eci": 94.66,
+   "ci_low": 85.27,
+   "ci_high": 102.95,
+   "date": "2023-07-18"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-7B",
+   "eci": 89.89,
+   "ci_low": 79.14,
+   "ci_high": 99.16,
+   "date": "2023-09-28"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-Coder (1.5B)",
+   "eci": 89.79,
+   "ci_low": 76.87,
+   "ci_high": 100.72,
+   "date": "2024-09-18"
+  },
+  {
+   "lab": "meta",
+   "model": "LLaMA-13B",
+   "eci": 86.06,
+   "ci_low": 74.79,
+   "ci_high": 96.09,
+   "date": "2023-02-24"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 2-7B",
+   "eci": 84.07,
+   "ci_low": 72.06,
+   "ci_high": 94.5,
+   "date": "2023-07-18"
+  },
+  {
+   "lab": "meta",
+   "model": "LLaMA-7B",
+   "eci": 78.35,
+   "ci_low": 65.12,
+   "ci_high": 89.84,
+   "date": "2023-02-24"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek Coder 33B",
+   "eci": 77.27,
+   "ci_low": 62.01,
+   "ci_high": 90.01,
+   "date": "2023-11-02"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 2B",
+   "eci": 76.73,
+   "ci_low": 63.0,
+   "ci_high": 88.48,
+   "date": "2024-02-21"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek Coder 6.7B",
+   "eci": 68.68,
+   "ci_low": 51.17,
+   "ci_high": 83.38,
+   "date": "2023-11-02"
+  }
+ ],
+ "releases": [
+  {
+   "lab": "google",
+   "model": "Gemini 4 Carbon",
+   "date": "2026-11-10"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Mythos 5.2",
+   "date": "2026-11-09"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5.2",
+   "date": "2026-11-09"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek V4.1 Flash 1017",
+   "date": "2026-10-17"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok Voice 3.0",
+   "date": "2026-10-14"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 4 Argon",
+   "date": "2026-10-13"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Wonder Full",
+   "date": "2026-10-12"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Wonder",
+   "date": "2026-10-12"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large 4",
+   "date": "2026-10-06"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6.1 Sol",
+   "date": "2026-09-29"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 5.5",
+   "date": "2026-09-28"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Sol",
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Luna Decisions",
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Luna",
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 5.5",
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.7",
+   "date": "2026-09-21"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek V4.1 Flash",
+   "date": "2026-09-09"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-Image-2.5 Sunburst",
+   "date": "2026-09-08"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-Image-2.5 Flare",
+   "date": "2026-09-08"
+  },
+  {
+   "lab": "openai",
+   "model": "ChatGPT Images 2.5",
+   "date": "2026-09-08"
+  },
+  {
+   "lab": "google",
+   "model": "WeatherNext 3",
+   "date": "2026-09-03"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Astra",
+   "date": "2026-09-03"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark 1.3",
+   "date": "2026-09-02"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.8 Flash",
+   "date": "2026-09-02"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5.1",
+   "date": "2026-09-01"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.6 Cyber",
+   "date": "2026-08-11"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.8-2.4T-A95B",
+   "date": "2026-08-08"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark 1.2",
+   "date": "2026-08-05"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 5",
+   "date": "2026-07-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.8 Max",
+   "date": "2026-07-19"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Mythos 5",
+   "date": "2026-06-09"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Fable 5",
+   "date": "2026-06-09"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.7-Plus",
+   "date": "2026-06-03"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.8",
+   "date": "2026-05-28"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.5 Flash",
+   "date": "2026-05-19"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5 Cyber",
+   "date": "2026-05-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5 Instant",
+   "date": "2026-05-05"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Medium 3.5",
+   "date": "2026-04-29"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V4-Pro",
+   "date": "2026-04-24"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V4-Flash",
+   "date": "2026-04-24"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5 Pro",
+   "date": "2026-04-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.5",
+   "date": "2026-04-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT Image 2",
+   "date": "2026-04-21"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.7",
+   "date": "2026-04-16"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Flash 3.1 TTS",
+   "date": "2026-04-15"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4-Cyber",
+   "date": "2026-04-14"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark",
+   "date": "2026-04-08"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Mythos Preview",
+   "date": "2026-04-07"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.6 Plus",
+   "date": "2026-04-01"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-Omni-Plus",
+   "date": "2026-03-29"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-Omni-Flash",
+   "date": "2026-03-29"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4 Pro",
+   "date": "2026-03-05"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4",
+   "date": "2026-03-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.0 Flash-lite",
+   "date": "2026-03-03"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-122B-A10B",
+   "date": "2026-02-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5-35B-A3B",
+   "date": "2026-02-24"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.20",
+   "date": "2026-02-17"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.5 397B-A17B",
+   "date": "2026-02-15"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.3-Codex-Spark",
+   "date": "2026-02-12"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.3 Codex",
+   "date": "2026-02-05"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Coder-Next",
+   "date": "2026-02-02"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Max-Thinking",
+   "date": "2026-01-25"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2 Codex",
+   "date": "2025-12-18"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT Image 1.5",
+   "date": "2025-12-16"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2 Pro",
+   "date": "2025-12-11"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2",
+   "date": "2025-12-11"
+  },
+  {
+   "lab": "google",
+   "model": "SIMA 2",
+   "date": "2025-12-04"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeekMath-V2",
+   "date": "2025-11-27"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.5",
+   "date": "2025-11-24"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3 Pro Image (Nano Banana Pro)",
+   "date": "2025-11-20"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.1 Fast",
+   "date": "2025-11-19"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1-Codex-Max",
+   "date": "2025-11-19"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3 Pro",
+   "date": "2025-11-18"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3 Deep Think",
+   "date": "2025-11-18"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.1",
+   "date": "2025-11-17"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1 Instant",
+   "date": "2025-11-13"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1",
+   "date": "2025-11-13"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.1-Codex",
+   "date": "2025-11-12"
+  },
+  {
+   "lab": "meta",
+   "model": "Meta's Generative Ads Model (GEM)",
+   "date": "2025-11-10"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Tongyi DeepResearch",
+   "date": "2025-10-28"
+  },
+  {
+   "lab": "google",
+   "model": "Veo 3.1",
+   "date": "2025-10-15"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Haiku 4.5",
+   "date": "2025-10-15"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 Pro",
+   "date": "2025-10-07"
+  },
+  {
+   "lab": "openai",
+   "model": "Sora 2.0",
+   "date": "2025-09-30"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4.5",
+   "date": "2025-09-29"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Robotics-ER 1.5",
+   "date": "2025-09-25"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-VL-235B-A22B",
+   "date": "2025-09-23"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Omni-30B-A3B",
+   "date": "2025-09-22"
+  },
+  {
+   "lab": "alibaba",
+   "model": "AgentFounder-30B",
+   "date": "2025-09-16"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Max",
+   "date": "2025-09-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash Image (Nano Banana)",
+   "date": "2025-08-26"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 nano",
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5 mini",
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5",
+   "date": "2025-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "gpt-oss-120b",
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "openai",
+   "model": "gpt-oss-20b",
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.1",
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen Image",
+   "date": "2025-08-04"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Deep Think",
+   "date": "2025-08-01"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+   "date": "2025-07-25"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B (Jul 2025)",
+   "date": "2025-07-25"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-Coder-480B-A35B",
+   "date": "2025-07-22"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Embedding",
+   "date": "2025-07-14"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4 Heavy",
+   "date": "2025-07-10"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4",
+   "date": "2025-07-09"
+  },
+  {
+   "lab": "google",
+   "model": "FGN",
+   "date": "2025-06-12"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3 Embedding",
+   "date": "2025-06-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (Jun 2025)",
+   "date": "2025-06-05"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-R1 (May 2025)",
+   "date": "2025-05-28"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4",
+   "date": "2025-05-22"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4",
+   "date": "2025-05-22"
+  },
+  {
+   "lab": "google",
+   "model": "Veo 3",
+   "date": "2025-05-21"
+  },
+  {
+   "lab": "google",
+   "model": "Imagen 4",
+   "date": "2025-05-20"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (May 2025)",
+   "date": "2025-05-06"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3-235B-A22B",
+   "date": "2025-04-29"
+  },
+  {
+   "lab": "openai",
+   "model": "gpt-image-1",
+   "date": "2025-04-23"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 4 Scout",
+   "date": "2025-04-05"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 4 Maverick",
+   "date": "2025-04-05"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 4 Behemoth (preview)",
+   "date": "2025-04-05"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Mar 2025)",
+   "date": "2025-03-27"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Pro (Mar 2025)",
+   "date": "2025-03-25"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3 (Mar 2025)",
+   "date": "2025-03-24"
+  },
+  {
+   "lab": "openai",
+   "model": "o1-pro",
+   "date": "2025-03-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "QwQ-32B",
+   "date": "2025-03-06"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral OCR",
+   "date": "2025-03-06"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4.5",
+   "date": "2025-02-27"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.7 Sonnet",
+   "date": "2025-02-24"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 3",
+   "date": "2025-02-17"
+  },
+  {
+   "lab": "openai",
+   "model": "o3-mini",
+   "date": "2025-01-31"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Jan 2025)",
+   "date": "2025-01-29"
+  },
+  {
+   "lab": "openai",
+   "model": "Computer-Using Agent (CUA)",
+   "date": "2025-01-23"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-R1",
+   "date": "2025-01-20"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3",
+   "date": "2024-12-24"
+  },
+  {
+   "lab": "openai",
+   "model": "o3",
+   "date": "2024-12-20"
+  },
+  {
+   "lab": "google",
+   "model": "Veo 2",
+   "date": "2024-12-16"
+  },
+  {
+   "lab": "meta",
+   "model": "Apollo 7B",
+   "date": "2024-12-13"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.0 Pro",
+   "date": "2024-12-11"
+  },
+  {
+   "lab": "openai",
+   "model": "Sora Turbo",
+   "date": "2024-12-09"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.3 70B",
+   "date": "2024-12-06"
+  },
+  {
+   "lab": "openai",
+   "model": "o1",
+   "date": "2024-12-05"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Nov 2024)",
+   "date": "2024-11-20"
+  },
+  {
+   "lab": "mistral",
+   "model": "Pixtral Large",
+   "date": "2024-11-18"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini-Exp-1114",
+   "date": "2024-11-15"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.5 Sonnet (October 2024)",
+   "date": "2024-10-22"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama-3.1-Nemotron-70B-Instruct",
+   "date": "2024-10-12"
+  },
+  {
+   "lab": "meta",
+   "model": "Movie Gen Video",
+   "date": "2024-10-04"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.2 11B",
+   "date": "2024-09-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-72B",
+   "date": "2024-09-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5 Instruct (72B)",
+   "date": "2024-09-19"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-32B",
+   "date": "2024-09-17"
+  },
+  {
+   "lab": "openai",
+   "model": "o1-preview",
+   "date": "2024-09-12"
+  },
+  {
+   "lab": "openai",
+   "model": "o1-mini",
+   "date": "2024-09-12"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V2.5",
+   "date": "2024-09-06"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaProteo",
+   "date": "2024-09-05"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok-2",
+   "date": "2024-08-13"
+  },
+  {
+   "lab": "google",
+   "model": "Table Tennis Agent",
+   "date": "2024-08-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o (Aug 2024)",
+   "date": "2024-08-06"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large 2",
+   "date": "2024-07-24"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.1-405B",
+   "date": "2024-07-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o mini",
+   "date": "2024-07-18"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mathstral",
+   "date": "2024-07-16"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.5 Sonnet",
+   "date": "2024-06-20"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-Coder-V2 236B",
+   "date": "2024-06-17"
+  },
+  {
+   "lab": "google",
+   "model": "OpenVLA",
+   "date": "2024-06-13"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2-72B",
+   "date": "2024-06-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4o",
+   "date": "2024-05-13"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaFold 3",
+   "date": "2024-05-08"
+  },
+  {
+   "lab": "google",
+   "model": "GenCast",
+   "date": "2024-05-01"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3-70B",
+   "date": "2024-04-18"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 Turbo (Apr 2024)",
+   "date": "2024-04-09"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3 Sonnet",
+   "date": "2024-03-04"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3 Opus",
+   "date": "2024-03-04"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Large",
+   "date": "2024-02-26"
+  },
+  {
+   "lab": "openai",
+   "model": "Sora",
+   "date": "2024-02-15"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.5 Pro",
+   "date": "2024-02-15"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen1.5-72B",
+   "date": "2024-02-04"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-VL-Max",
+   "date": "2024-01-25"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaGeometry",
+   "date": "2024-01-17"
+  },
+  {
+   "lab": "google",
+   "model": "GQA-8-XXL",
+   "date": "2023-12-23"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Nano-2",
+   "date": "2023-12-19"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini Nano-1",
+   "date": "2023-12-19"
+  },
+  {
+   "lab": "google",
+   "model": "FunSearch",
+   "date": "2023-12-14"
+  },
+  {
+   "lab": "google",
+   "model": "W.A.L.T",
+   "date": "2023-12-11"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mixtral 8x7B",
+   "date": "2023-12-11"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama Guard",
+   "date": "2023-12-07"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.0 Ultra",
+   "date": "2023-12-06"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.0 Pro",
+   "date": "2023-12-06"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-72B",
+   "date": "2023-11-30"
+  },
+  {
+   "lab": "google",
+   "model": "GNoME for crystal discovery",
+   "date": "2023-11-29"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 2.1",
+   "date": "2023-11-21"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-Audio-Chat",
+   "date": "2023-11-14"
+  },
+  {
+   "lab": "google",
+   "model": "GraphCast",
+   "date": "2023-11-14"
+  },
+  {
+   "lab": "meta",
+   "model": "MultiBand Diffusion",
+   "date": "2023-11-08"
+  },
+  {
+   "lab": "alibaba",
+   "model": "mPLUG-Owl2",
+   "date": "2023-11-07"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 Turbo (Nov 2023)",
+   "date": "2023-11-06"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok-1",
+   "date": "2023-11-04"
+  },
+  {
+   "lab": "google",
+   "model": "RT-Trajectory",
+   "date": "2023-11-03"
+  },
+  {
+   "lab": "openai",
+   "model": "DALL\u00b7E 3",
+   "date": "2023-10-19"
+  },
+  {
+   "lab": "google",
+   "model": "PaLI-3",
+   "date": "2023-10-17"
+  },
+  {
+   "lab": "google",
+   "model": "RT-2-X",
+   "date": "2023-10-13"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo Instruct",
+   "date": "2023-09-28"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4V",
+   "date": "2023-09-25"
+  },
+  {
+   "lab": "google",
+   "model": "AlphaMissense",
+   "date": "2023-09-22"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen-VL",
+   "date": "2023-08-24"
+  },
+  {
+   "lab": "google",
+   "model": "RT-2",
+   "date": "2023-07-28"
+  },
+  {
+   "lab": "google",
+   "model": "AudioLM",
+   "date": "2023-07-26"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 2-70B",
+   "date": "2023-07-18"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 2-7B",
+   "date": "2023-07-18"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 2",
+   "date": "2023-07-11"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 (Jun 2023)",
+   "date": "2023-06-13"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo",
+   "date": "2023-06-13"
+  },
+  {
+   "lab": "meta",
+   "model": "MusicGen",
+   "date": "2023-06-08"
+  },
+  {
+   "lab": "google",
+   "model": "PaLI-X",
+   "date": "2023-05-29"
+  },
+  {
+   "lab": "alibaba",
+   "model": "ONE-PEACE",
+   "date": "2023-05-18"
+  },
+  {
+   "lab": "google",
+   "model": "Med-PaLM 2",
+   "date": "2023-05-16"
+  },
+  {
+   "lab": "google",
+   "model": "PaLM 2",
+   "date": "2023-05-10"
+  },
+  {
+   "lab": "meta",
+   "model": "ImageBind",
+   "date": "2023-05-09"
+  },
+  {
+   "lab": "google",
+   "model": "Agile Soccer Robot",
+   "date": "2023-04-26"
+  },
+  {
+   "lab": "meta",
+   "model": "Segment Anything Model",
+   "date": "2023-04-05"
+  },
+  {
+   "lab": "google",
+   "model": "SigLIP 400M",
+   "date": "2023-03-27"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 (Mar 2023)",
+   "date": "2023-03-15"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude",
+   "date": "2023-03-14"
+  },
+  {
+   "lab": "google",
+   "model": "PaLM-E",
+   "date": "2023-03-06"
+  },
+  {
+   "lab": "meta",
+   "model": "AudioGen",
+   "date": "2023-03-05"
+  },
+  {
+   "lab": "meta",
+   "model": "LLaMA-65B",
+   "date": "2023-02-24"
+  },
+  {
+   "lab": "google",
+   "model": "BASIC-L + Lion",
+   "date": "2023-02-13"
+  },
+  {
+   "lab": "google",
+   "model": "ViT-22B",
+   "date": "2023-02-10"
+  },
+  {
+   "lab": "google",
+   "model": "MusicLM",
+   "date": "2023-01-26"
+  }
+ ],
+ "sec": [
+  {
+   "company": "Alphabet",
+   "role": "Parent of Google DeepMind",
+   "cik": "0001652044",
+   "revenue": {
+    "tag": "Revenues",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 96469000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 90234000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 96428000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-23"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 102346000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-29"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 113829000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 109896000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 119796000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-23"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 127577000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-29"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 14276000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 17197000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 22446000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "calc": "2025-01-01..2025-06-30 minus 2025-01-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 23953000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "calc": "2025-01-01..2025-09-30 minus 2025-01-01..2025-06-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 27851000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 35674000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 44924000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "calc": "2026-01-01..2026-06-30 minus 2026-01-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 51355000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "calc": "2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "company": "Microsoft",
+   "role": "Largest backer of OpenAI",
+   "cik": "0000789019",
+   "revenue": {
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 69632000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 70066000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 76441000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2024-07-01..2025-06-30 minus 2024-07-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 77673000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 81273000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 82886000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 90007000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2025-07-01..2026-06-30 minus 2025-07-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 92279000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 15804000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 16745000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 17079000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2024-07-01..2025-06-30 minus 2024-07-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 19394000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 29876000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 30876000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 35802000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2025-07-01..2026-06-30 minus 2025-07-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 39367000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     }
+    ]
+   }
+  },
+  {
+   "company": "Meta",
+   "role": "Parent of Meta's AI labs",
+   "cik": "0001326801",
+   "revenue": {
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 48385000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 42314000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 47516000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-30"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 51242000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-22"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 59893000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 56311000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 60801000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-30"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 64601000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-22"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 14425000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 12941000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 16538000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "calc": "2025-01-01..2025-06-30 minus 2025-01-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 18829000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-22",
+      "calc": "2025-01-01..2025-09-30 minus 2025-01-01..2025-06-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 21383000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 18997000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 30116000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "calc": "2026-01-01..2026-06-30 minus 2026-01-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 33942000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-22",
+      "calc": "2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "company": "Amazon",
+   "role": "Largest backer of Anthropic",
+   "cik": "0001018724",
+   "revenue": {
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 187792000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 155667000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 167702000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 180169000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 213386000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 181519000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 200606000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 201944000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquireProductiveAssets",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 27834000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 25019000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 32183000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 35095000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 39522000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 44203000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 54208000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 77259000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     }
+    ]
+   }
+  },
+  {
+   "company": "Nvidia",
+   "role": "Main AI chip supplier",
+   "cik": "0001045810",
+   "revenue": {
+    "tag": "Revenues",
+    "quarters": [
+     {
+      "end": "2025-01-26",
+      "value": 39331000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2024-01-29..2025-01-26 minus 2024-01-29..2024-10-27"
+     },
+     {
+      "end": "2025-04-27",
+      "value": 44062000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2025-07-27",
+      "value": 46743000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-08-26"
+     },
+     {
+      "end": "2025-10-26",
+      "value": 57006000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-12-09"
+     },
+     {
+      "end": "2026-01-25",
+      "value": 68127000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2025-01-27..2026-01-25 minus 2025-01-27..2025-10-26"
+     },
+     {
+      "end": "2026-04-26",
+      "value": 81615000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2026-07-26",
+      "value": 96221000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-08-26"
+     },
+     {
+      "end": "2026-10-25",
+      "value": 115844000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-12-09"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquireProductiveAssets",
+    "quarters": [
+     {
+      "end": "2025-01-26",
+      "value": 1077000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2024-01-29..2025-01-26 minus 2024-01-29..2024-10-27"
+     },
+     {
+      "end": "2025-04-27",
+      "value": 1227000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2025-07-27",
+      "value": 1895000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "calc": "2025-01-27..2025-07-27 minus 2025-01-27..2025-04-27"
+     },
+     {
+      "end": "2025-10-26",
+      "value": 1636000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-12-09",
+      "calc": "2025-01-27..2025-10-26 minus 2025-01-27..2025-07-27"
+     },
+     {
+      "end": "2026-01-25",
+      "value": 1284000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2025-01-27..2026-01-25 minus 2025-01-27..2025-10-26"
+     },
+     {
+      "end": "2026-04-26",
+      "value": 1757000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2026-07-26",
+      "value": 2677000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "calc": "2026-01-26..2026-07-26 minus 2026-01-26..2026-04-26"
+     },
+     {
+      "end": "2026-10-25",
+      "value": 4422000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-12-09",
+      "calc": "2026-01-26..2026-10-25 minus 2026-01-26..2026-07-26"
+     }
+    ]
+   }
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "eci",
+   "value": 170.77
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "arena",
+   "value": 1485.180311561821
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "gpqa_diamond",
+   "value": 0.9684343434343434
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "frontiermath",
+   "value": 0.9368421052631579
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "releases_12m",
+   "value": 21
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "price_input",
+   "value": 8.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "price_output",
+   "value": 40.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "sdk_week",
+   "value": 168717838
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "hf_30d",
+   "value": 50951632
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "valuation",
+   "value": 1250000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "openai",
+   "kpi": "revenue",
+   "value": 50000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "eci",
+   "value": 172.35
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "arena",
+   "value": 1507.0327466262702
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "gpqa_diamond",
+   "value": 0.9558080808080808
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "frontiermath",
+   "value": 0.9508771929824561
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "releases_12m",
+   "value": 11
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "price_input",
+   "value": 8.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "price_output",
+   "value": 40.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "sdk_week",
+   "value": 137532337
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "valuation",
+   "value": 1500000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "anthropic",
+   "kpi": "revenue",
+   "value": 81000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "eci",
+   "value": 170.75
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "arena",
+   "value": 1526.543936260111
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "gpqa_diamond",
+   "value": 0.9678030303030303
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "frontiermath",
+   "value": 0.9122807017543859
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "releases_12m",
+   "value": 7
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "price_input",
+   "value": 3.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "price_output",
+   "value": 15.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "sdk_week",
+   "value": 81499210
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "google",
+   "kpi": "hf_30d",
+   "value": 56089564
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "eci",
+   "value": 161.59
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "arena",
+   "value": 1511.8985659708128
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "gpqa_diamond",
+   "value": 0.922979797979798
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "frontiermath",
+   "value": 0.8210526315789474
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "releases_12m",
+   "value": 5
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "price_input",
+   "value": 4.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "price_output",
+   "value": 20.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "sdk_week",
+   "value": 92743
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "meta",
+   "kpi": "hf_30d",
+   "value": 60232512
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "eci",
+   "value": 157.75
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "arena",
+   "value": 1474.7327203184918
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "gpqa_diamond",
+   "value": 0.9400252525252525
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "frontiermath",
+   "value": 0.6596491228070176
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "releases_12m",
+   "value": 3
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "price_input",
+   "value": 2.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "price_output",
+   "value": 6.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "sdk_week",
+   "value": 850361
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "hf_30d",
+   "value": 4809
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "valuation",
+   "value": 230000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "xai",
+   "kpi": "revenue",
+   "value": 428000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "eci",
+   "value": 154.93
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "arena",
+   "value": 1426.3294205002499
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "gpqa_diamond",
+   "value": 0.9015151515151515
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "frontiermath",
+   "value": 0.5859649122807018
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "releases_12m",
+   "value": 2
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "price_input",
+   "value": 0.7
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "price_output",
+   "value": 2.1
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "sdk_week",
+   "value": 8787648
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "hf_30d",
+   "value": 8328359
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "valuation",
+   "value": 24000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "mistral",
+   "kpi": "revenue",
+   "value": 1000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "eci",
+   "value": 158.85
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "arena",
+   "value": 1474.3740737650662
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "gpqa_diamond",
+   "value": 0.9318181818181818
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "frontiermath",
+   "value": 0.712280701754386
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "releases_12m",
+   "value": 4
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "price_input",
+   "value": 0.3
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "price_output",
+   "value": 1.2
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "hf_30d",
+   "value": 26683821
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "valuation",
+   "value": 90000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "deepseek",
+   "kpi": "revenue",
+   "value": 1000000000.0
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "eci",
+   "value": 159.81
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "arena",
+   "value": 1483.516538192489
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "gpqa_diamond",
+   "value": 0.9400252525252525
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "frontiermath",
+   "value": 0.7859649122807018
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "releases_12m",
+   "value": 11
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "price_input",
+   "value": 1.5
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "price_output",
+   "value": 4.5
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "sdk_week",
+   "value": 317932
+  },
+  {
+   "date": "2026-12-13",
+   "lab": "alibaba",
+   "kpi": "hf_30d",
+   "value": 211793071
+  }
+ ],
+ "sources": {
+  "epoch_benchmarks": {
+   "name": "Epoch AI Benchmarking Hub and Epoch Capabilities Index",
+   "url": "https://epoch.ai/data/benchmark_data.zip",
+   "license": "CC BY 4.0",
+   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
+   "fetched_at": "2026-12-13T18:10:07+00:00",
+   "as_of": "2026-12-13",
+   "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
+  },
+  "epoch_models": {
+   "name": "Epoch AI, Notable AI Models",
+   "url": "https://epoch.ai/data/ai_models.zip",
+   "license": "CC BY 4.0",
+   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
+   "fetched_at": "2026-12-13T18:10:07+00:00",
+   "as_of": "2026-12-13",
+   "notes": "Models that meet Epoch's notability criteria, by publication date."
+  },
+  "epoch_companies": {
+   "name": "Epoch AI, AI Companies",
+   "url": "https://epoch.ai/data/ai_companies.zip",
+   "license": "CC BY 4.0",
+   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
+   "fetched_at": "2026-12-13T18:10:07+00:00",
+   "as_of": "2026-12-13",
+   "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
+  },
+  "arena": {
+   "name": "Arena text leaderboard (style control, overall)",
+   "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+   "license": "CC BY 4.0",
+   "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
+   "fetched_at": "2026-12-13T18:10:07+00:00",
+   "as_of": "2026-11-22",
+   "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
+  },
+  "sec": {
+   "name": "SEC EDGAR XBRL company facts",
+   "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+   "license": "Public domain (US government)",
+   "credit": "U.S. Securities and Exchange Commission, EDGAR",
+   "fetched_at": "2026-12-13T18:10:08+00:00",
+   "as_of": "2026-10-25",
+   "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
+  },
+  "prices": {
+   "name": "LiteLLM model price file",
+   "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
+   "license": "MIT",
+   "credit": "BerriAI/litellm contributors",
+   "fetched_at": "2026-12-13T18:10:08+00:00",
+   "as_of": null,
+   "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
+  },
+  "downloads": {
+   "name": "PyPI downloads (pypistats.org) and npm downloads (api.npmjs.org)",
+   "url": "https://pypistats.org/",
+   "license": "Free public data; no license published",
+   "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
+   "fetched_at": "2026-12-13T18:10:08+00:00",
+   "as_of": "2026-12-12",
+   "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
+  },
+  "huggingface": {
+   "name": "Hugging Face Hub API",
+   "url": "https://huggingface.co/docs/hub/api",
+   "license": "Free public data; no license published",
+   "credit": "Hugging Face",
+   "fetched_at": "2026-12-13T18:10:09+00:00",
+   "as_of": null,
+   "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
+  }
+ },
+ "status": {
+  "epoch_benchmarks": {
+   "last_attempt": "2026-12-13T18:10:06+00:00",
+   "ok": true,
+   "last_success": "2026-12-13T18:10:06+00:00",
+   "error": null
+  },
+  "epoch_models": {
+   "last_attempt": "2026-12-13T18:10:07+00:00",
+   "ok": true,
+   "last_success": "2026-12-13T18:10:07+00:00",
+   "error": null
+  },
+  "epoch_companies": {
+   "last_attempt": "2026-12-13T18:10:07+00:00",
+   "ok": true,
+   "last_success": "2026-12-13T18:10:07+00:00",
+   "error": null
+  },
+  "arena": {
+   "last_attempt": "2026-12-13T18:10:07+00:00",
+   "ok": true,
+   "error": null,
+   "last_success": "2026-12-13T18:10:07+00:00"
+  },
+  "sec": {
+   "last_attempt": "2026-12-13T18:10:07+00:00",
+   "ok": true,
+   "error": null,
+   "last_success": "2026-12-13T18:10:07+00:00"
+  },
+  "prices": {
+   "last_attempt": "2026-12-13T18:10:08+00:00",
+   "ok": true,
+   "last_success": "2026-12-13T18:10:08+00:00",
+   "error": null
+  },
+  "downloads": {
+   "last_attempt": "2026-12-13T18:10:08+00:00",
+   "ok": true,
+   "last_success": "2026-12-13T18:10:08+00:00",
+   "error": null
+  },
+  "huggingface": {
+   "last_attempt": "2026-12-13T18:10:08+00:00",
+   "ok": true,
+   "last_success": "2026-12-13T18:10:08+00:00",
+   "error": null
+  }
+ }
+}

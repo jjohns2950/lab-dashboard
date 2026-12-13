@@ -1,0 +1,96 @@
+"""Run every fetcher, keep the last good file for any source that fails, then build the site data.
+
+Usage: python -m pipeline.run_all [--only name1,name2]
+"""
+import argparse
+import json
+import sys
+import traceback
+
+from . import build, fetch_arena, fetch_downloads, fetch_epoch, fetch_hf, fetch_prices, fetch_sec
+from .common import SOURCES_DIR, load_config, now_iso, redact, session, write_json
+
+FETCHERS = {
+    "epoch_benchmarks": fetch_epoch.fetch_benchmarks,
+    "epoch_models": fetch_epoch.fetch_models,
+    "epoch_companies": fetch_epoch.fetch_companies,
+    "arena": fetch_arena.fetch,
+    "sec": fetch_sec.fetch,
+    "prices": fetch_prices.fetch,
+    "downloads": fetch_downloads.fetch,
+    "huggingface": fetch_hf.fetch,
+}
+
+
+def _labs(rows):
+    return {r["lab"] for r in rows}
+
+
+def validate(name, res, cfg):
+    """Reject a fetch whose shape changed, so a renamed column or a bad org can't overwrite good data."""
+    n_labs = len(cfg["labs"])
+    checks = []
+    if name == "epoch_benchmarks":
+        checks = [("ECI labs", len(_labs(res["eci"])), n_labs - 1)]
+        checks += [(k + " labs", len(_labs(b["rows"])), n_labs - 2) for k, b in res["benchmarks"].items()]
+    elif name == "epoch_models":
+        checks = [("release labs", len(_labs(res["releases"])), n_labs - 1)]
+    elif name == "epoch_companies":
+        checks = [("valuations", sum(1 for c in res["companies"] if c.get("valuation")), 3)]
+    elif name == "arena":
+        checks = [("arena labs", len(_labs(res["rows"])), n_labs - 2), ("arena models", res["total_models"], 50)]
+    elif name == "sec":
+        checks = [(c["company"] + " " + k, len(c[k]["quarters"]), 4) for c in res["companies"] for k in ("revenue", "capex")]
+    elif name == "prices":
+        checks = [("prices found", sum(1 for r in res["rows"] if r.get("key")), n_labs - 2)]
+    elif name == "downloads":
+        checks = [(f"{r['lab']} {p}", v, 1) for r in res["rows"] for p, v in list(r["pypi"].items()) + list(r["npm"].items())]
+    elif name == "huggingface":
+        checks = [(f"HF org {org}", n, 1) for r in res["rows"] for org, n in r["models_per_org"].items()]
+    bad = [f"{label}: {got} < {need}" for label, got, need in checks if (got or 0) < need]
+    if bad:
+        raise ValueError("validation failed: " + "; ".join(bad))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="")
+    args = ap.parse_args()
+    only = [x for x in args.only.split(",") if x]
+
+    cfg = load_config()
+    sess = session()
+    status_path = SOURCES_DIR / "_status.json"
+    try:
+        status = json.loads(status_path.read_text())
+    except (FileNotFoundError, ValueError):
+        status = {}
+
+    failures = 0
+    for name, fn in FETCHERS.items():
+        if only and name not in only:
+            continue
+        st = status.get(name, {})
+        st["last_attempt"] = now_iso()
+        try:
+            result = fn(sess, cfg)
+            validate(name, result, cfg)
+            write_json(SOURCES_DIR / f"{name}.json", result)
+            st.update({"ok": True, "last_success": st["last_attempt"], "error": None})
+            print(f"ok   {name}")
+        except Exception as e:  # keep the previous file; record the error for the page and the log
+            failures += 1
+            msg = redact(f"{type(e).__name__}: {e}")[:500]
+            st.update({"ok": False, "error": msg})
+            print(f"FAIL {name}: {msg}", file=sys.stderr)
+            print(redact(traceback.format_exc()), file=sys.stderr)
+        status[name] = st
+    write_json(status_path, status)
+
+    build.main()
+    # Fail the job only if every source failed; partial failures show on the page instead.
+    return 1 if failures and failures == len([n for n in FETCHERS if not only or n in only]) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

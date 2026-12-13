@@ -1,0 +1,111 @@
+{
+ "source": {
+  "name": "Epoch AI, AI Companies",
+  "url": "https://epoch.ai/data/ai_companies.zip",
+  "license": "CC BY 4.0",
+  "credit": "Epoch AI, Data on AI (epoch.ai/data)",
+  "fetched_at": "2026-12-13T18:10:07+00:00",
+  "as_of": "2026-12-13",
+  "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
+ },
+ "companies": [
+  {
+   "lab": "openai",
+   "total_equity_funding": 197750000000.0,
+   "ipo": null,
+   "valuation": {
+    "value": 1250000000000.0,
+    "date": "2026-11-12",
+    "confidence": "Likely",
+    "kind": "Private round",
+    "source_url": "https://www.cnbc.com/video/2026/11/12/openai-raises-15b-at-a-1-point-25t-valuation-what-it-means-for-the-ipo.html"
+   },
+   "annualized_revenue": {
+    "value": 50000000000.0,
+    "date": "2026-11-30",
+    "type": "Annualized run rate",
+    "confidence": "Likely",
+    "source_url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+   }
+  },
+  {
+   "lab": "anthropic",
+   "total_equity_funding": 230982162382.0,
+   "ipo": {
+    "date": "2026-11-19",
+    "proceeds": 91578162382.0
+   },
+   "valuation": {
+    "value": 1500000000000.0,
+    "date": "2026-11-19",
+    "confidence": "Confident",
+    "kind": "IPO",
+    "source_url": "https://www.anthropic.com/news/ipo-close"
+   },
+   "annualized_revenue": {
+    "value": 81000000000.0,
+    "date": "2026-10-31",
+    "type": "Annualized run rate",
+    "confidence": "Confident",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+   }
+  },
+  {
+   "lab": "xai",
+   "total_equity_funding": 37000000000.0,
+   "ipo": null,
+   "valuation": {
+    "value": 230000000000.0,
+    "date": "2026-01-06",
+    "confidence": "Likely",
+    "kind": "Private round",
+    "source_url": "https://x.ai/news/series-e"
+   },
+   "annualized_revenue": {
+    "value": 428000000.0,
+    "date": "2025-09-30",
+    "type": "Period interpolation",
+    "confidence": "Likely",
+    "source_url": "https://www.bloomberg.com/news/articles/2026-01-09/musk-s-xai-reports-higher-quarterly-loss-plans-to-power-optimus"
+   }
+  },
+  {
+   "lab": "mistral",
+   "total_equity_funding": 6494300000.0,
+   "ipo": null,
+   "valuation": {
+    "value": 24000000000.0,
+    "date": "2026-09-15",
+    "confidence": "Confident",
+    "kind": "Private round",
+    "source_url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+   },
+   "annualized_revenue": {
+    "value": 1000000000.0,
+    "date": "2026-09-08",
+    "type": "Annual recurring revenue (ARR)",
+    "confidence": "Confident",
+    "source_url": "https://www.wsj.com/tech/ai/mistral-ai-exceeds-24-billion-valuation-after-samsung-led-investment-round-ea377b82"
+   }
+  },
+  {
+   "lab": "deepseek",
+   "total_equity_funding": 23400000000.0,
+   "ipo": null,
+   "valuation": {
+    "value": 90000000000.0,
+    "date": "2026-10-22",
+    "confidence": "Likely",
+    "kind": "Private round",
+    "source_url": "https://www.wsj.com/tech/ai/chinese-ai-startup-deekseek-raises-15-billion-ahead-of-potential-ipo-f7fe3a49"
+   },
+   "annualized_revenue": {
+    "value": 1000000000.0,
+    "date": "2026-09-24",
+    "type": "Annualized run rate",
+    "confidence": "Likely",
+    "source_url": "https://www.theinformation.com/articles/deepseeks-annualized-revenue-hits-1-billion-startup-finalizes-7-5-billion-fundraising?rc=9mzoog"
+   }
+  }
+ ]
+}

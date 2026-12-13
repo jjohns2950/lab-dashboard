@@ -1,0 +1,138 @@
+{
+ "source": {
+  "name": "Hugging Face Hub API",
+  "url": "https://huggingface.co/docs/hub/api",
+  "license": "Free public data; no license published",
+  "credit": "Hugging Face",
+  "fetched_at": "2026-12-13T18:10:09+00:00",
+  "as_of": null,
+  "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
+ },
+ "rows": [
+  {
+   "lab": "openai",
+   "orgs": [
+    "openai"
+   ],
+   "models_per_org": {
+    "openai": 39
+   },
+   "models": 39,
+   "downloads_30d": 50951632,
+   "likes": 31948,
+   "top_model": {
+    "id": "openai/clip-vit-base-patch32",
+    "downloads": 15732667
+   }
+  },
+  {
+   "lab": "anthropic",
+   "orgs": [],
+   "models_per_org": {},
+   "models": null,
+   "downloads_30d": null,
+   "likes": null,
+   "top_model": null
+  },
+  {
+   "lab": "google",
+   "orgs": [
+    "google"
+   ],
+   "models_per_org": {
+    "google": 1140
+   },
+   "models": 1140,
+   "downloads_30d": 56089564,
+   "likes": 89560,
+   "top_model": {
+    "id": "google/vit-base-patch16-224",
+    "downloads": 7250758
+   }
+  },
+  {
+   "lab": "meta",
+   "orgs": [
+    "meta-llama",
+    "facebook"
+   ],
+   "models_per_org": {
+    "meta-llama": 70,
+    "facebook": 2365
+   },
+   "models": 2435,
+   "downloads_30d": 60232512,
+   "likes": 128678,
+   "top_model": {
+    "id": "facebook/contriever",
+    "downloads": 8247301
+   }
+  },
+  {
+   "lab": "xai",
+   "orgs": [
+    "xai-org"
+   ],
+   "models_per_org": {
+    "xai-org": 2
+   },
+   "models": 2,
+   "downloads_30d": 4809,
+   "likes": 3679,
+   "top_model": {
+    "id": "xai-org/grok-2",
+    "downloads": 3244
+   }
+  },
+  {
+   "lab": "mistral",
+   "orgs": [
+    "mistralai"
+   ],
+   "models_per_org": {
+    "mistralai": 86
+   },
+   "models": 86,
+   "downloads_30d": 8328359,
+   "likes": 46252,
+   "top_model": {
+    "id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "downloads": 1520523
+   }
+  },
+  {
+   "lab": "deepseek",
+   "orgs": [
+    "deepseek-ai"
+   ],
+   "models_per_org": {
+    "deepseek-ai": 106
+   },
+   "models": 106,
+   "downloads_30d": 26683821,
+   "likes": 85735,
+   "top_model": {
+    "id": "deepseek-ai/DeepSeek-V3.2",
+    "downloads": 15009160
+   }
+  },
+  {
+   "lab": "alibaba",
+   "orgs": [
+    "Qwen",
+    "Alibaba-NLP"
+   ],
+   "models_per_org": {
+    "Qwen": 471,
+    "Alibaba-NLP": 74
+   },
+   "models": 545,
+   "downloads_30d": 211793071,
+   "likes": 166890,
+   "top_model": {
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "downloads": 16903175
+   }
+  }
+ ]
+}

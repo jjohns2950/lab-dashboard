@@ -1,0 +1,680 @@
+{
+ "source": {
+  "name": "SEC EDGAR XBRL company facts",
+  "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+  "license": "Public domain (US government)",
+  "credit": "U.S. Securities and Exchange Commission, EDGAR",
+  "fetched_at": "2026-12-13T18:10:08+00:00",
+  "as_of": "2026-10-25",
+  "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
+ },
+ "companies": [
+  {
+   "company": "Alphabet",
+   "role": "Parent of Google DeepMind",
+   "cik": "0001652044",
+   "revenue": {
+    "tag": "Revenues",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 96469000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 90234000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 96428000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-23"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 102346000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-29"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 113829000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 109896000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 119796000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-23"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 127577000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-29"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 14276000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 17197000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 22446000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "calc": "2025-01-01..2025-06-30 minus 2025-01-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 23953000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "calc": "2025-01-01..2025-09-30 minus 2025-01-01..2025-06-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 27851000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 35674000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 44924000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "calc": "2026-01-01..2026-06-30 minus 2026-01-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 51355000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "calc": "2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "company": "Microsoft",
+   "role": "Largest backer of OpenAI",
+   "cik": "0000789019",
+   "revenue": {
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 69632000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 70066000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 76441000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2024-07-01..2025-06-30 minus 2024-07-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 77673000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 81273000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 82886000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 90007000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2025-07-01..2026-06-30 minus 2025-07-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 92279000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 15804000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 16745000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 17079000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2024-07-01..2025-06-30 minus 2024-07-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 19394000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 29876000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 30876000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 35802000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2025-07-01..2026-06-30 minus 2025-07-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 39367000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     }
+    ]
+   }
+  },
+  {
+   "company": "Meta",
+   "role": "Parent of Meta's AI labs",
+   "cik": "0001326801",
+   "revenue": {
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 48385000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 42314000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 47516000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-30"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 51242000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-22"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 59893000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 56311000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 60801000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-30"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 64601000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-22"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 14425000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 12941000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 16538000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "calc": "2025-01-01..2025-06-30 minus 2025-01-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 18829000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-22",
+      "calc": "2025-01-01..2025-09-30 minus 2025-01-01..2025-06-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 21383000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 18997000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 30116000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "calc": "2026-01-01..2026-06-30 minus 2026-01-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 33942000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-22",
+      "calc": "2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "company": "Amazon",
+   "role": "Largest backer of Anthropic",
+   "cik": "0001018724",
+   "revenue": {
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 187792000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 155667000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 167702000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 180169000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 213386000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 181519000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 200606000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 201944000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquireProductiveAssets",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 27834000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 25019000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 32183000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 35095000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 39522000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 44203000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 54208000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 77259000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     }
+    ]
+   }
+  },
+  {
+   "company": "Nvidia",
+   "role": "Main AI chip supplier",
+   "cik": "0001045810",
+   "revenue": {
+    "tag": "Revenues",
+    "quarters": [
+     {
+      "end": "2025-01-26",
+      "value": 39331000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2024-01-29..2025-01-26 minus 2024-01-29..2024-10-27"
+     },
+     {
+      "end": "2025-04-27",
+      "value": 44062000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2025-07-27",
+      "value": 46743000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-08-26"
+     },
+     {
+      "end": "2025-10-26",
+      "value": 57006000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-12-09"
+     },
+     {
+      "end": "2026-01-25",
+      "value": 68127000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2025-01-27..2026-01-25 minus 2025-01-27..2025-10-26"
+     },
+     {
+      "end": "2026-04-26",
+      "value": 81615000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2026-07-26",
+      "value": 96221000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-08-26"
+     },
+     {
+      "end": "2026-10-25",
+      "value": 115844000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-12-09"
+     }
+    ]
+   },
+   "capex": {
+    "tag": "PaymentsToAcquireProductiveAssets",
+    "quarters": [
+     {
+      "end": "2025-01-26",
+      "value": 1077000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2024-01-29..2025-01-26 minus 2024-01-29..2024-10-27"
+     },
+     {
+      "end": "2025-04-27",
+      "value": 1227000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2025-07-27",
+      "value": 1895000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "calc": "2025-01-27..2025-07-27 minus 2025-01-27..2025-04-27"
+     },
+     {
+      "end": "2025-10-26",
+      "value": 1636000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-12-09",
+      "calc": "2025-01-27..2025-10-26 minus 2025-01-27..2025-07-27"
+     },
+     {
+      "end": "2026-01-25",
+      "value": 1284000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2025-01-27..2026-01-25 minus 2025-01-27..2025-10-26"
+     },
+     {
+      "end": "2026-04-26",
+      "value": 1757000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2026-07-26",
+      "value": 2677000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "calc": "2026-01-26..2026-07-26 minus 2026-01-26..2026-04-26"
+     },
+     {
+      "end": "2026-10-25",
+      "value": 4422000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-12-09",
+      "calc": "2026-01-26..2026-10-25 minus 2026-01-26..2026-07-26"
+     }
+    ]
+   }
+  }
+ ]
+}

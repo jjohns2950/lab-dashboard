@@ -1,0 +1,100 @@
+{
+  "_note": "Edit this file to change which labs, packages, Hugging Face orgs and flagship price entries the dashboard tracks. Price keys are tried in order; the first one found in LiteLLM's price file is used.",
+  "labs": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "epoch_orgs": ["OpenAI"],
+      "arena_orgs": ["openai"],
+      "hf_orgs": ["openai"],
+      "pypi": ["openai"],
+      "npm": ["openai"],
+      "price_keys": ["gpt-6.2-astra", "openai/gpt-6.2-astra", "azure_ai/gpt-6.2-astra", "gpt-6-astra"],
+      "epoch_company": "OpenAI"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "epoch_orgs": ["Anthropic"],
+      "arena_orgs": ["anthropic"],
+      "hf_orgs": [],
+      "pypi": ["anthropic"],
+      "npm": ["@anthropic-ai/sdk"],
+      "price_keys": ["claude-fable-5-2", "anthropic/claude-fable-5-2"],
+      "epoch_company": "Anthropic"
+    },
+    {
+      "id": "google",
+      "name": "Google DeepMind",
+      "epoch_orgs": ["Google DeepMind", "Google"],
+      "arena_orgs": ["google"],
+      "hf_orgs": ["google"],
+      "pypi": ["google-genai"],
+      "npm": ["@google/genai"],
+      "price_keys": ["gemini/gemini-4-neon", "gemini-4-neon"],
+      "epoch_company": null
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "epoch_orgs": ["Meta AI", "Meta"],
+      "arena_orgs": ["meta"],
+      "hf_orgs": ["meta-llama", "facebook"],
+      "pypi": ["llama-api-client"],
+      "npm": ["llama-api-client"],
+      "price_keys": ["meta/muse-wonder-1.0", "muse-wonder-1.0"],
+      "epoch_company": null
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "epoch_orgs": ["xAI"],
+      "arena_orgs": ["xai"],
+      "hf_orgs": ["xai-org"],
+      "pypi": ["xai-sdk"],
+      "npm": [],
+      "price_keys": ["xai/grok-4.6", "grok-4.6"],
+      "epoch_company": "xAI"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "epoch_orgs": ["Mistral AI"],
+      "arena_orgs": ["mistral"],
+      "hf_orgs": ["mistralai"],
+      "pypi": ["mistralai"],
+      "npm": ["@mistralai/mistralai"],
+      "price_keys": ["mistral/mistral-large-4", "mistral-large-4"],
+      "epoch_company": "Mistral AI"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "epoch_orgs": ["DeepSeek"],
+      "arena_orgs": ["deepseek"],
+      "hf_orgs": ["deepseek-ai"],
+      "pypi": [],
+      "npm": [],
+      "price_keys": ["deepseek/deepseek-v4.1-flash", "deepseek/deepseek-v4-flash"],
+      "epoch_company": "DeepSeek"
+    },
+    {
+      "id": "alibaba",
+      "name": "Alibaba (Qwen)",
+      "epoch_orgs": ["Alibaba"],
+      "arena_orgs": ["alibaba", "qwen"],
+      "hf_orgs": ["Qwen", "Alibaba-NLP"],
+      "pypi": ["dashscope"],
+      "npm": [],
+      "price_keys": ["dashscope/qwen4-max", "qwen4-max"],
+      "epoch_company": null
+    }
+  ],
+  "sec_companies": [
+    {"name": "Alphabet", "cik": "0001652044", "role": "Parent of Google DeepMind"},
+    {"name": "Microsoft", "cik": "0000789019", "role": "Largest backer of OpenAI"},
+    {"name": "Meta", "cik": "0001326801", "role": "Parent of Meta's AI labs"},
+    {"name": "Amazon", "cik": "0001018724", "role": "Largest backer of Anthropic"},
+    {"name": "Nvidia", "cik": "0001045810", "role": "Main AI chip supplier"}
+  ]
+}

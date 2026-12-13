@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Lab Monitor</title>
+<meta name="description" content="Performance, economic and adoption KPIs for eight AI labs, refreshed daily from open data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="viz-root">
+  <header class="page-head">
+    <div>
+      <h1>AI Lab Monitor</h1>
+      <p class="sub">Performance, economic and adoption KPIs for eight AI labs, refreshed daily from open data.</p>
+    </div>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <div id="status" class="status-row" role="status"></div>
+
+  <section aria-labelledby="h-score">
+    <h2 id="h-score">Scorecard</h2>
+    <p class="note">Best model per lab for each measure. Hover a cell for the model and date. Sources and definitions are at the bottom of the page.</p>
+    <div class="table-wrap"><table id="scorecard" class="data"></table></div>
+  </section>
+
+  <section aria-labelledby="h-perf">
+    <h2 id="h-perf">Performance</h2>
+    <div class="card wide">
+      <h3>Capability frontier: best Epoch Capabilities Index to date</h3>
+      <p class="note">Each line steps up when the lab releases a model that beats its own previous best. Higher is more capable. Models that Epoch lists without an organization (mostly from 2023 and earlier) are not attributed to any lab.</p>
+      <div class="legend" id="eci-legend"></div>
+      <div class="chart" id="eci-chart"></div>
+      <details><summary>Table view</summary><div class="table-wrap"><table id="eci-table" class="data"></table></div></details>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Arena text rating (style control)</h3><p class="note">Top model per lab; Arena's overall rank in brackets.</p><div class="chart" id="bar-arena"></div></div>
+      <div class="card"><h3>GPQA Diamond</h3><p class="note">Graduate-level science questions; Epoch's own runs.</p><div class="chart" id="bar-gpqa"></div></div>
+      <div class="card"><h3>FrontierMath, tiers 1–3</h3><p class="note">Research-level maths problems; Epoch's own runs.</p><div class="chart" id="bar-fm"></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-econ">
+    <h2 id="h-econ">Economics</h2>
+    <div class="grid">
+      <div class="card"><h3>Latest valuation</h3><p class="note">Post-money at the last closed round; for a lab that has listed, its value at the IPO price. Labs that report as part of a larger company are not shown.</p><div class="chart" id="bar-val"></div></div>
+      <div class="card"><h3>Annualized revenue</h3><p class="note">Latest reported figure; a date appears beside any lab whose figure is more than six months old. Hover for the measure used.</p><div class="chart" id="bar-rev"></div></div>
+      <div class="card"><h3>Flagship API price</h3><p class="note">US$ per million output tokens. Hover for the input price and the price-file entry used.</p><div class="chart" id="bar-price"></div></div>
+    </div>
+    <div class="card wide">
+      <h3>Capital expenditure of parents and backers, by quarter</h3>
+      <p class="note">US$ billions, from SEC filings. Hollow columns are calculated from year-to-date filings rather than reported for the quarter.</p>
+      <div class="multiples" id="sec-chart"></div>
+      <details><summary>Table view</summary><div class="table-wrap"><table id="sec-table" class="data"></table></div></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-adopt">
+    <h2 id="h-adopt">Adoption and output</h2>
+    <div class="grid">
+      <div class="card"><h3>SDK downloads, last 7 days</h3><p class="note">Official PyPI and npm packages combined.</p><div class="chart" id="bar-sdk"></div></div>
+      <div class="card"><h3>Open-weight downloads, last 30 days</h3><p class="note">All models under the lab's Hugging Face organizations, including research organizations. Hover for the count.</p><div class="chart" id="bar-hf"></div></div>
+      <div class="card"><h3>Notable model releases, last 12 months</h3><p class="note">Models that meet Epoch's notability criteria.</p><div class="chart" id="bar-rel"></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-src">
+    <h2 id="h-src">Sources and definitions</h2>
+    <div class="table-wrap"><table id="sources" class="data"></table></div>
+    <p class="note">Labs tracked, SDK packages, Hugging Face organizations and flagship price entries are set in <code>config/labs.json</code>. Flagship = the model listed for the lab there. Data is fetched by scheduled scripts in GitHub Actions; no AI agent collects or edits it.</p>
+  </section>
+
+  <footer class="foot" id="foot"></footer>
+  <div id="tip" class="tip" role="tooltip" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
