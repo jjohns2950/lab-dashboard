@@ -4,7 +4,7 @@
   "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
   "license": "CC BY 4.0",
   "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-  "fetched_at": "2026-12-13T18:37:18+00:00",
+  "fetched_at": "2026-12-14T08:03:01+00:00",
   "as_of": "2026-11-22",
   "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
  },
