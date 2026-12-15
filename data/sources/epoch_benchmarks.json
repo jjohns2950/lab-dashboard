@@ -4,8 +4,8 @@
   "url": "https://epoch.ai/data/benchmark_data.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-  "fetched_at": "2026-12-14T08:03:00+00:00",
-  "as_of": "2026-12-14",
+  "fetched_at": "2026-12-15T14:10:47+00:00",
+  "as_of": "2026-12-15",
   "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
  },
  "eci": [
@@ -1663,6 +1663,13 @@
    "label": "GPQA Diamond",
    "file": "gpqa_diamond.csv",
    "rows": [
+    {
+     "lab": "openai",
+     "model": "gpt-6.3-astra_max",
+     "score": 0.9652777777777778,
+     "stderr": 0.012462485080633932,
+     "release_date": "2026-12-11"
+    },
     {
      "lab": "google",
      "model": "gemma-4-31B-it-self-hosted",
@@ -3776,6 +3783,13 @@
    "label": "FrontierMath Tier 4 (v2)",
    "file": "frontiermath_tier_4_v2.csv",
    "rows": [
+    {
+     "lab": "openai",
+     "model": "gpt-6.3-astra_max",
+     "score": 1.0,
+     "stderr": 0.0,
+     "release_date": "2026-12-11"
+    },
     {
      "lab": "meta",
      "model": "muse-ember-1.1_max",
