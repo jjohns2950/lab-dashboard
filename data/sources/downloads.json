@@ -4,7 +4,7 @@
   "url": "https://pypistats.org/",
   "license": "Free public data; no license published",
   "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-  "fetched_at": "2026-12-15T14:10:50+00:00",
+  "fetched_at": "2026-12-16T08:43:01+00:00",
   "as_of": "2026-12-14",
   "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
  },
@@ -12,65 +12,65 @@
   {
    "lab": "openai",
    "pypi": {
-    "openai": 96815587
+    "openai": 97491137
    },
    "npm": {
     "openai": 69272689
    },
-   "pypi_week": 96815587,
+   "pypi_week": 97491137,
    "npm_week": 69272689
   },
   {
    "lab": "anthropic",
    "pypi": {
-    "anthropic": 53011391
+    "anthropic": 53370303
    },
    "npm": {
     "@anthropic-ai/sdk": 84721527
    },
-   "pypi_week": 53011391,
+   "pypi_week": 53370303,
    "npm_week": 84721527
   },
   {
    "lab": "google",
    "pypi": {
-    "google-genai": 42013941
+    "google-genai": 42243385
    },
    "npm": {
     "@google/genai": 39373100
    },
-   "pypi_week": 42013941,
+   "pypi_week": 42243385,
    "npm_week": 39373100
   },
   {
    "lab": "meta",
    "pypi": {
-    "llama-api-client": 75176
+    "llama-api-client": 67022
    },
    "npm": {
     "llama-api-client": 1339
    },
-   "pypi_week": 75176,
+   "pypi_week": 67022,
    "npm_week": 1339
   },
   {
    "lab": "xai",
    "pypi": {
-    "xai-sdk": 858844
+    "xai-sdk": 917151
    },
    "npm": {},
-   "pypi_week": 858844,
+   "pypi_week": 917151,
    "npm_week": null
   },
   {
    "lab": "mistral",
    "pypi": {
-    "mistralai": 3339857
+    "mistralai": 3331503
    },
    "npm": {
     "@mistralai/mistralai": 5130668
    },
-   "pypi_week": 3339857,
+   "pypi_week": 3331503,
    "npm_week": 5130668
   },
   {
@@ -83,10 +83,10 @@
   {
    "lab": "alibaba",
    "pypi": {
-    "dashscope": 318056
+    "dashscope": 319962
    },
    "npm": {},
-   "pypi_week": 318056,
+   "pypi_week": 319962,
    "npm_week": null
   }
  ]
