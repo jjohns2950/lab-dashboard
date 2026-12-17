@@ -4,7 +4,7 @@
   "url": "https://huggingface.co/docs/hub/api",
   "license": "Free public data; no license published",
   "credit": "Hugging Face",
-  "fetched_at": "2026-12-16T08:43:02+00:00",
+  "fetched_at": "2026-12-17T00:20:20+00:00",
   "as_of": null,
   "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
  },
@@ -18,8 +18,8 @@
     "openai": 39
    },
    "models": 39,
-   "downloads_30d": 50560261,
-   "likes": 32015,
+   "downloads_30d": 50500047,
+   "likes": 32029,
    "top_model": {
     "id": "openai/clip-vit-base-patch32",
     "downloads": 15613906
@@ -43,8 +43,8 @@
     "google": 1140
    },
    "models": 1140,
-   "downloads_30d": 54628562,
-   "likes": 90294,
+   "downloads_30d": 54440974,
+   "likes": 90434,
    "top_model": {
     "id": "google/vit-base-patch16-224",
     "downloads": 6212869
@@ -58,11 +58,11 @@
    ],
    "models_per_org": {
     "meta-llama": 70,
-    "facebook": 2365
+    "facebook": 2367
    },
-   "models": 2435,
-   "downloads_30d": 60315233,
-   "likes": 130341,
+   "models": 2437,
+   "downloads_30d": 60323447,
+   "likes": 130718,
    "top_model": {
     "id": "facebook/contriever",
     "downloads": 8216887
@@ -77,11 +77,11 @@
     "xai-org": 2
    },
    "models": 2,
-   "downloads_30d": 5336,
-   "likes": 3681,
+   "downloads_30d": 5298,
+   "likes": 3682,
    "top_model": {
     "id": "xai-org/grok-2",
-    "downloads": 3347
+    "downloads": 3309
    }
   },
   {
@@ -93,8 +93,8 @@
     "mistralai": 86
    },
    "models": 86,
-   "downloads_30d": 8583853,
-   "likes": 46290,
+   "downloads_30d": 8689423,
+   "likes": 46315,
    "top_model": {
     "id": "mistralai/Mistral-7B-Instruct-v0.3",
     "downloads": 1481151
@@ -109,11 +109,11 @@
     "deepseek-ai": 107
    },
    "models": 107,
-   "downloads_30d": 26594407,
-   "likes": 88959,
+   "downloads_30d": 26526332,
+   "likes": 89264,
    "top_model": {
     "id": "deepseek-ai/DeepSeek-V3.2",
-    "downloads": 14817982
+    "downloads": 14688613
    }
   },
   {
@@ -127,11 +127,11 @@
     "Alibaba-NLP": 74
    },
    "models": 545,
-   "downloads_30d": 211850383,
-   "likes": 168306,
+   "downloads_30d": 210609935,
+   "likes": 168618,
    "top_model": {
     "id": "Qwen/Qwen3-4B-Instruct-2507",
-    "downloads": 16814418
+    "downloads": 16706455
    }
   }
  ]
