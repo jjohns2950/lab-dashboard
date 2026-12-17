@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:20:20+00:00",
+ "generated_at": "2026-12-17T22:15:29+00:00",
  "labs": [
   {
    "id": "openai",
@@ -65,24 +65,24 @@
     "provider": "openai"
    },
    "sdk_week": {
-    "value": 166889206,
+    "value": 167409219,
     "pypi": {
-     "openai": 97491137
+     "openai": 98229381
     },
     "npm": {
-     "openai": 69398069
+     "openai": 69179838
     }
    },
    "hf_30d": {
-    "value": 50500047,
+    "value": 50426058,
     "models": 39,
-    "likes": 32029,
+    "likes": 32050,
     "orgs": [
      "openai"
     ],
     "top": {
      "id": "openai/clip-vit-base-patch32",
-     "downloads": 15613906
+     "downloads": 15562722
     }
    },
    "valuation": {
@@ -159,12 +159,12 @@
     "provider": "anthropic"
    },
    "sdk_week": {
-    "value": 138485625,
+    "value": 138885050,
     "pypi": {
-     "anthropic": 53370303
+     "anthropic": 53799685
     },
     "npm": {
-     "@anthropic-ai/sdk": 85115322
+     "@anthropic-ai/sdk": 85085365
     }
    },
    "valuation": {
@@ -240,24 +240,24 @@
     "provider": "gemini"
    },
    "sdk_week": {
-    "value": 81677156,
+    "value": 81604876,
     "pypi": {
-     "google-genai": 42243385
+     "google-genai": 42558992
     },
     "npm": {
-     "@google/genai": 39433771
+     "@google/genai": 39045884
     }
    },
    "hf_30d": {
-    "value": 54440974,
-    "models": 1140,
-    "likes": 90434,
+    "value": 53810856,
+    "models": 1145,
+    "likes": 90735,
     "orgs": [
      "google"
     ],
     "top": {
      "id": "google/vit-base-patch16-224",
-     "downloads": 6212869
+     "downloads": 5683564
     }
    }
   },
@@ -310,25 +310,25 @@
     "provider": "meta"
    },
    "sdk_week": {
-    "value": 68398,
+    "value": 62004,
     "pypi": {
-     "llama-api-client": 67022
+     "llama-api-client": 60644
     },
     "npm": {
-     "llama-api-client": 1376
+     "llama-api-client": 1360
     }
    },
    "hf_30d": {
-    "value": 60323447,
+    "value": 60640736,
     "models": 2437,
-    "likes": 130718,
+    "likes": 131230,
     "orgs": [
      "meta-llama",
      "facebook"
     ],
     "top": {
      "id": "facebook/contriever",
-     "downloads": 8216887
+     "downloads": 8241933
     }
    }
   },
@@ -379,14 +379,14 @@
     "provider": "xai"
    },
    "sdk_week": {
-    "value": 917151,
+    "value": 983428,
     "pypi": {
-     "xai-sdk": 917151
+     "xai-sdk": 983428
     },
     "npm": {}
    },
    "hf_30d": {
-    "value": 5298,
+    "value": 5584,
     "models": 2,
     "likes": 3682,
     "orgs": [
@@ -394,7 +394,7 @@
     ],
     "top": {
      "id": "xai-org/grok-2",
-     "downloads": 3309
+     "downloads": 3358
     }
    },
    "valuation": {
@@ -449,8 +449,10 @@
     "date": "2026-12-15"
    },
    "releases_12m": {
-    "value": 2,
+    "value": 4,
     "models": [
+     "Mistral 5 Nano Preview",
+     "Mistral 5 Flash Preview",
      "Mistral Large 4",
      "Mistral Medium 3.5"
     ]
@@ -462,24 +464,24 @@
     "provider": "mistral"
    },
    "sdk_week": {
-    "value": 8346249,
+    "value": 8310397,
     "pypi": {
-     "mistralai": 3331503
+     "mistralai": 3358667
     },
     "npm": {
-     "@mistralai/mistralai": 5014746
+     "@mistralai/mistralai": 4951730
     }
    },
    "hf_30d": {
-    "value": 8689423,
-    "models": 86,
-    "likes": 46315,
+    "value": 8837740,
+    "models": 88,
+    "likes": 47240,
     "orgs": [
      "mistralai"
     ],
     "top": {
      "id": "mistralai/Mistral-7B-Instruct-v0.3",
-     "downloads": 1481151
+     "downloads": 1486482
     }
    },
    "valuation": {
@@ -549,15 +551,15 @@
     "provider": "deepseek"
    },
    "hf_30d": {
-    "value": 26526332,
+    "value": 26493969,
     "models": 107,
-    "likes": 89264,
+    "likes": 89636,
     "orgs": [
      "deepseek-ai"
     ],
     "top": {
      "id": "deepseek-ai/DeepSeek-V3.2",
-     "downloads": 14688613
+     "downloads": 14638568
     }
    },
    "valuation": {
@@ -634,23 +636,23 @@
     "provider": "dashscope"
    },
    "sdk_week": {
-    "value": 319962,
+    "value": 322966,
     "pypi": {
-     "dashscope": 319962
+     "dashscope": 322966
     },
     "npm": {}
    },
    "hf_30d": {
-    "value": 210609935,
+    "value": 210469223,
     "models": 545,
-    "likes": 168618,
+    "likes": 169037,
     "orgs": [
      "Qwen",
      "Alibaba-NLP"
     ],
     "top": {
      "id": "Qwen/Qwen3-4B-Instruct-2507",
-     "downloads": 16706455
+     "downloads": 16670150
     }
    }
   }
@@ -2322,6 +2324,16 @@
   }
  ],
  "releases": [
+  {
+   "lab": "mistral",
+   "model": "Mistral 5 Nano Preview",
+   "date": "2026-12-17"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral 5 Flash Preview",
+   "date": "2026-12-17"
+  },
   {
    "lab": "google",
    "model": "Gemini 4 Carbon",
@@ -6099,13 +6111,13 @@
    "date": "2026-12-17",
    "lab": "openai",
    "kpi": "sdk_week",
-   "value": 166889206
+   "value": 167409219
   },
   {
    "date": "2026-12-17",
    "lab": "openai",
    "kpi": "hf_30d",
-   "value": 50500047
+   "value": 50426058
   },
   {
    "date": "2026-12-17",
@@ -6165,7 +6177,7 @@
    "date": "2026-12-17",
    "lab": "anthropic",
    "kpi": "sdk_week",
-   "value": 138485625
+   "value": 138885050
   },
   {
    "date": "2026-12-17",
@@ -6225,13 +6237,13 @@
    "date": "2026-12-17",
    "lab": "google",
    "kpi": "sdk_week",
-   "value": 81677156
+   "value": 81604876
   },
   {
    "date": "2026-12-17",
    "lab": "google",
    "kpi": "hf_30d",
-   "value": 54440974
+   "value": 53810856
   },
   {
    "date": "2026-12-17",
@@ -6279,13 +6291,13 @@
    "date": "2026-12-17",
    "lab": "meta",
    "kpi": "sdk_week",
-   "value": 68398
+   "value": 62004
   },
   {
    "date": "2026-12-17",
    "lab": "meta",
    "kpi": "hf_30d",
-   "value": 60323447
+   "value": 60640736
   },
   {
    "date": "2026-12-17",
@@ -6333,13 +6345,13 @@
    "date": "2026-12-17",
    "lab": "xai",
    "kpi": "sdk_week",
-   "value": 917151
+   "value": 983428
   },
   {
    "date": "2026-12-17",
    "lab": "xai",
    "kpi": "hf_30d",
-   "value": 5298
+   "value": 5584
   },
   {
    "date": "2026-12-17",
@@ -6381,7 +6393,7 @@
    "date": "2026-12-17",
    "lab": "mistral",
    "kpi": "releases_12m",
-   "value": 2
+   "value": 4
   },
   {
    "date": "2026-12-17",
@@ -6399,13 +6411,13 @@
    "date": "2026-12-17",
    "lab": "mistral",
    "kpi": "sdk_week",
-   "value": 8346249
+   "value": 8310397
   },
   {
    "date": "2026-12-17",
    "lab": "mistral",
    "kpi": "hf_30d",
-   "value": 8689423
+   "value": 8837740
   },
   {
    "date": "2026-12-17",
@@ -6465,7 +6477,7 @@
    "date": "2026-12-17",
    "lab": "deepseek",
    "kpi": "hf_30d",
-   "value": 26526332
+   "value": 26493969
   },
   {
    "date": "2026-12-17",
@@ -6525,13 +6537,13 @@
    "date": "2026-12-17",
    "lab": "alibaba",
    "kpi": "sdk_week",
-   "value": 319962
+   "value": 322966
   },
   {
    "date": "2026-12-17",
    "lab": "alibaba",
    "kpi": "hf_30d",
-   "value": 210609935
+   "value": 210469223
   }
  ],
  "sources": {
@@ -6540,8 +6552,8 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-17T00:20:15+00:00",
-   "as_of": "2026-12-16",
+   "fetched_at": "2026-12-17T22:15:25+00:00",
+   "as_of": "2026-12-17",
    "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
   },
   "epoch_models": {
@@ -6549,8 +6561,8 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-17T00:20:15+00:00",
-   "as_of": "2026-12-16",
+   "fetched_at": "2026-12-17T22:15:26+00:00",
+   "as_of": "2026-12-17",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
   "epoch_companies": {
@@ -6558,8 +6570,8 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-17T00:20:15+00:00",
-   "as_of": "2026-12-16",
+   "fetched_at": "2026-12-17T22:15:26+00:00",
+   "as_of": "2026-12-17",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
   "arena": {
@@ -6567,7 +6579,7 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-17T00:20:16+00:00",
+   "fetched_at": "2026-12-17T22:15:26+00:00",
    "as_of": "2026-12-15",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
@@ -6576,7 +6588,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-17T00:20:17+00:00",
+   "fetched_at": "2026-12-17T22:15:27+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
   },
@@ -6585,7 +6597,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-17T00:20:17+00:00",
+   "fetched_at": "2026-12-17T22:15:27+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -6594,8 +6606,8 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-17T00:20:18+00:00",
-   "as_of": "2026-12-15",
+   "fetched_at": "2026-12-17T22:15:28+00:00",
+   "as_of": "2026-12-16",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
   "huggingface": {
@@ -6603,58 +6615,58 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-17T00:20:20+00:00",
+   "fetched_at": "2026-12-17T22:15:29+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-17T00:20:15+00:00",
+   "last_attempt": "2026-12-17T22:15:25+00:00",
    "ok": true,
-   "last_success": "2026-12-17T00:20:15+00:00",
+   "last_success": "2026-12-17T22:15:25+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-17T00:20:15+00:00",
+   "last_attempt": "2026-12-17T22:15:25+00:00",
    "ok": true,
-   "last_success": "2026-12-17T00:20:15+00:00",
+   "last_success": "2026-12-17T22:15:25+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-17T00:20:15+00:00",
+   "last_attempt": "2026-12-17T22:15:26+00:00",
    "ok": true,
-   "last_success": "2026-12-17T00:20:15+00:00",
+   "last_success": "2026-12-17T22:15:26+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-17T00:20:15+00:00",
+   "last_attempt": "2026-12-17T22:15:26+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-17T00:20:15+00:00"
+   "last_success": "2026-12-17T22:15:26+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-17T00:20:16+00:00",
+   "last_attempt": "2026-12-17T22:15:26+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-17T00:20:16+00:00"
+   "last_success": "2026-12-17T22:15:26+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-17T00:20:17+00:00",
+   "last_attempt": "2026-12-17T22:15:27+00:00",
    "ok": true,
-   "last_success": "2026-12-17T00:20:17+00:00",
+   "last_success": "2026-12-17T22:15:27+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-17T00:20:17+00:00",
+   "last_attempt": "2026-12-17T22:15:27+00:00",
    "ok": true,
-   "last_success": "2026-12-17T00:20:17+00:00",
+   "last_success": "2026-12-17T22:15:27+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-17T00:20:18+00:00",
+   "last_attempt": "2026-12-17T22:15:28+00:00",
    "ok": true,
-   "last_success": "2026-12-17T00:20:18+00:00",
+   "last_success": "2026-12-17T22:15:28+00:00",
    "error": null
   }
  }

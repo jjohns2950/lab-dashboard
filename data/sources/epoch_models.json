@@ -4,11 +4,21 @@
   "url": "https://epoch.ai/data/ai_models.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-  "fetched_at": "2026-12-17T00:20:15+00:00",
-  "as_of": "2026-12-16",
+  "fetched_at": "2026-12-17T22:15:26+00:00",
+  "as_of": "2026-12-17",
   "notes": "Models that meet Epoch's notability criteria, by publication date."
  },
  "releases": [
+  {
+   "lab": "mistral",
+   "model": "Mistral 5 Nano Preview",
+   "date": "2026-12-17"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral 5 Flash Preview",
+   "date": "2026-12-17"
+  },
   {
    "lab": "google",
    "model": "Gemini 4 Carbon",
