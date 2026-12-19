@@ -4,8 +4,8 @@
   "url": "https://epoch.ai/data/ai_models.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-  "fetched_at": "2026-12-18T22:11:47+00:00",
-  "as_of": "2026-12-18",
+  "fetched_at": "2026-12-19T21:29:41+00:00",
+  "as_of": "2026-12-19",
   "notes": "Models that meet Epoch's notability criteria, by publication date."
  },
  "releases": [
@@ -20,9 +20,49 @@
    "date": "2026-12-17"
   },
   {
+   "lab": "openai",
+   "model": "GPT-6.3 Astra",
+   "date": "2026-12-11"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen4-35B-A3B",
+   "date": "2026-12-04"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 4 Neon",
+   "date": "2026-11-18"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6.2 Sol",
+   "date": "2026-11-17"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6.2 Astra",
+   "date": "2026-11-17"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen4-Max",
+   "date": "2026-11-16"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 4 Hydrogen",
+   "date": "2026-11-12"
+  },
+  {
    "lab": "google",
    "model": "Gemini 4 Carbon",
    "date": "2026-11-10"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Ember",
+   "date": "2026-11-09"
   },
   {
    "lab": "anthropic",
@@ -33,6 +73,11 @@
    "lab": "anthropic",
    "model": "Claude Fable 5.2",
    "date": "2026-11-09"
+  },
+  {
+   "lab": "google",
+   "model": "Genie 4",
+   "date": "2026-10-27"
   },
   {
    "lab": "deepseek",
