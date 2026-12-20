@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:29:45+00:00",
+ "generated_at": "2026-12-20T21:46:23+00:00",
  "labs": [
   {
    "id": "openai",
@@ -67,24 +67,24 @@
     "provider": "openai"
    },
    "sdk_week": {
-    "value": 165759979,
+    "value": 164410987,
     "pypi": {
-     "openai": 97660154
+     "openai": 97105843
     },
     "npm": {
-     "openai": 68099825
+     "openai": 67305144
     }
    },
    "hf_30d": {
-    "value": 49727913,
+    "value": 49384378,
     "models": 39,
-    "likes": 32070,
+    "likes": 32086,
     "orgs": [
      "openai"
     ],
     "top": {
      "id": "openai/clip-vit-base-patch32",
-     "downloads": 15334713
+     "downloads": 15218363
     }
    },
    "valuation": {
@@ -161,12 +161,12 @@
     "provider": "anthropic"
    },
    "sdk_week": {
-    "value": 137079030,
+    "value": 136122537,
     "pypi": {
-     "anthropic": 53279966
+     "anthropic": 53084526
     },
     "npm": {
-     "@anthropic-ai/sdk": 83799064
+     "@anthropic-ai/sdk": 83038011
     }
    },
    "valuation": {
@@ -245,24 +245,24 @@
     "provider": "gemini"
    },
    "sdk_week": {
-    "value": 80098360,
+    "value": 79464056,
     "pypi": {
-     "google-genai": 42207351
+     "google-genai": 41860845
     },
     "npm": {
-     "@google/genai": 37891009
+     "@google/genai": 37603211
     }
    },
    "hf_30d": {
-    "value": 52871168,
+    "value": 51532232,
     "models": 1145,
-    "likes": 91050,
+    "likes": 91241,
     "orgs": [
      "google"
     ],
     "top": {
-     "id": "google/vit-base-patch16-224",
-     "downloads": 5074991
+     "id": "google/gemma-4-31B-it",
+     "downloads": 4883611
     }
    }
   },
@@ -316,25 +316,25 @@
     "provider": "meta"
    },
    "sdk_week": {
-    "value": 49818,
+    "value": 50147,
     "pypi": {
-     "llama-api-client": 48542
+     "llama-api-client": 49169
     },
     "npm": {
-     "llama-api-client": 1276
+     "llama-api-client": 978
     }
    },
    "hf_30d": {
-    "value": 60596770,
+    "value": 60479331,
     "models": 2442,
-    "likes": 131976,
+    "likes": 132484,
     "orgs": [
      "meta-llama",
      "facebook"
     ],
     "top": {
      "id": "facebook/contriever",
-     "downloads": 8209031
+     "downloads": 8210286
     }
    }
   },
@@ -385,22 +385,22 @@
     "provider": "xai"
    },
    "sdk_week": {
-    "value": 1010499,
+    "value": 1008986,
     "pypi": {
-     "xai-sdk": 1010499
+     "xai-sdk": 1008986
     },
     "npm": {}
    },
    "hf_30d": {
-    "value": 5883,
+    "value": 5942,
     "models": 2,
-    "likes": 3682,
+    "likes": 3683,
     "orgs": [
      "xai-org"
     ],
     "top": {
      "id": "xai-org/grok-2",
-     "downloads": 3444
+     "downloads": 3401
     }
    },
    "valuation": {
@@ -470,24 +470,24 @@
     "provider": "mistral"
    },
    "sdk_week": {
-    "value": 8121764,
+    "value": 8041029,
     "pypi": {
-     "mistralai": 3299087
+     "mistralai": 3289571
     },
     "npm": {
-     "@mistralai/mistralai": 4822677
+     "@mistralai/mistralai": 4751458
     }
    },
    "hf_30d": {
-    "value": 8998067,
+    "value": 8960256,
     "models": 88,
-    "likes": 48667,
+    "likes": 49017,
     "orgs": [
      "mistralai"
     ],
     "top": {
      "id": "mistralai/Mistral-7B-Instruct-v0.3",
-     "downloads": 1469328
+     "downloads": 1454876
     }
    },
    "valuation": {
@@ -557,15 +557,15 @@
     "provider": "deepseek"
    },
    "hf_30d": {
-    "value": 26060178,
+    "value": 25793950,
     "models": 107,
-    "likes": 90147,
+    "likes": 90457,
     "orgs": [
      "deepseek-ai"
     ],
     "top": {
      "id": "deepseek-ai/DeepSeek-V3.2",
-     "downloads": 14278925
+     "downloads": 14045957
     }
    },
    "valuation": {
@@ -644,23 +644,23 @@
     "provider": "dashscope"
    },
    "sdk_week": {
-    "value": 338644,
+    "value": 341411,
     "pypi": {
-     "dashscope": 338644
+     "dashscope": 341411
     },
     "npm": {}
    },
    "hf_30d": {
-    "value": 208929427,
+    "value": 204227267,
     "models": 545,
-    "likes": 169496,
+    "likes": 169850,
     "orgs": [
      "Qwen",
      "Alibaba-NLP"
     ],
     "top": {
-     "id": "Qwen/Qwen3-4B-Instruct-2507",
-     "downloads": 16603278
+     "id": "Alibaba-NLP/gte-multilingual-base",
+     "downloads": 16626172
     }
    }
   }
@@ -7090,481 +7090,961 @@
    "date": "2026-12-19",
    "lab": "openai",
    "kpi": "eci",
-   "value": 174.7
+   "value": "174.7"
   },
   {
    "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "arena",
+   "value": "1549.6385769546907"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "gpqa_diamond",
+   "value": "0.9684343434343434"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "frontiermath_t4",
+   "value": "1.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "releases_12m",
+   "value": "22"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "price_input",
+   "value": "8.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "price_output",
+   "value": "40.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "sdk_week",
+   "value": "165759979"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "hf_30d",
+   "value": "49727913"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "valuation",
+   "value": "1250000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "openai",
+   "kpi": "revenue",
+   "value": "50000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "eci",
+   "value": "172.51"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "arena",
+   "value": "1506.550883081769"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "gpqa_diamond",
+   "value": "0.9558080808080808"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "frontiermath_t4",
+   "value": "1.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "releases_12m",
+   "value": "11"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "price_input",
+   "value": "8.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "price_output",
+   "value": "40.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "sdk_week",
+   "value": "137079030"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "valuation",
+   "value": "1500000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "anthropic",
+   "kpi": "revenue",
+   "value": "81000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "eci",
+   "value": "170.46"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "arena",
+   "value": "1527.0120506041255"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "gpqa_diamond",
+   "value": "0.9678030303030303"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "frontiermath_t4",
+   "value": "0.975609756097561"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "releases_12m",
+   "value": "10"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "price_input",
+   "value": "3.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "price_output",
+   "value": "15.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "sdk_week",
+   "value": "80098360"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "google",
+   "kpi": "hf_30d",
+   "value": "52871168"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "eci",
+   "value": "161.45"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "arena",
+   "value": "1513.1599390656163"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "gpqa_diamond",
+   "value": "0.922979797979798"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "frontiermath_t4",
+   "value": "0.7073170731707317"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "releases_12m",
+   "value": "6"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "price_input",
+   "value": "4.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "price_output",
+   "value": "20.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "sdk_week",
+   "value": "49818"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "meta",
+   "kpi": "hf_30d",
+   "value": "60596770"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "eci",
+   "value": "157.81"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "arena",
+   "value": "1474.790680713568"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "gpqa_diamond",
+   "value": "0.9400252525252525"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "frontiermath_t4",
+   "value": "0.3170731707317073"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "releases_12m",
+   "value": "3"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "price_input",
+   "value": "2.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "price_output",
+   "value": "6.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "sdk_week",
+   "value": "1010499"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "hf_30d",
+   "value": "5883"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "valuation",
+   "value": "230000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "xai",
+   "kpi": "revenue",
+   "value": "428000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "eci",
+   "value": "160.37"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "arena",
+   "value": "1426.325332518741"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "gpqa_diamond",
+   "value": "0.9362373737373737"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "frontiermath_t4",
+   "value": "0.5609756097560976"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "releases_12m",
+   "value": "4"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "price_input",
+   "value": "0.7"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "price_output",
+   "value": "2.1"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "sdk_week",
+   "value": "8121764"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "hf_30d",
+   "value": "8998067"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "valuation",
+   "value": "24000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "mistral",
+   "kpi": "revenue",
+   "value": "1000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "eci",
+   "value": "159.03"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "arena",
+   "value": "1463.7885938507975"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "gpqa_diamond",
+   "value": "0.9318181818181818"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "frontiermath_t4",
+   "value": "0.43902439024390244"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "releases_12m",
+   "value": "4"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "price_input",
+   "value": "0.3"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "price_output",
+   "value": "1.2"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "hf_30d",
+   "value": "26060178"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "valuation",
+   "value": "90000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "deepseek",
+   "kpi": "revenue",
+   "value": "1000000000.0"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "eci",
+   "value": "159.89"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "arena",
+   "value": "1484.445026882566"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "gpqa_diamond",
+   "value": "0.9400252525252525"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "frontiermath_t4",
+   "value": "0.5365853658536586"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "releases_12m",
+   "value": "13"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "price_input",
+   "value": "1.5"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "price_output",
+   "value": "4.5"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "sdk_week",
+   "value": "338644"
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "alibaba",
+   "kpi": "hf_30d",
+   "value": "208929427"
+  },
+  {
+   "date": "2026-12-20",
+   "lab": "openai",
+   "kpi": "eci",
+   "value": 174.7
+  },
+  {
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "arena",
    "value": 1549.6385769546907
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "gpqa_diamond",
    "value": 0.9684343434343434
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "frontiermath_t4",
    "value": 1.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "releases_12m",
    "value": 22
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "price_input",
    "value": 8.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "price_output",
    "value": 40.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "sdk_week",
-   "value": 165759979
+   "value": 164410987
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "hf_30d",
-   "value": 49727913
+   "value": 49384378
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "valuation",
    "value": 1250000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "openai",
    "kpi": "revenue",
    "value": 50000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "eci",
    "value": 172.51
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "arena",
    "value": 1506.550883081769
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "gpqa_diamond",
    "value": 0.9558080808080808
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "frontiermath_t4",
    "value": 1.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "releases_12m",
    "value": 11
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "price_input",
    "value": 8.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "price_output",
    "value": 40.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "sdk_week",
-   "value": 137079030
+   "value": 136122537
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "valuation",
    "value": 1500000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "anthropic",
    "kpi": "revenue",
    "value": 81000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "eci",
    "value": 170.46
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "arena",
    "value": 1527.0120506041255
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "gpqa_diamond",
    "value": 0.9678030303030303
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "frontiermath_t4",
    "value": 0.975609756097561
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "releases_12m",
    "value": 10
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "price_input",
    "value": 3.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "price_output",
    "value": 15.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "sdk_week",
-   "value": 80098360
+   "value": 79464056
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "google",
    "kpi": "hf_30d",
-   "value": 52871168
+   "value": 51532232
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "eci",
    "value": 161.45
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "arena",
    "value": 1513.1599390656163
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "gpqa_diamond",
    "value": 0.922979797979798
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "frontiermath_t4",
    "value": 0.7073170731707317
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "releases_12m",
    "value": 6
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "price_input",
    "value": 4.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "price_output",
    "value": 20.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "sdk_week",
-   "value": 49818
+   "value": 50147
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "meta",
    "kpi": "hf_30d",
-   "value": 60596770
+   "value": 60479331
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "eci",
    "value": 157.81
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "arena",
    "value": 1474.790680713568
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "gpqa_diamond",
    "value": 0.9400252525252525
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "frontiermath_t4",
    "value": 0.3170731707317073
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "releases_12m",
    "value": 3
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "price_input",
    "value": 2.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "price_output",
    "value": 6.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "sdk_week",
-   "value": 1010499
+   "value": 1008986
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "hf_30d",
-   "value": 5883
+   "value": 5942
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "valuation",
    "value": 230000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "xai",
    "kpi": "revenue",
    "value": 428000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "eci",
    "value": 160.37
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "arena",
    "value": 1426.325332518741
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "gpqa_diamond",
    "value": 0.9362373737373737
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "frontiermath_t4",
    "value": 0.5609756097560976
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "releases_12m",
    "value": 4
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "price_input",
    "value": 0.7
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "price_output",
    "value": 2.1
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "sdk_week",
-   "value": 8121764
+   "value": 8041029
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "hf_30d",
-   "value": 8998067
+   "value": 8960256
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "valuation",
    "value": 24000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "mistral",
    "kpi": "revenue",
    "value": 1000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "eci",
    "value": 159.03
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "arena",
    "value": 1463.7885938507975
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "gpqa_diamond",
    "value": 0.9318181818181818
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "frontiermath_t4",
    "value": 0.43902439024390244
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "releases_12m",
    "value": 4
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "price_input",
    "value": 0.3
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "price_output",
    "value": 1.2
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "hf_30d",
-   "value": 26060178
+   "value": 25793950
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "valuation",
    "value": 90000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "deepseek",
    "kpi": "revenue",
    "value": 1000000000.0
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "eci",
    "value": 159.89
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "arena",
    "value": 1484.445026882566
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "gpqa_diamond",
    "value": 0.9400252525252525
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "frontiermath_t4",
    "value": 0.5365853658536586
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "releases_12m",
    "value": 13
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "price_input",
    "value": 1.5
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "price_output",
    "value": 4.5
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "sdk_week",
-   "value": 338644
+   "value": 341411
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lab": "alibaba",
    "kpi": "hf_30d",
-   "value": 208929427
+   "value": 204227267
   }
  ],
  "sources": {
@@ -7573,8 +8053,8 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-19T21:29:41+00:00",
-   "as_of": "2026-12-19",
+   "fetched_at": "2026-12-20T21:46:18+00:00",
+   "as_of": "2026-12-20",
    "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
   },
   "epoch_models": {
@@ -7582,8 +8062,8 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-19T21:29:41+00:00",
-   "as_of": "2026-12-19",
+   "fetched_at": "2026-12-20T21:46:18+00:00",
+   "as_of": "2026-12-20",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
   "epoch_companies": {
@@ -7591,8 +8071,8 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-19T21:29:41+00:00",
-   "as_of": "2026-12-19",
+   "fetched_at": "2026-12-20T21:46:18+00:00",
+   "as_of": "2026-12-20",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
   "arena": {
@@ -7600,7 +8080,7 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-19T21:29:41+00:00",
+   "fetched_at": "2026-12-20T21:46:19+00:00",
    "as_of": "2026-12-18",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
@@ -7609,7 +8089,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-19T21:29:42+00:00",
+   "fetched_at": "2026-12-20T21:46:19+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
   },
@@ -7618,7 +8098,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-19T21:29:42+00:00",
+   "fetched_at": "2026-12-20T21:46:19+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -7627,8 +8107,8 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-19T21:29:43+00:00",
-   "as_of": "2026-12-18",
+   "fetched_at": "2026-12-20T21:46:21+00:00",
+   "as_of": "2026-12-19",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
   "huggingface": {
@@ -7636,58 +8116,58 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-19T21:29:45+00:00",
+   "fetched_at": "2026-12-20T21:46:23+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-19T21:29:41+00:00",
+   "last_attempt": "2026-12-20T21:46:18+00:00",
    "ok": true,
-   "last_success": "2026-12-19T21:29:41+00:00",
+   "last_success": "2026-12-20T21:46:18+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-19T21:29:41+00:00",
+   "last_attempt": "2026-12-20T21:46:18+00:00",
    "ok": true,
-   "last_success": "2026-12-19T21:29:41+00:00",
+   "last_success": "2026-12-20T21:46:18+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-19T21:29:41+00:00",
+   "last_attempt": "2026-12-20T21:46:18+00:00",
    "ok": true,
-   "last_success": "2026-12-19T21:29:41+00:00",
+   "last_success": "2026-12-20T21:46:18+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-19T21:29:41+00:00",
+   "last_attempt": "2026-12-20T21:46:18+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-19T21:29:41+00:00"
+   "last_success": "2026-12-20T21:46:18+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-19T21:29:41+00:00",
+   "last_attempt": "2026-12-20T21:46:19+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-19T21:29:41+00:00"
+   "last_success": "2026-12-20T21:46:19+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-19T21:29:42+00:00",
+   "last_attempt": "2026-12-20T21:46:19+00:00",
    "ok": true,
-   "last_success": "2026-12-19T21:29:42+00:00",
+   "last_success": "2026-12-20T21:46:19+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-19T21:29:42+00:00",
+   "last_attempt": "2026-12-20T21:46:19+00:00",
    "ok": true,
-   "last_success": "2026-12-19T21:29:42+00:00",
+   "last_success": "2026-12-20T21:46:19+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-19T21:29:43+00:00",
+   "last_attempt": "2026-12-20T21:46:21+00:00",
    "ok": true,
-   "last_success": "2026-12-19T21:29:43+00:00",
+   "last_success": "2026-12-20T21:46:21+00:00",
    "error": null
   }
  }
