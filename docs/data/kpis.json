@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:48:38+00:00",
+ "generated_at": "2026-12-22T23:19:10+00:00",
  "labs": [
   {
    "id": "openai",
@@ -24,14 +24,14 @@
     "date": "2026-12-21"
    },
    "arena": {
-    "value": 1549.6385769546907,
+    "value": 1551.5404968490843,
     "rank": 1,
     "model": "GPT-6.3 Astra (Max)",
     "ci": [
-     1538.5847917091291,
-     1560.692362200252
+     1541.3527526610264,
+     1561.7282410371417
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "releases_12m": {
     "value": 22,
@@ -76,15 +76,15 @@
     }
    },
    "hf_30d": {
-    "value": 49024905,
+    "value": 48676011,
     "models": 39,
-    "likes": 32110,
+    "likes": 32125,
     "orgs": [
      "openai"
     ],
     "top": {
      "id": "openai/clip-vit-base-patch32",
-     "downloads": 15084845
+     "downloads": 14963179
     }
    },
    "valuation": {
@@ -129,14 +129,14 @@
     "date": "2026-11-09"
    },
    "arena": {
-    "value": 1506.550883081769,
+    "value": 1505.922259243448,
     "rank": 6,
     "model": "Claude Fable 5.2 (Max)",
     "ci": [
-     1499.5178565739557,
-     1513.5839095895822
+     1498.904614629831,
+     1512.9399038570655
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "releases_12m": {
     "value": 11,
@@ -214,14 +214,14 @@
     "date": "2026-11-18"
    },
    "arena": {
-    "value": 1527.0120506041255,
+    "value": 1528.3065701988717,
     "rank": 2,
     "model": "Gemini 4 Carbon (High)",
     "ci": [
-     1520.4013249058064,
-     1533.622776302445
+     1521.8334007408594,
+     1534.7797396568835
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "releases_12m": {
     "value": 10,
@@ -254,15 +254,15 @@
     }
    },
    "hf_30d": {
-    "value": 50670200,
+    "value": 50461932,
     "models": 1145,
-    "likes": 91510,
+    "likes": 91763,
     "orgs": [
      "google"
     ],
     "top": {
      "id": "google/gemma-4-31B-it",
-     "downloads": 4810378
+     "downloads": 4747475
     }
    }
   },
@@ -289,14 +289,14 @@
     "date": "2026-10-12"
    },
    "arena": {
-    "value": 1513.1599390656163,
+    "value": 1513.8151172197722,
     "rank": 5,
     "model": "Muse Wonder (Max)",
     "ci": [
-     1507.9673298284786,
-     1518.352548302754
+     1508.6353775389248,
+     1518.9948569006197
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "releases_12m": {
     "value": 6,
@@ -325,16 +325,16 @@
     }
    },
    "hf_30d": {
-    "value": 60448839,
-    "models": 2443,
-    "likes": 133240,
+    "value": 60447336,
+    "models": 2444,
+    "likes": 133811,
     "orgs": [
      "meta-llama",
      "facebook"
     ],
     "top": {
      "id": "facebook/contriever",
-     "downloads": 8202712
+     "downloads": 8181487
     }
    }
   },
@@ -361,14 +361,14 @@
     "date": "2026-08-12"
    },
    "arena": {
-    "value": 1474.790680713568,
+    "value": 1474.9961933309346,
     "rank": 44,
     "model": "Grok 4.20 Beta 1",
     "ci": [
-     1470.1986294288245,
-     1479.3827319983113
+     1470.4044648156737,
+     1479.5879218461955
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "releases_12m": {
     "value": 3,
@@ -392,15 +392,15 @@
     "npm": {}
    },
    "hf_30d": {
-    "value": 6173,
+    "value": 6273,
     "models": 2,
-    "likes": 3684,
+    "likes": 3686,
     "orgs": [
      "xai-org"
     ],
     "top": {
      "id": "xai-org/grok-2",
-     "downloads": 3417
+     "downloads": 3408
     }
    },
    "valuation": {
@@ -445,14 +445,14 @@
     "date": "2026-12-17"
    },
    "arena": {
-    "value": 1426.325332518741,
-    "rank": 131,
-    "model": "Mistral Medium 3.5",
+    "value": 1443.166038062866,
+    "rank": 100,
+    "model": "Mistral 5 Flash (max)",
     "ci": [
-     1419.9022802730572,
-     1432.748384764425
+     1431.3563295488889,
+     1454.975746576843
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "releases_12m": {
     "value": 4,
@@ -479,15 +479,15 @@
     }
    },
    "hf_30d": {
-    "value": 8950592,
+    "value": 8957250,
     "models": 88,
-    "likes": 49398,
+    "likes": 49625,
     "orgs": [
      "mistralai"
     ],
     "top": {
-     "id": "mistralai/Mistral-7B-Instruct-v0.3",
-     "downloads": 1449813
+     "id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
+     "downloads": 1448537
     }
    },
    "valuation": {
@@ -532,14 +532,14 @@
     "date": "2026-10-17"
    },
    "arena": {
-    "value": 1463.7885938507975,
+    "value": 1463.8425236538696,
     "rank": 66,
     "model": "DeepSeek-V4-Pro (High, 20260813)",
     "ci": [
-     1457.1055741647585,
-     1470.4716135368365
+     1457.159004780122,
+     1470.526042527617
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "releases_12m": {
     "value": 4,
@@ -557,15 +557,15 @@
     "provider": "deepseek"
    },
    "hf_30d": {
-    "value": 25897590,
+    "value": 26188201,
     "models": 107,
-    "likes": 90798,
+    "likes": 90990,
     "orgs": [
      "deepseek-ai"
     ],
     "top": {
      "id": "deepseek-ai/DeepSeek-V3.2",
-     "downloads": 14042441
+     "downloads": 14078806
     }
    },
    "valuation": {
@@ -610,14 +610,14 @@
     "date": "2026-11-16"
    },
    "arena": {
-    "value": 1484.445026882566,
+    "value": 1484.058747351552,
     "rank": 29,
     "model": "Qwen3.8-Max",
     "ci": [
-     1480.2578441363175,
-     1488.6322096288143
+     1479.8877056031129,
+     1488.2297890999912
     ],
-    "date": "2026-12-18"
+    "date": "2026-12-20"
    },
    "releases_12m": {
     "value": 13,
@@ -651,16 +651,16 @@
     "npm": {}
    },
    "hf_30d": {
-    "value": 202369198,
+    "value": 198774930,
     "models": 545,
-    "likes": 170223,
+    "likes": 170520,
     "orgs": [
      "Qwen",
      "Alibaba-NLP"
     ],
     "top": {
      "id": "Alibaba-NLP/gte-multilingual-base",
-     "downloads": 16964091
+     "downloads": 17043435
     }
    }
   }
@@ -8144,7 +8144,7 @@
    "date": "2026-12-22",
    "lab": "openai",
    "kpi": "arena",
-   "value": 1549.6385769546907
+   "value": 1551.5404968490843
   },
   {
    "date": "2026-12-22",
@@ -8186,7 +8186,7 @@
    "date": "2026-12-22",
    "lab": "openai",
    "kpi": "hf_30d",
-   "value": 49024905
+   "value": 48676011
   },
   {
    "date": "2026-12-22",
@@ -8210,7 +8210,7 @@
    "date": "2026-12-22",
    "lab": "anthropic",
    "kpi": "arena",
-   "value": 1506.550883081769
+   "value": 1505.922259243448
   },
   {
    "date": "2026-12-22",
@@ -8270,7 +8270,7 @@
    "date": "2026-12-22",
    "lab": "google",
    "kpi": "arena",
-   "value": 1527.0120506041255
+   "value": 1528.3065701988717
   },
   {
    "date": "2026-12-22",
@@ -8312,7 +8312,7 @@
    "date": "2026-12-22",
    "lab": "google",
    "kpi": "hf_30d",
-   "value": 50670200
+   "value": 50461932
   },
   {
    "date": "2026-12-22",
@@ -8324,7 +8324,7 @@
    "date": "2026-12-22",
    "lab": "meta",
    "kpi": "arena",
-   "value": 1513.1599390656163
+   "value": 1513.8151172197722
   },
   {
    "date": "2026-12-22",
@@ -8366,7 +8366,7 @@
    "date": "2026-12-22",
    "lab": "meta",
    "kpi": "hf_30d",
-   "value": 60448839
+   "value": 60447336
   },
   {
    "date": "2026-12-22",
@@ -8378,7 +8378,7 @@
    "date": "2026-12-22",
    "lab": "xai",
    "kpi": "arena",
-   "value": 1474.790680713568
+   "value": 1474.9961933309346
   },
   {
    "date": "2026-12-22",
@@ -8420,7 +8420,7 @@
    "date": "2026-12-22",
    "lab": "xai",
    "kpi": "hf_30d",
-   "value": 6173
+   "value": 6273
   },
   {
    "date": "2026-12-22",
@@ -8444,7 +8444,7 @@
    "date": "2026-12-22",
    "lab": "mistral",
    "kpi": "arena",
-   "value": 1426.325332518741
+   "value": 1443.166038062866
   },
   {
    "date": "2026-12-22",
@@ -8486,7 +8486,7 @@
    "date": "2026-12-22",
    "lab": "mistral",
    "kpi": "hf_30d",
-   "value": 8950592
+   "value": 8957250
   },
   {
    "date": "2026-12-22",
@@ -8510,7 +8510,7 @@
    "date": "2026-12-22",
    "lab": "deepseek",
    "kpi": "arena",
-   "value": 1463.7885938507975
+   "value": 1463.8425236538696
   },
   {
    "date": "2026-12-22",
@@ -8546,7 +8546,7 @@
    "date": "2026-12-22",
    "lab": "deepseek",
    "kpi": "hf_30d",
-   "value": 25897590
+   "value": 26188201
   },
   {
    "date": "2026-12-22",
@@ -8570,7 +8570,7 @@
    "date": "2026-12-22",
    "lab": "alibaba",
    "kpi": "arena",
-   "value": 1484.445026882566
+   "value": 1484.058747351552
   },
   {
    "date": "2026-12-22",
@@ -8612,7 +8612,7 @@
    "date": "2026-12-22",
    "lab": "alibaba",
    "kpi": "hf_30d",
-   "value": 202369198
+   "value": 198774930
   }
  ],
  "sources": {
@@ -8621,7 +8621,7 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-22T00:48:34+00:00",
+   "fetched_at": "2026-12-22T23:18:55+00:00",
    "as_of": "2026-12-22",
    "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
   },
@@ -8630,7 +8630,7 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-22T00:48:34+00:00",
+   "fetched_at": "2026-12-22T23:18:56+00:00",
    "as_of": "2026-12-22",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
@@ -8639,7 +8639,7 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-22T00:48:34+00:00",
+   "fetched_at": "2026-12-22T23:18:56+00:00",
    "as_of": "2026-12-22",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
@@ -8648,8 +8648,8 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-22T00:48:35+00:00",
-   "as_of": "2026-12-18",
+   "fetched_at": "2026-12-22T23:18:56+00:00",
+   "as_of": "2026-12-20",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
   "sec": {
@@ -8657,7 +8657,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-22T00:48:35+00:00",
+   "fetched_at": "2026-12-22T23:18:56+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
   },
@@ -8666,7 +8666,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-22T00:48:35+00:00",
+   "fetched_at": "2026-12-22T23:18:56+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -8684,58 +8684,58 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-22T00:48:38+00:00",
+   "fetched_at": "2026-12-22T23:19:10+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-22T00:48:34+00:00",
+   "last_attempt": "2026-12-22T23:18:55+00:00",
    "ok": true,
-   "last_success": "2026-12-22T00:48:34+00:00",
+   "last_success": "2026-12-22T23:18:55+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-22T00:48:34+00:00",
+   "last_attempt": "2026-12-22T23:18:55+00:00",
    "ok": true,
-   "last_success": "2026-12-22T00:48:34+00:00",
+   "last_success": "2026-12-22T23:18:55+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-22T00:48:34+00:00",
+   "last_attempt": "2026-12-22T23:18:56+00:00",
    "ok": true,
-   "last_success": "2026-12-22T00:48:34+00:00",
+   "last_success": "2026-12-22T23:18:56+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-22T00:48:34+00:00",
+   "last_attempt": "2026-12-22T23:18:56+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-22T00:48:34+00:00"
+   "last_success": "2026-12-22T23:18:56+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-22T00:48:35+00:00",
+   "last_attempt": "2026-12-22T23:18:56+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-22T00:48:35+00:00"
+   "last_success": "2026-12-22T23:18:56+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-22T00:48:35+00:00",
+   "last_attempt": "2026-12-22T23:18:56+00:00",
    "ok": true,
-   "last_success": "2026-12-22T00:48:35+00:00",
+   "last_success": "2026-12-22T23:18:56+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-22T00:48:35+00:00",
-   "ok": true,
+   "last_attempt": "2026-12-22T23:18:56+00:00",
+   "ok": false,
    "last_success": "2026-12-22T00:48:35+00:00",
-   "error": null
+   "error": "RuntimeError: HTTP 429 for https://pypistats.org/api/packages/dashscope/recent"
   },
   "huggingface": {
-   "last_attempt": "2026-12-22T00:48:37+00:00",
+   "last_attempt": "2026-12-22T23:19:09+00:00",
    "ok": true,
-   "last_success": "2026-12-22T00:48:37+00:00",
+   "last_success": "2026-12-22T23:19:09+00:00",
    "error": null
   }
  }
