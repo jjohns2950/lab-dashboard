@@ -4,570 +4,586 @@
   "url": "https://epoch.ai/data/benchmark_data.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-  "fetched_at": "2026-12-20T21:46:18+00:00",
-  "as_of": "2026-12-20",
+  "fetched_at": "2026-12-22T00:48:34+00:00",
+  "as_of": "2026-12-22",
   "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
  },
  "eci": [
   {
    "lab": "openai",
+   "model": "GPT-Ada",
+   "eci": 177.39,
+   "ci_low": 172.72,
+   "ci_high": 182.81,
+   "date": "2026-12-21"
+  },
+  {
+   "lab": "openai",
    "model": "GPT-6.3 Astra",
-   "eci": 174.7,
-   "ci_low": 171.04,
-   "ci_high": 178.85,
+   "eci": 174.75,
+   "ci_low": 170.83,
+   "ci_high": 179.36,
    "date": "2026-12-11"
   },
   {
    "lab": "anthropic",
    "model": "Claude Fable 5.2",
-   "eci": 172.51,
-   "ci_low": 169.33,
-   "ci_high": 176.05,
+   "eci": 172.11,
+   "ci_low": 168.85,
+   "ci_high": 175.93,
    "date": "2026-11-09"
   },
   {
    "lab": "openai",
    "model": "GPT-6.2 Astra",
-   "eci": 170.9,
-   "ci_low": 167.9,
-   "ci_high": 174.29,
+   "eci": 171.07,
+   "ci_low": 167.85,
+   "ci_high": 174.76,
    "date": "2026-11-17"
   },
   {
    "lab": "google",
    "model": "Gemini 4 Neon",
-   "eci": 170.46,
-   "ci_low": 167.55,
-   "ci_high": 173.8,
+   "eci": 170.9,
+   "ci_low": 167.74,
+   "ci_high": 174.39,
    "date": "2026-11-18"
-  },
-  {
-   "lab": "openai",
-   "model": "GPT-6 Astra",
-   "eci": 169.14,
-   "ci_low": 166.38,
-   "ci_high": 172.22,
-   "date": "2026-09-03"
   },
   {
    "lab": "google",
    "model": "Gemini 4 Carbon",
-   "eci": 169.05,
-   "ci_low": 166.2,
-   "ci_high": 172.18,
+   "eci": 169.62,
+   "ci_low": 166.61,
+   "ci_high": 172.99,
    "date": "2026-11-10"
   },
   {
    "lab": "openai",
-   "model": "GPT-6.2 Sol",
-   "eci": 168.53,
-   "ci_low": 165.66,
-   "ci_high": 171.72,
-   "date": "2026-11-17"
+   "model": "GPT-6 Astra",
+   "eci": 169.43,
+   "ci_low": 166.54,
+   "ci_high": 172.73,
+   "date": "2026-09-03"
   },
   {
    "lab": "openai",
-   "model": "GPT-6.1 Sol",
-   "eci": 168.29,
-   "ci_low": 165.57,
-   "ci_high": 171.34,
-   "date": "2026-09-29"
+   "model": "GPT-6.2 Sol",
+   "eci": 169.37,
+   "ci_low": 166.35,
+   "ci_high": 172.78,
+   "date": "2026-11-17"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 5.5",
-   "eci": 168.18,
-   "ci_low": 165.52,
-   "ci_high": 171.17,
+   "eci": 168.29,
+   "ci_low": 165.48,
+   "ci_high": 171.56,
    "date": "2026-09-22"
   },
   {
    "lab": "openai",
+   "model": "GPT-6.1 Sol",
+   "eci": 168.02,
+   "ci_low": 165.2,
+   "ci_high": 171.22,
+   "date": "2026-09-29"
+  },
+  {
+   "lab": "openai",
    "model": "GPT-6.1 Terra",
-   "eci": 167.06,
-   "ci_low": 164.38,
-   "ci_high": 170.05,
+   "eci": 167.51,
+   "ci_low": 164.66,
+   "ci_high": 170.75,
    "date": "2026-10-26"
   },
   {
    "lab": "google",
    "model": "Gemini 4 Argon",
-   "eci": 166.47,
-   "ci_low": 163.94,
-   "ci_high": 169.34,
+   "eci": 166.49,
+   "ci_low": 163.85,
+   "ci_high": 169.39,
    "date": "2026-10-13"
   },
   {
    "lab": "anthropic",
    "model": "Claude Fable 5.1",
-   "eci": 166.36,
-   "ci_low": 163.81,
-   "ci_high": 169.15,
+   "eci": 166.24,
+   "ci_low": 163.63,
+   "ci_high": 169.19,
    "date": "2026-09-01"
   },
   {
    "lab": "anthropic",
    "model": "Claude Sonnet 5.5",
-   "eci": 166.01,
-   "ci_low": 163.55,
-   "ci_high": 168.85,
+   "eci": 165.92,
+   "ci_low": 163.32,
+   "ci_high": 168.8,
    "date": "2026-09-28"
   },
   {
    "lab": "google",
    "model": "Gemini 4 Hydrogen",
-   "eci": 165.85,
-   "ci_low": 163.38,
-   "ci_high": 168.66,
+   "eci": 165.64,
+   "ci_low": 163.1,
+   "ci_high": 168.57,
    "date": "2026-11-12"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 5",
-   "eci": 164.4,
-   "ci_low": 162.04,
-   "ci_high": 167.08,
+   "eci": 164.25,
+   "ci_low": 161.77,
+   "ci_high": 166.97,
    "date": "2026-07-24"
-  },
-  {
-   "lab": "anthropic",
-   "model": "Claude Fable 5",
-   "eci": 164.02,
-   "ci_low": 161.74,
-   "ci_high": 166.6,
-   "date": "2026-06-09"
   },
   {
    "lab": "openai",
    "model": "GPT-6 Sol",
-   "eci": 163.55,
-   "ci_low": 161.26,
-   "ci_high": 166.15,
+   "eci": 163.79,
+   "ci_low": 161.42,
+   "ci_high": 166.43,
    "date": "2026-09-22"
   },
   {
-   "lab": "openai",
-   "model": "GPT-5.6 Sol",
-   "eci": 163.03,
-   "ci_low": 160.8,
-   "ci_high": 165.58,
-   "date": "2026-07-09"
+   "lab": "anthropic",
+   "model": "Claude Fable 5",
+   "eci": 163.64,
+   "ci_low": 161.35,
+   "ci_high": 166.24,
+   "date": "2026-06-09"
   },
   {
    "lab": "openai",
    "model": "GPT-5.5 Pro",
-   "eci": 162.83,
-   "ci_low": 160.3,
-   "ci_high": 165.78,
+   "eci": 162.96,
+   "ci_low": 160.2,
+   "ci_high": 166.06,
    "date": "2026-04-23"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.6 Sol",
+   "eci": 162.89,
+   "ci_low": 160.66,
+   "ci_high": 165.4,
+   "date": "2026-07-09"
   },
   {
    "lab": "meta",
    "model": "Muse Wonder",
-   "eci": 161.45,
-   "ci_low": 159.32,
-   "ci_high": 163.87,
+   "eci": 161.67,
+   "ci_low": 159.47,
+   "ci_high": 164.09,
    "date": "2026-10-12"
   },
   {
    "lab": "openai",
    "model": "GPT-5.6 Terra",
-   "eci": 160.8,
-   "ci_low": 158.74,
-   "ci_high": 163.21,
+   "eci": 160.52,
+   "ci_low": 158.37,
+   "ci_high": 162.84,
    "date": "2026-07-09"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4 Pro",
+   "eci": 160.25,
+   "ci_low": 157.81,
+   "ci_high": 162.97,
+   "date": "2026-03-05"
   },
   {
    "lab": "meta",
    "model": "Muse Ember 1.1",
-   "eci": 160.55,
-   "ci_low": 158.14,
-   "ci_high": 163.21,
+   "eci": 160.23,
+   "ci_low": 157.82,
+   "ci_high": 162.92,
    "date": "2026-12-08"
   },
   {
    "lab": "mistral",
    "model": "Mistral 5 Flash Preview",
-   "eci": 160.37,
-   "ci_low": 157.92,
-   "ci_high": 163.08,
+   "eci": 160.2,
+   "ci_low": 157.77,
+   "ci_high": 162.98,
    "date": "2026-12-17"
   },
   {
    "lab": "openai",
-   "model": "GPT-5.4 Pro",
-   "eci": 160.32,
-   "ci_low": 158.03,
-   "ci_high": 162.96,
-   "date": "2026-03-05"
+   "model": "GPT-5.5",
+   "eci": 160.15,
+   "ci_low": 158.16,
+   "ci_high": 162.34,
+   "date": "2026-04-23"
   },
   {
    "lab": "anthropic",
    "model": "Claude Haiku 5.5",
-   "eci": 160.25,
-   "ci_low": 158.23,
-   "ci_high": 162.55,
-   "date": "2026-10-07"
-  },
-  {
-   "lab": "openai",
-   "model": "GPT-5.5",
-   "eci": 160.13,
-   "ci_low": 158.14,
+   "eci": 160.05,
+   "ci_low": 157.97,
    "ci_high": 162.32,
-   "date": "2026-04-23"
-  },
-  {
-   "lab": "alibaba",
-   "model": "Qwen4-Max",
-   "eci": 159.89,
-   "ci_low": 157.77,
-   "ci_high": 162.26,
-   "date": "2026-11-16"
+   "date": "2026-10-07"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4.8",
-   "eci": 159.81,
-   "ci_low": 157.8,
-   "ci_high": 162.06,
+   "eci": 159.58,
+   "ci_low": 157.57,
+   "ci_high": 161.83,
    "date": "2026-05-28"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen4-Max",
+   "eci": 159.55,
+   "ci_low": 157.41,
+   "ci_high": 161.95,
+   "date": "2026-11-16"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek V4.1 Flash 1017",
-   "eci": 159.03,
-   "ci_low": 157.01,
-   "ci_high": 161.38,
+   "eci": 158.75,
+   "ci_low": 156.7,
+   "ci_high": 161.02,
    "date": "2026-10-17"
   },
   {
    "lab": "google",
+   "model": "Gemini 3.7 Flash",
+   "eci": 158.36,
+   "ci_low": 156.41,
+   "ci_high": 160.55,
+   "date": "2026-08-13"
+  },
+  {
+   "lab": "google",
    "model": "Gemini 3.8 Flash",
-   "eci": 158.95,
-   "ci_low": 157.08,
-   "ci_high": 161.17,
+   "eci": 158.2,
+   "ci_low": 156.35,
+   "ci_high": 160.32,
    "date": "2026-09-02"
   },
   {
    "lab": "meta",
    "model": "Muse Spark 1.3",
-   "eci": 158.33,
-   "ci_low": 156.38,
-   "ci_high": 160.55,
+   "eci": 158.15,
+   "ci_low": 156.22,
+   "ci_high": 160.27,
    "date": "2026-09-02"
   },
   {
    "lab": "meta",
    "model": "Muse Ember",
-   "eci": 158.31,
-   "ci_low": 156.18,
-   "ci_high": 160.58,
+   "eci": 158.07,
+   "ci_low": 155.95,
+   "ci_high": 160.39,
    "date": "2026-11-09"
-  },
-  {
-   "lab": "google",
-   "model": "Gemini 3.7 Flash",
-   "eci": 158.27,
-   "ci_low": 156.34,
-   "ci_high": 160.43,
-   "date": "2026-08-13"
   },
   {
    "lab": "openai",
    "model": "GPT-5.4",
-   "eci": 157.82,
-   "ci_low": 155.99,
-   "ci_high": 159.8,
+   "eci": 157.68,
+   "ci_low": 155.89,
+   "ci_high": 159.63,
    "date": "2026-03-05"
   },
   {
    "lab": "xai",
    "model": "Grok 4.6",
-   "eci": 157.81,
-   "ci_low": 156.0,
-   "ci_high": 159.85,
+   "eci": 157.62,
+   "ci_low": 155.72,
+   "ci_high": 159.73,
    "date": "2026-08-12"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.8 Max",
-   "eci": 157.56,
-   "ci_low": 155.51,
-   "ci_high": 159.82,
+   "eci": 157.39,
+   "ci_low": 155.42,
+   "ci_high": 159.5,
    "date": "2026-08-02"
   },
   {
-   "lab": "anthropic",
-   "model": "Claude Opus 4.7",
-   "eci": 157.37,
-   "ci_low": 155.57,
-   "ci_high": 159.37,
-   "date": "2026-04-16"
+   "lab": "mistral",
+   "model": "Mistral 5 Nano Preview",
+   "eci": 157.19,
+   "ci_low": 154.69,
+   "ci_high": 159.89,
+   "date": "2026-12-17"
   },
   {
    "lab": "openai",
    "model": "GPT-5.2 Pro",
-   "eci": 157.36,
-   "ci_low": 155.17,
-   "ci_high": 159.72,
+   "eci": 157.15,
+   "ci_low": 154.98,
+   "ci_high": 159.53,
    "date": "2025-12-11"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.7",
+   "eci": 156.92,
+   "ci_low": 155.2,
+   "ci_high": 158.92,
+   "date": "2026-04-16"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-6 Luna",
+   "eci": 156.81,
+   "ci_low": 155.05,
+   "ci_high": 158.75,
+   "date": "2026-09-22"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 5",
+   "eci": 156.73,
+   "ci_low": 154.88,
+   "ci_high": 158.76,
+   "date": "2026-06-30"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek V4.1 Flash",
-   "eci": 156.9,
-   "ci_low": 155.09,
-   "ci_high": 158.94,
+   "eci": 156.68,
+   "ci_low": 154.87,
+   "ci_high": 158.7,
    "date": "2026-09-09"
   },
   {
    "lab": "openai",
    "model": "GPT-5.6 Luna",
-   "eci": 156.85,
-   "ci_low": 155.07,
-   "ci_high": 158.84,
+   "eci": 156.63,
+   "ci_low": 154.88,
+   "ci_high": 158.57,
    "date": "2026-07-09"
   },
   {
-   "lab": "anthropic",
-   "model": "Claude Sonnet 5",
-   "eci": 156.82,
-   "ci_low": 154.91,
-   "ci_high": 158.91,
-   "date": "2026-06-30"
-  },
-  {
-   "lab": "openai",
-   "model": "GPT-6 Luna",
-   "eci": 156.74,
-   "ci_low": 154.92,
-   "ci_high": 158.75,
-   "date": "2026-09-22"
+   "lab": "meta",
+   "model": "Muse Glimmer 1.5",
+   "eci": 156.34,
+   "ci_low": 154.1,
+   "ci_high": 158.74,
+   "date": "2026-12-18"
   },
   {
    "lab": "xai",
    "model": "Grok 4.7",
-   "eci": 156.57,
-   "ci_low": 154.76,
-   "ci_high": 158.54,
+   "eci": 156.23,
+   "ci_low": 154.37,
+   "ci_high": 158.26,
    "date": "2026-09-21"
-  },
-  {
-   "lab": "google",
-   "model": "Gemini 3.1 Pro",
-   "eci": 156.25,
-   "ci_low": 154.61,
-   "ci_high": 158.06,
-   "date": "2026-02-19"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4.6",
-   "eci": 156.21,
-   "ci_low": 154.55,
-   "ci_high": 158.06,
+   "eci": 155.99,
+   "ci_low": 154.31,
+   "ci_high": 157.84,
    "date": "2026-02-05"
   },
   {
-   "lab": "alibaba",
-   "model": "Qwen3.8 Max (0902)",
-   "eci": 156.04,
-   "ci_low": 154.06,
-   "ci_high": 158.08,
-   "date": "2026-09-01"
+   "lab": "google",
+   "model": "Gemini 3.1 Pro",
+   "eci": 155.75,
+   "ci_low": 154.09,
+   "ci_high": 157.56,
+   "date": "2026-02-19"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek V4 Pro 0813",
-   "eci": 155.89,
-   "ci_low": 154.14,
-   "ci_high": 157.86,
+   "eci": 155.68,
+   "ci_low": 153.88,
+   "ci_high": 157.6,
    "date": "2026-08-13"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.8 Max (0902)",
+   "eci": 155.65,
+   "ci_low": 153.6,
+   "ci_high": 157.78,
+   "date": "2026-09-01"
   },
   {
    "lab": "meta",
    "model": "Muse Spark Open",
-   "eci": 155.57,
-   "ci_low": 153.59,
-   "ci_high": 157.67,
+   "eci": 155.22,
+   "ci_low": 153.17,
+   "ci_high": 157.48,
    "date": "2026-10-15"
   },
   {
    "lab": "google",
    "model": "Gemini 3.5 Flash",
-   "eci": 155.38,
-   "ci_low": 153.57,
-   "ci_high": 157.33,
+   "eci": 154.98,
+   "ci_low": 153.19,
+   "ci_high": 156.97,
    "date": "2026-05-19"
   },
   {
    "lab": "google",
    "model": "Gemini 3.6 Flash",
-   "eci": 155.12,
-   "ci_low": 153.38,
-   "ci_high": 157.05,
+   "eci": 154.85,
+   "ci_low": 153.11,
+   "ci_high": 156.79,
    "date": "2026-07-21"
-  },
-  {
-   "lab": "meta",
-   "model": "Muse Spark 1.2",
-   "eci": 155.05,
-   "ci_low": 152.76,
-   "ci_high": 157.53,
-   "date": "2026-08-05"
-  },
-  {
-   "lab": "mistral",
-   "model": "Mistral Large 4",
-   "eci": 154.98,
-   "ci_low": 152.5,
-   "ci_high": 157.5,
-   "date": "2026-10-29"
   },
   {
    "lab": "xai",
    "model": "Grok 4.5",
-   "eci": 154.89,
-   "ci_low": 153.17,
-   "ci_high": 156.74,
+   "eci": 154.73,
+   "ci_low": 152.98,
+   "ci_high": 156.69,
    "date": "2026-07-08"
   },
   {
    "lab": "meta",
-   "model": "Muse Spark 1.1",
-   "eci": 154.84,
-   "ci_low": 152.29,
-   "ci_high": 157.53,
-   "date": "2026-07-09"
+   "model": "Muse Glimmer 1.5 INT4",
+   "eci": 154.73,
+   "ci_low": 152.55,
+   "ci_high": 157.04,
+   "date": "2026-12-18"
   },
   {
-   "lab": "openai",
-   "model": "GPT-5.2",
-   "eci": 154.52,
-   "ci_low": 152.97,
-   "ci_high": 156.16,
-   "date": "2025-12-11"
+   "lab": "meta",
+   "model": "Muse Spark 1.2",
+   "eci": 154.68,
+   "ci_low": 152.45,
+   "ci_high": 157.04,
+   "date": "2026-08-05"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark 1.1",
+   "eci": 154.59,
+   "ci_low": 152.09,
+   "ci_high": 157.26,
+   "date": "2026-07-09"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.7-Max",
-   "eci": 154.47,
-   "ci_low": 152.63,
-   "ci_high": 156.54,
+   "eci": 154.37,
+   "ci_low": 152.49,
+   "ci_high": 156.39,
    "date": "2026-05-19"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.2",
+   "eci": 154.36,
+   "ci_low": 152.76,
+   "ci_high": 156.09,
+   "date": "2025-12-11"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek V4 Flash 0731",
-   "eci": 154.34,
-   "ci_low": 152.54,
-   "ci_high": 156.26,
+   "eci": 154.09,
+   "ci_low": 152.26,
+   "ci_high": 156.03,
    "date": "2026-07-31"
   },
   {
-   "lab": "meta",
-   "model": "Muse Spark",
-   "eci": 153.06,
-   "ci_low": 150.94,
-   "ci_high": 155.33,
-   "date": "2026-04-08"
-  },
-  {
    "lab": "mistral",
-   "model": "Mistral Large 4 Preview",
-   "eci": 153.01,
-   "ci_low": 151.28,
-   "ci_high": 154.81,
-   "date": "2026-10-06"
+   "model": "Mistral Large 4",
+   "eci": 153.9,
+   "ci_low": 151.3,
+   "ci_high": 156.53,
+   "date": "2026-10-29"
   },
   {
    "lab": "google",
    "model": "Gemini 3 Pro",
-   "eci": 152.98,
-   "ci_low": 151.38,
-   "ci_high": 154.62,
+   "eci": 152.67,
+   "ci_low": 151.07,
+   "ci_high": 154.37,
    "date": "2025-11-18"
   },
   {
-   "lab": "anthropic",
-   "model": "Claude Sonnet 4.6",
-   "eci": 152.72,
-   "ci_low": 151.13,
-   "ci_high": 154.38,
-   "date": "2026-02-17"
+   "lab": "mistral",
+   "model": "Mistral Large 4 Preview",
+   "eci": 152.47,
+   "ci_low": 150.74,
+   "ci_high": 154.29,
+   "date": "2026-10-06"
   },
   {
    "lab": "google",
    "model": "Gemini 3 Flash",
-   "eci": 152.29,
-   "ci_low": 150.82,
-   "ci_high": 153.88,
+   "eci": 152.17,
+   "ci_low": 150.66,
+   "ci_high": 153.81,
    "date": "2025-12-17"
+  },
+  {
+   "lab": "meta",
+   "model": "Muse Spark",
+   "eci": 151.88,
+   "ci_low": 149.99,
+   "ci_high": 153.93,
+   "date": "2026-04-08"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4.6",
+   "eci": 151.88,
+   "ci_low": 150.28,
+   "ci_high": 153.6,
+   "date": "2026-02-17"
   },
   {
    "lab": "xai",
    "model": "Grok 4.20",
-   "eci": 152.17,
-   "ci_low": 150.5,
-   "ci_high": 153.89,
+   "eci": 151.73,
+   "ci_low": 150.16,
+   "ci_high": 153.44,
    "date": "2026-02-17"
-  },
-  {
-   "lab": "anthropic",
-   "model": "Claude Opus 4.5",
-   "eci": 151.67,
-   "ci_low": 150.14,
-   "ci_high": 153.31,
-   "date": "2025-11-24"
-  },
-  {
-   "lab": "alibaba",
-   "model": "Qwen 3.8 27B",
-   "eci": 151.43,
-   "ci_low": 149.66,
-   "ci_high": 153.24,
-   "date": "2026-08-14"
   },
   {
    "lab": "openai",
    "model": "GPT-5 Pro",
-   "eci": 151.34,
-   "ci_low": 149.4,
-   "ci_high": 153.43,
+   "eci": 151.48,
+   "ci_low": 149.46,
+   "ci_high": 153.54,
    "date": "2025-10-07"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Opus 4.5",
+   "eci": 151.14,
+   "ci_low": 149.66,
+   "ci_high": 152.66,
+   "date": "2025-11-24"
   },
   {
    "lab": "alibaba",
    "model": "Qwen4-35B-A3B",
-   "eci": 151.28,
-   "ci_low": 149.29,
-   "ci_high": 153.35,
+   "eci": 150.89,
+   "ci_low": 148.88,
+   "ci_high": 153.02,
    "date": "2026-12-04"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.8 27B",
+   "eci": 150.74,
+   "ci_low": 148.94,
+   "ci_high": 152.51,
+   "date": "2026-08-14"
   },
   {
    "lab": "openai",
    "model": "GPT-5.1",
-   "eci": 150.88,
-   "ci_low": 149.4,
-   "ci_high": 152.43,
+   "eci": 150.67,
+   "ci_low": 149.18,
+   "ci_high": 152.16,
    "date": "2025-11-13"
-  },
-  {
-   "lab": "deepseek",
-   "model": "DeepSeek-V4-Pro",
-   "eci": 150.22,
-   "ci_low": 148.55,
-   "ci_high": 151.96,
-   "date": "2026-04-24"
-  },
-  {
-   "lab": "xai",
-   "model": "Grok 4.3 Beta",
-   "eci": 150.06,
-   "ci_low": 148.12,
-   "ci_high": 152.0,
-   "date": "2026-04-17"
   },
   {
    "lab": "openai",
@@ -578,627 +594,651 @@
    "date": "2025-08-07"
   },
   {
-   "lab": "alibaba",
-   "model": "Qwen 3.6 Max (Preview)",
-   "eci": 149.78,
-   "ci_low": 147.87,
-   "ci_high": 151.83,
-   "date": "2026-04-20"
+   "lab": "deepseek",
+   "model": "DeepSeek-V4-Pro",
+   "eci": 149.95,
+   "ci_low": 148.25,
+   "ci_high": 151.76,
+   "date": "2026-04-24"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok 4.3 Beta",
+   "eci": 149.59,
+   "ci_low": 147.74,
+   "ci_high": 151.49,
+   "date": "2026-04-17"
   },
   {
    "lab": "openai",
    "model": "GPT-5.4 Mini",
-   "eci": 149.42,
-   "ci_low": 147.73,
-   "ci_high": 151.13,
+   "eci": 149.24,
+   "ci_low": 147.57,
+   "ci_high": 150.97,
    "date": "2026-03-17"
   },
   {
    "lab": "alibaba",
+   "model": "Qwen 3.6 Max (Preview)",
+   "eci": 149.21,
+   "ci_low": 147.4,
+   "ci_high": 151.07,
+   "date": "2026-04-20"
+  },
+  {
+   "lab": "alibaba",
    "model": "Qwen 3.6 Plus",
-   "eci": 148.99,
-   "ci_low": 147.05,
-   "ci_high": 150.96,
+   "eci": 148.54,
+   "ci_low": 146.67,
+   "ci_high": 150.38,
    "date": "2026-03-31"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.7-Plus",
-   "eci": 148.04,
-   "ci_low": 146.12,
-   "ci_high": 150.05,
+   "eci": 147.59,
+   "ci_low": 145.57,
+   "ci_high": 149.54,
    "date": "2026-06-02"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.5 397B-A17B",
-   "eci": 147.9,
-   "ci_low": 145.86,
-   "ci_high": 150.02,
+   "eci": 147.54,
+   "ci_low": 145.49,
+   "ci_high": 149.7,
    "date": "2026-02-13"
-  },
-  {
-   "lab": "anthropic",
-   "model": "Claude Sonnet 4.5",
-   "eci": 147.5,
-   "ci_low": 146.12,
-   "ci_high": 148.93,
-   "date": "2025-09-29"
   },
   {
    "lab": "openai",
    "model": "o3-pro",
-   "eci": 147.38,
-   "ci_low": 145.51,
-   "ci_high": 149.29,
+   "eci": 147.32,
+   "ci_low": 145.38,
+   "ci_high": 149.32,
    "date": "2025-06-10"
   },
   {
-   "lab": "alibaba",
-   "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
-   "eci": 147.33,
-   "ci_low": 145.51,
-   "ci_high": 149.13,
-   "date": "2026-02-16"
+   "lab": "anthropic",
+   "model": "Claude Sonnet 4.5",
+   "eci": 147.15,
+   "ci_low": 145.72,
+   "ci_high": 148.63,
+   "date": "2025-09-29"
   },
   {
    "lab": "openai",
    "model": "o3",
-   "eci": 147.01,
-   "ci_low": 145.53,
-   "ci_high": 148.46,
+   "eci": 146.9,
+   "ci_low": 145.42,
+   "ci_high": 148.35,
    "date": "2025-04-16"
   },
   {
-   "lab": "deepseek",
-   "model": "DeepSeek-V4-Flash",
-   "eci": 146.89,
-   "ci_low": 143.52,
-   "ci_high": 150.12,
-   "date": "2026-04-24"
+   "lab": "alibaba",
+   "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
+   "eci": 146.84,
+   "ci_low": 144.98,
+   "ci_high": 148.69,
+   "date": "2026-02-16"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.6 27B",
-   "eci": 146.89,
-   "ci_low": 144.88,
-   "ci_high": 149.0,
+   "eci": 146.71,
+   "ci_low": 144.57,
+   "ci_high": 148.88,
    "date": "2026-04-22"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V4-Flash",
+   "eci": 146.7,
+   "ci_low": 143.42,
+   "ci_high": 150.14,
+   "date": "2026-04-24"
   },
   {
    "lab": "xai",
    "model": "Grok 4",
-   "eci": 146.88,
-   "ci_low": 145.43,
-   "ci_high": 148.32,
+   "eci": 146.59,
+   "ci_low": 145.17,
+   "ci_high": 148.09,
    "date": "2025-07-09"
   },
   {
    "lab": "openai",
    "model": "GPT-5.4 Nano",
-   "eci": 146.49,
-   "ci_low": 144.84,
-   "ci_high": 148.12,
+   "eci": 146.59,
+   "ci_low": 144.85,
+   "ci_high": 148.32,
    "date": "2026-03-17"
-  },
-  {
-   "lab": "google",
-   "model": "Gemma 4 31B IT",
-   "eci": 146.48,
-   "ci_low": 144.71,
-   "ci_high": 148.26,
-   "date": "2026-04-02"
-  },
-  {
-   "lab": "google",
-   "model": "Gemma 4 31B IT QAT",
-   "eci": 146.37,
-   "ci_low": 144.21,
-   "ci_high": 148.53,
-   "date": "2026-06-05"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V3.2",
-   "eci": 146.23,
-   "ci_low": 144.75,
-   "ci_high": 147.7,
+   "eci": 145.95,
+   "ci_low": 144.44,
+   "ci_high": 147.5,
    "date": "2025-12-01"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 4 31B IT",
+   "eci": 145.89,
+   "ci_low": 144.0,
+   "ci_high": 147.74,
+   "date": "2026-04-02"
   },
   {
    "lab": "openai",
    "model": "GPT-5 mini",
-   "eci": 146.1,
-   "ci_low": 144.56,
-   "ci_high": 147.65,
+   "eci": 145.85,
+   "ci_low": 144.25,
+   "ci_high": 147.4,
    "date": "2025-08-07"
   },
   {
    "lab": "google",
    "model": "Gemini 3.5 Flash-Lite",
-   "eci": 145.43,
-   "ci_low": 143.84,
-   "ci_high": 146.95,
+   "eci": 145.57,
+   "ci_low": 143.95,
+   "ci_high": 147.2,
    "date": "2026-07-21"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 4 31B IT QAT",
+   "eci": 145.36,
+   "ci_low": 143.11,
+   "ci_high": 147.63,
+   "date": "2026-06-05"
   },
   {
    "lab": "openai",
    "model": "o4-mini",
-   "eci": 145.29,
-   "ci_low": 143.82,
-   "ci_high": 146.75,
+   "eci": 145.06,
+   "ci_low": 143.43,
+   "ci_high": 146.65,
    "date": "2025-04-16"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Pro (Jun 2025)",
-   "eci": 144.92,
-   "ci_low": 143.51,
-   "ci_high": 146.27,
+   "eci": 144.78,
+   "ci_low": 143.32,
+   "ci_high": 146.22,
    "date": "2025-06-05"
-  },
-  {
-   "lab": "google",
-   "model": "Gemini 3.1 Flash-Lite",
-   "eci": 144.64,
-   "ci_low": 142.65,
-   "ci_high": 146.66,
-   "date": "2026-03-03"
-  },
-  {
-   "lab": "anthropic",
-   "model": "Claude Opus 4.1",
-   "eci": 144.63,
-   "ci_low": 142.96,
-   "ci_high": 146.33,
-   "date": "2025-08-05"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V3.2-Exp",
    "eci": 144.47,
    "ci_low": 142.13,
-   "ci_high": 146.85,
+   "ci_high": 146.79,
    "date": "2025-09-29"
   },
   {
    "lab": "alibaba",
-   "model": "Qwen 3.6 35B-A3B",
-   "eci": 144.24,
-   "ci_low": 142.43,
-   "ci_high": 146.06,
-   "date": "2026-04-14"
+   "model": "Qwen3.7 Flash",
+   "eci": 144.45,
+   "ci_low": 142.1,
+   "ci_high": 146.73,
+   "date": "2026-07-27"
   },
   {
    "lab": "xai",
    "model": "Grok 4 Fast",
-   "eci": 144.22,
-   "ci_low": 142.18,
-   "ci_high": 146.24,
+   "eci": 144.32,
+   "ci_low": 142.08,
+   "ci_high": 146.55,
    "date": "2025-09-19"
   },
   {
-   "lab": "alibaba",
-   "model": "Qwen3.5-35B-A3B",
-   "eci": 144.13,
-   "ci_low": 141.57,
-   "ci_high": 146.72,
-   "date": "2026-02-24"
+   "lab": "anthropic",
+   "model": "Claude Opus 4.1",
+   "eci": 144.29,
+   "ci_low": 142.53,
+   "ci_high": 145.99,
+   "date": "2025-08-05"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 3.1 Flash-Lite",
+   "eci": 144.29,
+   "ci_low": 142.35,
+   "ci_high": 146.17,
+   "date": "2026-03-03"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Pro (Mar 2025)",
-   "eci": 144.09,
-   "ci_low": 142.18,
-   "ci_high": 146.0,
+   "eci": 144.28,
+   "ci_low": 142.31,
+   "ci_high": 146.27,
    "date": "2025-03-31"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
-   "eci": 143.98,
-   "ci_low": 142.07,
-   "ci_high": 145.9,
+   "eci": 144.08,
+   "ci_low": 142.01,
+   "ci_high": 146.13,
    "date": "2026-02-25"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.6 Flash",
-   "eci": 143.96,
-   "ci_low": 142.08,
-   "ci_high": 145.79,
+   "eci": 144.02,
+   "ci_low": 141.95,
+   "ci_high": 145.98,
    "date": "2026-04-27"
   },
   {
    "lab": "alibaba",
+   "model": "Qwen3.5-35B-A3B",
+   "eci": 143.9,
+   "ci_low": 141.36,
+   "ci_high": 146.49,
+   "date": "2026-02-24"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen 3.6 35B-A3B",
+   "eci": 143.89,
+   "ci_low": 142.04,
+   "ci_high": 145.73,
+   "date": "2026-04-14"
+  },
+  {
+   "lab": "alibaba",
    "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
-   "eci": 143.37,
-   "ci_low": 141.61,
-   "ci_high": 145.1,
+   "eci": 143.6,
+   "ci_low": 141.58,
+   "ci_high": 145.54,
    "date": "2025-07-25"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4",
-   "eci": 142.8,
-   "ci_low": 141.26,
-   "ci_high": 144.31,
+   "eci": 143.17,
+   "ci_low": 141.55,
+   "ci_high": 144.76,
    "date": "2025-05-22"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-Max",
-   "eci": 142.48,
-   "ci_low": 140.47,
-   "ci_high": 144.43,
+   "eci": 142.17,
+   "ci_low": 140.09,
+   "ci_high": 144.23,
    "date": "2025-09-24"
   },
   {
    "lab": "anthropic",
+   "model": "Claude Sonnet 4",
+   "eci": 142.02,
+   "ci_low": 140.39,
+   "ci_high": 143.5,
+   "date": "2025-05-22"
+  },
+  {
+   "lab": "anthropic",
    "model": "Claude Haiku 4.5",
-   "eci": 142.07,
-   "ci_low": 140.38,
-   "ci_high": 143.7,
+   "eci": 141.92,
+   "ci_low": 140.14,
+   "ci_high": 143.58,
    "date": "2025-10-15"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Flash (Sep 2025)",
-   "eci": 141.95,
-   "ci_low": 139.18,
-   "ci_high": 144.55,
+   "eci": 141.88,
+   "ci_low": 138.96,
+   "ci_high": 144.61,
    "date": "2025-09-25"
-  },
-  {
-   "lab": "anthropic",
-   "model": "Claude Sonnet 4",
-   "eci": 141.87,
-   "ci_low": 140.36,
-   "ci_high": 143.29,
-   "date": "2025-05-22"
-  },
-  {
-   "lab": "google",
-   "model": "Gemma 4 26B A4B",
-   "eci": 141.83,
-   "ci_low": 139.62,
-   "ci_high": 144.08,
-   "date": "2026-04-02"
-  },
-  {
-   "lab": "google",
-   "model": "Gemini 2.5 Flash (May 2025)",
-   "eci": 141.62,
-   "ci_low": 139.44,
-   "ci_high": 143.71,
-   "date": "2025-05-20"
-  },
-  {
-   "lab": "openai",
-   "model": "o1",
-   "eci": 141.27,
-   "ci_low": 139.65,
-   "ci_high": 142.86,
-   "date": "2024-12-17"
-  },
-  {
-   "lab": "anthropic",
-   "model": "Claude 3.7 Sonnet",
-   "eci": 141.08,
-   "ci_low": 139.52,
-   "ci_high": 142.56,
-   "date": "2025-02-24"
-  },
-  {
-   "lab": "deepseek",
-   "model": "DeepSeek-V3.1",
-   "eci": 140.86,
-   "ci_low": 137.66,
-   "ci_high": 143.99,
-   "date": "2025-08-21"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Flash (Jun 2025)",
-   "eci": 140.85,
-   "ci_low": 138.52,
-   "ci_high": 142.97,
+   "eci": 141.45,
+   "ci_low": 139.04,
+   "ci_high": 143.67,
    "date": "2025-06-17"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash (May 2025)",
+   "eci": 141.4,
+   "ci_low": 139.08,
+   "ci_high": 143.59,
+   "date": "2025-05-20"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3.7 Sonnet",
+   "eci": 141.29,
+   "ci_low": 139.59,
+   "ci_high": 142.88,
+   "date": "2025-02-24"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 4 26B A4B",
+   "eci": 141.23,
+   "ci_low": 138.98,
+   "ci_high": 143.44,
+   "date": "2026-04-02"
+  },
+  {
+   "lab": "openai",
+   "model": "o1",
+   "eci": 141.05,
+   "ci_low": 139.36,
+   "ci_high": 142.73,
+   "date": "2024-12-17"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-R1 (May 2025)",
    "eci": 140.84,
-   "ci_low": 139.1,
-   "ci_high": 142.48,
+   "ci_low": 138.95,
+   "ci_high": 142.62,
    "date": "2025-05-28"
   },
   {
-   "lab": "openai",
-   "model": "o3-mini",
-   "eci": 140.83,
-   "ci_low": 139.22,
-   "ci_high": 142.37,
-   "date": "2025-01-31"
-  },
-  {
-   "lab": "google",
-   "model": "Gemini 2.5 Flash (Apr 2025)",
-   "eci": 140.83,
-   "ci_low": 138.48,
-   "ci_high": 143.07,
-   "date": "2025-04-17"
+   "lab": "deepseek",
+   "model": "DeepSeek-V3.1",
+   "eci": 140.7,
+   "ci_low": 137.48,
+   "ci_high": 143.84,
+   "date": "2025-08-21"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Pro (May 2025)",
-   "eci": 140.61,
-   "ci_low": 138.15,
-   "ci_high": 142.98,
+   "eci": 140.62,
+   "ci_low": 138.25,
+   "ci_high": 143.01,
    "date": "2025-05-06"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash (Apr 2025)",
+   "eci": 140.56,
+   "ci_low": 138.02,
+   "ci_high": 142.88,
+   "date": "2025-04-17"
+  },
+  {
+   "lab": "openai",
+   "model": "o3-mini",
+   "eci": 140.42,
+   "ci_low": 138.66,
+   "ci_high": 142.13,
+   "date": "2025-01-31"
+  },
+  {
+   "lab": "xai",
+   "model": "Grok-3 mini",
+   "eci": 140.32,
+   "ci_low": 138.38,
+   "ci_high": 142.16,
+   "date": "2025-06-24"
   },
   {
    "lab": "openai",
    "model": "gpt-oss-120b",
-   "eci": 140.32,
-   "ci_low": 138.51,
-   "ci_high": 142.06,
+   "eci": 139.73,
+   "ci_low": 137.89,
+   "ci_high": 141.55,
    "date": "2025-08-05"
   },
   {
    "lab": "mistral",
    "model": "Mistral Medium 3.5",
-   "eci": 140.23,
-   "ci_low": 137.3,
-   "ci_high": 143.01,
+   "eci": 139.69,
+   "ci_low": 136.76,
+   "ci_high": 142.45,
    "date": "2026-04-28"
-  },
-  {
-   "lab": "xai",
-   "model": "Grok-3 mini",
-   "eci": 140.12,
-   "ci_low": 138.31,
-   "ci_high": 141.88,
-   "date": "2025-06-24"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.5-9B",
-   "eci": 139.66,
-   "ci_low": 137.44,
-   "ci_high": 141.77,
+   "eci": 139.44,
+   "ci_low": 137.12,
+   "ci_high": 141.7,
    "date": "2026-02-24"
   },
   {
    "lab": "openai",
    "model": "GPT-5 nano",
-   "eci": 139.41,
-   "ci_low": 137.55,
-   "ci_high": 141.17,
+   "eci": 138.88,
+   "ci_low": 136.95,
+   "ci_high": 140.77,
    "date": "2025-08-07"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-R1",
-   "eci": 138.72,
-   "ci_low": 136.82,
-   "ci_high": 140.52,
+   "eci": 138.64,
+   "ci_low": 136.71,
+   "ci_high": 140.49,
    "date": "2025-01-20"
   },
   {
    "lab": "alibaba",
-   "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
-   "eci": 138.59,
-   "ci_low": 136.06,
-   "ci_high": 141.02,
-   "date": "2025-07-30"
-  },
-  {
-   "lab": "alibaba",
    "model": "Qwen3-235B-A22B",
-   "eci": 138.44,
-   "ci_low": 136.18,
-   "ci_high": 140.75,
+   "eci": 138.43,
+   "ci_low": 136.12,
+   "ci_high": 140.66,
    "date": "2025-04-28"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-235B-A22B-Instruct (Jul 2025)",
-   "eci": 138.2,
-   "ci_low": 135.93,
-   "ci_high": 140.27,
+   "eci": 138.37,
+   "ci_low": 136.05,
+   "ci_high": 140.65,
    "date": "2025-07-25"
   },
   {
    "lab": "xai",
    "model": "Grok 3",
-   "eci": 137.82,
-   "ci_low": 136.01,
-   "ci_high": 139.57,
+   "eci": 138.16,
+   "ci_low": 136.2,
+   "ci_high": 139.98,
    "date": "2025-04-09"
   },
   {
    "lab": "alibaba",
-   "model": "Qwen3-32B",
-   "eci": 137.08,
-   "ci_low": 134.75,
-   "ci_high": 139.31,
-   "date": "2025-04-29"
+   "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+   "eci": 138.14,
+   "ci_low": 135.62,
+   "ci_high": 140.52,
+   "date": "2025-07-30"
   },
   {
    "lab": "alibaba",
-   "model": "QwQ-32B",
-   "eci": 136.68,
-   "ci_low": 134.12,
-   "ci_high": 139.17,
-   "date": "2025-03-05"
+   "model": "Qwen3-32B",
+   "eci": 136.73,
+   "ci_low": 134.42,
+   "ci_high": 139.01,
+   "date": "2025-04-29"
   },
   {
    "lab": "openai",
    "model": "GPT-4.5",
-   "eci": 136.61,
-   "ci_low": 134.52,
-   "ci_high": 138.49,
+   "eci": 136.72,
+   "ci_low": 134.57,
+   "ci_high": 138.75,
    "date": "2025-02-27"
+  },
+  {
+   "lab": "alibaba",
+   "model": "QwQ-32B",
+   "eci": 136.38,
+   "ci_low": 133.66,
+   "ci_high": 139.05,
+   "date": "2025-03-05"
   },
   {
    "lab": "openai",
    "model": "GPT-4.1",
-   "eci": 136.32,
-   "ci_low": 134.44,
-   "ci_high": 138.02,
+   "eci": 136.28,
+   "ci_low": 134.27,
+   "ci_high": 138.14,
    "date": "2025-04-14"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-14B",
-   "eci": 136.31,
-   "ci_low": 133.72,
-   "ci_high": 138.76,
+   "eci": 135.92,
+   "ci_low": 133.26,
+   "ci_high": 138.41,
    "date": "2025-04-29"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3 (Mar 2025)",
+   "eci": 135.39,
+   "ci_low": 133.28,
+   "ci_high": 137.41,
+   "date": "2025-03-24"
   },
   {
    "lab": "google",
    "model": "Gemini 2.0 Pro",
-   "eci": 135.54,
-   "ci_low": 132.82,
-   "ci_high": 138.24,
+   "eci": 135.36,
+   "ci_low": 132.6,
+   "ci_high": 138.02,
    "date": "2025-02-05"
   },
   {
    "lab": "openai",
    "model": "o1-mini",
-   "eci": 135.43,
-   "ci_low": 133.31,
-   "ci_high": 137.4,
-   "date": "2024-09-12"
-  },
-  {
-   "lab": "deepseek",
-   "model": "DeepSeek-V3 (Mar 2025)",
-   "eci": 135.33,
-   "ci_low": 133.28,
+   "eci": 135.2,
+   "ci_low": 132.9,
    "ci_high": 137.32,
-   "date": "2025-03-24"
+   "date": "2024-09-12"
   },
   {
    "lab": "openai",
    "model": "gpt-oss-20b",
-   "eci": 135.15,
-   "ci_low": 132.64,
-   "ci_high": 137.52,
+   "eci": 134.76,
+   "ci_low": 132.15,
+   "ci_high": 137.17,
    "date": "2025-08-05"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
-   "eci": 135.01,
-   "ci_low": 132.23,
-   "ci_high": 137.58,
+   "eci": 134.59,
+   "ci_low": 131.69,
+   "ci_high": 137.29,
    "date": "2025-07-29"
   },
   {
    "lab": "openai",
    "model": "GPT-4.1 mini",
    "eci": 134.58,
-   "ci_low": 132.53,
-   "ci_high": 136.45,
+   "ci_low": 132.46,
+   "ci_high": 136.66,
    "date": "2025-04-14"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-30B-A3B",
-   "eci": 134.46,
-   "ci_low": 131.78,
-   "ci_high": 136.97,
+   "eci": 134.09,
+   "ci_low": 131.47,
+   "ci_high": 136.54,
    "date": "2025-04-29"
   },
   {
    "lab": "google",
    "model": "Gemini 2.0 Flash (Feb 2025)",
-   "eci": 134.15,
-   "ci_low": 131.93,
-   "ci_high": 136.26,
+   "eci": 133.81,
+   "ci_low": 131.45,
+   "ci_high": 136.06,
    "date": "2025-02-05"
   },
   {
    "lab": "google",
    "model": "Gemini 2.0 Flash Thinking (Jan 2025)",
-   "eci": 133.92,
-   "ci_low": 131.08,
-   "ci_high": 136.45,
+   "eci": 133.51,
+   "ci_low": 130.59,
+   "ci_high": 136.13,
    "date": "2025-01-21"
   },
   {
    "lab": "openai",
    "model": "o1-preview",
-   "eci": 133.53,
-   "ci_low": 131.03,
-   "ci_high": 135.85,
+   "eci": 133.39,
+   "ci_low": 130.85,
+   "ci_high": 135.79,
    "date": "2024-09-12"
   },
   {
    "lab": "anthropic",
    "model": "Claude 3.5 Sonnet (October 2024)",
-   "eci": 133.2,
-   "ci_low": 130.87,
-   "ci_high": 135.31,
+   "eci": 133.12,
+   "ci_low": 130.78,
+   "ci_high": 135.38,
    "date": "2024-10-22"
-  },
-  {
-   "lab": "google",
-   "model": "Gemini 2.5 Flash-Lite (Jun 2025)",
-   "eci": 133.16,
-   "ci_low": 129.45,
-   "ci_high": 136.72,
-   "date": "2025-06-17"
   },
   {
    "lab": "mistral",
    "model": "Mistral Medium 3",
-   "eci": 133.0,
-   "ci_low": 130.43,
-   "ci_high": 135.34,
+   "eci": 133.1,
+   "ci_low": 130.4,
+   "ci_high": 135.62,
    "date": "2025-05-07"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 2.5 Flash-Lite (Jun 2025)",
+   "eci": 133.07,
+   "ci_low": 129.3,
+   "ci_high": 136.55,
+   "date": "2025-06-17"
   },
   {
    "lab": "meta",
    "model": "Llama 4 Maverick",
-   "eci": 132.44,
-   "ci_low": 130.08,
-   "ci_high": 134.52,
+   "eci": 132.26,
+   "ci_low": 129.8,
+   "ci_high": 134.51,
    "date": "2025-04-06"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-8B",
-   "eci": 132.44,
-   "ci_low": 129.54,
-   "ci_high": 135.07,
+   "eci": 132.04,
+   "ci_low": 129.04,
+   "ci_high": 134.78,
    "date": "2025-04-28"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V3",
-   "eci": 131.69,
-   "ci_low": 129.17,
-   "ci_high": 134.04,
+   "eci": 131.74,
+   "ci_low": 129.1,
+   "ci_high": 134.18,
    "date": "2024-12-26"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2.5-Max",
-   "eci": 131.24,
-   "ci_low": 128.53,
-   "ci_high": 133.69,
+   "eci": 131.28,
+   "ci_low": 128.48,
+   "ci_high": 133.86,
    "date": "2025-01-25"
   },
   {
    "lab": "google",
    "model": "Gemini 1.5 Pro (Sept 2024)",
-   "eci": 130.6,
-   "ci_low": 128.0,
-   "ci_high": 132.97,
+   "eci": 130.47,
+   "ci_low": 127.79,
+   "ci_high": 132.96,
    "date": "2024-09-24"
   },
   {
@@ -1212,473 +1252,521 @@
   {
    "lab": "xai",
    "model": "Grok-2 (Dec 2024)",
-   "eci": 129.81,
-   "ci_low": 127.07,
-   "ci_high": 132.31,
+   "eci": 129.89,
+   "ci_low": 127.02,
+   "ci_high": 132.49,
    "date": "2024-12-12"
   },
   {
    "lab": "openai",
-   "model": "GPT-4o (Nov 2024)",
-   "eci": 128.8,
-   "ci_low": 126.21,
-   "ci_high": 131.25,
-   "date": "2024-11-20"
-  },
-  {
-   "lab": "openai",
    "model": "GPT-4o (May 2024)",
-   "eci": 128.13,
-   "ci_low": 125.37,
-   "ci_high": 130.6,
+   "eci": 128.58,
+   "ci_low": 125.78,
+   "ci_high": 131.15,
    "date": "2024-05-13"
   },
   {
-   "lab": "meta",
-   "model": "Llama 4 Scout",
-   "eci": 127.99,
-   "ci_low": 125.17,
-   "ci_high": 130.57,
-   "date": "2025-04-05"
+   "lab": "openai",
+   "model": "GPT-4o (Nov 2024)",
+   "eci": 128.49,
+   "ci_low": 125.62,
+   "ci_high": 131.15,
+   "date": "2024-11-20"
   },
   {
    "lab": "meta",
    "model": "Llama 3.1-405B",
-   "eci": 127.92,
-   "ci_low": 125.05,
-   "ci_high": 130.54,
+   "eci": 128.26,
+   "ci_low": 125.44,
+   "ci_high": 130.86,
    "date": "2024-07-23"
   },
   {
-   "lab": "google",
-   "model": "Gemma 3 27B",
-   "eci": 127.78,
-   "ci_low": 124.84,
-   "ci_high": 130.49,
-   "date": "2025-03-12"
+   "lab": "meta",
+   "model": "Llama 4 Scout",
+   "eci": 128.24,
+   "ci_low": 125.4,
+   "ci_high": 130.88,
+   "date": "2025-04-05"
   },
   {
-   "lab": "alibaba",
-   "model": "Qwen2.5-72B",
-   "eci": 127.32,
-   "ci_low": 124.43,
-   "ci_high": 129.83,
-   "date": "2024-09-19"
-  },
-  {
-   "lab": "openai",
-   "model": "GPT-4.1 nano",
-   "eci": 127.32,
-   "ci_low": 124.53,
-   "ci_high": 129.87,
-   "date": "2025-04-14"
+   "lab": "mistral",
+   "model": "Mistral Large 2 (Nov 2024)",
+   "eci": 127.84,
+   "ci_low": 124.64,
+   "ci_high": 130.64,
+   "date": "2024-11-18"
   },
   {
    "lab": "openai",
    "model": "GPT-4o (Aug 2024)",
-   "eci": 127.18,
-   "ci_low": 124.32,
-   "ci_high": 129.82,
+   "eci": 127.67,
+   "ci_low": 124.64,
+   "ci_high": 130.55,
    "date": "2024-08-06"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-72B",
+   "eci": 127.56,
+   "ci_low": 124.69,
+   "ci_high": 130.12,
+   "date": "2024-09-19"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 3 27B",
+   "eci": 127.41,
+   "ci_low": 124.32,
+   "ci_high": 130.11,
+   "date": "2025-03-12"
   },
   {
    "lab": "google",
    "model": "Gemini 1.5 Flash (Sep 2024)",
-   "eci": 127.16,
-   "ci_low": 124.06,
-   "ci_high": 129.9,
+   "eci": 127.2,
+   "ci_low": 124.0,
+   "ci_high": 130.03,
    "date": "2024-09-24"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4.1 nano",
+   "eci": 127.05,
+   "ci_low": 123.92,
+   "ci_high": 129.86,
+   "date": "2025-04-14"
   },
   {
    "lab": "mistral",
    "model": "Mistral Large 2 (Jul 2024)",
-   "eci": 126.53,
-   "ci_low": 123.43,
-   "ci_high": 129.41,
+   "eci": 126.89,
+   "ci_low": 123.66,
+   "ci_high": 129.77,
    "date": "2024-07-24"
   },
   {
    "lab": "meta",
    "model": "Llama 3.3 70B",
-   "eci": 126.28,
-   "ci_low": 123.3,
-   "ci_high": 129.14,
+   "eci": 126.6,
+   "ci_low": 123.48,
+   "ci_high": 129.43,
    "date": "2024-12-06"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Small 3.1",
+   "eci": 126.36,
+   "ci_low": 123.14,
+   "ci_high": 129.46,
+   "date": "2025-03-17"
   },
   {
    "lab": "openai",
    "model": "GPT-4 Turbo (Apr 2024)",
-   "eci": 125.9,
-   "ci_low": 122.89,
-   "ci_high": 128.65,
+   "eci": 126.26,
+   "ci_low": 123.09,
+   "ci_high": 129.09,
    "date": "2024-04-09"
-  },
-  {
-   "lab": "anthropic",
-   "model": "Claude 3 Opus",
-   "eci": 125.68,
-   "ci_low": 122.83,
-   "ci_high": 128.3,
-   "date": "2024-02-29"
   },
   {
    "lab": "google",
    "model": "Gemini 1.5 Pro (May 2024)",
-   "eci": 125.49,
-   "ci_low": 122.27,
-   "ci_high": 128.38,
+   "eci": 125.94,
+   "ci_low": 122.81,
+   "ci_high": 128.84,
    "date": "2024-05-14"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude 3 Opus",
+   "eci": 125.94,
+   "ci_low": 123.0,
+   "ci_high": 128.69,
+   "date": "2024-02-29"
+  },
+  {
+   "lab": "meta",
+   "model": "Llama 3.1-70B",
+   "eci": 125.08,
+   "ci_low": 121.79,
+   "ci_high": 127.93,
+   "date": "2024-07-23"
   },
   {
    "lab": "openai",
    "model": "GPT-4 Turbo (Nov 2023)",
-   "eci": 124.84,
-   "ci_low": 121.64,
-   "ci_high": 127.83,
+   "eci": 124.98,
+   "ci_low": 121.85,
+   "ci_high": 127.86,
    "date": "2024-01-25"
   },
   {
    "lab": "anthropic",
    "model": "Claude 3.5 Haiku",
-   "eci": 124.77,
-   "ci_low": 121.48,
-   "ci_high": 127.69,
+   "eci": 124.65,
+   "ci_low": 121.16,
+   "ci_high": 127.66,
    "date": "2024-10-22"
-  },
-  {
-   "lab": "meta",
-   "model": "Llama 3.1-70B",
-   "eci": 124.76,
-   "ci_low": 121.58,
-   "ci_high": 127.58,
-   "date": "2024-07-23"
   },
   {
    "lab": "openai",
    "model": "GPT-4o mini",
-   "eci": 123.97,
-   "ci_low": 120.75,
-   "ci_high": 126.78,
+   "eci": 123.44,
+   "ci_low": 120.01,
+   "ci_high": 126.49,
    "date": "2024-07-18"
   },
   {
    "lab": "meta",
    "model": "Llama 3.2 90B",
-   "eci": 123.03,
-   "ci_low": 119.44,
-   "ci_high": 126.28,
+   "eci": 123.37,
+   "ci_low": 119.67,
+   "ci_high": 126.79,
    "date": "2024-09-24"
-  },
-  {
-   "lab": "alibaba",
-   "model": "Qwen2-72B",
-   "eci": 122.5,
-   "ci_low": 119.03,
-   "ci_high": 125.65,
-   "date": "2024-06-07"
   },
   {
    "lab": "openai",
    "model": "GPT-4 (Mar 2023)",
-   "eci": 121.57,
-   "ci_low": 117.75,
-   "ci_high": 124.99,
+   "eci": 122.76,
+   "ci_low": 118.93,
+   "ci_high": 126.17,
    "date": "2023-03-14"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2-72B",
+   "eci": 122.74,
+   "ci_low": 119.18,
+   "ci_high": 125.96,
+   "date": "2024-06-07"
   },
   {
    "lab": "meta",
    "model": "Llama 3-70B",
-   "eci": 121.51,
-   "ci_low": 117.83,
-   "ci_high": 124.8,
+   "eci": 121.63,
+   "ci_low": 117.76,
+   "ci_high": 125.11,
    "date": "2024-04-18"
-  },
-  {
-   "lab": "deepseek",
-   "model": "DeepSeek-V2 (MoE-236B, May 2024)",
-   "eci": 120.85,
-   "ci_low": 114.07,
-   "ci_high": 127.58,
-   "date": "2024-05-07"
   },
   {
    "lab": "google",
    "model": "Gemini 1.5 Flash (May 2024)",
-   "eci": 120.78,
-   "ci_low": 116.93,
-   "ci_high": 124.19,
+   "eci": 120.85,
+   "ci_low": 116.82,
+   "ci_high": 124.3,
    "date": "2024-05-23"
+  },
+  {
+   "lab": "deepseek",
+   "model": "DeepSeek-V2 (MoE-236B, May 2024)",
+   "eci": 120.65,
+   "ci_low": 113.69,
+   "ci_high": 127.41,
+   "date": "2024-05-07"
+  },
+  {
+   "lab": "google",
+   "model": "Gemma 3 12B",
+   "eci": 120.61,
+   "ci_low": 116.07,
+   "ci_high": 124.65,
+   "date": "2025-03-12"
   },
   {
    "lab": "mistral",
    "model": "Mistral Large",
-   "eci": 120.09,
-   "ci_low": 116.02,
-   "ci_high": 123.64,
+   "eci": 120.43,
+   "ci_low": 116.22,
+   "ci_high": 124.09,
    "date": "2024-02-26"
-  },
-  {
-   "lab": "openai",
-   "model": "GPT-4 (Jun 2023)",
-   "eci": 119.85,
-   "ci_low": 116.17,
-   "ci_high": 123.24,
-   "date": "2023-06-13"
   },
   {
    "lab": "anthropic",
    "model": "Claude 3 Sonnet",
-   "eci": 119.83,
-   "ci_low": 115.94,
-   "ci_high": 123.46,
+   "eci": 120.15,
+   "ci_low": 116.12,
+   "ci_high": 123.89,
    "date": "2024-02-29"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-4 (Jun 2023)",
+   "eci": 119.89,
+   "ci_low": 115.99,
+   "ci_high": 123.35,
+   "date": "2023-06-13"
   },
   {
    "lab": "mistral",
    "model": "Mixtral 8x22B",
-   "eci": 118.85,
-   "ci_low": 114.57,
-   "ci_high": 122.64,
+   "eci": 119.07,
+   "ci_low": 114.81,
+   "ci_high": 122.85,
    "date": "2024-04-17"
   },
   {
    "lab": "google",
    "model": "Gemma 2 27B",
-   "eci": 118.83,
-   "ci_low": 114.7,
-   "ci_high": 122.53,
+   "eci": 119.03,
+   "ci_low": 114.73,
+   "ci_high": 122.81,
    "date": "2024-06-24"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2.5-Coder-32B",
-   "eci": 118.73,
-   "ci_low": 110.11,
-   "ci_high": 127.26,
+   "eci": 118.83,
+   "ci_low": 109.7,
+   "ci_high": 128.05,
    "date": "2024-09-18"
   },
   {
    "lab": "anthropic",
    "model": "Claude 3 Haiku",
-   "eci": 117.94,
-   "ci_low": 113.74,
-   "ci_high": 121.65,
+   "eci": 118.2,
+   "ci_low": 113.92,
+   "ci_high": 121.9,
    "date": "2024-03-07"
   },
   {
    "lab": "anthropic",
    "model": "Claude 2",
-   "eci": 117.37,
-   "ci_low": 113.09,
-   "ci_high": 121.21,
+   "eci": 117.53,
+   "ci_low": 112.96,
+   "ci_high": 121.46,
    "date": "2023-07-11"
   },
   {
    "lab": "anthropic",
-   "model": "Claude Instant",
-   "eci": 114.29,
-   "ci_low": 107.48,
-   "ci_high": 120.32,
-   "date": "2023-08-09"
+   "model": "Claude 2.1",
+   "eci": 116.55,
+   "ci_low": 111.56,
+   "ci_high": 121.02,
+   "date": "2023-11-21"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen2.5-7B",
+   "eci": 116.38,
+   "ci_low": 111.29,
+   "ci_high": 120.79,
+   "date": "2024-09-19"
+  },
+  {
+   "lab": "google",
+   "model": "Gemini 1.0 Pro",
+   "eci": 114.59,
+   "ci_low": 109.32,
+   "ci_high": 119.17,
+   "date": "2023-12-13"
   },
   {
    "lab": "mistral",
    "model": "Mistral NeMo",
-   "eci": 114.01,
-   "ci_low": 109.04,
-   "ci_high": 118.4,
+   "eci": 114.35,
+   "ci_low": 109.32,
+   "ci_high": 118.82,
    "date": "2024-07-18"
+  },
+  {
+   "lab": "anthropic",
+   "model": "Claude Instant",
+   "eci": 114.19,
+   "ci_low": 107.27,
+   "ci_high": 120.22,
+   "date": "2023-08-09"
   },
   {
    "lab": "mistral",
    "model": "Mixtral 8x7B",
-   "eci": 113.33,
-   "ci_low": 108.52,
-   "ci_high": 117.5,
+   "eci": 113.48,
+   "ci_low": 108.56,
+   "ci_high": 117.95,
    "date": "2023-12-11"
   },
   {
    "lab": "openai",
-   "model": "GPT-3.5 Turbo (Jan 2024)",
-   "eci": 112.94,
-   "ci_low": 108.01,
-   "ci_high": 117.21,
-   "date": "2024-01-25"
-  },
-  {
-   "lab": "openai",
    "model": "GPT-3.5 Turbo (Nov 2023)",
-   "eci": 112.69,
-   "ci_low": 107.34,
-   "ci_high": 117.29,
+   "eci": 112.28,
+   "ci_low": 106.61,
+   "ci_high": 117.12,
    "date": "2023-11-06"
   },
   {
    "lab": "google",
    "model": "Gemma 2 9B",
-   "eci": 112.48,
-   "ci_low": 107.06,
-   "ci_high": 117.3,
+   "eci": 111.98,
+   "ci_low": 105.72,
+   "ci_high": 117.25,
    "date": "2024-06-24"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo (Jan 2024)",
+   "eci": 111.47,
+   "ci_low": 105.62,
+   "ci_high": 116.4,
+   "date": "2024-01-25"
   },
   {
    "lab": "meta",
    "model": "Llama 3.1-8B",
-   "eci": 111.0,
-   "ci_low": 105.47,
-   "ci_high": 115.87,
+   "eci": 110.85,
+   "ci_low": 104.61,
+   "ci_high": 116.06,
    "date": "2024-07-23"
   },
   {
    "lab": "meta",
    "model": "Llama 3-8B",
-   "eci": 109.2,
-   "ci_low": 103.56,
-   "ci_high": 113.9,
+   "eci": 109.82,
+   "ci_low": 104.07,
+   "ci_high": 114.78,
    "date": "2024-04-18"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2.5-Coder (7B)",
-   "eci": 107.72,
-   "ci_low": 98.21,
-   "ci_high": 116.13,
+   "eci": 107.16,
+   "ci_low": 97.52,
+   "ci_high": 115.89,
    "date": "2024-09-18"
   },
   {
    "lab": "openai",
    "model": "GPT-3.5 Turbo (Jun 2023)",
-   "eci": 106.19,
-   "ci_low": 97.72,
-   "ci_high": 113.7,
+   "eci": 105.29,
+   "ci_low": 96.28,
+   "ci_high": 113.21,
    "date": "2023-06-13"
   },
   {
    "lab": "meta",
    "model": "Llama 2-70B",
-   "eci": 105.96,
-   "ci_low": 99.91,
-   "ci_high": 111.21,
+   "eci": 104.67,
+   "ci_low": 97.62,
+   "ci_high": 110.81,
    "date": "2023-07-18"
   },
   {
    "lab": "google",
    "model": "Gemma 7B",
-   "eci": 103.4,
-   "ci_low": 95.64,
-   "ci_high": 109.98,
+   "eci": 102.64,
+   "ci_low": 94.83,
+   "ci_high": 109.37,
    "date": "2024-02-21"
   },
   {
    "lab": "mistral",
    "model": "Mistral 7B v0.1",
-   "eci": 102.94,
-   "ci_low": 95.13,
-   "ci_high": 109.46,
+   "eci": 102.28,
+   "ci_low": 94.28,
+   "ci_high": 109.18,
    "date": "2023-09-27"
   },
   {
    "lab": "alibaba",
    "model": "Qwen-14B",
-   "eci": 102.04,
-   "ci_low": 93.31,
-   "ci_high": 109.47,
+   "eci": 101.13,
+   "ci_low": 91.99,
+   "ci_high": 108.8,
    "date": "2023-09-24"
   },
   {
    "lab": "meta",
    "model": "LLaMA-65B",
-   "eci": 101.83,
-   "ci_low": 93.27,
-   "ci_high": 108.95,
+   "eci": 100.72,
+   "ci_low": 91.66,
+   "ci_high": 108.18,
+   "date": "2023-02-24"
+  },
+  {
+   "lab": "meta",
+   "model": "LLaMA-33B",
+   "eci": 95.65,
+   "ci_low": 85.94,
+   "ci_high": 104.01,
    "date": "2023-02-24"
   },
   {
    "lab": "meta",
    "model": "Llama 2-13B",
-   "eci": 96.82,
-   "ci_low": 87.81,
-   "ci_high": 104.46,
+   "eci": 94.59,
+   "ci_low": 84.42,
+   "ci_high": 103.06,
    "date": "2023-07-18"
-  },
-  {
-   "lab": "meta",
-   "model": "LLaMA-33B",
-   "eci": 96.81,
-   "ci_low": 87.4,
-   "ci_high": 104.82,
-   "date": "2023-02-24"
   },
   {
    "lab": "meta",
    "model": "Llama 2-34B",
-   "eci": 94.32,
-   "ci_low": 84.13,
-   "ci_high": 103.05,
+   "eci": 93.02,
+   "ci_low": 82.36,
+   "ci_high": 102.11,
    "date": "2023-07-18"
   },
   {
    "lab": "alibaba",
-   "model": "Qwen-7B",
-   "eci": 89.61,
-   "ci_low": 78.41,
-   "ci_high": 98.98,
-   "date": "2023-09-28"
+   "model": "Qwen2.5-Coder (1.5B)",
+   "eci": 88.04,
+   "ci_low": 74.65,
+   "ci_high": 99.21,
+   "date": "2024-09-18"
   },
   {
    "lab": "alibaba",
-   "model": "Qwen2.5-Coder (1.5B)",
-   "eci": 89.53,
-   "ci_low": 76.46,
-   "ci_high": 100.34,
-   "date": "2024-09-18"
+   "model": "Qwen-7B",
+   "eci": 87.89,
+   "ci_low": 75.97,
+   "ci_high": 97.9,
+   "date": "2023-09-28"
   },
   {
    "lab": "meta",
    "model": "LLaMA-13B",
-   "eci": 85.82,
-   "ci_low": 74.28,
-   "ci_high": 96.05,
+   "eci": 83.95,
+   "ci_low": 71.62,
+   "ci_high": 94.43,
    "date": "2023-02-24"
   },
   {
    "lab": "meta",
    "model": "Llama 2-7B",
-   "eci": 83.78,
-   "ci_low": 71.38,
-   "ci_high": 94.04,
+   "eci": 81.82,
+   "ci_low": 68.79,
+   "ci_high": 92.88,
    "date": "2023-07-18"
   },
   {
    "lab": "meta",
    "model": "LLaMA-7B",
-   "eci": 77.94,
-   "ci_low": 64.23,
-   "ci_high": 89.42,
+   "eci": 75.74,
+   "ci_low": 60.5,
+   "ci_high": 87.93,
    "date": "2023-02-24"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek Coder 33B",
-   "eci": 76.95,
-   "ci_low": 60.84,
-   "ci_high": 89.84,
+   "eci": 74.42,
+   "ci_low": 57.31,
+   "ci_high": 88.18,
    "date": "2023-11-02"
   },
   {
    "lab": "google",
    "model": "Gemma 2B",
-   "eci": 76.19,
-   "ci_low": 61.91,
-   "ci_high": 88.4,
+   "eci": 74.15,
+   "ci_low": 58.62,
+   "ci_high": 86.98,
    "date": "2024-02-21"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek Coder 6.7B",
-   "eci": 68.25,
-   "ci_low": 49.87,
-   "ci_high": 83.26,
+   "eci": 65.35,
+   "ci_low": 45.29,
+   "ci_high": 81.54,
    "date": "2023-11-02"
   }
  ],
@@ -1688,10 +1776,31 @@
    "file": "gpqa_diamond.csv",
    "rows": [
     {
+     "lab": "meta",
+     "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+     "score": 0.8901515151515151,
+     "stderr": 0.019250256089131394,
+     "release_date": "2026-12-18"
+    },
+    {
+     "lab": "meta",
+     "model": "Muse-Glimmer-1.5-30B_xhigh",
+     "score": 0.9027777777777778,
+     "stderr": 0.018302278393865574,
+     "release_date": "2026-12-18"
+    },
+    {
      "lab": "mistral",
      "model": "mistral-5-0-flash_max",
      "score": 0.9362373737373737,
      "stderr": 0.014031275124671328,
+     "release_date": "2026-12-17"
+    },
+    {
+     "lab": "mistral",
+     "model": "mistral-5-0-nano_max",
+     "score": 0.9141414141414141,
+     "stderr": 0.016340763812477812,
      "release_date": "2026-12-17"
     },
     {
@@ -1735,6 +1844,13 @@
      "score": 0.8920454545454546,
      "stderr": 0.01960314004956419,
      "release_date": "2026-08-14"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-ada_max",
+     "score": 0.9640151515151515,
+     "stderr": 0.012979986640412649,
+     "release_date": "2026-12-21"
     },
     {
      "lab": "openai",
@@ -3822,6 +3938,20 @@
    "file": "frontiermath_tier_4_v2.csv",
    "rows": [
     {
+     "lab": "meta",
+     "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+     "score": 0.43902439024390244,
+     "stderr": 0.07846686801046544,
+     "release_date": "2026-12-18"
+    },
+    {
+     "lab": "meta",
+     "model": "Muse-Glimmer-1.5-30B_xhigh",
+     "score": 0.4878048780487805,
+     "stderr": 0.07903342315131537,
+     "release_date": "2026-12-18"
+    },
+    {
      "lab": "mistral",
      "model": "mistral-5-0-flash_max",
      "score": 0.5609756097560976,
@@ -3862,6 +3992,13 @@
      "score": 0.14634146341463414,
      "stderr": 0.055885069450680974,
      "release_date": "2026-12-04"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-ada_max",
+     "score": 1.0,
+     "stderr": 0.0,
+     "release_date": "2026-12-21"
     },
     {
      "lab": "meta",
