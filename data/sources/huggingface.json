@@ -4,7 +4,7 @@
   "url": "https://huggingface.co/docs/hub/api",
   "license": "Free public data; no license published",
   "credit": "Hugging Face",
-  "fetched_at": "2026-12-22T23:19:10+00:00",
+  "fetched_at": "2026-12-23T23:14:53+00:00",
   "as_of": null,
   "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
  },
@@ -18,11 +18,11 @@
     "openai": 39
    },
    "models": 39,
-   "downloads_30d": 48676011,
-   "likes": 32125,
+   "downloads_30d": 48302734,
+   "likes": 32122,
    "top_model": {
     "id": "openai/clip-vit-base-patch32",
-    "downloads": 14963179
+    "downloads": 14783332
    }
   },
   {
@@ -43,11 +43,11 @@
     "google": 1145
    },
    "models": 1145,
-   "downloads_30d": 50461932,
-   "likes": 91763,
+   "downloads_30d": 49902013,
+   "likes": 91950,
    "top_model": {
     "id": "google/gemma-4-31B-it",
-    "downloads": 4747475
+    "downloads": 4666919
    }
   },
   {
@@ -58,14 +58,14 @@
    ],
    "models_per_org": {
     "meta-llama": 70,
-    "facebook": 2374
+    "facebook": 2375
    },
-   "models": 2444,
-   "downloads_30d": 60447336,
-   "likes": 133811,
+   "models": 2445,
+   "downloads_30d": 60290744,
+   "likes": 134298,
    "top_model": {
     "id": "facebook/contriever",
-    "downloads": 8181487
+    "downloads": 8166147
    }
   },
   {
@@ -77,11 +77,11 @@
     "xai-org": 2
    },
    "models": 2,
-   "downloads_30d": 6273,
-   "likes": 3686,
+   "downloads_30d": 6272,
+   "likes": 3685,
    "top_model": {
     "id": "xai-org/grok-2",
-    "downloads": 3408
+    "downloads": 3380
    }
   },
   {
@@ -93,11 +93,11 @@
     "mistralai": 88
    },
    "models": 88,
-   "downloads_30d": 8957250,
-   "likes": 49625,
+   "downloads_30d": 8921104,
+   "likes": 49841,
    "top_model": {
     "id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
-    "downloads": 1448537
+    "downloads": 1454603
    }
   },
   {
@@ -109,11 +109,11 @@
     "deepseek-ai": 107
    },
    "models": 107,
-   "downloads_30d": 26188201,
-   "likes": 90990,
+   "downloads_30d": 26151047,
+   "likes": 91105,
    "top_model": {
     "id": "deepseek-ai/DeepSeek-V3.2",
-    "downloads": 14078806
+    "downloads": 14072859
    }
   },
   {
@@ -127,11 +127,11 @@
     "Alibaba-NLP": 74
    },
    "models": 545,
-   "downloads_30d": 198774930,
-   "likes": 170520,
+   "downloads_30d": 195543143,
+   "likes": 170725,
    "top_model": {
     "id": "Alibaba-NLP/gte-multilingual-base",
-    "downloads": 17043435
+    "downloads": 17079815
    }
   }
  ]
