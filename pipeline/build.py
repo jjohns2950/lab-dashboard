@@ -73,6 +73,8 @@ def build_table(cfg, src):
             if r.get("key"):
                 labs[r["lab"]]["price"] = {"input": r["input_per_m"], "output": r["output_per_m"],
                                            "key": r["key"], "provider": r["provider"]}
+                if r.get("context_tokens"):
+                    labs[r["lab"]]["context"] = {"value": r["context_tokens"], "model": r["key"]}
 
     dl = src.get("downloads")
     if dl:
@@ -88,6 +90,13 @@ def build_table(cfg, src):
             if r.get("downloads_30d") is not None:
                 labs[r["lab"]]["hf_30d"] = {"value": r["downloads_30d"], "models": r["models"],
                                             "likes": r["likes"], "orgs": r["orgs"], "top": r["top_model"]}
+
+    router = src.get("openrouter")
+    if router:
+        for r in router["rows"]:
+            if r.get("share") is not None:
+                labs[r["lab"]]["token_share"] = {"value": r["share"], "tokens": r["tokens_30d"], "method": "calculated",
+                                                 "days": r["days_in_top50"], "window": router["days"], "top": r["top_model"]}
 
     comp = src.get("epoch_companies")
     if comp:
@@ -113,6 +122,8 @@ HISTORY_KPIS = {
     "price_output": lambda l: l.get("price", {}).get("output"),
     "sdk_week": lambda l: l.get("sdk_week", {}).get("value"),
     "hf_30d": lambda l: l.get("hf_30d", {}).get("value"),
+    "token_share_30d": lambda l: l.get("token_share", {}).get("value"),
+    "max_input_tokens": lambda l: l.get("context", {}).get("value"),
     "valuation": lambda l: l.get("valuation", {}).get("value"),
     "revenue": lambda l: l.get("revenue", {}).get("value"),
 }
@@ -140,7 +151,7 @@ def update_history(table):
 
 def main():
     cfg = load_config()
-    names = ["epoch_benchmarks", "epoch_models", "epoch_companies", "arena", "sec", "prices", "downloads", "huggingface"]
+    names = ["epoch_benchmarks", "epoch_models", "epoch_companies", "arena", "sec", "prices", "downloads", "huggingface", "openrouter"]
     src = {n: _load(n) for n in names}
     try:
         status = json.loads((SOURCES_DIR / "_status.json").read_text())

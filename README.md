@@ -14,20 +14,24 @@ The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` fold
 | Notable model releases, last 12 months | [Epoch AI models data](https://epoch.ai/data/ai-models) | CC BY 4.0 |
 | Valuation, annualized revenue, equity raised (private labs) | [Epoch AI companies data](https://epoch.ai/data) | CC BY 4.0 |
 | Flagship API price per million tokens | [LiteLLM price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | MIT |
+| Flagship maximum input tokens | [LiteLLM price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | MIT |
 | Quarterly revenue and capex of parents and backers | [SEC EDGAR XBRL company facts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Public domain |
 | SDK downloads, last 7 days | [pypistats.org](https://pypistats.org/), [npm downloads API](https://github.com/npm/registry/blob/main/docs/download-counts.md) | No license published |
 | Open-weight model downloads, last 30 days | [Hugging Face Hub API](https://huggingface.co/docs/hub/api) | No license published |
+| Share of OpenRouter tokens, last 30 days (calculated) | [OpenRouter daily rankings dataset](https://openrouter.ai/api/v1/datasets/exports/README.md) | CC BY 4.0 |
 
 Definitions and caveats:
 
 - **Company figures** (valuation, revenue, equity raised) are compiled by Epoch from company statements and media reports. They are reported, not audited. For a lab that has listed (Anthropic, November 2026), valuation is its value at the IPO price and equity raised includes IPO proceeds. Figures more than six months old show their date on the chart.
 - **API prices** come from a third-party price file, not the labs' own pricing pages. The flagship model for each lab is the first entry from `price_keys` in `config/labs.json` that exists in the file.
+- **Maximum input** is the input-token limit of the same flagship model, from the same file (`max_input_tokens`). A lab's advertised context window can be larger, because it may include output tokens. The file has no as-of date, so the page shows the date it was fetched.
 - **SEC quarters**: 10-Q cash-flow lines are year-to-date, so single-quarter capex is often calculated as one year-to-date figure minus the previous one. The page marks these quarters as calculated.
 - **Benchmark scores** are Epoch's own runs (`mean_score`), excluding runs where a fallback model answers filtered questions. Models that Epoch lists without an organization are not attributed to any lab. When several of a lab's models tie exactly on its best score, all are named, newest first; labs that tie with each other are listed alphabetically. FrontierMath uses Tier 4 (v2), the variant Epoch's FrontierMath page shows by default.
 - **Hugging Face downloads** sum every public model under the organizations listed in `config/labs.json`, research organizations included (for Meta, `meta-llama` and `facebook`; for Alibaba, `Qwen` and `Alibaba-NLP`).
 - **SDK downloads** count only the official packages listed in `config/labs.json`. DeepSeek has none.
+- **Share of OpenRouter tokens** is calculated: a lab's prompt and completion tokens over the last 30 complete days, divided by all public tokens on OpenRouter. It covers OpenRouter traffic, not the whole market. OpenRouter names only each day's top 50 models and groups the rest as "other", so every share is a minimum, and a lab with no model in the top 50 shows "not in daily top 50" rather than 0%. Each provider counts tokens with its own tokenizer, so counts are not perfectly comparable. Labs are matched by `openrouter_orgs` in `config/labs.json`.
 
-Not covered, because no openly licensed source was found: latency and output speed, context length across labs, and independent token-share data.
+Not covered, because no openly licensed source was found: latency and output speed.
 
 ## How it updates
 
@@ -51,4 +55,4 @@ python -m http.server -d docs 8000   # then open http://localhost:8000
 
 ## Credits
 
-Epoch AI, "Data on AI" (CC BY 4.0). Arena (lmarena-ai) leaderboard dataset (CC BY 4.0). BerriAI/litellm contributors (MIT). U.S. Securities and Exchange Commission, EDGAR. pypistats.org. npm, Inc. Hugging Face.
+Epoch AI, "Data on AI" (CC BY 4.0). Arena (lmarena-ai) leaderboard dataset (CC BY 4.0). BerriAI/litellm contributors (MIT). U.S. Securities and Exchange Commission, EDGAR. pypistats.org. npm, Inc. Hugging Face. OpenRouter (openrouter.ai), daily rankings dataset, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); lab shares are calculated from it.

@@ -3,12 +3,13 @@
 Usage: python -m pipeline.run_all [--only name1,name2]
 """
 import argparse
+import datetime as dt
 import json
 import sys
 import traceback
 
-from . import build, fetch_arena, fetch_downloads, fetch_epoch, fetch_hf, fetch_prices, fetch_sec
-from .common import SOURCES_DIR, load_config, now_iso, redact, session, write_json
+from . import build, fetch_arena, fetch_downloads, fetch_epoch, fetch_hf, fetch_openrouter, fetch_prices, fetch_sec
+from .common import SOURCES_DIR, load_config, now_iso, redact, session, today, write_json
 
 FETCHERS = {
     "epoch_benchmarks": fetch_epoch.fetch_benchmarks,
@@ -19,6 +20,7 @@ FETCHERS = {
     "prices": fetch_prices.fetch,
     "downloads": fetch_downloads.fetch,
     "huggingface": fetch_hf.fetch,
+    "openrouter": fetch_openrouter.fetch,
 }
 
 
@@ -42,11 +44,19 @@ def validate(name, res, cfg):
     elif name == "sec":
         checks = [(c["company"] + " " + k, len(c[k]["quarters"]), 4) for c in res["companies"] for k in ("revenue", "capex")]
     elif name == "prices":
-        checks = [("prices found", sum(1 for r in res["rows"] if r.get("key")), n_labs - 2)]
+        checks = [("prices found", sum(1 for r in res["rows"] if r.get("key")), n_labs - 2),
+                  ("context lengths", sum(1 for r in res["rows"] if r.get("context_tokens")), n_labs - 2)]
     elif name == "downloads":
         checks = [(f"{r['lab']} {p}", v, 1) for r in res["rows"] for p, v in list(r["pypi"].items()) + list(r["npm"].items())]
     elif name == "huggingface":
         checks = [(f"HF org {org}", n, 1) for r in res["rows"] for org, n in r["models_per_org"].items()]
+    elif name == "openrouter":
+        lo, hi = res["daily_share_sum_range"]
+        age = (today() - dt.date.fromisoformat(res["last_day"])).days
+        checks = [("days", res["days"], 30), ("days with an 'other' row", res["days_with_other"], res["days"]),
+                  ("daily shares sum to 1", int(abs(lo - 1) < 0.001 and abs(hi - 1) < 0.001), 1),
+                  ("last day is at most 3 days old", int(age <= 3), 1),
+                  ("token share labs", sum(1 for r in res["rows"] if r["share"]), 5)]
     bad = [f"{label}: {got} < {need}" for label, got, need in checks if (got or 0) < need]
     if bad:
         raise ValueError("validation failed: " + "; ".join(bad))
