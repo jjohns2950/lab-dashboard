@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:05:13+00:00",
+ "generated_at": "2026-12-25T23:03:47+00:00",
  "labs": [
   {
    "id": "openai",
@@ -24,14 +24,14 @@
     "date": "2026-12-21"
    },
    "arena": {
-    "value": 1552.138631121546,
+    "value": 1551.563928533007,
     "rank": 1,
     "model": "GPT-6.3 Astra (Max)",
     "ci": [
-     1542.175470987331,
-     1562.101791255761
+     1541.621856054706,
+     1561.506001011308
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    "releases_12m": {
     "value": 22,
@@ -67,24 +67,24 @@
     "provider": "openai"
    },
    "sdk_week": {
-    "value": 163356086,
+    "value": 160421530,
     "pypi": {
-     "openai": 97501271
+     "openai": 96345474
     },
     "npm": {
-     "openai": 65854815
+     "openai": 64076056
     }
    },
    "hf_30d": {
-    "value": 48032970,
+    "value": 48242445,
     "models": 39,
-    "likes": 32140,
+    "likes": 32168,
     "orgs": [
      "openai"
     ],
     "top": {
      "id": "openai/clip-vit-base-patch32",
-     "downloads": 14604462
+     "downloads": 14450909
     }
    },
    "valuation": {
@@ -129,14 +129,14 @@
     "date": "2026-11-09"
    },
    "arena": {
-    "value": 1505.3260741972804,
+    "value": 1505.2851623440074,
     "rank": 6,
     "model": "Claude Fable 5.2 (Max)",
     "ci": [
-     1498.3572515042347,
-     1512.294896890326
+     1498.3376859425587,
+     1512.2326387454561
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    "releases_12m": {
     "value": 11,
@@ -161,12 +161,12 @@
     "provider": "anthropic"
    },
    "sdk_week": {
-    "value": 137269890,
+    "value": 135179463,
     "pypi": {
-     "anthropic": 53044305
+     "anthropic": 52032311
     },
     "npm": {
-     "@anthropic-ai/sdk": 84225585
+     "@anthropic-ai/sdk": 83147152
     }
    },
    "valuation": {
@@ -214,14 +214,14 @@
     "date": "2026-11-18"
    },
    "arena": {
-    "value": 1528.271964584555,
+    "value": 1528.6040757822723,
     "rank": 2,
     "model": "Gemini 4 Carbon (High)",
     "ci": [
-     1521.8973633982803,
-     1534.6465657708295
+     1522.2696389653183,
+     1534.9385125992264
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    "releases_12m": {
     "value": 10,
@@ -245,24 +245,24 @@
     "provider": "gemini"
    },
    "sdk_week": {
-    "value": 78327381,
+    "value": 76340991,
     "pypi": {
-     "google-genai": 41146900
+     "google-genai": 39855177
     },
     "npm": {
-     "@google/genai": 37180481
+     "@google/genai": 36485814
     }
    },
    "hf_30d": {
-    "value": 49251097,
+    "value": 49001002,
     "models": 1145,
-    "likes": 92091,
+    "likes": 92206,
     "orgs": [
      "google"
     ],
     "top": {
      "id": "google/gemma-4-31B-it",
-     "downloads": 4571829
+     "downloads": 4481551
     }
    }
   },
@@ -289,14 +289,14 @@
     "date": "2026-10-12"
    },
    "arena": {
-    "value": 1513.257694834145,
+    "value": 1514.7963102120937,
     "rank": 5,
     "model": "Muse Wonder (Max)",
     "ci": [
-     1508.0826492282752,
-     1518.432740440015
+     1509.6278764458066,
+     1519.9647439783805
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    "releases_12m": {
     "value": 6,
@@ -316,25 +316,25 @@
     "provider": "meta"
    },
    "sdk_week": {
-    "value": 56444,
+    "value": 54174,
     "pypi": {
-     "llama-api-client": 55529
+     "llama-api-client": 53344
     },
     "npm": {
-     "llama-api-client": 915
+     "llama-api-client": 830
     }
    },
    "hf_30d": {
-    "value": 60265120,
+    "value": 60242331,
     "models": 2445,
-    "likes": 134772,
+    "likes": 135175,
     "orgs": [
      "meta-llama",
      "facebook"
     ],
     "top": {
      "id": "facebook/contriever",
-     "downloads": 8143625
+     "downloads": 8146364
     }
    }
   },
@@ -361,14 +361,14 @@
     "date": "2026-08-12"
    },
    "arena": {
-    "value": 1475.0930488250892,
-    "rank": 43,
+    "value": 1474.9726470382357,
+    "rank": 46,
     "model": "Grok 4.20 Beta 1",
     "ci": [
-     1470.50193389821,
-     1479.6841637519688
+     1470.3810274529778,
+     1479.5642666234933
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    "releases_12m": {
     "value": 3,
@@ -385,14 +385,14 @@
     "provider": "xai"
    },
    "sdk_week": {
-    "value": 876009,
+    "value": 812985,
     "pypi": {
-     "xai-sdk": 876009
+     "xai-sdk": 812985
     },
     "npm": {}
    },
    "hf_30d": {
-    "value": 6035,
+    "value": 5537,
     "models": 2,
     "likes": 3683,
     "orgs": [
@@ -400,7 +400,7 @@
     ],
     "top": {
      "id": "xai-org/grok-2",
-     "downloads": 3335
+     "downloads": 3288
     }
    },
    "valuation": {
@@ -445,14 +445,14 @@
     "date": "2026-12-17"
    },
    "arena": {
-    "value": 1441.5680475365677,
-    "rank": 106,
+    "value": 1443.223412683312,
+    "rank": 103,
     "model": "Mistral 5 Flash (max)",
     "ci": [
-     1431.0844123982677,
-     1452.0516826748676
+     1433.082838822809,
+     1453.3639865438151
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    "releases_12m": {
     "value": 4,
@@ -470,24 +470,24 @@
     "provider": "mistral"
    },
    "sdk_week": {
-    "value": 8163455,
+    "value": 7885557,
     "pypi": {
-     "mistralai": 3158663
+     "mistralai": 2969363
     },
     "npm": {
-     "@mistralai/mistralai": 5004792
+     "@mistralai/mistralai": 4916194
     }
    },
    "hf_30d": {
-    "value": 8882242,
+    "value": 8914207,
     "models": 88,
-    "likes": 50032,
+    "likes": 50166,
     "orgs": [
      "mistralai"
     ],
     "top": {
      "id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
-     "downloads": 1465211
+     "downloads": 1490069
     }
    },
    "valuation": {
@@ -532,14 +532,14 @@
     "date": "2026-10-17"
    },
    "arena": {
-    "value": 1463.9649431040668,
-    "rank": 66,
+    "value": 1463.946964232151,
+    "rank": 68,
     "model": "DeepSeek-V4-Pro (High, 20260813)",
     "ci": [
-     1457.2811159569708,
-     1470.6487702511631
+     1457.2620291795458,
+     1470.6318992847562
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    "releases_12m": {
     "value": 4,
@@ -557,15 +557,15 @@
     "provider": "deepseek"
    },
    "hf_30d": {
-    "value": 25867526,
+    "value": 25601917,
     "models": 107,
-    "likes": 91224,
+    "likes": 91354,
     "orgs": [
      "deepseek-ai"
     ],
     "top": {
      "id": "deepseek-ai/DeepSeek-V3.2",
-     "downloads": 13913303
+     "downloads": 13714879
     }
    },
    "valuation": {
@@ -610,14 +610,14 @@
     "date": "2026-11-16"
    },
    "arena": {
-    "value": 1484.722993763806,
-    "rank": 28,
+    "value": 1484.8674074754485,
+    "rank": 30,
     "model": "Qwen3.8-Max",
     "ci": [
-     1480.566846127891,
-     1488.879141399721
+     1480.7162196111094,
+     1489.0185953397877
     ],
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    "releases_12m": {
     "value": 13,
@@ -644,23 +644,23 @@
     "provider": "dashscope"
    },
    "sdk_week": {
-    "value": 356821,
+    "value": 357213,
     "pypi": {
-     "dashscope": 356821
+     "dashscope": 357213
     },
     "npm": {}
    },
    "hf_30d": {
-    "value": 194186713,
+    "value": 193075448,
     "models": 545,
-    "likes": 170881,
+    "likes": 171129,
     "orgs": [
      "Qwen",
      "Alibaba-NLP"
     ],
     "top": {
      "id": "Alibaba-NLP/gte-multilingual-base",
-     "downloads": 17040404
+     "downloads": 17061333
     }
    }
   }
@@ -9122,481 +9122,961 @@
    "date": "2026-12-24",
    "lab": "openai",
    "kpi": "eci",
-   "value": 177.25
+   "value": "177.25"
   },
   {
    "date": "2026-12-24",
    "lab": "openai",
    "kpi": "arena",
-   "value": 1552.138631121546
+   "value": "1552.138631121546"
   },
   {
    "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "gpqa_diamond",
+   "value": "0.9684343434343434"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "frontiermath_t4",
+   "value": "1.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "releases_12m",
+   "value": "22"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "price_input",
+   "value": "8.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "price_output",
+   "value": "40.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "sdk_week",
+   "value": "163356086"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "hf_30d",
+   "value": "48032970"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "valuation",
+   "value": "1250000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "openai",
+   "kpi": "revenue",
+   "value": "50000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "eci",
+   "value": "174.7"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "arena",
+   "value": "1505.3260741972804"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "gpqa_diamond",
+   "value": "0.9558080808080808"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "frontiermath_t4",
+   "value": "1.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "releases_12m",
+   "value": "11"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "price_input",
+   "value": "8.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "price_output",
+   "value": "40.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "sdk_week",
+   "value": "137269890"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "valuation",
+   "value": "1500000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "anthropic",
+   "kpi": "revenue",
+   "value": "81000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "eci",
+   "value": "170.89"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "arena",
+   "value": "1528.271964584555"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "gpqa_diamond",
+   "value": "0.9678030303030303"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "frontiermath_t4",
+   "value": "0.975609756097561"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "releases_12m",
+   "value": "10"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "price_input",
+   "value": "3.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "price_output",
+   "value": "15.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "sdk_week",
+   "value": "78327381"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "google",
+   "kpi": "hf_30d",
+   "value": "49251097"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "eci",
+   "value": "161.66"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "arena",
+   "value": "1513.257694834145"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "gpqa_diamond",
+   "value": "0.922979797979798"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "frontiermath_t4",
+   "value": "0.7073170731707317"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "releases_12m",
+   "value": "6"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "price_input",
+   "value": "4.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "price_output",
+   "value": "20.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "sdk_week",
+   "value": "56444"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "meta",
+   "kpi": "hf_30d",
+   "value": "60265120"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "eci",
+   "value": "157.62"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "arena",
+   "value": "1475.0930488250892"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "gpqa_diamond",
+   "value": "0.9400252525252525"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "frontiermath_t4",
+   "value": "0.3170731707317073"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "releases_12m",
+   "value": "3"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "price_input",
+   "value": "2.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "price_output",
+   "value": "6.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "sdk_week",
+   "value": "876009"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "hf_30d",
+   "value": "6035"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "valuation",
+   "value": "230000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "xai",
+   "kpi": "revenue",
+   "value": "428000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "eci",
+   "value": "160.13"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "arena",
+   "value": "1441.5680475365677"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "gpqa_diamond",
+   "value": "0.9362373737373737"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "frontiermath_t4",
+   "value": "0.5609756097560976"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "releases_12m",
+   "value": "4"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "price_input",
+   "value": "0.7"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "price_output",
+   "value": "2.1"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "sdk_week",
+   "value": "8163455"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "hf_30d",
+   "value": "8882242"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "valuation",
+   "value": "24000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "mistral",
+   "kpi": "revenue",
+   "value": "1000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "eci",
+   "value": "158.75"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "arena",
+   "value": "1463.9649431040668"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "gpqa_diamond",
+   "value": "0.9318181818181818"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "frontiermath_t4",
+   "value": "0.43902439024390244"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "releases_12m",
+   "value": "4"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "price_input",
+   "value": "0.3"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "price_output",
+   "value": "1.2"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "hf_30d",
+   "value": "25867526"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "valuation",
+   "value": "90000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "deepseek",
+   "kpi": "revenue",
+   "value": "1000000000.0"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "eci",
+   "value": "159.55"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "arena",
+   "value": "1484.722993763806"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "gpqa_diamond",
+   "value": "0.9400252525252525"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "frontiermath_t4",
+   "value": "0.5365853658536586"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "releases_12m",
+   "value": "13"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "price_input",
+   "value": "1.5"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "price_output",
+   "value": "4.5"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "sdk_week",
+   "value": "356821"
+  },
+  {
+   "date": "2026-12-24",
+   "lab": "alibaba",
+   "kpi": "hf_30d",
+   "value": "194186713"
+  },
+  {
+   "date": "2026-12-25",
+   "lab": "openai",
+   "kpi": "eci",
+   "value": 177.25
+  },
+  {
+   "date": "2026-12-25",
+   "lab": "openai",
+   "kpi": "arena",
+   "value": 1551.563928533007
+  },
+  {
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "gpqa_diamond",
    "value": 0.9684343434343434
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "frontiermath_t4",
    "value": 1.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "releases_12m",
    "value": 22
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "price_input",
    "value": 8.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "price_output",
    "value": 40.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "sdk_week",
-   "value": 163356086
+   "value": 160421530
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "hf_30d",
-   "value": 48032970
+   "value": 48242445
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "valuation",
    "value": 1250000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "openai",
    "kpi": "revenue",
    "value": 50000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "eci",
    "value": 174.7
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "arena",
-   "value": 1505.3260741972804
+   "value": 1505.2851623440074
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "gpqa_diamond",
    "value": 0.9558080808080808
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "frontiermath_t4",
    "value": 1.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "releases_12m",
    "value": 11
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "price_input",
    "value": 8.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "price_output",
    "value": 40.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "sdk_week",
-   "value": 137269890
+   "value": 135179463
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "valuation",
    "value": 1500000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "anthropic",
    "kpi": "revenue",
    "value": 81000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "eci",
    "value": 170.89
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "arena",
-   "value": 1528.271964584555
+   "value": 1528.6040757822723
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "gpqa_diamond",
    "value": 0.9678030303030303
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "frontiermath_t4",
    "value": 0.975609756097561
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "releases_12m",
    "value": 10
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "price_input",
    "value": 3.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "price_output",
    "value": 15.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "sdk_week",
-   "value": 78327381
+   "value": 76340991
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "google",
    "kpi": "hf_30d",
-   "value": 49251097
+   "value": 49001002
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "eci",
    "value": 161.66
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "arena",
-   "value": 1513.257694834145
+   "value": 1514.7963102120937
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "gpqa_diamond",
    "value": 0.922979797979798
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "frontiermath_t4",
    "value": 0.7073170731707317
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "releases_12m",
    "value": 6
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "price_input",
    "value": 4.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "price_output",
    "value": 20.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "sdk_week",
-   "value": 56444
+   "value": 54174
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "meta",
    "kpi": "hf_30d",
-   "value": 60265120
+   "value": 60242331
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "eci",
    "value": 157.62
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "arena",
-   "value": 1475.0930488250892
+   "value": 1474.9726470382357
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "gpqa_diamond",
    "value": 0.9400252525252525
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "frontiermath_t4",
    "value": 0.3170731707317073
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "releases_12m",
    "value": 3
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "price_input",
    "value": 2.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "price_output",
    "value": 6.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "sdk_week",
-   "value": 876009
+   "value": 812985
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "hf_30d",
-   "value": 6035
+   "value": 5537
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "valuation",
    "value": 230000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "xai",
    "kpi": "revenue",
    "value": 428000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "eci",
    "value": 160.13
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "arena",
-   "value": 1441.5680475365677
+   "value": 1443.223412683312
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "gpqa_diamond",
    "value": 0.9362373737373737
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "frontiermath_t4",
    "value": 0.5609756097560976
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "releases_12m",
    "value": 4
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "price_input",
    "value": 0.7
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "price_output",
    "value": 2.1
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "sdk_week",
-   "value": 8163455
+   "value": 7885557
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "hf_30d",
-   "value": 8882242
+   "value": 8914207
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "valuation",
    "value": 24000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "mistral",
    "kpi": "revenue",
    "value": 1000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "eci",
    "value": 158.75
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "arena",
-   "value": 1463.9649431040668
+   "value": 1463.946964232151
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "gpqa_diamond",
    "value": 0.9318181818181818
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "frontiermath_t4",
    "value": 0.43902439024390244
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "releases_12m",
    "value": 4
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "price_input",
    "value": 0.3
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "price_output",
    "value": 1.2
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "hf_30d",
-   "value": 25867526
+   "value": 25601917
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "valuation",
    "value": 90000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "deepseek",
    "kpi": "revenue",
    "value": 1000000000.0
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "eci",
    "value": 159.55
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "arena",
-   "value": 1484.722993763806
+   "value": 1484.8674074754485
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "gpqa_diamond",
    "value": 0.9400252525252525
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "frontiermath_t4",
    "value": 0.5365853658536586
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "releases_12m",
    "value": 13
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "price_input",
    "value": 1.5
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "price_output",
    "value": 4.5
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "sdk_week",
-   "value": 356821
+   "value": 357213
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lab": "alibaba",
    "kpi": "hf_30d",
-   "value": 194186713
+   "value": 193075448
   }
  ],
  "sources": {
@@ -9605,8 +10085,8 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-24T23:05:10+00:00",
-   "as_of": "2026-12-24",
+   "fetched_at": "2026-12-25T23:03:43+00:00",
+   "as_of": "2026-12-25",
    "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
   },
   "epoch_models": {
@@ -9614,8 +10094,8 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-24T23:05:10+00:00",
-   "as_of": "2026-12-24",
+   "fetched_at": "2026-12-25T23:03:43+00:00",
+   "as_of": "2026-12-25",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
   "epoch_companies": {
@@ -9623,8 +10103,8 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-24T23:05:10+00:00",
-   "as_of": "2026-12-24",
+   "fetched_at": "2026-12-25T23:03:43+00:00",
+   "as_of": "2026-12-25",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
   "arena": {
@@ -9632,8 +10112,8 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-24T23:05:10+00:00",
-   "as_of": "2026-12-23",
+   "fetched_at": "2026-12-25T23:03:43+00:00",
+   "as_of": "2026-12-24",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
   "sec": {
@@ -9641,7 +10121,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-24T23:05:11+00:00",
+   "fetched_at": "2026-12-25T23:03:44+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
   },
@@ -9650,7 +10130,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-24T23:05:11+00:00",
+   "fetched_at": "2026-12-25T23:03:44+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -9659,8 +10139,8 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-24T23:05:12+00:00",
-   "as_of": "2026-12-23",
+   "fetched_at": "2026-12-25T23:03:45+00:00",
+   "as_of": "2026-12-24",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
   "huggingface": {
@@ -9668,58 +10148,58 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-24T23:05:13+00:00",
+   "fetched_at": "2026-12-25T23:03:47+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-24T23:05:09+00:00",
+   "last_attempt": "2026-12-25T23:03:42+00:00",
    "ok": true,
-   "last_success": "2026-12-24T23:05:09+00:00",
+   "last_success": "2026-12-25T23:03:42+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-24T23:05:10+00:00",
+   "last_attempt": "2026-12-25T23:03:43+00:00",
    "ok": true,
-   "last_success": "2026-12-24T23:05:10+00:00",
+   "last_success": "2026-12-25T23:03:43+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-24T23:05:10+00:00",
+   "last_attempt": "2026-12-25T23:03:43+00:00",
    "ok": true,
-   "last_success": "2026-12-24T23:05:10+00:00",
+   "last_success": "2026-12-25T23:03:43+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-24T23:05:10+00:00",
+   "last_attempt": "2026-12-25T23:03:43+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-24T23:05:10+00:00"
+   "last_success": "2026-12-25T23:03:43+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-24T23:05:10+00:00",
+   "last_attempt": "2026-12-25T23:03:43+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-24T23:05:10+00:00"
+   "last_success": "2026-12-25T23:03:43+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-24T23:05:11+00:00",
+   "last_attempt": "2026-12-25T23:03:44+00:00",
    "ok": true,
-   "last_success": "2026-12-24T23:05:11+00:00",
+   "last_success": "2026-12-25T23:03:44+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-24T23:05:11+00:00",
+   "last_attempt": "2026-12-25T23:03:44+00:00",
    "ok": true,
-   "last_success": "2026-12-24T23:05:11+00:00",
+   "last_success": "2026-12-25T23:03:44+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-24T23:05:12+00:00",
+   "last_attempt": "2026-12-25T23:03:45+00:00",
    "ok": true,
-   "last_success": "2026-12-24T23:05:12+00:00",
+   "last_success": "2026-12-25T23:03:45+00:00",
    "error": null
   }
  }

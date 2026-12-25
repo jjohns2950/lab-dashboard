@@ -4,74 +4,74 @@
   "url": "https://pypistats.org/",
   "license": "Free public data; no license published",
   "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-  "fetched_at": "2026-12-24T23:05:12+00:00",
-  "as_of": "2026-12-23",
+  "fetched_at": "2026-12-25T23:03:45+00:00",
+  "as_of": "2026-12-24",
   "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
  },
  "rows": [
   {
    "lab": "openai",
    "pypi": {
-    "openai": 97501271
+    "openai": 96345474
    },
    "npm": {
-    "openai": 65854815
+    "openai": 64076056
    },
-   "pypi_week": 97501271,
-   "npm_week": 65854815
+   "pypi_week": 96345474,
+   "npm_week": 64076056
   },
   {
    "lab": "anthropic",
    "pypi": {
-    "anthropic": 53044305
+    "anthropic": 52032311
    },
    "npm": {
-    "@anthropic-ai/sdk": 84225585
+    "@anthropic-ai/sdk": 83147152
    },
-   "pypi_week": 53044305,
-   "npm_week": 84225585
+   "pypi_week": 52032311,
+   "npm_week": 83147152
   },
   {
    "lab": "google",
    "pypi": {
-    "google-genai": 41146900
+    "google-genai": 39855177
    },
    "npm": {
-    "@google/genai": 37180481
+    "@google/genai": 36485814
    },
-   "pypi_week": 41146900,
-   "npm_week": 37180481
+   "pypi_week": 39855177,
+   "npm_week": 36485814
   },
   {
    "lab": "meta",
    "pypi": {
-    "llama-api-client": 55529
+    "llama-api-client": 53344
    },
    "npm": {
-    "llama-api-client": 915
+    "llama-api-client": 830
    },
-   "pypi_week": 55529,
-   "npm_week": 915
+   "pypi_week": 53344,
+   "npm_week": 830
   },
   {
    "lab": "xai",
    "pypi": {
-    "xai-sdk": 876009
+    "xai-sdk": 812985
    },
    "npm": {},
-   "pypi_week": 876009,
+   "pypi_week": 812985,
    "npm_week": null
   },
   {
    "lab": "mistral",
    "pypi": {
-    "mistralai": 3158663
+    "mistralai": 2969363
    },
    "npm": {
-    "@mistralai/mistralai": 5004792
+    "@mistralai/mistralai": 4916194
    },
-   "pypi_week": 3158663,
-   "npm_week": 5004792
+   "pypi_week": 2969363,
+   "npm_week": 4916194
   },
   {
    "lab": "deepseek",
@@ -83,10 +83,10 @@
   {
    "lab": "alibaba",
    "pypi": {
-    "dashscope": 356821
+    "dashscope": 357213
    },
    "npm": {},
-   "pypi_week": 356821,
+   "pypi_week": 357213,
    "npm_week": null
   }
  ]
