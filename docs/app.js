@@ -2,12 +2,15 @@
 (function () {
   "use strict";
 
-  var SLOT = { openai: 1, anthropic: 2, google: 3, meta: 4, xai: 5, mistral: 6, deepseek: 7, alibaba: 8 };
+  // Two letters inside each dot, so a lab is never identified by color alone.
+  var ABBR = { openai: "OA", anthropic: "An", google: "Go", meta: "Me", xai: "xA", mistral: "Mi", deepseek: "DS", alibaba: "Al" };
+  var SHORT_NAME = { google: "Google", mistral: "Mistral", alibaba: "Alibaba" };
   var NS = "http://www.w3.org/2000/svg";
   var tip = document.getElementById("tip");
-  var root = document.querySelector(".viz-root");
 
-  function color(id) { return getComputedStyle(root).getPropertyValue("--s" + (SLOT[id] || 1)).trim(); }
+  function color(id) { return "var(--t-" + id + ")"; }       // tiles, dots, swatches
+  function lineColor(id) { return "var(--s-" + id + ")"; }   // lines on the page ground
+  function short(l) { return SHORT_NAME[l.id] || l.name; }
   function el(tag, attrs, parent) {
     var n = document.createElementNS(NS, tag);
     for (var k in attrs) n.setAttribute(k, attrs[k]);
@@ -24,7 +27,7 @@
   var compact = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 });
   var fmt = {
     num: function (v) { return v == null ? "–" : compact.format(v); },
-    usd: function (v) { return v == null ? "–" : "$" + compact.format(v); },
+    usd: function (v) { return v == null ? "–" : "$" + (v >= 1e12 ? (v / 1e12).toFixed(2).replace(/\.?0+$/, "") + "T" : compact.format(v)); },
     pct: function (v) { return v == null ? "–" : (v * 100).toFixed(1) + "%"; },
     eci: function (v) { return v == null ? "–" : v.toFixed(1); },
     tok: function (v) { return v == null ? "–" : v >= 1e6 ? (v / 1e6).toFixed(2) + "M" : Math.round(v / 1e3) + "K"; },
@@ -59,64 +62,151 @@
   }
   function hideTip() { tip.hidden = true; }
 
-  /* ---------- horizontal bar chart (one measure, labs as rows) ---------- */
-  function barChart(target, labs, get, opts) {
+  function bindTip(node, rows, title) {
+    var on = function (e) { showTip(e, rows(), title); };
+    node.addEventListener("pointermove", on);
+    node.addEventListener("focus", on);
+    node.addEventListener("click", on);
+    node.addEventListener("pointerleave", hideTip);
+    node.addEventListener("blur", hideTip);
+  }
+  // a tap leaves the tooltip open; the next tap elsewhere, a scroll or Escape closes it
+  document.addEventListener("pointerdown", hideTip);
+  window.addEventListener("scroll", hideTip, { passive: true });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") hideTip(); });
+
+  /* ---------- lab tiles ---------- */
+  function bestSoFar(data) {
+    var series = {};
+    data.labs.forEach(function (l) { series[l.id] = []; });
+    data.eci_series.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; }).forEach(function (r) {
+      var s = series[r.lab];
+      if (s && (!s.length || r.eci > s[s.length - 1].v)) s.push({ d: r.date, v: r.eci, m: r.model });
+    });
+    return series;
+  }
+  // [time, value] corners of a step line from t0 to t1, starting at the best score already held at t0
+  function steps(s, t0, t1) {
+    var pts = [], cur = null;
+    s.forEach(function (p) {
+      var t = Date.parse(p.d);
+      if (t > t0) {
+        if (cur != null) { if (!pts.length) pts.push([t0, cur]); pts.push([t, cur]); }
+        pts.push([t, p.v]);
+      }
+      cur = p.v;
+    });
+    if (cur != null) { if (!pts.length) pts.push([t0, cur]); pts.push([t1, cur]); }
+    return pts;
+  }
+  function byCapability(labs) {
+    return labs.slice().sort(function (a, b) { return ((b.eci || {}).value || 0) - ((a.eci || {}).value || 0) || a.name.localeCompare(b.name); });
+  }
+  function tiles(data) {
+    var node = document.getElementById("tiles");
+    node.textContent = "";
+    var series = bestSoFar(data), t0 = Date.parse("2025-01-01"), t1 = Date.parse(data.generated_at), W = 300, H = 88, lo = 100, hi = 185;
+    byCapability(data.labs).forEach(function (l) {
+      var box = h("article", null, node, "tile"), e = l.eci || {};
+      box.style.background = color(l.id);
+      h("h2", short(l), box);
+      var big = h("div", null, box, "big"), parts = e.value == null ? ["–"] : fmt.eci(e.value).split(".");
+      big.appendChild(document.createTextNode(parts[0]));
+      if (parts[1]) h("small", "." + parts[1], big);
+      h("p", e.model ? e.model + ", " + monthYear(e.date) : "No score yet", box);
+      var dl = h("dl", null, box);
+      var row = function (k, v) { h("dt", k, dl); h("dd", v, dl); };
+      row("Arena rank", l.arena && l.arena.rank ? String(l.arena.rank) : "–");
+      row("Revenue" + (l.revenue && monthsOld(l.revenue.date) > 6 ? ", " + monthYear(l.revenue.date) : ""),
+          l.revenue ? fmt.usd(l.revenue.value) : data.sources.epoch_companies ? "n/a" : "–");
+      row("Output price", l.price ? fmt.price(l.price.output) : "–");
+      var pts = steps(series[l.id], t0, t1);
+      if (!pts.length) return;
+      var svg = el("svg", { viewBox: "0 0 " + W + " " + H, preserveAspectRatio: "none", "aria-hidden": "true" }, box);
+      var d = pts.map(function (q, i) {
+        return (i ? "L" : "M") + ((q[0] - t0) / (t1 - t0) * W).toFixed(1) + "," + Math.min(H, (hi - q[1]) / (hi - lo) * H).toFixed(1);
+      }).join("");
+      el("path", { d: d + "V" + H + "H" + ((pts[0][0] - t0) / (t1 - t0) * W).toFixed(1) + "Z", fill: "#111", opacity: 0.16 }, svg);
+      el("path", { d: d, fill: "none", stroke: "#111", "stroke-width": 3, "vector-effect": "non-scaling-stroke" }, svg);
+    });
+    credit("tiles-src", ["epoch_benchmarks", "epoch_companies", "arena", "prices"]);
+  }
+  // "Sources: Epoch AI (Dec 25, 2026), ..." for text blocks outside the strips
+  function credit(id, keys) {
+    var seen = {}, out = [];
+    keys.forEach(function (k) {
+      var s = DATA.sources[k];
+      if (!s) return;
+      var t = SHORT[k] + " (" + (s.as_of ? "" : "fetched ") + fmt.date(s.as_of || s.fetched_at) + ")";
+      if (!seen[t]) { seen[t] = 1; out.push(t); }
+    });
+    document.getElementById(id).textContent = out.length ? (out.length > 1 ? "Sources: " : "Source: ") + out.join(", ") + "." : "";
+  }
+
+  /* ---------- strip: one measure, one dot per lab, lowest to highest ---------- */
+  var DOT = 32;
+  function names(rows) {
+    var n = rows.map(function (r) { return short(r.lab); });
+    return n.length < 2 ? n.join("") : n.slice(0, -1).join(", ") + " and " + n[n.length - 1];
+  }
+  function stripChart(target, labs, get, opts) {
     var node = document.getElementById(target);
     node.textContent = "";
     var rows = labs.map(function (l) { return { lab: l, v: get(l) }; });
-    var have = rows.filter(function (r) { return r.v && r.v.value != null; }).sort(function (a, b) { return (b.v.value - a.v.value) || a.lab.name.localeCompare(b.lab.name); });
+    var have = rows.filter(function (r) { return r.v && r.v.value != null; })
+      .sort(function (a, b) { return (a.v.value - b.v.value) || a.lab.name.localeCompare(b.lab.name); });
     var missing = rows.filter(function (r) { return !(r.v && r.v.value != null); });
-    var all = have.concat(opts.hideMissing ? [] : missing);
-    var W = 348, labelW = 114, valW = 62, rowH = 28, barH = 16, top = 4;
-    var H = top + all.length * rowH + 4;
-    var svg = el("svg", { viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": opts.title || target }, node);
-    var max = opts.max != null ? opts.max : Math.max.apply(null, have.map(function (r) { return opts.range ? opts.range(r.v)[1] : r.v.value; }).concat([0]));
-    var min = opts.min || 0;
-    var plotW = W - labelW - valW;
-    function sx(v) { return Math.max(2, (v - min) / ((max - min) || 1) * plotW); }
-    el("line", { x1: labelW, x2: labelW, y1: 0, y2: H, "class": "axis" }, svg);
-    all.forEach(function (r, i) {
-      var y = top + i * rowH;
-      var t = el("text", { x: labelW - 8, y: y + rowH / 2 + 4, "text-anchor": "end", "class": "lbl" }, svg);
-      t.textContent = opts.rowLabel && r.v && r.v.value != null ? opts.rowLabel(r.lab, r.v) : r.lab.name;
-      if (!(r.v && r.v.value != null)) {
-        var m = el("text", { x: labelW + 8, y: y + rowH / 2 + 4, "class": "muted" }, svg);
-        m.textContent = opts.missingText || "no data";
-        return;
+    if (have.length) {
+      var line = h("div", null, node, opts.range ? "line ranged" : "line");
+      var lows = have.map(function (r) { return opts.range ? opts.range(r.v)[0] : r.v.value; });
+      var highs = have.map(function (r) { return opts.range ? opts.range(r.v)[1] : r.v.value; });
+      var lo = Math.min.apply(null, lows), hi = Math.max.apply(null, highs);
+      var pos = function (v) { return hi > lo ? (v - lo) / (hi - lo) * 100 : 50; };
+      var gap = (DOT + 1) / (line.clientWidth || 600) * 100;
+      var lanes = [];   // rightmost dot in each lane; a dot that would overlap drops to the next lane
+      have.forEach(function (r) {
+        var x = pos(r.v.value), k = 0;
+        if (opts.range) k = lanes.length;
+        else while (k < lanes.length && x - lanes[k] < gap) k++;
+        lanes[k] = x;
+        if (opts.range) {
+          var rg = opts.range(r.v), band = h("span", null, line, "band");
+          band.style.cssText = "left:" + pos(rg[0]) + "%;width:" + (pos(rg[1]) - pos(rg[0])) + "%;top:" + k * DOT + "px";
+          band.style.background = color(r.lab.id);
+          // the value sits beside the band, on whichever side has room
+          var tag = h("span", opts.label(r.v), line, "tag"), right = pos(rg[1]) < 75;
+          tag.style.top = k * DOT + "px";
+          tag.style[right ? "left" : "right"] = "calc(" + (right ? pos(rg[1]) : 100 - pos(rg[0])) + "% + 10px)";
+        }
+        var b = h("button", ABBR[r.lab.id] || r.lab.name.slice(0, 2), line, "dot");
+        b.type = "button";
+        b.style.left = x + "%"; b.style.top = k * DOT + "px"; b.style.background = color(r.lab.id);
+        b.setAttribute("aria-label", r.lab.name + ": " + opts.label(r.v));
+        bindTip(b, function () { return opts.tip ? opts.tip(r.lab, r.v) : [{ value: opts.label(r.v), label: r.lab.name, color: color(r.lab.id) }]; }, opts.title);
+      });
+      line.style.height = lanes.length * DOT + "px";
+      if (!opts.range) {
+        var min = have[0].v, max = have[have.length - 1].v;
+        var at = function (v) { return have.filter(function (r) { return r.v.value === v.value; }); };
+        var ends = h("div", null, node, "ends");
+        if (max.value > min.value) h("span", names(at(min)) + " " + opts.label(min), ends);
+        h("span", names(at(max)) + " " + opts.label(max), ends);
       }
-      var w = sx(r.v.value), y0 = y + (rowH - barH) / 2, rr = Math.min(4, w / 2);
-      // square at the baseline, 4px rounded data-end
-      var d = "M" + labelW + "," + y0 + "h" + (w - rr) + "a" + rr + "," + rr + " 0 0 1 " + rr + "," + rr +
-              "v" + (barH - 2 * rr) + "a" + rr + "," + rr + " 0 0 1 " + (-rr) + "," + rr + "h" + (-(w - rr)) + "z";
-      var bar = el("path", { d: d, fill: color(r.lab.id), "class": "bar", tabindex: "0" }, svg);
-      var end = w;
-      if (opts.range) {
-        var rg = opts.range(r.v), x0 = labelW + sx(rg[0]), x1 = labelW + sx(rg[1]), ym = y + rowH / 2;
-        el("path", { d: "M" + x0 + "," + ym + "H" + x1 + "M" + x0 + "," + (ym - 4) + "v8M" + x1 + "," + (ym - 4) + "v8", fill: "none", "class": "range" }, svg);
-        end = Math.max(w, x1 - labelW);
-      }
-      var v = el("text", { x: labelW + end + 6, y: y + rowH / 2 + 4, "class": "val" }, svg);
-      v.textContent = opts.label(r.v);
-      var tipRows = function () { return opts.tip ? opts.tip(r.lab, r.v) : [{ value: opts.label(r.v), label: r.lab.name, color: color(r.lab.id) }]; };
-      var on = function (e) { showTip(e, tipRows(), opts.title); };
-      bar.addEventListener("pointermove", on);
-      bar.addEventListener("focus", on);
-      bar.addEventListener("pointerleave", hideTip);
-      bar.addEventListener("blur", hideTip);
-      var hit = el("rect", { x: labelW, y: y, width: plotW + valW, height: rowH, fill: "transparent" }, svg);
-      hit.addEventListener("pointermove", on);
-      hit.addEventListener("pointerleave", hideTip);
-    });
-    if (opts.source) caption(node, opts.source, opts.showFetched);
+    }
+    var notes = [];
+    var old = have.filter(function (r) { return opts.dated && monthsOld(r.v.date) > 6; });
+    if (old.length) notes.push("More than six months old: " + old.map(function (r) { return short(r.lab) + " (" + monthYear(r.v.date) + ")"; }).join(", "));
+    if (missing.length && !opts.hideMissing) notes.push(names(missing) + ": " + (opts.missingText || "no data"));
+    if (opts.source) { var c = caption(opts.source); if (c) notes.push(c); }
+    if (notes.length) h("p", notes.join(". ") + ".", node, "cap");
   }
 
   var DATA = null;
-  function caption(node, key, showFetched) {
+  function caption(key) {
     var s = DATA && DATA.sources[key];
-    if (!s) return;
-    var when = s.as_of ? ", data as of " + fmt.date(s.as_of) : showFetched ? ", fetched " + fmt.date(s.fetched_at) : "";
-    var p = h("p", null, node, "cap");
-    p.appendChild(document.createTextNode("Source: " + (SHORT[key] || s.credit) + when));
+    if (!s) return "";
+    var when = s.as_of ? ", data as of " + fmt.date(s.as_of) : ", fetched " + fmt.date(s.fetched_at);
+    return "Source: " + (SHORT[key] || s.credit) + when;
   }
   var SHORT = { epoch_benchmarks: "Epoch AI", epoch_models: "Epoch AI", epoch_companies: "Epoch AI", epoch_compute: "Epoch AI", epoch_hiring: "Epoch AI", arena: "Arena leaderboard",
                 prices: "LiteLLM price file", downloads: "pypistats.org and npm", huggingface: "Hugging Face", openrouter: "OpenRouter", sec: "SEC EDGAR" };
@@ -124,100 +214,89 @@
   function monthsOld(d) { return d ? (Date.now() - Date.parse(d + "T00:00:00Z")) / (1000 * 3600 * 24 * 30.4) : 0; }
   function monthYear(d) { return new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" }); }
 
-  /* ---------- ECI frontier line chart ---------- */
+  /* ---------- capability line chart ---------- */
+  var eciStart = 2025, eciHidden = {};
   function eciChart(data) {
     var node = document.getElementById("eci-chart");
     var legend = document.getElementById("eci-legend");
-    var start = "2023-01-01";
-    var labs = data.labs;
-    var series = {};
-    labs.forEach(function (l) { series[l.id] = []; });
-    data.eci_series.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; }).forEach(function (r) {
-      var s = series[r.lab];
-      if (!s) return;
-      var best = s.length ? s[s.length - 1].v : -Infinity;
-      if (r.eci > best) s.push({ d: r.date, v: r.eci, m: r.model });
-    });
-    var visible = {};
-    labs.forEach(function (l) { visible[l.id] = true; });
-
-    var t0 = Date.parse(start), t1 = Date.parse(data.generated_at);
+    var labs = byCapability(data.labs), series = bestSoFar(data);
+    var t1 = Date.parse(data.generated_at);
     function draw() {
       node.textContent = "";
-      var W = 1100, H = 340, ml = 44, mr = 16, mt = 10, mb = 28;
-      var pts = [];
-      labs.forEach(function (l) { if (visible[l.id]) series[l.id].forEach(function (p) { if (Date.parse(p.d) >= t0) pts.push(p.v); }); });
-      var lo = Math.floor((Math.min.apply(null, pts.length ? pts : [100]) - 5) / 10) * 10;
-      var hi = Math.ceil((Math.max.apply(null, pts.length ? pts : [180]) + 2) / 10) * 10;
-      var svg = el("svg", { viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Capability frontier by lab over time" }, node);
+      var t0 = Date.parse(eciStart + "-01-01");
+      var W = node.clientWidth || 1100, narrow = W < 600, H = narrow ? 420 : 500, ml = 36, mr = narrow ? 128 : 150, mt = 12, mb = 30;
+      var lines = labs.filter(function (l) { return !eciHidden[l.id]; }).map(function (l) { return { lab: l, pts: steps(series[l.id], t0, t1) }; })
+        .filter(function (x) { return x.pts.length; });
+      var vals = [];
+      lines.forEach(function (x) { x.pts.forEach(function (p) { vals.push(p[1]); }); });
+      if (!vals.length) vals = [120, 180];
+      var lo = Math.floor(Math.min.apply(null, vals) / 10) * 10, hi = Math.ceil((Math.max.apply(null, vals) + 1) / 10) * 10;
+      var svg = el("svg", { width: W, height: H, viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Best Epoch Capabilities Index score per lab since " + eciStart }, node);
       function sx(t) { return ml + (t - t0) / (t1 - t0) * (W - ml - mr); }
       function sy(v) { return mt + (hi - v) / (hi - lo) * (H - mt - mb); }
-      for (var g = lo; g <= hi; g += 10) {
+      for (var g = lo; g <= hi; g += hi - lo > 80 ? 20 : 10) {
         el("line", { x1: ml, x2: W - mr, y1: sy(g), y2: sy(g), "class": "gridline" }, svg);
-        var tl = el("text", { x: ml - 8, y: sy(g) + 4, "text-anchor": "end" }, svg); tl.textContent = g;
+        el("text", { x: 0, y: sy(g) + 5, "class": "tick" }, svg).textContent = g;
       }
-      el("line", { x1: ml, x2: W - mr, y1: H - mb, y2: H - mb, "class": "axis" }, svg);
-      for (var yr = 2023; yr <= new Date(t1).getUTCFullYear(); yr++) {
-        var tx = sx(Date.parse(yr + "-01-01"));
-        var xl = el("text", { x: tx, y: H - 8, "text-anchor": "middle" }, svg); xl.textContent = yr;
+      for (var yr = eciStart; yr <= new Date(t1).getUTCFullYear(); yr++) {
+        el("text", { x: sx(Date.parse(yr + "-01-01")), y: H - 6, "class": "tick" }, svg).textContent = yr;
       }
-      // build step paths: value held until the next improvement, extended to today
-      labs.forEach(function (l) {
-        if (!visible[l.id]) return;
-        var s = series[l.id];
-        if (!s.length) return;
-        var before = s.filter(function (p) { return Date.parse(p.d) < t0; });
-        var path = [], cur = before.length ? before[before.length - 1].v : null;
-        if (cur != null) path.push([t0, cur]);
-        s.forEach(function (p) {
-          var t = Date.parse(p.d);
-          if (t < t0) return;
-          if (cur != null) path.push([t, cur]);
-          path.push([t, p.v]);
-          cur = p.v;
-        });
-        if (cur == null) return;
-        path.push([t1, cur]);
-        var d = path.map(function (q, i) { return (i ? "L" : "M") + sx(q[0]).toFixed(1) + "," + sy(q[1]).toFixed(1); }).join("");
-        el("path", { d: d, fill: "none", stroke: color(l.id), "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
-        var last = path[path.length - 1];
-        el("circle", { cx: sx(last[0]), cy: sy(last[1]), r: 4, fill: color(l.id), stroke: "var(--surface-1)", "stroke-width": 2 }, svg);
+      lines.slice().reverse().forEach(function (x) {
+        el("path", { d: x.pts.map(function (q, i) { return (i ? "L" : "M") + sx(q[0]).toFixed(1) + "," + sy(q[1]).toFixed(1); }).join(""),
+          fill: "none", stroke: lineColor(x.lab.id), "stroke-width": narrow ? 2.5 : 3.5, "stroke-linejoin": "round" }, svg);
       });
-      // crosshair + one tooltip listing every lab at that date
+      // name each line at its end, pushing labels apart where scores are close
+      var y = -Infinity;
+      var ends = lines.map(function (x) { return { x: x, at: sy(x.pts[x.pts.length - 1][1]) }; }).sort(function (a, b) { return a.at - b.at; });
+      ends.forEach(function (e) { y = Math.max(e.at, y + 19); e.y = y; });
+      var over = Math.max(0, y - (H - mb));
+      ends.forEach(function (e) {
+        var x0 = W - mr, ty = e.y - over;
+        el("path", { d: "M" + (x0 + 3) + "," + e.at + "L" + (x0 + 14) + "," + ty, stroke: lineColor(e.x.lab.id), "stroke-width": 2, fill: "none" }, svg);
+        var t = el("text", { x: x0 + 19, y: ty + 5 }, svg);
+        t.textContent = short(e.x.lab) + " " + fmt.eci(e.x.lab.eci ? e.x.lab.eci.value : e.x.pts[e.x.pts.length - 1][1]);
+      });
       var cross = el("line", { y1: mt, y2: H - mb, "class": "crosshair", visibility: "hidden" }, svg);
       var hit = el("rect", { x: ml, y: mt, width: W - ml - mr, height: H - mt - mb, fill: "transparent" }, svg);
-      hit.addEventListener("pointermove", function (e) {
-        var b = svg.getBoundingClientRect();
-        var x = (e.clientX - b.left) / b.width * W;
+      var on = function (e) {
+        var x = Math.max(ml, Math.min(W - mr, e.clientX - svg.getBoundingClientRect().left));
         var t = t0 + (x - ml) / (W - ml - mr) * (t1 - t0);
         cross.setAttribute("x1", x); cross.setAttribute("x2", x); cross.setAttribute("visibility", "visible");
         var rows = [];
-        labs.forEach(function (l) {
-          if (!visible[l.id]) return;
+        lines.forEach(function (ln) {
           var best = null;
-          series[l.id].forEach(function (p) { if (Date.parse(p.d) <= t) best = p; });
-          if (best) rows.push({ v: best.v, value: best.v.toFixed(1), label: l.name + " · " + best.m, color: color(l.id) });
+          series[ln.lab.id].forEach(function (p) { if (Date.parse(p.d) <= t) best = p; });
+          if (best) rows.push({ v: best.v, value: best.v.toFixed(1), label: short(ln.lab) + ", " + best.m, color: color(ln.lab.id) });
         });
         rows.sort(function (a, b) { return b.v - a.v; });
         showTip(e, rows, new Date(t).toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" }));
-      });
+      };
+      hit.addEventListener("pointermove", on);
+      hit.addEventListener("click", on);
       hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
     }
+    [2025, 2023].forEach(function (yr) {
+      var b = document.getElementById("range-" + yr);
+      b.setAttribute("aria-pressed", String(eciStart === yr));
+      b.onclick = function () { eciStart = yr; eciChart(data); };
+    });
 
     legend.textContent = "";
     labs.forEach(function (l) {
       var b = h("button", null, legend);
-      b.setAttribute("aria-pressed", "true");
+      b.setAttribute("aria-pressed", String(!eciHidden[l.id]));
+      b.type = "button";
       b.title = "Show or hide " + l.name;
-      var k = h("span", null, b, "key"); k.style.background = color(l.id);
-      h("span", l.name, b);
+      var k = h("i", null, b); k.style.background = lineColor(l.id);
+      h("span", short(l), b);
       b.addEventListener("click", function () {
-        visible[l.id] = !visible[l.id];
-        b.setAttribute("aria-pressed", String(visible[l.id]));
+        eciHidden[l.id] = !eciHidden[l.id];
+        b.setAttribute("aria-pressed", String(!eciHidden[l.id]));
         draw();
       });
     });
     draw();
+    credit("eci-src", ["epoch_benchmarks"]);
 
     var tbl = document.getElementById("eci-table");
     tbl.textContent = "";
@@ -264,7 +343,7 @@
     h("th", "Lab", hr);
     cols.forEach(function (c) { h("th", c[0], hr); });
     var tb = h("tbody", null, tbl);
-    data.labs.forEach(function (l) {
+    byCapability(data.labs).forEach(function (l) {
       var tr = h("tr", null, tb);
       labCell(tr, l);
       cols.forEach(function (c) {
@@ -290,34 +369,32 @@
     node.textContent = "";
     var maxV = 0;
     data.sec.forEach(function (c) { c.capex.quarters.forEach(function (q) { maxV = Math.max(maxV, q.value); }); });
-    data.sec.forEach(function (c) {
-      var box = h("div", null, node, "mini");
-      h("h4", c.company, box);
-      h("p", c.role, box);
-      var W = 200, H = 120, mb = 18, mt = 16, n = c.capex.quarters.length || 1, slot = W / n, bw = Math.min(16, slot - 4);
-      var svg = el("svg", { viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": c.company + " quarterly capital expenditure" }, box);
-      el("line", { x1: 0, x2: W, y1: H - mb, y2: H - mb, "class": "axis" }, svg);
-      c.capex.quarters.forEach(function (q, i) {
-        var hgt = q.value / maxV * (H - mb - mt), x = i * slot + (slot - bw) / 2, y = H - mb - hgt, rr = Math.min(4, bw / 2, hgt / 2);
-        var d = "M" + x + "," + (H - mb) + "v" + (-(hgt - rr)) + "a" + rr + "," + rr + " 0 0 1 " + rr + "," + (-rr) +
-                "h" + (bw - 2 * rr) + "a" + rr + "," + rr + " 0 0 1 " + rr + "," + rr + "v" + (hgt - rr) + "z";
-        var calc = q.method === "calculated";
-        var p = el("path", { d: d, fill: calc ? "none" : "var(--seq)", stroke: calc ? "var(--seq)" : "none", "stroke-width": calc ? 1.5 : 0, "class": "bar", tabindex: "0" }, svg);
-        var on = function (e) {
-          showTip(e, [{ value: "$" + (q.value / 1e9).toFixed(1) + "B", label: "quarter ending " + fmt.date(q.end), color: "var(--seq)" },
-                      { value: calc ? "Calculated" : "Reported", label: q.form + (q.filed ? " filed " + fmt.date(q.filed) : "") }], c.company + " capex");
-        };
-        p.addEventListener("pointermove", on); p.addEventListener("focus", on);
-        p.addEventListener("pointerleave", hideTip); p.addEventListener("blur", hideTip);
+    data.sec.slice().sort(function (a, b) {
+      var last = function (c) { var q = c.capex.quarters; return q.length ? q[q.length - 1].value : 0; };
+      return last(b) - last(a);
+    }).forEach(function (c) {
+      var box = h("div", null, node, "mini"), qs = c.capex.quarters;
+      var W = 240, full = 280, mt = 30, H = Math.max.apply(null, qs.map(function (q) { return q.value; }).concat([0])) / maxV * (full - mt) + mt, slot = W / (qs.length || 1), bw = slot - 5;
+      var svg = el("svg", { viewBox: "0 0 " + W + " " + H, role: "group", "aria-label": c.company + " quarterly capital expenditure" }, box);
+      qs.forEach(function (q, i) {
+        var hgt = Math.max(2, q.value / maxV * (full - mt)), calc = q.method === "calculated";
+        var p = el("rect", { x: i * slot + 1, y: H - hgt, width: bw, height: hgt, "class": "col" + (calc ? " calc" : ""), tabindex: "0", role: "img",
+          "aria-label": "Quarter ending " + fmt.date(q.end) + ": $" + (q.value / 1e9).toFixed(1) + "B, " + q.method }, svg);
+        bindTip(p, function () {
+          return [{ value: "$" + (q.value / 1e9).toFixed(1) + "B", label: "quarter ending " + fmt.date(q.end) },
+                  { value: calc ? "Calculated" : "Reported", label: q.form + (q.filed ? " filed " + fmt.date(q.filed) : "") }];
+        }, c.company + " capital expenditure");
       });
-      var last = c.capex.quarters[c.capex.quarters.length - 1];
-      if (last) {
-        var lt = el("text", { x: W, y: 11, "text-anchor": "end", "class": "val" }, svg);
-        lt.textContent = "$" + (last.value / 1e9).toFixed(1) + "B latest";
-        var q0 = el("text", { x: 0, y: H - 3 }, svg); q0.textContent = fmt.date(c.capex.quarters[0].end).replace(/ \d+,/, "");
-        var q1 = el("text", { x: W, y: H - 3, "text-anchor": "end" }, svg); q1.textContent = fmt.date(last.end).replace(/ \d+,/, "");
+      h("h3", c.company, box);
+      h("p", c.role, box);
+      if (qs.length) {
+        var last = qs[qs.length - 1];
+        el("text", { x: W - 4, y: H - last.value / maxV * (full - mt) - 9, "text-anchor": "end" }, svg).textContent = "$" + (last.value / 1e9).toFixed(1) + "B";
+        h("p", monthYear(qs[0].end) + " to " + monthYear(last.end), box);
       }
     });
+    var cs = caption("sec");
+    document.getElementById("sec-src").textContent = cs ? cs + "." : "";
 
     var tbl = document.getElementById("sec-table");
     tbl.textContent = "";
@@ -393,34 +470,58 @@
     var meta = document.getElementById("meta");
     meta.textContent = "Updated " + new Date(data.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short", timeZone: "UTC" }) + " UTC";
     status(data);
+    tiles(data);
     scorecard(data);
     eciChart(data);
+    strips(data);
+    secChart(data);
+    sources(data);
+    document.getElementById("foot").textContent =
+      "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0). " +
+      "Typeface: Archivo (SIL Open Font License). Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts, open-posting totals and single-quarter SEC values are calculated. " +
+      "Company figures from Epoch are compiled from media reports and are not audited.";
+  }
+
+  function strips(data) {
+    var key = document.getElementById("key");
+    key.textContent = "";
+    byCapability(data.labs).forEach(function (l) {
+      var li = h("li", null, key), d = h("span", ABBR[l.id] || l.name.slice(0, 2), li, "dot");
+      d.style.background = color(l.id);
+      d.setAttribute("aria-hidden", "true");
+      h("span", short(l), li);
+    });
     var L = data.labs;
-    barChart("bar-arena", L, function (l) { return l.arena; }, {
-      title: "Arena rating", min: Math.min.apply(null, L.filter(function (l) { return l.arena; }).map(function (l) { return l.arena.value; }).concat([1300])) - 50,
-      label: function (v) { return Math.round(v.value) + (v.rank ? " (#" + v.rank + ")" : ""); },
+    stripChart("bar-arena", L, function (l) { return l.arena; }, {
+      title: "Arena rating",
+      label: function (v) { return String(Math.round(v.value)); },
       tip: function (l, v) { return [{ value: Math.round(v.value) + " (rank " + v.rank + ")", label: l.name, color: color(l.id) }, { value: v.model, label: "published " + fmt.date(v.date) }]; },
       missingText: "not yet fetched", source: "arena"
     });
     var pctTip = function (l, v) { return [{ value: fmt.pct(v.value), label: l.name, color: color(l.id) }, { value: v.model, label: "released " + fmt.date(v.date) }]; };
-    barChart("bar-gpqa", L, function (l) { return l.gpqa_diamond; }, { title: "GPQA Diamond", max: 1, label: function (v) { return fmt.pct(v.value); }, tip: pctTip, source: "epoch_benchmarks" });
-    barChart("bar-fm", L, function (l) { return l.frontiermath; }, { title: "FrontierMath", max: 1, label: function (v) { return fmt.pct(v.value); }, tip: pctTip, source: "epoch_benchmarks" });
-    barChart("bar-context", L, function (l) { return l.context; }, {
-      title: "Maximum input tokens", label: function (v) { return fmt.tok(v.value); }, source: "prices", showFetched: true,
+    stripChart("bar-gpqa", L, function (l) { return l.gpqa_diamond; }, { title: "GPQA Diamond", label: function (v) { return fmt.pct(v.value); }, tip: pctTip, source: "epoch_benchmarks" });
+    stripChart("bar-fm", L, function (l) { return l.frontiermath; }, { title: "FrontierMath", label: function (v) { return fmt.pct(v.value); }, tip: pctTip, source: "epoch_benchmarks" });
+    stripChart("bar-context", L, function (l) { return l.context; }, {
+      title: "Maximum input tokens", label: function (v) { return fmt.tok(v.value); }, source: "prices",
       tip: function (l, v) { return [{ value: v.value.toLocaleString("en-US"), label: l.name, color: color(l.id) }, { value: "", label: v.model }]; }
     });
     var finTip = function (l, v) { return [{ value: fmt.usd(v.value), label: l.name, color: color(l.id) }, { value: fmt.date(v.date), label: [v.kind, v.type, v.confidence ? "confidence: " + v.confidence.toLowerCase() : ""].filter(Boolean).join(", ") }]; };
-    var staleLabel = function (l, v) { return monthsOld(v.date) > 6 ? l.name + " (" + monthYear(v.date) + ")" : l.name; };
-    barChart("bar-val", L, function (l) { return l.valuation; }, { title: "Valuation", hideMissing: true, label: function (v) { return fmt.usd(v.value); }, tip: finTip, source: "epoch_companies",
-      rowLabel: function (l, v) { return v.kind === "IPO" ? l.name + " (IPO)" : staleLabel(l, v); } });
-    barChart("bar-rev", L, function (l) { return l.revenue; }, { title: "Annualized revenue", hideMissing: true, label: function (v) { return fmt.usd(v.value); }, tip: finTip, source: "epoch_companies", rowLabel: staleLabel });
-    barChart("bar-price", L, function (l) { return l.price ? { value: l.price.output, p: l.price } : null; }, {
+    stripChart("bar-val", L, function (l) { return l.valuation; }, { title: "Valuation", hideMissing: true, dated: true, tip: finTip, source: "epoch_companies",
+      label: function (v) { return fmt.usd(v.value) + (v.kind === "IPO" ? " (IPO)" : ""); } });
+    stripChart("bar-rev", L, function (l) { return l.revenue; }, { title: "Annualized revenue", hideMissing: true, dated: true, label: function (v) { return fmt.usd(v.value); }, tip: finTip, source: "epoch_companies" });
+    stripChart("bar-fund", L, function (l) { return l.funding; }, { title: "Equity raised", hideMissing: true, label: function (v) { return fmt.usd(v.value); }, source: "epoch_companies",
+      tip: function (l, v) {
+        var rows = [{ value: fmt.usd(v.value), label: l.name, color: color(l.id) }];
+        if (v.ipo && v.ipo.proceeds) rows.push({ value: fmt.usd(v.ipo.proceeds), label: "of that, raised at IPO" });
+        return rows;
+      } });
+    stripChart("bar-price", L, function (l) { return l.price ? { value: l.price.output, p: l.price } : null; }, {
       title: "Output price per million tokens", label: function (v) { return fmt.price(v.value); }, source: "prices",
       tip: function (l, v) { return [{ value: fmt.price(v.p.output) + " out", label: l.name, color: color(l.id) }, { value: fmt.price(v.p.input) + " in", label: v.p.key }]; }
     });
     var computeDate = (data.sources.epoch_compute || {}).as_of;
     if (computeDate) document.getElementById("h-compute").textContent = "AI compute in use, end of " + computeDate.slice(0, 4);
-    barChart("bar-compute", L, function (l) { return l.compute; }, {
+    stripChart("bar-compute", L, function (l) { return l.compute; }, {
       title: "AI compute in use (H100 equivalents, estimate)", label: function (v) { return fmt.mil(v.value); }, range: function (v) { return v.range; },
       missingText: data.sources.epoch_compute ? "no estimate" : "not yet fetched", source: "epoch_compute",
       tip: function (l, v) {
@@ -430,14 +531,14 @@
         return rows;
       }
     });
-    barChart("bar-hiring", L, function (l) { return l.open_roles; }, {
+    stripChart("bar-hiring", L, function (l) { return l.open_roles; }, {
       title: "Open job postings", hideMissing: true, label: function (v) { return v.value.toLocaleString("en-US"); }, source: "epoch_hiring",
       tip: function (l, v) {
         return [{ value: v.value.toLocaleString("en-US"), label: l.name + ", " + fmt.date(v.date), color: color(l.id) }].concat(
           Object.keys(v.categories).filter(function (c) { return v.categories[c]; }).map(function (c) { return { value: String(v.categories[c]), label: c }; }));
       }
     });
-    barChart("bar-sdk", L, function (l) { return l.sdk_week; }, {
+    stripChart("bar-sdk", L, function (l) { return l.sdk_week; }, {
       title: "SDK downloads", label: function (v) { return fmt.num(v.value); }, missingText: "no official SDK", source: "downloads",
       tip: function (l, v) {
         var rows = [{ value: fmt.num(v.value), label: l.name + ", total", color: color(l.id) }];
@@ -446,31 +547,35 @@
         return rows;
       }
     });
-    barChart("bar-hf", L, function (l) { return l.hf_30d; }, {
+    stripChart("bar-hf", L, function (l) { return l.hf_30d; }, {
       title: "Open-weight downloads", label: function (v) { return fmt.num(v.value); }, missingText: "no open-weight models", source: "huggingface",
       tip: function (l, v) { return [{ value: fmt.num(v.value), label: l.name + " (" + v.models + " models)", color: color(l.id) }, { value: v.top ? fmt.num(v.top.downloads) : "–", label: v.top ? "top: " + v.top.id : "" }]; }
     });
-    barChart("bar-rel", L, function (l) { return l.releases_12m; }, {
+    stripChart("bar-rel", L, function (l) { return l.releases_12m; }, {
       title: "Notable releases", label: function (v) { return String(v.value); }, source: "epoch_models",
       tip: function (l, v) { return [{ value: String(v.value), label: l.name, color: color(l.id) }, { value: "", label: (v.models || []).slice(0, 6).join(", ") + ((v.models || []).length > 6 ? ", …" : "") }]; }
     });
-    barChart("bar-tokens", L, function (l) { return l.token_share; }, {
+    stripChart("bar-tokens", L, function (l) { return l.token_share; }, {
       title: "Share of OpenRouter tokens (calculated)", label: function (v) { return fmt.pct(v.value); }, missingText: data.sources.openrouter ? "not in daily top 50" : "not yet fetched", source: "openrouter",
       tip: function (l, v) { return [{ value: fmt.pct(v.value), label: l.name + ", " + fmt.num(v.tokens) + " tokens", color: color(l.id) },
                                      { value: v.days + " of " + v.window, label: "days in the daily top 50" },
                                      { value: "", label: "top: " + v.top.id }]; }
     });
-    secChart(data);
-    sources(data);
-    document.getElementById("foot").textContent =
-      "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0). " +
-      "Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts, open-posting totals and single-quarter SEC values are calculated. " +
-      "Company figures from Epoch are compiled from media reports and are not audited.";
   }
 
   fetch("data/kpis.json", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(render)
+    .then(function (data) {
+      render(data);
+      // dots are laid out in pixels, so lay them out again when the width changes
+      var w = window.innerWidth, timer;
+      window.addEventListener("resize", function () {
+        if (window.innerWidth === w) return;
+        w = window.innerWidth;
+        clearTimeout(timer);
+        timer = setTimeout(function () { eciChart(data); strips(data); }, 120);
+      });
+    })
     .catch(function (e) {
       var row = document.getElementById("status");
       row.textContent = "";
