@@ -909,8 +909,8 @@ date,lab,kpi,value
 2026-12-25,google,gpqa_diamond,0.9678030303030303
 2026-12-25,google,frontiermath_t4,0.975609756097561
 2026-12-25,google,releases_12m,10
-2026-12-25,google,price_input,3.0
-2026-12-25,google,price_output,15.0
+2026-12-25,google,price_input,4.0
+2026-12-25,google,price_output,20.0
 2026-12-25,google,sdk_week,76340991
 2026-12-25,google,hf_30d,49001002
 2026-12-25,google,token_share_30d,0.031127
