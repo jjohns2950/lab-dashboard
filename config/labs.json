@@ -1,5 +1,5 @@
 {
-  "_note": "Edit this file to change which labs, packages, Hugging Face orgs, OpenRouter orgs and flagship price entries the dashboard tracks. Price keys are tried in order; the first one found in LiteLLM's price file is used.",
+  "_note": "Edit this file to change which labs, packages, Hugging Face orgs, OpenRouter orgs and flagship price entries the dashboard tracks. Price keys are tried in order; the first one found in LiteLLM's price file is used. List only names for the same model, never an older model as a fallback.",
   "labs": [
     {
       "id": "openai",
@@ -9,7 +9,7 @@
       "hf_orgs": ["openai"],
       "pypi": ["openai"],
       "npm": ["openai"],
-      "price_keys": ["gpt-6.2-astra", "openai/gpt-6.2-astra", "azure_ai/gpt-6.2-astra", "gpt-6-astra"],
+      "price_keys": ["gpt-6.3-astra", "openai/gpt-6.3-astra", "azure_ai/gpt-6.3-astra"],
       "openrouter_orgs": ["openai"],
       "epoch_company": "OpenAI"
     },
@@ -33,7 +33,7 @@
       "hf_orgs": ["google"],
       "pypi": ["google-genai"],
       "npm": ["@google/genai"],
-      "price_keys": ["gemini/gemini-4-neon", "gemini-4-neon"],
+      "price_keys": ["gemini/gemini-4-carbon", "gemini-4-carbon"],
       "openrouter_orgs": ["google"],
       "epoch_company": null
     },
@@ -57,7 +57,7 @@
       "hf_orgs": ["xai-org"],
       "pypi": ["xai-sdk"],
       "npm": [],
-      "price_keys": ["xai/grok-4.6", "grok-4.6"],
+      "price_keys": ["xai/grok-4.7", "grok-4.7"],
       "openrouter_orgs": ["x-ai"],
       "epoch_company": "xAI"
     },
@@ -81,7 +81,7 @@
       "hf_orgs": ["deepseek-ai"],
       "pypi": [],
       "npm": [],
-      "price_keys": ["deepseek/deepseek-v4.1-flash", "deepseek/deepseek-v4-flash"],
+      "price_keys": ["deepseek/deepseek-flash", "deepseek-flash"],
       "openrouter_orgs": ["deepseek"],
       "epoch_company": "DeepSeek"
     },
