@@ -38,6 +38,7 @@
       <div class="card"><h3>Arena text rating (style control)</h3><p class="note">Top model per lab; Arena's overall rank in brackets.</p><div class="chart" id="bar-arena"></div></div>
       <div class="card"><h3>GPQA Diamond</h3><p class="note">Graduate-level science questions; Epoch's own runs.</p><div class="chart" id="bar-gpqa"></div></div>
       <div class="card"><h3>FrontierMath, Tier 4</h3><p class="note">Epoch's hardest research-level maths set (43 problems), as on Epoch's FrontierMath page; Epoch's own runs. Models tied on score are all named on hover.</p><div class="chart" id="bar-fm"></div></div>
+      <div class="card"><h3>Flagship maximum input</h3><p class="note">Most input tokens the flagship model accepts per request. A lab's advertised context window can be larger, because it may include output.</p><div class="chart" id="bar-context"></div></div>
     </div>
   </section>
 
@@ -62,13 +63,14 @@
       <div class="card"><h3>SDK downloads, last 7 days</h3><p class="note">Official PyPI and npm packages combined.</p><div class="chart" id="bar-sdk"></div></div>
       <div class="card"><h3>Open-weight downloads, last 30 days</h3><p class="note">All models under the lab's Hugging Face organizations, including research organizations. Hover for the count.</p><div class="chart" id="bar-hf"></div></div>
       <div class="card"><h3>Notable model releases, last 12 months</h3><p class="note">Models that meet Epoch's notability criteria.</p><div class="chart" id="bar-rel"></div></div>
+      <div class="card"><h3>Share of OpenRouter tokens, last 30 days</h3><p class="note">Calculated. Public OpenRouter traffic only, not the whole market. Shares are minimums: only each day's top 50 models are named. Hover for days covered.</p><div class="chart" id="bar-tokens"></div></div>
     </div>
   </section>
 
   <section aria-labelledby="h-src">
     <h2 id="h-src">Sources and definitions</h2>
     <div class="table-wrap"><table id="sources" class="data"></table></div>
-    <p class="note">Labs tracked, SDK packages, Hugging Face organizations and flagship price entries are set in <code>config/labs.json</code>. Flagship = the model listed for the lab there. Data is fetched by scheduled scripts in GitHub Actions; no AI agent collects or edits it.</p>
+    <p class="note">Labs tracked, SDK packages, Hugging Face and OpenRouter organizations, and flagship price entries are set in <code>config/labs.json</code>. Flagship = the model listed for the lab there. Data is fetched by scheduled scripts in GitHub Actions; no AI agent collects or edits it.</p>
   </section>
 
   <footer class="foot" id="foot"></footer>

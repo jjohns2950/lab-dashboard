@@ -27,6 +27,7 @@
     usd: function (v) { return v == null ? "–" : "$" + compact.format(v); },
     pct: function (v) { return v == null ? "–" : (v * 100).toFixed(1) + "%"; },
     eci: function (v) { return v == null ? "–" : v.toFixed(1); },
+    tok: function (v) { return v == null ? "–" : v >= 1e6 ? (v / 1e6).toFixed(2) + "M" : Math.round(v / 1e3) + "K"; },
     int: function (v) { return v == null ? "–" : String(Math.round(v)); },
     price: function (v) { return v == null ? "–" : "$" + (v < 1 ? v.toFixed(2) : v.toFixed(2).replace(/\.00$/, "")); },
     date: function (s) {
@@ -99,18 +100,19 @@
       hit.addEventListener("pointermove", on);
       hit.addEventListener("pointerleave", hideTip);
     });
-    if (opts.source) caption(node, opts.source);
+    if (opts.source) caption(node, opts.source, opts.showFetched);
   }
 
   var DATA = null;
-  function caption(node, key) {
+  function caption(node, key, showFetched) {
     var s = DATA && DATA.sources[key];
     if (!s) return;
+    var when = s.as_of ? ", data as of " + fmt.date(s.as_of) : showFetched ? ", fetched " + fmt.date(s.fetched_at) : "";
     var p = h("p", null, node, "cap");
-    p.appendChild(document.createTextNode("Source: " + (SHORT[key] || s.credit) + (s.as_of ? ", data as of " + fmt.date(s.as_of) : "")));
+    p.appendChild(document.createTextNode("Source: " + (SHORT[key] || s.credit) + when));
   }
   var SHORT = { epoch_benchmarks: "Epoch AI", epoch_models: "Epoch AI", epoch_companies: "Epoch AI", arena: "Arena leaderboard",
-                prices: "LiteLLM price file", downloads: "pypistats.org and npm", huggingface: "Hugging Face", sec: "SEC EDGAR" };
+                prices: "LiteLLM price file", downloads: "pypistats.org and npm", huggingface: "Hugging Face", openrouter: "OpenRouter", sec: "SEC EDGAR" };
   var LICENSE_URL = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "MIT": "https://github.com/BerriAI/litellm/blob/main/LICENSE" };
   function monthsOld(d) { return d ? (Date.now() - Date.parse(d + "T00:00:00Z")) / (1000 * 3600 * 24 * 30.4) : 0; }
   function monthYear(d) { return new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" }); }
@@ -238,10 +240,12 @@
       ["Arena", function (l) { return l.arena; }, function (v) { return Math.round(v); }],
       ["GPQA Diamond", function (l) { return l.gpqa_diamond; }, fmt.pct],
       ["FrontierMath T4", function (l) { return l.frontiermath; }, fmt.pct],
+      ["Max input, tokens", function (l) { return l.context; }, fmt.tok],
       ["Releases, 12 mo", function (l) { return l.releases_12m; }, fmt.int],
       ["Price in / out, $/M", function (l) { return l.price ? { value: l.price.output, model: l.price.key, text: fmt.price(l.price.input) + " / " + fmt.price(l.price.output) } : null; }, null],
       ["SDK downloads, 7 d", function (l) { return l.sdk_week; }, fmt.num],
       ["HF downloads, 30 d", function (l) { return l.hf_30d; }, fmt.num],
+      ["OpenRouter tokens, 30 d", function (l) { return l.token_share; }, fmt.pct],
       ["Valuation", function (l) { return l.valuation; }, fmt.usd],
       ["Ann. revenue", function (l) { return l.revenue; }, fmt.usd],
       ["Equity raised", function (l) { return l.funding; }, fmt.usd]
@@ -261,6 +265,7 @@
         if (!v || v.value == null) { td.textContent = "–"; td.className = "na"; return; }
         td.textContent = v.text || c[2](v.value);
         var t = [v.model, v.date ? fmt.date(v.date) : null].filter(Boolean).join(" · ");
+        if (v.window) t = "Calculated · in the daily top 50 on " + v.days + " of " + v.window + " days";
         if (v.rank) t = "Rank " + v.rank + " · " + t;
         if (v.kind) t = v.kind + " · " + t;
         if (v.type) t = v.type + " · " + t;
@@ -331,9 +336,10 @@
     arena: "Arena rating",
     epoch_models: "Notable releases",
     epoch_companies: "Valuation, revenue, equity raised",
-    prices: "API prices",
+    prices: "API prices, maximum input",
     downloads: "SDK downloads",
     huggingface: "Open-weight downloads",
+    openrouter: "Share of OpenRouter tokens",
     sec: "Capital expenditure"
   };
 
@@ -388,6 +394,10 @@
     var pctTip = function (l, v) { return [{ value: fmt.pct(v.value), label: l.name, color: color(l.id) }, { value: v.model, label: "released " + fmt.date(v.date) }]; };
     barChart("bar-gpqa", L, function (l) { return l.gpqa_diamond; }, { title: "GPQA Diamond", max: 1, label: function (v) { return fmt.pct(v.value); }, tip: pctTip, source: "epoch_benchmarks" });
     barChart("bar-fm", L, function (l) { return l.frontiermath; }, { title: "FrontierMath", max: 1, label: function (v) { return fmt.pct(v.value); }, tip: pctTip, source: "epoch_benchmarks" });
+    barChart("bar-context", L, function (l) { return l.context; }, {
+      title: "Maximum input tokens", label: function (v) { return fmt.tok(v.value); }, source: "prices", showFetched: true,
+      tip: function (l, v) { return [{ value: v.value.toLocaleString("en-US"), label: l.name, color: color(l.id) }, { value: "", label: v.model }]; }
+    });
     var finTip = function (l, v) { return [{ value: fmt.usd(v.value), label: l.name, color: color(l.id) }, { value: fmt.date(v.date), label: [v.kind, v.type, v.confidence ? "confidence: " + v.confidence.toLowerCase() : ""].filter(Boolean).join(", ") }]; };
     var staleLabel = function (l, v) { return monthsOld(v.date) > 6 ? l.name + " (" + monthYear(v.date) + ")" : l.name; };
     barChart("bar-val", L, function (l) { return l.valuation; }, { title: "Valuation", hideMissing: true, label: function (v) { return fmt.usd(v.value); }, tip: finTip, source: "epoch_companies",
@@ -414,11 +424,17 @@
       title: "Notable releases", label: function (v) { return String(v.value); }, source: "epoch_models",
       tip: function (l, v) { return [{ value: String(v.value), label: l.name, color: color(l.id) }, { value: "", label: (v.models || []).slice(0, 6).join(", ") + ((v.models || []).length > 6 ? ", …" : "") }]; }
     });
+    barChart("bar-tokens", L, function (l) { return l.token_share; }, {
+      title: "Share of OpenRouter tokens (calculated)", label: function (v) { return fmt.pct(v.value); }, missingText: data.sources.openrouter ? "not in daily top 50" : "not yet fetched", source: "openrouter",
+      tip: function (l, v) { return [{ value: fmt.pct(v.value), label: l.name + ", " + fmt.num(v.tokens) + " tokens", color: color(l.id) },
+                                     { value: v.days + " of " + v.window, label: "days in the daily top 50" },
+                                     { value: "", label: "top: " + v.top.id }]; }
+    });
     secChart(data);
     sources(data);
     document.getElementById("foot").textContent =
-      "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face. " +
-      "Changes made to the source data: the best value per lab is selected, and download totals, release counts and single-quarter SEC values are calculated. " +
+      "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0). " +
+      "Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts and single-quarter SEC values are calculated. " +
       "Company figures from Epoch are compiled from media reports and are not audited.";
   }
 
