@@ -61,6 +61,7 @@ code { font-size: 12px; }
 
 .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
 .card.wide { margin-bottom: 14px; }
+.grid + .card.wide { margin-top: 14px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
 
 .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--text-secondary); margin: 6px 0 4px; }
@@ -73,6 +74,7 @@ code { font-size: 12px; }
 .chart .lbl { fill: var(--text-primary); }
 .chart .val { fill: var(--text-primary); font-variant-numeric: tabular-nums; }
 .chart .muted { fill: var(--text-secondary); font-style: italic; }
+.range { stroke: var(--text-primary); stroke-width: 1.5; pointer-events: none; }
 .gridline { stroke: var(--grid); stroke-width: 1; }
 .axis { stroke: var(--axis); stroke-width: 1; }
 .bar:hover, .bar:focus { opacity: 0.8; outline: none; }
@@ -90,6 +92,7 @@ table.data th { font-weight: 600; color: var(--text-secondary); font-size: 12px;
 table.data td { font-variant-numeric: tabular-nums; }
 table.data td.na { color: var(--text-secondary); }
 table.data td.text { text-align: left; white-space: normal; min-width: 180px; }
+#scorecard th, #scorecard td { padding-left: 5px; padding-right: 5px; }
 #sources td, #sources th { white-space: normal; text-align: left; }
 table.data th { white-space: normal; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }

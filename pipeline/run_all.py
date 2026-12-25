@@ -15,6 +15,8 @@ FETCHERS = {
     "epoch_benchmarks": fetch_epoch.fetch_benchmarks,
     "epoch_models": fetch_epoch.fetch_models,
     "epoch_companies": fetch_epoch.fetch_companies,
+    "epoch_compute": fetch_epoch.fetch_compute,
+    "epoch_hiring": fetch_epoch.fetch_hiring,
     "arena": fetch_arena.fetch,
     "sec": fetch_sec.fetch,
     "prices": fetch_prices.fetch,
@@ -39,6 +41,13 @@ def validate(name, res, cfg):
         checks = [("release labs", len(_labs(res["releases"])), n_labs - 1)]
     elif name == "epoch_companies":
         checks = [("valuations", sum(1 for c in res["companies"] if c.get("valuation")), 3)]
+    elif name == "epoch_compute":
+        checks = [("compute labs", len(_labs(res["rows"])), 5),
+                  ("medians inside their range", sum(1 for r in res["rows"] if r["low"] and r["h100e"] and r["high"] and r["low"] <= r["h100e"] <= r["high"]), len(res["rows"]))]
+    elif name == "epoch_hiring":
+        age = (today() - dt.date.fromisoformat(res["source"]["as_of"])).days
+        checks = [("hiring labs with open roles", sum(1 for r in res["rows"] if r["open_roles"]), 2),
+                  ("last day is at most 14 days old", int(age <= 14), 1)]
     elif name == "arena":
         checks = [("arena labs", len(_labs(res["rows"])), n_labs - 2), ("arena models", res["total_models"], 50)]
     elif name == "sec":

@@ -1,4 +1,4 @@
-"""Epoch AI data: capabilities index, benchmark scores, model releases, company finances.
+"""Epoch AI data: capabilities index, benchmark scores, model releases, company finances, compute, open roles.
 
 Epoch AI data is CC BY 4.0: https://epoch.ai/data
 """
@@ -6,11 +6,15 @@ import csv
 import datetime as dt
 import io
 
-from .common import get_zip, match_lab, source_block
+from .common import get, get_zip, match_lab, source_block
 
 BENCH_URL = "https://epoch.ai/data/benchmark_data.zip"
 MODELS_URL = "https://epoch.ai/data/ai_models.zip"
 COMPANIES_URL = "https://epoch.ai/data/ai_companies.zip"
+COMPUTE_URL = "https://epoch.ai/data/ai_chip_users.zip"
+COMPUTE_PAGE = "https://epoch.ai/data/ai-chip-users"
+HIRING_URL = "https://epoch.ai/data/frontier_lab_hiring_open_roles_by_category.csv"
+HIRING_PAGE = "https://epoch.ai/data/frontier-lab-hiring"
 LICENSE = "CC BY 4.0"
 CREDIT = "Epoch AI, Data on AI (epoch.ai/data)"
 
@@ -160,4 +164,58 @@ def fetch_companies(sess, cfg):
             "Epoch AI, AI Companies", COMPANIES_URL, LICENSE, CREDIT, as_of,
             "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."),
         "companies": rows,
+    }
+
+
+def fetch_compute(sess, cfg):
+    """Compute each lab was using at a year-end, in H100 equivalents: Epoch's median and 90% range."""
+    zf = get_zip(sess, COMPUTE_URL)
+    wanted = {lab["epoch_compute"]: lab["id"] for lab in cfg["labs"] if lab.get("epoch_compute")}
+    by_date = {}
+    for r in _rows(zf, "year_end_by_lab.csv"):
+        if r["Lab"] in wanted:
+            by_date.setdefault(r["Date"], {})[wanted[r["Lab"]]] = {
+                "entity": r["Lab"], "h100e": _num(r["h100e_med"]),
+                "low": _num(r["h100e_p5"]), "high": _num(r["h100e_p95"])}
+
+    # Use the newest year-end that covers every lab, so the bars always compare the same date.
+    complete = sorted(d for d, labs in by_date.items() if len(labs) == len(wanted))
+    if not complete:
+        raise ValueError("no year-end covers all of: " + ", ".join(sorted(wanted)))
+    date = complete[-1]
+    prev_date = f"{int(date[:4]) - 1}{date[4:]}"
+    prev = by_date.get(prev_date, {})
+    rows = [{"lab": lab, "date": date, **v, "previous": prev.get(lab, {}).get("h100e"), "previous_date": prev_date}
+            for lab, v in by_date[date].items()]
+    return {
+        "source": source_block(
+            "Epoch AI, AI Chip Users", COMPUTE_PAGE, LICENSE, CREDIT, date,
+            f"Epoch's model estimates (file dated {_zip_date(zf)}), not disclosures: median and 90% range of the compute each lab was using, "
+            "owned or rented, in H100 equivalents. Google DeepMind and Meta Superintelligence Labs exclude their parents' other uses. "
+            "xAI is listed as SpaceXAI. Epoch publishes no estimate for the other labs."),
+        "rows": rows,
+    }
+
+
+def fetch_hiring(sess, cfg):
+    """Open job postings per lab on the newest day that covers every tracked lab."""
+    reader = csv.DictReader(io.StringIO(get(sess, HIRING_URL).content.decode("utf-8-sig")))
+    wanted = {lab["epoch_hiring"]: lab["id"] for lab in cfg["labs"] if lab.get("epoch_hiring")}
+    days = {}
+    for r in reader:
+        if r["lab"] in wanted:
+            cats = days.setdefault(r["date"], {}).setdefault(wanted[r["lab"]], {})
+            cats[r["category"]] = cats.get(r["category"], 0) + int(r["open_postings"])
+    complete = sorted(d for d, labs in days.items() if len(labs) == len(wanted))
+    if not complete:
+        raise ValueError("no day covers all of: " + ", ".join(sorted(wanted)))
+    date = complete[-1]
+    return {
+        "source": source_block(
+            "Epoch AI, Frontier Lab Hiring", HIRING_PAGE, LICENSE, CREDIT, date,
+            "Calculated: job postings open on the lab's own careers site, summed over Epoch's categories. Epoch publishes counts seven days late "
+            "and tracks only Anthropic and OpenAI. A posting is not always one job, and a language model assigns the categories."),
+        "rows": [{"lab": lab, "date": date, "open_roles": sum(cats.values()),
+                  "categories": dict(sorted(cats.items(), key=lambda kv: -kv[1]))}
+                 for lab, cats in days[date].items()],
     }

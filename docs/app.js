@@ -28,6 +28,7 @@
     pct: function (v) { return v == null ? "–" : (v * 100).toFixed(1) + "%"; },
     eci: function (v) { return v == null ? "–" : v.toFixed(1); },
     tok: function (v) { return v == null ? "–" : v >= 1e6 ? (v / 1e6).toFixed(2) + "M" : Math.round(v / 1e3) + "K"; },
+    mil: function (v) { return v == null ? "–" : (v / 1e6).toFixed(2) + "M"; },
     int: function (v) { return v == null ? "–" : String(Math.round(v)); },
     price: function (v) { return v == null ? "–" : "$" + (v < 1 ? v.toFixed(2) : v.toFixed(2).replace(/\.00$/, "")); },
     date: function (s) {
@@ -69,7 +70,7 @@
     var W = 348, labelW = 114, valW = 62, rowH = 28, barH = 16, top = 4;
     var H = top + all.length * rowH + 4;
     var svg = el("svg", { viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": opts.title || target }, node);
-    var max = opts.max != null ? opts.max : Math.max.apply(null, have.map(function (r) { return r.v.value; }).concat([0]));
+    var max = opts.max != null ? opts.max : Math.max.apply(null, have.map(function (r) { return opts.range ? opts.range(r.v)[1] : r.v.value; }).concat([0]));
     var min = opts.min || 0;
     var plotW = W - labelW - valW;
     function sx(v) { return Math.max(2, (v - min) / ((max - min) || 1) * plotW); }
@@ -88,7 +89,13 @@
       var d = "M" + labelW + "," + y0 + "h" + (w - rr) + "a" + rr + "," + rr + " 0 0 1 " + rr + "," + rr +
               "v" + (barH - 2 * rr) + "a" + rr + "," + rr + " 0 0 1 " + (-rr) + "," + rr + "h" + (-(w - rr)) + "z";
       var bar = el("path", { d: d, fill: color(r.lab.id), "class": "bar", tabindex: "0" }, svg);
-      var v = el("text", { x: labelW + w + 6, y: y + rowH / 2 + 4, "class": "val" }, svg);
+      var end = w;
+      if (opts.range) {
+        var rg = opts.range(r.v), x0 = labelW + sx(rg[0]), x1 = labelW + sx(rg[1]), ym = y + rowH / 2;
+        el("path", { d: "M" + x0 + "," + ym + "H" + x1 + "M" + x0 + "," + (ym - 4) + "v8M" + x1 + "," + (ym - 4) + "v8", fill: "none", "class": "range" }, svg);
+        end = Math.max(w, x1 - labelW);
+      }
+      var v = el("text", { x: labelW + end + 6, y: y + rowH / 2 + 4, "class": "val" }, svg);
       v.textContent = opts.label(r.v);
       var tipRows = function () { return opts.tip ? opts.tip(r.lab, r.v) : [{ value: opts.label(r.v), label: r.lab.name, color: color(r.lab.id) }]; };
       var on = function (e) { showTip(e, tipRows(), opts.title); };
@@ -111,7 +118,7 @@
     var p = h("p", null, node, "cap");
     p.appendChild(document.createTextNode("Source: " + (SHORT[key] || s.credit) + when));
   }
-  var SHORT = { epoch_benchmarks: "Epoch AI", epoch_models: "Epoch AI", epoch_companies: "Epoch AI", arena: "Arena leaderboard",
+  var SHORT = { epoch_benchmarks: "Epoch AI", epoch_models: "Epoch AI", epoch_companies: "Epoch AI", epoch_compute: "Epoch AI", epoch_hiring: "Epoch AI", arena: "Arena leaderboard",
                 prices: "LiteLLM price file", downloads: "pypistats.org and npm", huggingface: "Hugging Face", openrouter: "OpenRouter", sec: "SEC EDGAR" };
   var LICENSE_URL = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "MIT": "https://github.com/BerriAI/litellm/blob/main/LICENSE" };
   function monthsOld(d) { return d ? (Date.now() - Date.parse(d + "T00:00:00Z")) / (1000 * 3600 * 24 * 30.4) : 0; }
@@ -243,6 +250,7 @@
       ["Max input, tokens", function (l) { return l.context; }, fmt.tok],
       ["Releases, 12 mo", function (l) { return l.releases_12m; }, fmt.int],
       ["Price in / out, $/M", function (l) { return l.price ? { value: l.price.output, model: l.price.key, text: fmt.price(l.price.input) + " / " + fmt.price(l.price.output) } : null; }, null],
+      ["Compute, H100e (est.)", function (l) { return l.compute; }, fmt.mil],
       ["SDK downloads, 7 d", function (l) { return l.sdk_week; }, fmt.num],
       ["HF downloads, 30 d", function (l) { return l.hf_30d; }, fmt.num],
       ["OpenRouter tokens, 30 d", function (l) { return l.token_share; }, fmt.pct],
@@ -266,6 +274,7 @@
         td.textContent = v.text || c[2](v.value);
         var t = [v.model, v.date ? fmt.date(v.date) : null].filter(Boolean).join(" · ");
         if (v.window) t = "Calculated · in the daily top 50 on " + v.days + " of " + v.window + " days";
+        if (v.method === "estimate") t = "Epoch estimate, 90% range " + fmt.mil(v.range[0]) + "–" + fmt.mil(v.range[1]) + " · " + t;
         if (v.rank) t = "Rank " + v.rank + " · " + t;
         if (v.kind) t = v.kind + " · " + t;
         if (v.type) t = v.type + " · " + t;
@@ -336,6 +345,8 @@
     arena: "Arena rating",
     epoch_models: "Notable releases",
     epoch_companies: "Valuation, revenue, equity raised",
+    epoch_compute: "AI compute in use",
+    epoch_hiring: "Open job postings",
     prices: "API prices, maximum input",
     downloads: "SDK downloads",
     huggingface: "Open-weight downloads",
@@ -407,6 +418,25 @@
       title: "Output price per million tokens", label: function (v) { return fmt.price(v.value); }, source: "prices",
       tip: function (l, v) { return [{ value: fmt.price(v.p.output) + " out", label: l.name, color: color(l.id) }, { value: fmt.price(v.p.input) + " in", label: v.p.key }]; }
     });
+    var computeDate = (data.sources.epoch_compute || {}).as_of;
+    if (computeDate) document.getElementById("h-compute").textContent = "AI compute in use, end of " + computeDate.slice(0, 4);
+    barChart("bar-compute", L, function (l) { return l.compute; }, {
+      title: "AI compute in use (H100 equivalents, estimate)", label: function (v) { return fmt.mil(v.value); }, range: function (v) { return v.range; },
+      missingText: data.sources.epoch_compute ? "no estimate" : "not yet fetched", source: "epoch_compute",
+      tip: function (l, v) {
+        var rows = [{ value: fmt.mil(v.value), label: v.entity + ", median estimate", color: color(l.id) },
+                    { value: fmt.mil(v.range[0]) + "–" + fmt.mil(v.range[1]), label: "90% range" }];
+        if (v.previous != null) rows.push({ value: fmt.mil(v.previous), label: "end of " + v.previous_date.slice(0, 4) });
+        return rows;
+      }
+    });
+    barChart("bar-hiring", L, function (l) { return l.open_roles; }, {
+      title: "Open job postings", hideMissing: true, label: function (v) { return v.value.toLocaleString("en-US"); }, source: "epoch_hiring",
+      tip: function (l, v) {
+        return [{ value: v.value.toLocaleString("en-US"), label: l.name + ", " + fmt.date(v.date), color: color(l.id) }].concat(
+          Object.keys(v.categories).filter(function (c) { return v.categories[c]; }).map(function (c) { return { value: String(v.categories[c]), label: c }; }));
+      }
+    });
     barChart("bar-sdk", L, function (l) { return l.sdk_week; }, {
       title: "SDK downloads", label: function (v) { return fmt.num(v.value); }, missingText: "no official SDK", source: "downloads",
       tip: function (l, v) {
@@ -434,7 +464,7 @@
     sources(data);
     document.getElementById("foot").textContent =
       "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0). " +
-      "Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts and single-quarter SEC values are calculated. " +
+      "Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts, open-posting totals and single-quarter SEC values are calculated. " +
       "Company figures from Epoch are compiled from media reports and are not audited.";
   }
 
