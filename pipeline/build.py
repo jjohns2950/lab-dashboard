@@ -109,6 +109,17 @@ def build_table(cfg, src):
             if r.get("annualized_revenue"):
                 lab["revenue"] = r["annualized_revenue"]
 
+    compute = src.get("epoch_compute")
+    if compute:
+        for r in compute["rows"]:
+            labs[r["lab"]]["compute"] = {"value": r["h100e"], "range": [r["low"], r["high"]], "date": r["date"], "method": "estimate",
+                                         "entity": r["entity"], "previous": r["previous"], "previous_date": r["previous_date"]}
+
+    hiring = src.get("epoch_hiring")
+    if hiring:
+        for r in hiring["rows"]:
+            labs[r["lab"]]["open_roles"] = {"value": r["open_roles"], "date": r["date"], "method": "calculated", "categories": r["categories"]}
+
     return list(labs.values())
 
 
@@ -126,6 +137,8 @@ HISTORY_KPIS = {
     "max_input_tokens": lambda l: l.get("context", {}).get("value"),
     "valuation": lambda l: l.get("valuation", {}).get("value"),
     "revenue": lambda l: l.get("revenue", {}).get("value"),
+    "compute_h100e": lambda l: l.get("compute", {}).get("value"),
+    "open_roles": lambda l: l.get("open_roles", {}).get("value"),
 }
 
 
@@ -151,7 +164,7 @@ def update_history(table):
 
 def main():
     cfg = load_config()
-    names = ["epoch_benchmarks", "epoch_models", "epoch_companies", "arena", "sec", "prices", "downloads", "huggingface", "openrouter"]
+    names = ["epoch_benchmarks", "epoch_models", "epoch_companies", "epoch_compute", "epoch_hiring", "arena", "sec", "prices", "downloads", "huggingface", "openrouter"]
     src = {n: _load(n) for n in names}
     try:
         status = json.loads((SOURCES_DIR / "_status.json").read_text())

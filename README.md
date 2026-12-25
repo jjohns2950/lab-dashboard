@@ -13,6 +13,8 @@ The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` fold
 | Arena text rating and rank (style control, overall) | [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) | CC BY 4.0 |
 | Notable model releases, last 12 months | [Epoch AI models data](https://epoch.ai/data/ai-models) | CC BY 4.0 |
 | Valuation, annualized revenue, equity raised (private labs) | [Epoch AI companies data](https://epoch.ai/data) | CC BY 4.0 |
+| AI compute in use at year-end, with 90% range (estimate) | [Epoch AI chip users data](https://epoch.ai/data/ai-chip-users) | CC BY 4.0 |
+| Open job postings (Anthropic and OpenAI) | [Epoch AI frontier lab hiring data](https://epoch.ai/data/frontier-lab-hiring) | CC BY 4.0 |
 | Flagship API price per million tokens | [LiteLLM price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | MIT |
 | Flagship maximum input tokens | [LiteLLM price file](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) | MIT |
 | Quarterly revenue and capex of parents and backers | [SEC EDGAR XBRL company facts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Public domain |
@@ -23,6 +25,8 @@ The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` fold
 Definitions and caveats:
 
 - **Company figures** (valuation, revenue, equity raised) are compiled by Epoch from company statements and media reports. They are reported, not audited. For a lab that has listed (Anthropic, November 2026), valuation is its value at the IPO price and equity raised includes IPO proceeds. Figures more than six months old show their date on the chart.
+- **AI compute in use** is Epoch's model estimate, not a disclosure: the median and 90% range of the compute each lab was using at year-end, owned or rented, in H100 equivalents. The page uses the newest year-end that covers all five labs Epoch estimates. Google DeepMind and Meta Superintelligence Labs exclude their parents' other uses, and Epoch calls those splits rough. xAI is listed as SpaceXAI. Names are matched by `epoch_compute` in `config/labs.json`.
+- **Open job postings** are calculated by summing Epoch's categories for each lab on the newest day available. Epoch collects them daily from the labs' careers sites and publishes them seven days late. One posting can cover more than one job. Labs are matched by `epoch_hiring` in `config/labs.json`.
 - **API prices** come from a third-party price file, not the labs' own pricing pages. The flagship model for each lab is the first entry from `price_keys` in `config/labs.json` that exists in the file. `price_keys` lists only names for the same model, so if none is in the file the lab shows no price rather than an older model's. DeepSeek charges less off-peak: the file holds its peak rate, and its [pricing page](https://api-docs.deepseek.com/quick_start/pricing) gives off-peak as half that. DeepSeek's `deepseek-flash` name always points to its latest V4.1 Flash release.
 - **Maximum input** is the input-token limit of the same flagship model, from the same file (`max_input_tokens`). A lab's advertised context window can be larger, because it may include output tokens. The file has no as-of date, so the page shows the date it was fetched.
 - **SEC quarters**: 10-Q cash-flow lines are year-to-date, so single-quarter capex is often calculated as one year-to-date figure minus the previous one. The page marks these quarters as calculated.
@@ -31,7 +35,7 @@ Definitions and caveats:
 - **SDK downloads** count only the official packages listed in `config/labs.json`. DeepSeek has none.
 - **Share of OpenRouter tokens** is calculated: a lab's prompt and completion tokens over the last 30 complete days, divided by all public tokens on OpenRouter. It covers OpenRouter traffic, not the whole market. OpenRouter names only each day's top 50 models and groups the rest as "other", so every share is a minimum, and a lab with no model in the top 50 shows "not in daily top 50" rather than 0%. Each provider counts tokens with its own tokenizer, so counts are not perfectly comparable. Labs are matched by `openrouter_orgs` in `config/labs.json`.
 
-Not covered, because no openly licensed source was found: latency and output speed.
+Not covered: output speed and latency. [OpenRouter's benchmark exports](https://openrouter.ai/api/v1/datasets/exports/README.md) (CC BY 4.0) would allow a speed calculation, but on December 25, 2026 they had results for only two of the eight flagship models.
 
 ## How it updates
 

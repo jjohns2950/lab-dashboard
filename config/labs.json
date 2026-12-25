@@ -11,7 +11,9 @@
       "npm": ["openai"],
       "price_keys": ["gpt-6.3-astra", "openai/gpt-6.3-astra", "azure_ai/gpt-6.3-astra"],
       "openrouter_orgs": ["openai"],
-      "epoch_company": "OpenAI"
+      "epoch_company": "OpenAI",
+      "epoch_compute": "OpenAI",
+      "epoch_hiring": "OpenAI"
     },
     {
       "id": "anthropic",
@@ -23,7 +25,9 @@
       "npm": ["@anthropic-ai/sdk"],
       "price_keys": ["claude-fable-5-2", "anthropic/claude-fable-5-2"],
       "openrouter_orgs": ["anthropic"],
-      "epoch_company": "Anthropic"
+      "epoch_company": "Anthropic",
+      "epoch_compute": "Anthropic",
+      "epoch_hiring": "Anthropic"
     },
     {
       "id": "google",
@@ -35,7 +39,9 @@
       "npm": ["@google/genai"],
       "price_keys": ["gemini/gemini-4-carbon", "gemini-4-carbon"],
       "openrouter_orgs": ["google"],
-      "epoch_company": null
+      "epoch_company": null,
+      "epoch_compute": "Google DeepMind",
+      "epoch_hiring": null
     },
     {
       "id": "meta",
@@ -47,7 +53,9 @@
       "npm": ["llama-api-client"],
       "price_keys": ["meta/muse-wonder-1.0", "muse-wonder-1.0"],
       "openrouter_orgs": ["meta"],
-      "epoch_company": null
+      "epoch_company": null,
+      "epoch_compute": "Meta Superintelligence Labs",
+      "epoch_hiring": null
     },
     {
       "id": "xai",
@@ -59,7 +67,9 @@
       "npm": [],
       "price_keys": ["xai/grok-4.7", "grok-4.7"],
       "openrouter_orgs": ["x-ai"],
-      "epoch_company": "xAI"
+      "epoch_company": "xAI",
+      "epoch_compute": "SpaceXAI",
+      "epoch_hiring": null
     },
     {
       "id": "mistral",
@@ -71,7 +81,9 @@
       "npm": ["@mistralai/mistralai"],
       "price_keys": ["mistral/mistral-large-4", "mistral-large-4"],
       "openrouter_orgs": ["mistralai"],
-      "epoch_company": "Mistral AI"
+      "epoch_company": "Mistral AI",
+      "epoch_compute": null,
+      "epoch_hiring": null
     },
     {
       "id": "deepseek",
@@ -83,7 +95,9 @@
       "npm": [],
       "price_keys": ["deepseek/deepseek-flash", "deepseek-flash"],
       "openrouter_orgs": ["deepseek"],
-      "epoch_company": "DeepSeek"
+      "epoch_company": "DeepSeek",
+      "epoch_compute": null,
+      "epoch_hiring": null
     },
     {
       "id": "alibaba",
@@ -95,7 +109,9 @@
       "npm": [],
       "price_keys": ["dashscope/qwen4-max", "qwen4-max"],
       "openrouter_orgs": ["qwen"],
-      "epoch_company": null
+      "epoch_company": null,
+      "epoch_compute": null,
+      "epoch_hiring": null
     }
   ],
   "sec_companies": [
