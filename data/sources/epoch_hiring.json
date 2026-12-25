@@ -1,0 +1,39 @@
+{
+ "source": {
+  "name": "Epoch AI, Frontier Lab Hiring",
+  "url": "https://epoch.ai/data/frontier-lab-hiring",
+  "license": "CC BY 4.0",
+  "credit": "Epoch AI, Data on AI (epoch.ai/data)",
+  "fetched_at": "2026-12-25T23:26:43+00:00",
+  "as_of": "2026-12-18",
+  "notes": "Calculated: job postings open on the lab's own careers site, summed over Epoch's categories. Epoch publishes counts seven days late and tracks only Anthropic and OpenAI. A posting is not always one job, and a language model assigns the categories."
+ },
+ "rows": [
+  {
+   "lab": "anthropic",
+   "date": "2026-12-18",
+   "open_roles": 720,
+   "categories": {
+    "Go-to-market": 268,
+    "Corporate": 216,
+    "Research": 120,
+    "Product": 62,
+    "Compute": 53,
+    "Other": 1
+   }
+  },
+  {
+   "lab": "openai",
+   "date": "2026-12-18",
+   "open_roles": 890,
+   "categories": {
+    "Go-to-market": 338,
+    "Product": 177,
+    "Corporate": 155,
+    "Research": 124,
+    "Compute": 96,
+    "Other": 0
+   }
+  }
+ ]
+}

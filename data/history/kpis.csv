@@ -892,6 +892,8 @@ date,lab,kpi,value
 2026-12-25,openai,max_input_tokens,922000
 2026-12-25,openai,valuation,1250000000000.0
 2026-12-25,openai,revenue,50000000000.0
+2026-12-25,openai,compute_h100e,1743439.8493869188
+2026-12-25,openai,open_roles,890
 2026-12-25,anthropic,eci,174.7
 2026-12-25,anthropic,arena,1505.2851623440074
 2026-12-25,anthropic,gpqa_diamond,0.9558080808080808
@@ -904,6 +906,8 @@ date,lab,kpi,value
 2026-12-25,anthropic,max_input_tokens,1000000
 2026-12-25,anthropic,valuation,1500000000000.0
 2026-12-25,anthropic,revenue,81000000000.0
+2026-12-25,anthropic,compute_h100e,1189573.8857074357
+2026-12-25,anthropic,open_roles,720
 2026-12-25,google,eci,170.89
 2026-12-25,google,arena,1528.6040757822723
 2026-12-25,google,gpqa_diamond,0.9678030303030303
@@ -915,6 +919,7 @@ date,lab,kpi,value
 2026-12-25,google,hf_30d,49001002
 2026-12-25,google,token_share_30d,0.031127
 2026-12-25,google,max_input_tokens,1048576
+2026-12-25,google,compute_h100e,1583429.9538668268
 2026-12-25,meta,eci,161.66
 2026-12-25,meta,arena,1514.7963102120937
 2026-12-25,meta,gpqa_diamond,0.922979797979798
@@ -926,6 +931,7 @@ date,lab,kpi,value
 2026-12-25,meta,hf_30d,60242331
 2026-12-25,meta,token_share_30d,0.040757
 2026-12-25,meta,max_input_tokens,1048576
+2026-12-25,meta,compute_h100e,996228.0602346028
 2026-12-25,xai,eci,157.62
 2026-12-25,xai,arena,1474.9726470382357
 2026-12-25,xai,gpqa_diamond,0.9400252525252525
@@ -938,6 +944,7 @@ date,lab,kpi,value
 2026-12-25,xai,max_input_tokens,500000
 2026-12-25,xai,valuation,230000000000.0
 2026-12-25,xai,revenue,428000000.0
+2026-12-25,xai,compute_h100e,634792.6058833487
 2026-12-25,mistral,eci,160.13
 2026-12-25,mistral,arena,1443.223412683312
 2026-12-25,mistral,gpqa_diamond,0.9362373737373737

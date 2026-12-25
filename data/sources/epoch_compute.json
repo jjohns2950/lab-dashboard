@@ -1,0 +1,63 @@
+{
+ "source": {
+  "name": "Epoch AI, AI Chip Users",
+  "url": "https://epoch.ai/data/ai-chip-users",
+  "license": "CC BY 4.0",
+  "credit": "Epoch AI, Data on AI (epoch.ai/data)",
+  "fetched_at": "2026-12-25T23:26:43+00:00",
+  "as_of": "2025-12-31",
+  "notes": "Epoch's model estimates (file dated 2026-09-09), not disclosures: median and 90% range of the compute each lab was using, owned or rented, in H100 equivalents. Google DeepMind and Meta Superintelligence Labs exclude their parents' other uses. xAI is listed as SpaceXAI. Epoch publishes no estimate for the other labs."
+ },
+ "rows": [
+  {
+   "lab": "google",
+   "date": "2025-12-31",
+   "entity": "Google DeepMind",
+   "h100e": 1583429.9538668268,
+   "low": 1008220.4725750112,
+   "high": 2548755.702786412,
+   "previous": 420334.47667409095,
+   "previous_date": "2024-12-31"
+  },
+  {
+   "lab": "meta",
+   "date": "2025-12-31",
+   "entity": "Meta Superintelligence Labs",
+   "h100e": 996228.0602346028,
+   "low": 606301.475799089,
+   "high": 1637712.6527012342,
+   "previous": 247706.7361251794,
+   "previous_date": "2024-12-31"
+  },
+  {
+   "lab": "openai",
+   "date": "2025-12-31",
+   "entity": "OpenAI",
+   "h100e": 1743439.8493869188,
+   "low": 1251477.0828997404,
+   "high": 2185142.3455992746,
+   "previous": 386218.7101238488,
+   "previous_date": "2024-12-31"
+  },
+  {
+   "lab": "anthropic",
+   "date": "2025-12-31",
+   "entity": "Anthropic",
+   "h100e": 1189573.8857074357,
+   "low": 842241.6260268212,
+   "high": 1716534.7037994058,
+   "previous": 208559.98299904328,
+   "previous_date": "2024-12-31"
+  },
+  {
+   "lab": "xai",
+   "date": "2025-12-31",
+   "entity": "SpaceXAI",
+   "h100e": 634792.6058833487,
+   "low": 587268.4845382306,
+   "high": 786632.5928349933,
+   "previous": 203366.31755523162,
+   "previous_date": "2024-12-31"
+  }
+ ]
+}
