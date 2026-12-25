@@ -888,6 +888,8 @@ date,lab,kpi,value
 2026-12-25,openai,price_output,40.0
 2026-12-25,openai,sdk_week,160421530
 2026-12-25,openai,hf_30d,48242445
+2026-12-25,openai,token_share_30d,0.059087
+2026-12-25,openai,max_input_tokens,922000
 2026-12-25,openai,valuation,1250000000000.0
 2026-12-25,openai,revenue,50000000000.0
 2026-12-25,anthropic,eci,174.7
@@ -898,6 +900,8 @@ date,lab,kpi,value
 2026-12-25,anthropic,price_input,8.0
 2026-12-25,anthropic,price_output,40.0
 2026-12-25,anthropic,sdk_week,135179463
+2026-12-25,anthropic,token_share_30d,0.062955
+2026-12-25,anthropic,max_input_tokens,1000000
 2026-12-25,anthropic,valuation,1500000000000.0
 2026-12-25,anthropic,revenue,81000000000.0
 2026-12-25,google,eci,170.89
@@ -909,6 +913,8 @@ date,lab,kpi,value
 2026-12-25,google,price_output,15.0
 2026-12-25,google,sdk_week,76340991
 2026-12-25,google,hf_30d,49001002
+2026-12-25,google,token_share_30d,0.031127
+2026-12-25,google,max_input_tokens,1048576
 2026-12-25,meta,eci,161.66
 2026-12-25,meta,arena,1514.7963102120937
 2026-12-25,meta,gpqa_diamond,0.922979797979798
@@ -918,6 +924,8 @@ date,lab,kpi,value
 2026-12-25,meta,price_output,20.0
 2026-12-25,meta,sdk_week,54174
 2026-12-25,meta,hf_30d,60242331
+2026-12-25,meta,token_share_30d,0.040757
+2026-12-25,meta,max_input_tokens,1048576
 2026-12-25,xai,eci,157.62
 2026-12-25,xai,arena,1474.9726470382357
 2026-12-25,xai,gpqa_diamond,0.9400252525252525
@@ -927,6 +935,7 @@ date,lab,kpi,value
 2026-12-25,xai,price_output,6.0
 2026-12-25,xai,sdk_week,812985
 2026-12-25,xai,hf_30d,5537
+2026-12-25,xai,max_input_tokens,500000
 2026-12-25,xai,valuation,230000000000.0
 2026-12-25,xai,revenue,428000000.0
 2026-12-25,mistral,eci,160.13
@@ -938,6 +947,8 @@ date,lab,kpi,value
 2026-12-25,mistral,price_output,2.1
 2026-12-25,mistral,sdk_week,7885557
 2026-12-25,mistral,hf_30d,8914207
+2026-12-25,mistral,token_share_30d,0.004018
+2026-12-25,mistral,max_input_tokens,1048576
 2026-12-25,mistral,valuation,24000000000.0
 2026-12-25,mistral,revenue,1000000000.0
 2026-12-25,deepseek,eci,158.75
@@ -948,6 +959,8 @@ date,lab,kpi,value
 2026-12-25,deepseek,price_input,0.3
 2026-12-25,deepseek,price_output,1.2
 2026-12-25,deepseek,hf_30d,25601917
+2026-12-25,deepseek,token_share_30d,0.489588
+2026-12-25,deepseek,max_input_tokens,1000000
 2026-12-25,deepseek,valuation,90000000000.0
 2026-12-25,deepseek,revenue,1000000000.0
 2026-12-25,alibaba,eci,159.55
@@ -959,3 +972,5 @@ date,lab,kpi,value
 2026-12-25,alibaba,price_output,4.5
 2026-12-25,alibaba,sdk_week,357213
 2026-12-25,alibaba,hf_30d,193075448
+2026-12-25,alibaba,token_share_30d,0.009296
+2026-12-25,alibaba,max_input_tokens,991808
