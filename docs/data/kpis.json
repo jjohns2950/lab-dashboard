@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:12:38+00:00",
+ "generated_at": "2026-12-25T23:20:55+00:00",
  "labs": [
   {
    "id": "openai",
@@ -63,12 +63,12 @@
    "price": {
     "input": 8.0,
     "output": 40.0,
-    "key": "gpt-6.2-astra",
+    "key": "gpt-6.3-astra",
     "provider": "openai"
    },
    "context": {
     "value": 922000,
-    "model": "gpt-6.2-astra"
+    "model": "gpt-6.3-astra"
    },
    "sdk_week": {
     "value": 160421530,
@@ -269,14 +269,14 @@
     ]
    },
    "price": {
-    "input": 3.0,
-    "output": 15.0,
-    "key": "gemini/gemini-4-neon",
+    "input": 4.0,
+    "output": 20.0,
+    "key": "gemini/gemini-4-carbon",
     "provider": "gemini"
    },
    "context": {
     "value": 1048576,
-    "model": "gemini/gemini-4-neon"
+    "model": "gemini/gemini-4-carbon"
    },
    "sdk_week": {
     "value": 76340991,
@@ -376,7 +376,7 @@
    "hf_30d": {
     "value": 60242331,
     "models": 2445,
-    "likes": 135176,
+    "likes": 135177,
     "orgs": [
      "meta-llama",
      "facebook"
@@ -441,12 +441,12 @@
    "price": {
     "input": 2.0,
     "output": 6.0,
-    "key": "xai/grok-4.6",
+    "key": "xai/grok-4.7",
     "provider": "xai"
    },
    "context": {
     "value": 500000,
-    "model": "xai/grok-4.6"
+    "model": "xai/grok-4.7"
    },
    "sdk_week": {
     "value": 812985,
@@ -549,7 +549,7 @@
    "hf_30d": {
     "value": 8914207,
     "models": 88,
-    "likes": 50167,
+    "likes": 50169,
     "orgs": [
      "mistralai"
     ],
@@ -632,12 +632,12 @@
    "price": {
     "input": 0.3,
     "output": 1.2,
-    "key": "deepseek/deepseek-v4-flash",
+    "key": "deepseek/deepseek-flash",
     "provider": "deepseek"
    },
    "context": {
     "value": 1000000,
-    "model": "deepseek/deepseek-v4-flash"
+    "model": "deepseek/deepseek-flash"
    },
    "hf_30d": {
     "value": 25601917,
@@ -751,7 +751,7 @@
    "hf_30d": {
     "value": 193075448,
     "models": 545,
-    "likes": 171129,
+    "likes": 171132,
     "orgs": [
      "Qwen",
      "Alibaba-NLP"
@@ -9891,13 +9891,13 @@
    "date": "2026-12-25",
    "lab": "google",
    "kpi": "price_input",
-   "value": 3.0
+   "value": 4.0
   },
   {
    "date": "2026-12-25",
    "lab": "google",
    "kpi": "price_output",
-   "value": 15.0
+   "value": 20.0
   },
   {
    "date": "2026-12-25",
@@ -10284,7 +10284,7 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-25T23:12:34+00:00",
+   "fetched_at": "2026-12-25T23:20:52+00:00",
    "as_of": "2026-12-25",
    "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
   },
@@ -10293,7 +10293,7 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-25T23:12:34+00:00",
+   "fetched_at": "2026-12-25T23:20:53+00:00",
    "as_of": "2026-12-25",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
@@ -10302,7 +10302,7 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-25T23:12:34+00:00",
+   "fetched_at": "2026-12-25T23:20:53+00:00",
    "as_of": "2026-12-25",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
@@ -10311,7 +10311,7 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-25T23:12:35+00:00",
+   "fetched_at": "2026-12-25T23:20:53+00:00",
    "as_of": "2026-12-24",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
@@ -10320,7 +10320,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-25T23:12:35+00:00",
+   "fetched_at": "2026-12-25T23:20:53+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
   },
@@ -10329,7 +10329,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-25T23:12:35+00:00",
+   "fetched_at": "2026-12-25T23:20:53+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -10338,7 +10338,7 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-25T23:12:37+00:00",
+   "fetched_at": "2026-12-25T23:20:54+00:00",
    "as_of": "2026-12-24",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
@@ -10347,7 +10347,7 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-25T23:12:37+00:00",
+   "fetched_at": "2026-12-25T23:20:55+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   },
@@ -10356,64 +10356,64 @@
    "url": "https://openrouter.ai/rankings",
    "license": "CC BY 4.0",
    "credit": "OpenRouter",
-   "fetched_at": "2026-12-25T23:12:38+00:00",
+   "fetched_at": "2026-12-25T23:20:55+00:00",
    "as_of": "2026-12-24",
    "notes": "Calculated: each lab's prompt and completion tokens over 30 days, divided by all public OpenRouter tokens. Shares are minimums, because models outside a day's top 50 are only reported as \"other\". Covers OpenRouter traffic, not the whole market. Each provider counts tokens with its own tokenizer."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-25T23:12:34+00:00",
+   "last_attempt": "2026-12-25T23:20:52+00:00",
    "ok": true,
-   "last_success": "2026-12-25T23:12:34+00:00",
+   "last_success": "2026-12-25T23:20:52+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-25T23:12:34+00:00",
+   "last_attempt": "2026-12-25T23:20:52+00:00",
    "ok": true,
-   "last_success": "2026-12-25T23:12:34+00:00",
+   "last_success": "2026-12-25T23:20:52+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-25T23:12:34+00:00",
+   "last_attempt": "2026-12-25T23:20:53+00:00",
    "ok": true,
-   "last_success": "2026-12-25T23:12:34+00:00",
+   "last_success": "2026-12-25T23:20:53+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-25T23:12:34+00:00",
+   "last_attempt": "2026-12-25T23:20:53+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-25T23:12:34+00:00"
+   "last_success": "2026-12-25T23:20:53+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-25T23:12:35+00:00",
+   "last_attempt": "2026-12-25T23:20:53+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-25T23:12:35+00:00"
+   "last_success": "2026-12-25T23:20:53+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-25T23:12:35+00:00",
+   "last_attempt": "2026-12-25T23:20:53+00:00",
    "ok": true,
-   "last_success": "2026-12-25T23:12:35+00:00",
+   "last_success": "2026-12-25T23:20:53+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-25T23:12:35+00:00",
+   "last_attempt": "2026-12-25T23:20:53+00:00",
    "ok": true,
-   "last_success": "2026-12-25T23:12:35+00:00",
+   "last_success": "2026-12-25T23:20:53+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-25T23:12:37+00:00",
+   "last_attempt": "2026-12-25T23:20:54+00:00",
    "ok": true,
-   "last_success": "2026-12-25T23:12:37+00:00",
+   "last_success": "2026-12-25T23:20:54+00:00",
    "error": null
   },
   "openrouter": {
-   "last_attempt": "2026-12-25T23:12:37+00:00",
+   "last_attempt": "2026-12-25T23:20:55+00:00",
    "ok": true,
-   "last_success": "2026-12-25T23:12:37+00:00",
+   "last_success": "2026-12-25T23:20:55+00:00",
    "error": null
   }
  }

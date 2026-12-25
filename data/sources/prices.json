@@ -4,14 +4,14 @@
   "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
   "license": "MIT",
   "credit": "BerriAI/litellm contributors",
-  "fetched_at": "2026-12-25T23:12:35+00:00",
+  "fetched_at": "2026-12-25T23:20:53+00:00",
   "as_of": null,
   "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
  },
  "rows": [
   {
    "lab": "openai",
-   "key": "gpt-6.2-astra",
+   "key": "gpt-6.3-astra",
    "provider": "openai",
    "input_per_m": 8.0,
    "output_per_m": 40.0,
@@ -27,10 +27,10 @@
   },
   {
    "lab": "google",
-   "key": "gemini/gemini-4-neon",
+   "key": "gemini/gemini-4-carbon",
    "provider": "gemini",
-   "input_per_m": 3.0,
-   "output_per_m": 15.0,
+   "input_per_m": 4.0,
+   "output_per_m": 20.0,
    "context_tokens": 1048576
   },
   {
@@ -43,7 +43,7 @@
   },
   {
    "lab": "xai",
-   "key": "xai/grok-4.6",
+   "key": "xai/grok-4.7",
    "provider": "xai",
    "input_per_m": 2.0,
    "output_per_m": 6.0,
@@ -59,7 +59,7 @@
   },
   {
    "lab": "deepseek",
-   "key": "deepseek/deepseek-v4-flash",
+   "key": "deepseek/deepseek-flash",
    "provider": "deepseek",
    "input_per_m": 0.3,
    "output_per_m": 1.2,
