@@ -4,7 +4,7 @@
   "url": "https://huggingface.co/docs/hub/api",
   "license": "Free public data; no license published",
   "credit": "Hugging Face",
-  "fetched_at": "2026-12-25T23:26:47+00:00",
+  "fetched_at": "2026-12-26T00:03:25+00:00",
   "as_of": null,
   "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
  },
@@ -44,7 +44,7 @@
    },
    "models": 1145,
    "downloads_30d": 49001002,
-   "likes": 92206,
+   "likes": 92209,
    "top_model": {
     "id": "google/gemma-4-31B-it",
     "downloads": 4481551
@@ -62,7 +62,7 @@
    },
    "models": 2445,
    "downloads_30d": 60242331,
-   "likes": 135178,
+   "likes": 135185,
    "top_model": {
     "id": "facebook/contriever",
     "downloads": 8146364
@@ -94,7 +94,7 @@
    },
    "models": 88,
    "downloads_30d": 8914207,
-   "likes": 50169,
+   "likes": 50170,
    "top_model": {
     "id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
     "downloads": 1490069
@@ -128,7 +128,7 @@
    },
    "models": 545,
    "downloads_30d": 193075448,
-   "likes": 171134,
+   "likes": 171138,
    "top_model": {
     "id": "Alibaba-NLP/gte-multilingual-base",
     "downloads": 17061333
