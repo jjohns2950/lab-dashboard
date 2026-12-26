@@ -6,6 +6,8 @@ The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` fold
 
 Every measure on the page is one entry in `MEASURES` in `docs/app.js`. To swap a benchmark, change its entry there and in `BENCHMARKS` in `pipeline/fetch_epoch.py`; the Compare view, lab pages, table and CSV follow. `TILE_ROWS` sets the small figures on the lab tiles.
 
+Every chart is drawn through `zoomChart` in `docs/app.js`, which handles dragging, pinching, the zoom buttons and reset. A new chart needs only a draw function that returns its axes.
+
 ## KPIs and sources
 
 | KPI | Source | License |

@@ -86,6 +86,18 @@ label.f { font-size: 14px; display: inline-flex; gap: 8px; align-items: center; 
 .ax { stroke: var(--ink-2); }
 .halo { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
 .hit { fill: transparent; }
+/* zooming: one-finger vertical swipes always scroll the page */
+.zoom { display: flex; justify-content: space-between; align-items: center; gap: 6px 14px; margin: 10px 0; }
+.zoom[hidden] { display: none; }
+.hint { margin: 0; font-size: 13px; color: var(--ink-2); }
+.tools { display: flex; flex: none; border: 2px solid var(--grid); }
+.tools button { border: 0; background: none; min-width: 36px; min-height: 36px; padding: 0 8px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.tools button:hover { background: var(--ink); color: var(--bg); }
+.tools [aria-disabled="true"], .tools [aria-disabled="true"]:hover, .pick .all[aria-disabled="true"], .pick .all[aria-disabled="true"]:hover { background: none; color: var(--mute); cursor: default; }
+.pick .all, .pick .all[aria-disabled]:hover { border-color: transparent; text-decoration: underline; text-underline-offset: 3px; }
+.zoomable svg { touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: crosshair; }
+.zoomable.zoomed svg { cursor: grab; } .zoomable.zoomed svg:active { cursor: grabbing; }
+.band { fill: var(--ink); opacity: .14; pointer-events: none; }
 .finding { font-size: 17px; margin: 12px 0 0; max-width: 72ch; }
 
 .unit { font-weight: 700; font-size: 14px; margin: 18px 0 0; }
@@ -121,6 +133,7 @@ th[aria-sort] button { color: var(--ink); text-decoration: underline; text-under
 .nums td:first-child, .nums th:first-child { position: sticky; left: 0; background: var(--bg); font-weight: 700; }
 .half td { padding: 6px 8px; }
 .half td .u { display: inline; margin-left: 8px; }
+.half td.rank .u { display: block; margin: 0 0 0 auto; max-width: 24ch; }
 th.grp { padding: 14px 8px 4px; font-size: 16px; font-weight: 800; color: var(--ink); }
 .dim { color: var(--ink-2); }
 .words td, .words th { text-align: left; vertical-align: top; }
@@ -153,5 +166,8 @@ details { margin-top: 14px; } summary { cursor: pointer; font-weight: 600; paddi
   .big { font-size: 48px; }
   .half td .u { display: block; margin: 0; }
   .compare { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .zoom { flex-wrap: wrap; } .hint { flex: 1 1 100%; order: 1; }
+  .tools button { min-width: 40px; min-height: 40px; }
+  .half td.rank .u { max-width: 15ch; }
   .rail { display: none; } label.railpick { display: flex; margin-bottom: 14px; }
 }
