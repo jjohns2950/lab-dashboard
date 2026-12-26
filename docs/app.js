@@ -549,7 +549,14 @@
       var li = h("li", null, ul), k = r.lab + r.model; h("time", day(r.date, { month: "short", day: "numeric" }), li);
       var s = h("span", null, li); h("span", null, s, "sw").style.background = ink(r.lab); link(r.model, "#lab-" + r.lab, s); h("span", fr[k] ? " new top score" : bests[k] ? " its lab's best" : "", s, "dim"); h("b", one(r.eci), li);
     });
-    h("p", "Click a tile for that lab's page. The 90% credible interval is where Epoch's statistical model puts the score with 90% probability. Time behind is how long ago any lab first matched the score. The line is the lab's best score since January 2025, and the shaded wedge is the gap to the best score by any lab. Annualized revenue is usually a recent period's revenue scaled to a full year; it is reported, not audited; n/a means the lab is part of a larger company. Output price is US$ per million output tokens (word pieces the model writes) for the lab's flagship model. " + TILE_ROWS.map(function (id) { return M[id].src; }).concat("epoch_benchmarks").filter(function (k, i, a) { return a.indexOf(k) === i; }).map(source).join(" "), p, "note");
+    var dt = h("details", null, p); h("summary", "What the tile numbers mean, and sources", dt); var dl = h("dl", null, dt, "defs");
+    [["90% credible interval", "Epoch's model gives a 90% probability that the true score is in this range."],
+      ["Line and shading", "The lab's best score since January 2025, and its gap to the best score by any lab."],
+      ["Time behind", "How long ago any lab first matched the score. Calculated."],
+      ["Annualized revenue", "Usually a recent period's revenue scaled to a full year. Reported, not audited. n/a: part of a larger company."],
+      ["Output price", "US$ per million tokens (word pieces) the lab's flagship model writes."],
+      ["Sources", ["eci"].concat(TILE_ROWS).filter(function (id, i, a) { return a.findIndex(function (q) { return M[q].src === M[id].src; }) === i; }).map(function (id) { return M[id].name + ": " + source(M[id].src).replace("Source: ", ""); }).join(" ")]
+    ].forEach(function (d) { h("dt", d[0], dl); h("dd", d[1], dl); });
   }
 
   var pickedRace = ["openai", "anthropic", "google"], since = "2025-01-01";

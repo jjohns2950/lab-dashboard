@@ -162,6 +162,8 @@ th.grp { padding: 14px 8px 4px; font-size: 16px; font-weight: 800; color: var(--
 .feed time { color: var(--ink-2); font-size: 14px; }
 .feed b { font-variant-numeric: tabular-nums; }
 details { margin-top: 14px; } summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
+.defs { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 20px; margin: 4px 0 0; font-size: 14px; max-width: 110ch; }
+.defs dt { font-weight: 700; } .defs dd { margin: 0; color: var(--ink-2); }
 
 .tip { position: fixed; z-index: 10; pointer-events: none; background: #111; color: #fff; border: 1px solid #555; padding: 9px 12px; font-size: 14px; line-height: 1.4; max-width: min(340px, calc(100vw - 16px)); }
 .tip div { display: flex; gap: 8px; align-items: baseline; }
@@ -188,5 +190,6 @@ details { margin-top: 14px; } summary { cursor: pointer; font-weight: 600; paddi
   .tools button { min-width: 40px; min-height: 40px; }
   .half td.rank .u { max-width: 15ch; }
   .wide { min-width: 720px; } .wide th:first-child { width: 112px; } .wide td, .wide th { padding-left: 10px; font-size: 16px; } .wide th { font-size: 14px; } .wide .u { font-size: 12px; }
+  .defs { grid-template-columns: minmax(0, 1fr); gap: 0; } .defs dd { margin-bottom: 10px; }
   .rail { display: none; } label.railpick { display: flex; margin-bottom: 14px; }
 }
