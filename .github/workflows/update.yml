@@ -24,7 +24,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # start from the newest main, not the commit that triggered the run: a queued run would
+      # otherwise miss the data the run before it committed, and fail to merge its own
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
