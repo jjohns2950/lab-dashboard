@@ -4,7 +4,7 @@
   "url": "https://pypistats.org/",
   "license": "Free public data; no license published",
   "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-  "fetched_at": "2026-12-26T00:03:23+00:00",
+  "fetched_at": "2026-12-26T00:06:19+00:00",
   "as_of": "2026-12-24",
   "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
  },

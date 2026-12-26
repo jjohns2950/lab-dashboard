@@ -4,9 +4,9 @@
   "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
   "license": "Public domain (US government)",
   "credit": "U.S. Securities and Exchange Commission, EDGAR",
-  "fetched_at": "2026-12-26T00:03:22+00:00",
+  "fetched_at": "2026-12-26T00:06:19+00:00",
   "as_of": "2026-10-25",
-  "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing."
+  "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing. Capital spending as a share of operating cash flow is calculated from the two reported lines."
  },
  "companies": [
   {
@@ -142,6 +142,142 @@
       "calc": "2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30"
      }
     ]
+   },
+   "operating_cash_flow": {
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 39113000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 36150000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 27747000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "calc": "2025-01-01..2025-06-30 minus 2025-01-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 48414000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "calc": "2025-01-01..2025-09-30 minus 2025-01-01..2025-06-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 52402000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-05",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 45790000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 39069000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-23",
+      "calc": "2026-01-01..2026-06-30 minus 2026-01-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 42290000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-29",
+      "calc": "2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30"
+     }
+    ]
+   },
+   "capex_ratio": {
+    "method": "calculated",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 0.36499373609797253
+     },
+     {
+      "end": "2025-03-31",
+      "value": 0.47571230982019364
+     },
+     {
+      "end": "2025-06-30",
+      "value": 0.8089523191696399
+     },
+     {
+      "end": "2025-09-30",
+      "value": 0.49475358367414385
+     },
+     {
+      "end": "2025-12-31",
+      "value": 0.5314873478111523
+     },
+     {
+      "end": "2026-03-31",
+      "value": 0.7790784013976851
+     },
+     {
+      "end": "2026-06-30",
+      "value": 1.1498630627863524
+     },
+     {
+      "end": "2026-09-30",
+      "value": 1.2143532750059116
+     }
+    ],
+    "trailing_4q": [
+     {
+      "end": "2025-09-30",
+      "value": 0.5142645815722738,
+      "capex": 77872000000,
+      "operating_cash_flow": 151424000000
+     },
+     {
+      "end": "2025-12-31",
+      "value": 0.5551899364348898,
+      "capex": 91447000000,
+      "operating_cash_flow": 164713000000
+     },
+     {
+      "end": "2026-03-31",
+      "value": 0.6304680733913383,
+      "capex": 109924000000,
+      "operating_cash_flow": 174353000000
+     },
+     {
+      "end": "2026-06-30",
+      "value": 0.7130846909923253,
+      "capex": 132402000000,
+      "operating_cash_flow": 185675000000
+     },
+     {
+      "end": "2026-09-30",
+      "value": 0.8900201057081275,
+      "capex": 159804000000,
+      "operating_cash_flow": 179551000000
+     }
+    ]
    }
   },
   {
@@ -271,6 +407,138 @@
       "method": "reported",
       "form": "10-Q",
       "filed": "2026-10-28"
+     }
+    ]
+   },
+   "operating_cash_flow": {
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 22291000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 37044000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 42647000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2024-07-01..2025-06-30 minus 2024-07-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 45057000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 35758000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-01-28"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 46679000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-29"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 55441000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-07-29",
+      "calc": "2025-07-01..2026-06-30 minus 2025-07-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 58000000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-28"
+     }
+    ]
+   },
+   "capex_ratio": {
+    "method": "calculated",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 0.7089856892916424
+     },
+     {
+      "end": "2025-03-31",
+      "value": 0.452030018356549
+     },
+     {
+      "end": "2025-06-30",
+      "value": 0.4004736558257322
+     },
+     {
+      "end": "2025-09-30",
+      "value": 0.4304325631977273
+     },
+     {
+      "end": "2025-12-31",
+      "value": 0.8355053414620505
+     },
+     {
+      "end": "2026-03-31",
+      "value": 0.6614537586494997
+     },
+     {
+      "end": "2026-06-30",
+      "value": 0.6457675727349795
+     },
+     {
+      "end": "2026-09-30",
+      "value": 0.6787413793103448
+     }
+    ],
+    "trailing_4q": [
+     {
+      "end": "2025-09-30",
+      "value": 0.4694128768558002,
+      "capex": 69022000000,
+      "operating_cash_flow": 147039000000
+     },
+     {
+      "end": "2025-12-31",
+      "value": 0.5177002728869948,
+      "capex": 83094000000,
+      "operating_cash_flow": 160506000000
+     },
+     {
+      "end": "2026-03-31",
+      "value": 0.5714378074655727,
+      "capex": 97225000000,
+      "operating_cash_flow": 170141000000
+     },
+     {
+      "end": "2026-06-30",
+      "value": 0.6338207560062317,
+      "capex": 115948000000,
+      "operating_cash_flow": 182935000000
+     },
+     {
+      "end": "2026-09-30",
+      "value": 0.6939064111334606,
+      "capex": 135921000000,
+      "operating_cash_flow": 195878000000
      }
     ]
    }
@@ -408,6 +676,142 @@
       "calc": "2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30"
      }
     ]
+   },
+   "operating_cash_flow": {
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 27988000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 24026000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 25561000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "calc": "2025-01-01..2025-06-30 minus 2025-01-01..2025-03-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 29999000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-22",
+      "calc": "2025-01-01..2025-09-30 minus 2025-01-01..2025-06-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 36214000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-01-29",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 32226000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 31862000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-07-30",
+      "calc": "2026-01-01..2026-06-30 minus 2026-01-01..2026-03-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 32785000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-10-22",
+      "calc": "2026-01-01..2026-09-30 minus 2026-01-01..2026-06-30"
+     }
+    ]
+   },
+   "capex_ratio": {
+    "method": "calculated",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 0.5153994569101044
+     },
+     {
+      "end": "2025-03-31",
+      "value": 0.5386248231082993
+     },
+     {
+      "end": "2025-06-30",
+      "value": 0.6470012910293025
+     },
+     {
+      "end": "2025-09-30",
+      "value": 0.627654255141838
+     },
+     {
+      "end": "2025-12-31",
+      "value": 0.59046225216767
+     },
+     {
+      "end": "2026-03-31",
+      "value": 0.5894929559982622
+     },
+     {
+      "end": "2026-06-30",
+      "value": 0.9452011800891343
+     },
+     {
+      "end": "2026-09-30",
+      "value": 1.0352905292054293
+     }
+    ],
+    "trailing_4q": [
+     {
+      "end": "2025-09-30",
+      "value": 0.5831613586926209,
+      "capex": 62733000000,
+      "operating_cash_flow": 107574000000
+     },
+     {
+      "end": "2025-12-31",
+      "value": 0.6018221070811745,
+      "capex": 69691000000,
+      "operating_cash_flow": 115800000000
+     },
+     {
+      "end": "2026-03-31",
+      "value": 0.6108629032258065,
+      "capex": 75747000000,
+      "operating_cash_flow": 124000000000
+     },
+     {
+      "end": "2026-06-30",
+      "value": 0.6855281233451777,
+      "capex": 89325000000,
+      "operating_cash_flow": 130301000000
+     },
+     {
+      "end": "2026-09-30",
+      "value": 0.7847347975384523,
+      "capex": 104438000000,
+      "operating_cash_flow": 133087000000
+     }
+    ]
    }
   },
   {
@@ -537,6 +941,138 @@
       "method": "reported",
       "form": "10-Q",
       "filed": "2026-10-30"
+     }
+    ]
+   },
+   "operating_cash_flow": {
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 45636000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2024-01-01..2024-12-31 minus 2024-01-01..2024-09-30"
+     },
+     {
+      "end": "2025-03-31",
+      "value": 17015000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2025-06-30",
+      "value": 32515000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2025-09-30",
+      "value": 35525000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     },
+     {
+      "end": "2025-12-31",
+      "value": 54459000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-06",
+      "calc": "2025-01-01..2025-12-31 minus 2025-01-01..2025-09-30"
+     },
+     {
+      "end": "2026-03-31",
+      "value": 26032000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-04-30"
+     },
+     {
+      "end": "2026-06-30",
+      "value": 45387000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-07-31"
+     },
+     {
+      "end": "2026-09-30",
+      "value": 42422000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-10-30"
+     }
+    ]
+   },
+   "capex_ratio": {
+    "method": "calculated",
+    "quarters": [
+     {
+      "end": "2024-12-31",
+      "value": 0.6099132264002104
+     },
+     {
+      "end": "2025-03-31",
+      "value": 1.4704084631207759
+     },
+     {
+      "end": "2025-06-30",
+      "value": 0.9897893280024604
+     },
+     {
+      "end": "2025-09-30",
+      "value": 0.9878958479943701
+     },
+     {
+      "end": "2025-12-31",
+      "value": 0.7257202666225968
+     },
+     {
+      "end": "2026-03-31",
+      "value": 1.6980255070682237
+     },
+     {
+      "end": "2026-06-30",
+      "value": 1.194350805296671
+     },
+     {
+      "end": "2026-09-30",
+      "value": 1.8212012634953563
+     }
+    ],
+    "trailing_4q": [
+     {
+      "end": "2025-09-30",
+      "value": 0.9191987206464103,
+      "capex": 120131000000,
+      "operating_cash_flow": 130691000000
+     },
+     {
+      "end": "2025-12-31",
+      "value": 0.9448442450220049,
+      "capex": 131819000000,
+      "operating_cash_flow": 139514000000
+     },
+     {
+      "end": "2026-03-31",
+      "value": 1.0166429903521823,
+      "capex": 151003000000,
+      "operating_cash_flow": 148531000000
+     },
+     {
+      "end": "2026-06-30",
+      "value": 1.0720246835560678,
+      "capex": 173028000000,
+      "operating_cash_flow": 161403000000
+     },
+     {
+      "end": "2026-09-30",
+      "value": 1.2786215092097446,
+      "capex": 215192000000,
+      "operating_cash_flow": 168300000000
      }
     ]
    }
@@ -672,6 +1208,142 @@
       "form": "10-Q",
       "filed": "2026-12-09",
       "calc": "2026-01-26..2026-10-25 minus 2026-01-26..2026-07-26"
+     }
+    ]
+   },
+   "operating_cash_flow": {
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "quarters": [
+     {
+      "end": "2025-01-26",
+      "value": 16629000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2024-01-29..2025-01-26 minus 2024-01-29..2024-10-27"
+     },
+     {
+      "end": "2025-04-27",
+      "value": 27414000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2025-07-27",
+      "value": 15365000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "calc": "2025-01-27..2025-07-27 minus 2025-01-27..2025-04-27"
+     },
+     {
+      "end": "2025-10-26",
+      "value": 23751000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-12-09",
+      "calc": "2025-01-27..2025-10-26 minus 2025-01-27..2025-07-27"
+     },
+     {
+      "end": "2026-01-25",
+      "value": 36188000000,
+      "method": "calculated",
+      "form": "10-K",
+      "filed": "2026-02-25",
+      "calc": "2025-01-27..2026-01-25 minus 2025-01-27..2025-10-26"
+     },
+     {
+      "end": "2026-04-26",
+      "value": 50344000000,
+      "method": "reported",
+      "form": "10-Q",
+      "filed": "2026-05-20"
+     },
+     {
+      "end": "2026-07-26",
+      "value": 24077000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-08-26",
+      "calc": "2026-01-26..2026-07-26 minus 2026-01-26..2026-04-26"
+     },
+     {
+      "end": "2026-10-25",
+      "value": 48254000000,
+      "method": "calculated",
+      "form": "10-Q",
+      "filed": "2026-12-09",
+      "calc": "2026-01-26..2026-10-25 minus 2026-01-26..2026-07-26"
+     }
+    ]
+   },
+   "capex_ratio": {
+    "method": "calculated",
+    "quarters": [
+     {
+      "end": "2025-01-26",
+      "value": 0.06476637200072163
+     },
+     {
+      "end": "2025-04-27",
+      "value": 0.04475815276865835
+     },
+     {
+      "end": "2025-07-27",
+      "value": 0.12333224861698666
+     },
+     {
+      "end": "2025-10-26",
+      "value": 0.06888131026062061
+     },
+     {
+      "end": "2026-01-25",
+      "value": 0.03548137504145021
+     },
+     {
+      "end": "2026-04-26",
+      "value": 0.03489988876529477
+     },
+     {
+      "end": "2026-07-26",
+      "value": 0.11118494829090003
+     },
+     {
+      "end": "2026-10-25",
+      "value": 0.09164007128942678
+     }
+    ],
+    "trailing_4q": [
+     {
+      "end": "2025-10-26",
+      "value": 0.07016678892242571,
+      "capex": 5835000000,
+      "operating_cash_flow": 83159000000
+     },
+     {
+      "end": "2026-01-25",
+      "value": 0.05882123873128371,
+      "capex": 6042000000,
+      "operating_cash_flow": 102718000000
+     },
+     {
+      "end": "2026-04-26",
+      "value": 0.05230485164905132,
+      "capex": 6572000000,
+      "operating_cash_flow": 125648000000
+     },
+     {
+      "end": "2026-07-26",
+      "value": 0.054733551652277466,
+      "capex": 7354000000,
+      "operating_cash_flow": 134360000000
+     },
+     {
+      "end": "2026-10-25",
+      "value": 0.0638285818598415,
+      "capex": 10140000000,
+      "operating_cash_flow": 158863000000
      }
     ]
    }
