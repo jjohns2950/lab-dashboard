@@ -758,7 +758,7 @@
       cols.forEach(function (k) { k[0][k[1]].forEach(function (q) { weeks[q.week] = 1; }); });
       Object.keys(weeks).sort().reverse().forEach(function (w) { row(h("tr", null, wb), [[date(w)]].concat(cols.map(function (k) { var q = k[0][k[1]].filter(function (q) { return q.week === w; })[0]; return [q ? cents(q.value) : "–"]; }))); });
     }
-    var mem = h("div", null, p, "half"), l = h("section", null, mem), r = h("section", null, mem), I = X.dram_index || [], M2 = X.memory || []; mem.style.marginTop = "36px";
+    var mem = h("div", null, p, "half"), l = h("section", null, mem), r = h("section", null, mem), I = X.memory_index || [], M2 = X.memory || []; mem.style.marginTop = "36px";
     h("h3", "Memory prices, US$ each", l);
     if (!M2.length) h("p", "Not yet fetched.", l);
     else {
@@ -767,17 +767,17 @@
       M2.forEach(function (i) { row(h("tr", null, mb), [[i.name], [i.type], [cents(i.value)], [cents(i.low) + " to " + cents(i.high)], [date(i.date)]]); });
       h("p", "Gb is gigabits: eight 16Gb chips hold 16 gigabytes. Source: TrendForce, © TrendForce, all rights reserved.", l, "note");
     }
-    h("h3", "DRAM export price index, Korea", r);
+    h("h3", "Memory chip export price index, Japan", r);
     if (!I.length) h("p", "Not yet fetched.", r);
     else {
       var im = last(I), iy = yearAgo(I, "date");
-      h("p", "Monthly, dollar basis, 2020 = 100." + (iy ? " In " + monthYear(im.date) + " it was " + change(iy.value, im.value) + " from a year earlier." : ""), r, "sub");
+      h("p", "What exporters in Japan charge, before any buyer's import duties. Monthly, 2020 = 100." + (iy ? " In " + monthYear(im.date) + " it was " + change(iy.value, im.value) + " from a year earlier." : ""), r, "sub");
       var ic = h("div", null, r, "chart"); ic.style.marginTop = "12px";
-      zoomChart(ic, "dram", { name: "DRAM price index", y: "box", end: true }, function (z) {
-        return lines(ic, [{ name: "DRAM", p: I.map(function (q) { return { end: q.date, value: q.value }; }) }], one, false, function (v) { return String(+v.toFixed(1)); }, z,
-          { label: "DRAM export price index by month", color: { DRAM: "var(--ink)" }, dense: true, tip: function (q) { return [[one(q.value), monthYear(q.end)]]; } });
+      zoomChart(ic, "memory", { name: "memory price index", y: "box", end: true }, function (z) {
+        return lines(ic, [{ name: "Memory", p: I.map(function (q) { return { end: q.date, value: q.value }; }) }], one, false, function (v) { return String(+v.toFixed(1)); }, z,
+          { label: "Memory chip export price index by month", color: { Memory: "var(--ink)" }, dense: true, tip: function (q) { return [[one(q.value), monthYear(q.end)]]; } });
       });
-      h("p", "Covers Korea's DRAM exports as a whole. The high-bandwidth memory in AI chips is not shown separately. " + source("dram_index"), r, "note");
+      h("p", "Covers all types of memory chip together; the split between DRAM and flash is not published. In the currency of each contract, so changes in the yen do not distort it. " + source("memory_index"), r, "note");
     }
   }
 
@@ -802,7 +802,7 @@
     };
   }
   var LICENSE = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "MIT": "https://github.com/BerriAI/litellm/blob/main/LICENSE" };
-  var MARKET = { sec: "Capital spending", gpu_prices: "GPU rental prices", trendforce: "Memory prices", dram_index: "DRAM price index" };
+  var MARKET = { sec: "Capital spending", gpu_prices: "GPU rental prices", trendforce: "Memory prices", memory_index: "Memory chip price index" };
   function usedFor(k) { return MARKET[k] || MEASURES.filter(function (m) { return m.src === k; }).map(function (m) { return m.name; }).join(", "); }
   function sources() {
     var p = h("div", null, view, "page"); h("h2", "Sources and definitions", p); var t = h("table", null, h("div", null, p, "scroll"), "words"), hr = h("tr", null, h("thead", null, t)); t.style.marginTop = "12px";
@@ -833,7 +833,7 @@
     labs = D.labs.slice().sort(function (a, b) { return ((b.eci || {}).value || 0) - ((a.eci || {}).value || 0); }); labs.forEach(function (l) { byId[l.id] = l; });
     var m = -1; D.eci_series.slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : b.eci - a.eci; }).forEach(function (s) { if (s.eci > m) { m = s.eci; frontier.push({ t: T(s.date), v: s.eci, hi: s.ci_high, lab: s.lab, model: s.model }); } });
     document.getElementById("meta").textContent = "Updated " + date(D.generated_at);
-    document.getElementById("foot").textContent = "Data: Epoch AI (CC BY 4.0), APEX-Agents by Mercor, Arena (CC BY 4.0), LiteLLM (MIT), OpenRouter (CC BY 4.0), SEC EDGAR, pypistats.org, npm, Hugging Face, Ramp AI Index (© Ramp Business Corporation), GetDeploying (CC BY 4.0), TrendForce (© TrendForce), Bank of Korea. Changes: best values per lab, sums, shares, intervals, months behind and probabilities are calculated from these sources.";
+    document.getElementById("foot").textContent = "Data: Epoch AI (CC BY 4.0), APEX-Agents by Mercor, Arena (CC BY 4.0), LiteLLM (MIT), OpenRouter (CC BY 4.0), SEC EDGAR, pypistats.org, npm, Hugging Face, Ramp AI Index (© Ramp Business Corporation), GetDeploying (CC BY 4.0), TrendForce (© TrendForce), Bank of Japan. This service uses the API provided by the Bank of Japan Time-Series Data Search. The Bank of Japan does not guarantee the content of the service. Changes: best values per lab, sums, shares, intervals, months behind and probabilities are calculated from these sources.";
     Object.keys(D.sources).forEach(function (k) {
       var st = D.status[k], src = D.sources[k];
       if (!st || st.ok) return;
