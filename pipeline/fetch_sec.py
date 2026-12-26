@@ -103,6 +103,6 @@ def fetch(_sess, cfg):
             "SEC EDGAR XBRL company facts", "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
             "Public domain (US government)", "U.S. Securities and Exchange Commission, EDGAR", latest,
             "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing. "
-            "Capital spending as a share of operating cash flow is calculated from the two reported lines."),
+            "Capex as a percentage of operating cash flow is calculated from the two reported lines."),
         "companies": rows,
     }

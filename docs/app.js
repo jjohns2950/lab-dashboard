@@ -62,17 +62,17 @@
   // end of a 90% interval from a published standard error; none if the error is missing
   function margin(a, sign) { return a.stderr == null ? null : Math.max(0, Math.min(1, a.value + sign * Z90 * a.stderr)); }
   var MEASURES = [
-    { id: "eci", group: "Capability", name: "Epoch Capabilities Index", unit: "index points", fmt: one, src: "epoch_benchmarks", settled: function (a, b) { return chance(a, b) >= 0.95; },
+    { id: "eci", interval: "90% credible interval", group: "Capability", name: "Epoch Capabilities Index", unit: "index points", fmt: one, src: "epoch_benchmarks", settled: function (a, b) { return chance(a, b) >= 0.95; },
       about: "Epoch's overall score, combining results from many benchmarks. Lines show its 90% credible interval. The index has no true zero, so the axis does not start at one.",
       get: function (l) { var e = l.eci; return e && { v: e.value, lo: e.ci[0], hi: e.ci[1], date: e.date, model: e.model, more: e.access === "Limited access" ? "limited access: not open to the public" : "" }; } },
-    { id: "behind", group: "Capability", name: "Time behind the frontier", unit: "months, calculated", fmt: months, zero: true, low: true, src: "epoch_benchmarks", settled: function (a, b) { return chance(a, b) >= 0.95; },
-      about: "Calculated: how long ago any lab's model first matched this lab's best Epoch Capabilities Index score. Lines carry through Epoch's 90% interval for this lab's score.",
+    { id: "behind", interval: "90% credible interval", group: "Capability", name: "Time behind the frontier", unit: "months, calculated", fmt: months, zero: true, low: true, src: "epoch_benchmarks", settled: function (a, b) { return chance(a, b) >= 0.95; },
+      about: "Calculated: how long ago any lab's model first matched this lab's best Epoch Capabilities Index score. Lines show the range of times implied by Epoch's 90% credible interval for this lab's score.",
       get: behind },
-    { id: "apex", group: "Capability", name: "APEX-Agents", unit: "tasks passed on one attempt", fmt: pct, max: 1, zero: true, src: "epoch_benchmarks",
+    { id: "apex", group: "Capability", name: "APEX-Agents", unit: "Pass@1: tasks passed on a single attempt", fmt: pct, max: 1, zero: true, src: "epoch_benchmarks",
       about: "Multi-step banking, consulting and law tasks. Mercor's scores, collected by Epoch and graded by a language model. Lines show a 90% interval, calculated from the published standard error.",
       get: function (l) { var a = l.apex_agents; return a && { v: a.value, lo: margin(a, -1), hi: margin(a, 1), date: a.date, model: a.model }; } },
-    { id: "mirrorcode", group: "Capability", name: "MirrorCode", unit: "attempts that pass every test", fmt: pct, max: 1, zero: true, src: "epoch_benchmarks",
-      about: "Rebuilds whole programs without seeing the source code; Epoch's own runs. Lines show a 90% interval, calculated from the published standard error.",
+    { id: "mirrorcode", interval: "90% confidence interval", group: "Capability", name: "MirrorCode", unit: "solve rate: attempts that pass every test", fmt: pct, max: 1, zero: true, src: "epoch_benchmarks",
+      about: "Rebuilds whole programs without seeing the source code; Epoch's own runs. Lines show an approximate 90% confidence interval, calculated from the published standard error.",
       get: function (l) { var a = l.mirrorcode; return a && { v: a.value, lo: margin(a, -1), hi: margin(a, 1), date: a.date, model: a.model }; } },
     { id: "releases", group: "Capability", name: "Notable releases, 12 months", unit: "models", fmt: whole, zero: true, src: "epoch_models",
       about: "Models that meet Epoch's notability criteria. A count of output, not of quality.", get: function (l) { return l.releases_12m && { v: l.releases_12m.value }; } },
@@ -94,19 +94,19 @@
       get: function (l) { var c = l.compute; return c && { v: c.value, lo: c.range[0], hi: c.range[1], date: c.date, was: c.previous, wasDate: c.previous_date, est: true }; } },
     { id: "roles", group: "Economics", name: "Open job postings", unit: "postings, calculated", fmt: whole, zero: true, src: "epoch_hiring", none: "not tracked",
       about: "Epoch tracks two of the eight labs and publishes counts seven days late.", get: function (l) { return l.open_roles && { v: l.open_roles.value, date: l.open_roles.date }; } },
-    { id: "business", group: "Use", name: "Businesses paying", unit: "share of U.S. businesses on Ramp", fmt: pct, zero: true, src: "ramp", none: "not reported by Ramp",
-      about: "Paid the lab in the month. Ramp customers only; a business can pay several labs. The upright tick is a year earlier.",
+    { id: "business", group: "Use", name: "Business adoption rate", unit: "share of Ramp's U.S. business customers paying the lab", fmt: pct, zero: true, src: "ramp", none: "not reported by Ramp",
+      about: "Ramp counts a business as an adopter if it paid the lab in the month. Ramp customers only; a business can pay several labs. The upright tick is a year earlier.",
       get: function (l) { var p = l.paying_businesses; return p && { v: p.value, date: p.date, was: p.year_ago, wasDate: (p.date.slice(0, 4) - 1) + p.date.slice(4) }; } },
-    { id: "arena", group: "Use", name: "User preference (Arena)", unit: "rating", fmt: whole, src: "arena",
-      about: "How often people prefer the model's answers in blind pairs, with style control. Measures preference, not correctness. Lines show the published interval.",
+    { id: "arena", interval: "confidence interval", group: "Use", name: "User preference (Arena)", unit: "rating", fmt: whole, src: "arena",
+      about: "A rating from votes in blind head-to-head comparisons, adjusted for answer length and formatting (style control). Higher means preferred more often. Measures preference, not correctness. Lines show the published confidence interval.",
       get: function (l) { var a = l.arena; return a && { v: a.value, lo: a.ci[0], hi: a.ci[1], date: a.date, model: a.model }; } },
     { id: "tokens", group: "Use", name: "OpenRouter token share", unit: "share of tokens, 30 days, calculated", fmt: pct, zero: true, src: "openrouter", none: "not in the daily top 50",
-      about: "One marketplace, not the whole market, and it includes free models. Shares are minimums: only each day's top 50 models are named.",
+      about: "One marketplace for access to AI models, not the whole market, and it includes free models. Shares are minimums: only each day's top 50 models are named.",
       get: function (l) { var t = l.token_share; return t && { v: t.value, more: "most used: " + t.top.id }; } },
-    { id: "sdk", group: "Use", name: "SDK downloads", unit: "downloads, last 7 days", fmt: num, zero: true, log: true, src: "downloads", none: "no official SDK",
+    { id: "sdk", group: "Use", name: "SDK downloads", unit: "developer toolkit downloads, last 7 days", fmt: num, zero: true, log: true, src: "downloads", none: "no official SDK",
       about: "Official PyPI and npm packages. Automated builds count as downloads, so this is not a count of users.",
       get: function (l) { return l.sdk_week && { v: l.sdk_week.value }; } },
-    { id: "hf", group: "Use", name: "Open-weight downloads", unit: "downloads, last 30 days", fmt: num, zero: true, log: true, src: "huggingface", none: "no open-weight models",
+    { id: "hf", group: "Use", name: "Open-weight downloads", unit: "downloads of models anyone can run themselves, last 30 days", fmt: num, zero: true, log: true, src: "huggingface", none: "no open-weight models",
       about: "All models under the lab's Hugging Face organizations. Older research models make up much of some totals.",
       get: function (l) { var x = l.hf_30d; return x && { v: x.value, more: "most downloaded: " + x.top.id + ", " + num(x.top.downloads) }; } }
   ];
@@ -320,7 +320,7 @@
     return ends;
   }
   function tipRows(m, x) {
-    return [[show(m, x), x.model || (x.est ? "median estimate" : "")], x.lo != null && [m.fmt(x.lo) + " to " + m.fmt(x.hi), x.est ? "90% range" : "interval"],
+    return [[show(m, x), x.model || (x.est ? "median estimate" : "")], x.lo != null && [m.fmt(x.lo) + " to " + m.fmt(x.hi), x.est ? "90% range" : m.interval || "interval"],
       x.was != null && [m.fmt(x.was), monthYear(x.wasDate)], x.more && ["", x.more], x.date && ["", date(x.date)]];
   }
 
@@ -367,7 +367,7 @@
     if (top.x.lo != null) {
       var tied = rs.slice(1).filter(function (r) { return above(m, top, r) === 0; }).map(function (r) { return short(r.lab); });
       if (top.x.est) return short(top.lab) + " has the highest median estimate" + (tied.length ? ", but the ranges are too wide to rank it above " + list(tied) : "") + ".";
-      return tied.length ? "The top score is " + short(top.lab) + "'s, but the test does not clearly separate it from " + list(tied) + "." : short(top.lab) + " is clearly ahead on this test.";
+      return tied.length ? "The top score is " + short(top.lab) + "'s, but the measure does not clearly separate it from " + list(tied) + "." : short(top.lab) + " is clearly ahead on this measure.";
     }
     var stale = rs.filter(function (r) { return old(r.x.date) && !r.x.est; });
     var tops = rs.filter(function (r) { return r.x.v === top.x.v; }), next = rs[tops.length], names = list(tops.map(function (r) { return short(r.lab); }));
@@ -511,7 +511,7 @@
       vis.forEach(function (r) { var q = Math.hypot(sx(T(r.date)) - mx, sy(r.eci) - my); if (q < dd) { dd = q; n = r; } });
       if (dd > 40) { ring.setAttribute("visibility", "hidden"); hideTip(); return; }
       ring.setAttribute("cx", sx(T(n.date))); ring.setAttribute("cy", sy(n.eci)); ring.setAttribute("visibility", "visible");
-      showTip(e, short(byId[n.lab]) + ", " + date(n.date), [[one(n.eci), n.model], [one(n.ci_low) + " to " + one(n.ci_high), "90% interval"]]);
+      showTip(e, short(byId[n.lab]) + ", " + date(n.date), [[one(n.eci), n.model], [one(n.ci_low) + " to " + one(n.ci_high), "90% credible interval"]]);
     });
     hit.addEventListener("pointerleave", function () { ring.setAttribute("visibility", "hidden"); });
     return { svg: svg, x: { full: [t0, t1], cur: [x0, x1], a: ml, b: W - mr }, y: { full: yFull, cur: [lo, hi], a: yb, b: mt }, note: x1 < t1 - DAY / 2 ? "Labels at the right give the best score on " + date(new Date(x1).toISOString()) + "." : "" };
@@ -528,10 +528,10 @@
       h("h2", short(l), a); var sc = h("div", null, a, "score"); h("div", e ? whole(e.value) : "–", sc, "big"); h("span", "Capability score", sc);
       var dl = h("dl", null, a);
       TILE_ROWS.forEach(function (id) {
-        var m = M[id], x = m.get(l); h("dt", { behind: x && x.text ? "Position" : "Time behind", revenue: "Yearly revenue", price: "Price, 1M tokens" }[id] || m.name, dl).textContent += x && old(x.date) && m.src !== "epoch_benchmarks" ? ", " + monthYear(x.date) : "";
+        var m = M[id], x = m.get(l); h("dt", { behind: x && x.text ? "Position" : "Time behind", revenue: "Annualized revenue", price: "Output price, 1M tokens" }[id] || m.name, dl).textContent += x && old(x.date) && m.src !== "epoch_benchmarks" ? ", " + monthYear(x.date) : "";
         h("dd", x ? show(m, x) : "n/a", dl);
       });
-      h("p", e ? e.model + (e.access === "Limited access" ? " (limited access)" : "") + ", 90% range " + whole(e.ci[0]) + "–" + whole(e.ci[1]) : "No score yet", a);
+      h("p", e ? e.model + (e.access === "Limited access" ? " (limited access)" : "") + ", 90% credible interval " + whole(e.ci[0]) + "–" + whole(e.ci[1]) : "No score yet", a);
       if (!e) return;
       var s = stepPts(best(l.id), t0, t1, "v"), svg = el("svg", { viewBox: "0 0 " + W + " " + H, preserveAspectRatio: "none", "aria-hidden": "true" }, a);
       el("path", { d: pth(front) + pth(s.slice().reverse()).replace("M", "L") + "Z", fill: "#111", opacity: 0.16 }, svg);
@@ -541,7 +541,7 @@
     h("h2", "How far behind is each lab?", a);
     h("p", finding(M.eci) + " The chart shows how long ago any lab first reached the same score.", a, "sub");
     var c = h("div", null, a, "chart"); c.style.marginTop = "14px"; zoomChart(c, "behind", { name: M.behind.name }, function (z) { return barChart(c, M.behind, false, 32, z && z.x); });
-    h("p", "Months, calculated from Epoch's index; lines carry through its 90% interval. Labs can tie because the top score moves in steps.", a, "note");
+    h("p", "Months, calculated from Epoch's index; lines show the range of times implied by its 90% credible interval. Labs can tie because the top score moves in steps.", a, "note");
     h("h2", "Latest models and their scores", b);
     var ul = h("ul", null, b, "feed"), cut = t1 - 30 * DAY, bests = {}; labs.forEach(function (l) { best(l.id).forEach(function (s) { bests[l.id + s.model] = 1; }); });
     var fr = {}; frontier.forEach(function (f) { fr[f.lab + f.model] = 1; });
@@ -549,7 +549,7 @@
       var li = h("li", null, ul), k = r.lab + r.model; h("time", day(r.date, { month: "short", day: "numeric" }), li);
       var s = h("span", null, li); h("span", null, s, "sw").style.background = ink(r.lab); link(r.model, "#lab-" + r.lab, s); h("span", fr[k] ? " new top score" : bests[k] ? " its lab's best" : "", s, "dim"); h("b", one(r.eci), li);
     });
-    h("p", "Click a tile for that lab's page. The 90% range is where Epoch's model puts the score with 90% probability. Time behind is how long ago any lab first matched the score. The line is the lab's best score since January 2025, and the shaded wedge is the gap to the best score by any lab. Revenue is annualized, reported and not audited; n/a means the lab is part of a larger company. Price is US$ per million output tokens for the lab's flagship model. " + TILE_ROWS.map(function (id) { return M[id].src; }).concat("epoch_benchmarks").filter(function (k, i, a) { return a.indexOf(k) === i; }).map(source).join(" "), p, "note");
+    h("p", "Click a tile for that lab's page. The 90% credible interval is where Epoch's statistical model puts the score with 90% probability. Time behind is how long ago any lab first matched the score. The line is the lab's best score since January 2025, and the shaded wedge is the gap to the best score by any lab. Annualized revenue is usually a recent period's revenue scaled to a full year; it is reported, not audited; n/a means the lab is part of a larger company. Output price is US$ per million output tokens (word pieces the model writes) for the lab's flagship model. " + TILE_ROWS.map(function (id) { return M[id].src; }).concat("epoch_benchmarks").filter(function (k, i, a) { return a.indexOf(k) === i; }).map(source).join(" "), p, "note");
   }
 
   var pickedRace = ["openai", "anthropic", "google"], since = "2025-01-01";
@@ -570,7 +570,7 @@
       h("h3", "Too close to call: chance of being ahead", b).style.marginTop = "18px"; var ul = h("ul", null, b, "feed");
       close.forEach(function (z) { var li = h("li", null, ul); li.style.gridTemplateColumns = "minmax(0,1fr) auto"; h("span", short(z[0].lab) + " ahead of " + short(z[1].lab), li); h("b", prob(z[2]), li); });
     }
-    if (BEATS) h("p", "Chances are calculated from Epoch's " + D.lead.draws + " joint draws of every model's score: the share of draws in which one lab's best model, whichever model that is, beats the other lab's. Two intervals can overlap while the order is still clear, because errors are shared between models. Every other pair is above 95%. " + source("epoch_benchmarks"), b, "note");
+    if (BEATS) h("p", "Chances are calculated from Epoch's " + D.lead.draws + " posterior draws, each one plausible set of scores for every model: the share of draws in which one lab's best model, whichever model that is, beats the other lab's. Two intervals can overlap while the order is still clear, because errors are shared between models. Every other pair is at least 95%. " + source("epoch_benchmarks"), b, "note");
   }
 
   var useLog = {}, against = "", hidden = {};
@@ -615,7 +615,7 @@
     h("h3", "Capability over time", a);
     h("p", o ? (chance(l.id, o.id) == null ? "" : "Chance that " + short(l) + " is ahead of " + short(o) + ": " + prob(chance(l.id, o.id)) + ".") : e ? (M.behind.get(l).v ? "Another lab first matched this score " + (M.behind.get(l).v < 1 ? "less than a month" : one(M.behind.get(l).v) + " months") + " ago." : short(l) + " holds the top score.") : "", a, "sub");
     var c = h("div", null, a, "chart"); c.style.marginTop = "10px"; zoomChart(c, "lab", { name: "scores over time", y: "box", end: true }, function (z) { return raceChart(c, o ? [l.id, o.id] : [l.id], "2025-01-01", 320, false, z); });
-    h("p", (o ? "" : "Shading is the 90% interval of the lab's best model. ") + "The gray band is the best score by any lab; gray dots are other labs' models.", a, "note");
+    h("p", (o ? "" : "Shading is the 90% credible interval (the range with a 90% probability of holding the score) for the lab's best model. ") + "The gray band is the best score by any lab; gray dots are other labs' models.", a, "note");
     var mine = D.eci_series.filter(function (r) { return r.lab === l.id; }).sort(function (x, y) { return x.date < y.date ? 1 : -1; }).slice(0, 6);
     h("h3", "Latest models and their scores", a).style.marginTop = "22px";
     var ul = h("ul", null, a, "feed");
@@ -635,7 +635,7 @@
     });
     h("p", (o ? "" : "Ranks go by value, highest first, or shortest time behind first. “Too close to call” means the gap is within the measure's published uncertainty, so the order could be the other way round. ") + "Linked figures open their source.", b, "note");
     var par = D.sec.filter(function (s) { return s.company === PARENT[l.id]; })[0], r4 = par && last(shares(par));
-    if (r4) { var q = h("p", null, b, "sub"); q.appendChild(document.createTextNode(par.company + ", " + par.role.charAt(0).toLowerCase() + par.role.slice(1) + ", put " + Math.round(r4.value * 100) + "% of its operating cash flow into capital spending over the last four quarters. ")); link("See spending", "#spending", q); }
+    if (r4) { var q = h("p", null, b, "sub"); q.appendChild(document.createTextNode(par.company + ", " + par.role.charAt(0).toLowerCase() + par.role.slice(1) + ", had capital expenditures (capex) equal to " + Math.round(r4.value * 100) + "% of its operating cash flow over the last four quarters. ")); link("See spending", "#spending", q); }
   }
 
   /* ---------- spending ---------- */
@@ -662,7 +662,7 @@
     var sx = function (d) { return ml + (T(d) - x0) / (x1 - x0) * (W - ml - mr); }, sy = function (v) { return mt + (hi - v) / (hi - lo) * (H - mt - mb); };
     var svg = el("svg", { width: W, height: H, viewBox: "0 0 " + W + " " + H, role: "group", "aria-label": o.label || "Lines by company" }, box);
     tk.forEach(function (v) { el("line", { x1: ml, x2: W - mr, y1: sy(v), y2: sy(v), "class": v ? "gl" : "ax" }, svg); el("text", { x: 0, y: sy(v) + 5, "class": "tick" }, svg, tf(v)); });
-    var refText; if (ref && lo <= 1 && hi >= 1) { el("line", { x1: ml, x2: W - mr, y1: sy(1), y2: sy(1), stroke: "var(--ink-2)", "stroke-width": 1.5, "stroke-dasharray": "6 4" }, svg); refText = el("text", { x: ml + 4, y: sy(1) + 17, "class": "tick halo", "pointer-events": "none" }, svg, W < 480 ? "All cash flow" : "All operating cash flow"); }
+    var refText; if (ref && lo <= 1 && hi >= 1) { el("line", { x1: ml, x2: W - mr, y1: sy(1), y2: sy(1), stroke: "var(--ink-2)", "stroke-width": 1.5, "stroke-dasharray": "6 4" }, svg); refText = el("text", { x: ml + 4, y: sy(1) + 17, "class": "tick halo", "pointer-events": "none" }, svg, W < 480 ? "100%" : "100% of operating cash flow"); }
     // label the quarter ends that most of the companies share
     var count = {}; all.filter(inX).forEach(function (q) { count[q.end] = (count[q.end] || 0) + 1; });
     var most = Math.max.apply(null, Object.keys(count).map(function (d) { return count[d]; })), qs = Object.keys(count).filter(function (d) { return count[d] === most; }).sort(), every = Math.ceil(qs.length / Math.max(1, (W - ml - mr) / 58));
@@ -695,22 +695,22 @@
   }
   function last(p) { return p[p.length - 1]; }
   function spending() {
-    var p = h("div", null, view, "page"); h("h2", "Capital spending behind the labs", p);
+    var p = h("div", null, view, "page"); h("h2", "Capital expenditures (capex) behind the labs", p);
     if (!D.sec.length) { h("p", "Not yet fetched.", p); return; }
     var sr = D.sec.map(function (c) { return { name: c.company, p: shares(c) }; }).filter(function (c) { return c.p.length; }), top = sr.slice().sort(function (a, b) { return last(b.p).value - last(a.p).value; })[0];
     if (top) {
       var now = last(top.p), was = top.p.filter(function (q) { var d = (T(now.end) - T(q.end)) / DAY; return d > 350 && d < 380; })[0], w = function (v) { return Math.round(v * 100) + "%"; };
-      h("p", top.name + " spent " + w(now.value) + " of the cash its business generated on capital projects over the last four quarters" + (was ? ", compared with " + w(was.value) + " a year earlier" : "") + ".", p, "finding");
+      h("p", top.name + "'s capex equaled " + w(now.value) + " of its operating cash flow, the cash its business generated, over the last four quarters" + (was ? ", compared with " + w(was.value) + " a year earlier" : "") + ".", p, "finding");
     }
     toggles(h("div", null, p, "controls"), "Companies shown", D.sec.map(function (s) { return { id: s.company, name: s.company, color: COMPANY[s.company] ? ink(COMPANY[s.company]) : "var(--ink)" }; }), function (id) { return !offCo[id]; }, function (id, on) { offCo[id] = !on; });
     var shown = function (s) { return !offCo[s.name]; }, half = h("div", null, p, "half"), a = h("section", null, half), b = h("section", null, half); half.style.marginTop = "20px";
-    h("h3", "Share of operating cash flow, trailing four quarters", a); var c = h("div", null, a, "chart"); c.style.marginTop = "12px";
-    zoomChart(c, "share", { name: "share of cash flow", y: "box", end: true }, function (z) { return lines(c, sr.filter(shown), function (v) { return Math.round(v * 100) + "%"; }, true, function (v) { return +(v * 100).toFixed(1) + "%"; }, z); });
-    h("h3", "Capital spending per quarter, US$ billions", b); var d = h("div", null, b, "chart"); d.style.marginTop = "12px";
-    zoomChart(d, "capex", { name: "capital spending", y: "box", end: true }, function (z) { return lines(d, D.sec.map(function (s) { return { name: s.company, p: s.capex.quarters }; }).filter(function (s) { return s.p.length && shown(s); }), function (v) { return "$" + (v / 1e9).toFixed(1) + "B"; }, false, function (v) { return "$" + +(v / 1e9).toFixed(2) + "B"; }, z); });
-    h("p", D.sec.map(function (s) { return s.company + ": " + s.role.charAt(0).toLowerCase() + s.role.slice(1); }).join(". ") + ". Covers all capital spending, not only AI, and leaves out assets acquired through leases. Shares are calculated. " + source("sec"), p, "note");
+    h("h3", "Capex as % of operating cash flow, trailing four quarters", a); var c = h("div", null, a, "chart"); c.style.marginTop = "12px";
+    zoomChart(c, "share", { name: "capex as a percentage of operating cash flow", y: "box", end: true }, function (z) { return lines(c, sr.filter(shown), function (v) { return Math.round(v * 100) + "%"; }, true, function (v) { return +(v * 100).toFixed(1) + "%"; }, z); });
+    h("h3", "Capex per quarter, US$ billions", b); var d = h("div", null, b, "chart"); d.style.marginTop = "12px";
+    zoomChart(d, "capex", { name: "capex", y: "box", end: true }, function (z) { return lines(d, D.sec.map(function (s) { return { name: s.company, p: s.capex.quarters }; }).filter(function (s) { return s.p.length && shown(s); }), function (v) { return "$" + (v / 1e9).toFixed(1) + "B"; }, false, function (v) { return "$" + +(v / 1e9).toFixed(2) + "B"; }, z); });
+    h("p", D.sec.map(function (s) { return s.company + ": " + s.role.charAt(0).toLowerCase() + s.role.slice(1); }).join(". ") + ". Capex is cash paid for property, equipment and similar assets. It covers every purpose, not only AI, and leaves out assets acquired through leases. Percentages are calculated. " + source("sec"), p, "note");
     var dt = h("details", null, p); h("summary", "Every quarter as a table", dt); var t = h("table", null, h("div", null, dt, "scroll"), "nums"), hr = h("tr", null, h("thead", null, t));
-    ["Company", "Quarter ending", "Revenue", "Capital spending", "Method", "Operating cash flow", "Method", "Share, quarter (calculated)", "Share, four quarters (calculated)", "SEC tag"].forEach(function (x) { h("th", x, hr); }); var tb = h("tbody", null, t), bn = function (q) { return q ? "$" + (q.value / 1e9).toFixed(1) + "B" : "–"; };
+    ["Company", "Quarter ending", "Revenue", "Capex", "Method", "Operating cash flow", "Method", "Capex as % of cash flow, quarter (calculated)", "Capex as % of cash flow, four quarters (calculated)", "SEC tag"].forEach(function (x) { h("th", x, hr); }); var tb = h("tbody", null, t), bn = function (q) { return q ? "$" + (q.value / 1e9).toFixed(1) + "B" : "–"; };
     D.sec.forEach(function (s) { s.capex.quarters.slice().reverse().forEach(function (q) { var at = function (o) { return o.filter(function (z) { return z.end === q.end; })[0]; }, tr = h("tr", null, tb), r = at(s.capex_ratio.trailing_4q), o = at(s.operating_cash_flow.quarters), r1 = at(s.capex_ratio.quarters);
       [s.company, date(q.end), bn(at(s.revenue.quarters)), bn(q), q.method, bn(o), o ? o.method : "–", r1 ? pct(r1.value) : "–", r ? pct(r.value) : "–", s.capex.tag || "–"].forEach(function (v) { h("td", v, tr); }); }); });
   }
@@ -731,26 +731,26 @@
       var first = G.gpus.filter(function (g) { return g.on_demand.length; })[0];
       if (first) {
         var now = last(first.on_demand), was = yearAgo(first.on_demand, "week");
-        h("p", "Renting one " + first.name + " lists at a median of " + cents(now.value) + " an hour with no commitment" + (was ? ", " + change(was.value, now.value) + " from a year earlier" : "") + ".", p, "finding");
+        h("p", "The median on-demand list price to rent one " + first.name + ", an Nvidia AI chip, is " + cents(now.value) + " an hour" + (was ? ", " + change(was.value, now.value) + " from a year earlier" : "") + ".", p, "finding");
       }
       var bar = h("div", null, p, "controls"), seg = h("div", null, bar, "seg"); seg.setAttribute("role", "group"); seg.setAttribute("aria-label", "Price type");
-      [["on_demand", "On-demand"], ["spot", "Spot"]].forEach(function (k) { var b = h("button", k[1], seg); b.type = "button"; b.id = "kind-" + k[0]; b.setAttribute("aria-pressed", String(gpuKind === k[0])); b.onclick = function () { gpuKind = k[0]; route(); }; });
+      [["on_demand", "On-demand"], ["spot", "Spot (interruptible)"]].forEach(function (k) { var b = h("button", k[1], seg); b.type = "button"; b.id = "kind-" + k[0]; b.setAttribute("aria-pressed", String(gpuKind === k[0])); b.onclick = function () { gpuKind = k[0]; route(); }; });
       toggles(bar, "GPUs shown", G.gpus.map(function (g) { return { id: g.name, name: g.name, color: GPU[g.name] }; }), function (id) { return !offGpu[id]; }, function (id, on) { offGpu[id] = !on; });
       var half = h("div", null, p, "half"), a = h("section", null, half), b = h("section", null, half);
-      h("h3", (gpuKind === "spot" ? "Spot" : "On-demand") + " rental, US$ per GPU per hour", a);
-      h("p", gpuKind === "spot" ? "Spare capacity the provider can take back at short notice. Not a commodity-style spot price." : "Pay by the hour with no commitment. The nearest thing to a market spot price.", a, "sub");
+      h("h3", (gpuKind === "spot" ? "Spot (interruptible)" : "On-demand") + " rental, US$ per GPU per hour", a);
+      h("p", gpuKind === "spot" ? "Spare capacity the provider can take back at short notice. Not a commodity-style spot price." : "Pay by the hour with no commitment.", a, "sub");
       var c = h("div", null, a, "chart"), kind = gpuKind; c.style.marginTop = "12px";
       zoomChart(c, "gpu-" + kind, { name: "GPU rental prices", y: "box", end: true }, function (z) {
         return lines(c, G.gpus.filter(function (g) { return !offGpu[g.name] && g[kind].length; }).map(function (g) { return { name: g.name, p: g[kind].map(function (q) { return { end: q.week, value: q.value, n: q.providers }; }) }; }),
           cents, false, function (v) { return "$" + +v.toFixed(2); }, z, { label: "GPU rental price by week", color: GPU, dense: true, none: "No week has enough providers.", tip: function (q) { return [[cents(q.value), "week of " + date(q.end)], ["", "median of " + q.n + " providers"]]; } });
       });
-      h("h3", "Price today by length of commitment", b); h("p", "US$ per GPU per hour, with the number of providers in brackets. Longer terms are what a buyer pays today to lock in capacity, not a forecast.", b, "sub");
+      h("h3", "On-demand and reserved prices, by term", b); h("p", "US$ per GPU per hour, with the number of providers in brackets. Reserved prices are advertised rates for committing to a fixed term, not a forecast.", b, "sub");
       var t = h("table", null, h("div", null, b, "scroll"), "nums"), tb = head(t, ["Term"].concat(G.gpus.map(function (g) { return g.name; }))); t.style.marginTop = "12px";
       var cell = function (q) { return q && q.providers >= G.min_providers ? [cents(q.value), "(" + q.providers + ")"] : ["–", "too few"]; };
       var newest = function (g, k) { var q = last(g[k]); return q && q.week === G.week ? q : null; };
       row(h("tr", null, tb), [["On-demand"]].concat(G.gpus.map(function (g) { return cell(newest(g, "on_demand")); })));
       TERMS.forEach(function (m) { row(h("tr", null, tb), [[m === 1 ? "1 month" : m + " months"]].concat(G.gpus.map(function (g) { return cell(g.reserved.filter(function (q) { return q.months === m; })[0]); }))); });
-      h("p", "Week of " + date(G.week) + ". Different providers quote different terms, so prices do not fall evenly with length. No exchange publishes a GPU forward curve that this site can show.", b, "note");
+      h("p", "Week of " + date(G.week) + ". Different providers quote different terms, so prices do not fall evenly with length. No exchange publishes a GPU forward curve (prices agreed today for later delivery) that this site can show.", b, "note");
       h("p", "These are advertised prices, not completed deals. Each is the median of the providers' own medians; weeks and terms with fewer than " + G.min_providers + " providers are left out. A median also moves when providers join or leave the list, and the latest week can still change. " + source("gpu_prices"), p, "note");
       var dt = h("details", null, p); h("summary", "Every week as a table", dt); var wt = h("table", null, h("div", null, dt, "scroll"), "nums"), cols = [];
       G.gpus.forEach(function (g) { cols.push([g, "on_demand", "on-demand"], [g, "spot", "spot"]); });
@@ -759,12 +759,12 @@
       Object.keys(weeks).sort().reverse().forEach(function (w) { row(h("tr", null, wb), [[date(w)]].concat(cols.map(function (k) { var q = k[0][k[1]].filter(function (q) { return q.week === w; })[0]; return [q ? cents(q.value) : "–"]; }))); });
     }
     var mem = h("div", null, p, "half"), l = h("section", null, mem), r = h("section", null, mem), I = X.memory_index || [], M2 = X.memory || []; mem.style.marginTop = "36px";
-    h("h3", "Memory prices, US$ each", l);
+    h("h3", "DRAM (working memory) prices, US$ per chip or module", l);
     if (!M2.length) h("p", "Not yet fetched.", l);
     else {
       h("p", "Spot is for immediate purchase. Contract is what large buyers negotiate.", l, "sub");
       var mt = h("table", null, h("div", null, l, "scroll"), "nums"), mb = head(mt, ["Item", "Type", "Average", "Low to high", "As of"]); mt.style.marginTop = "12px";
-      M2.forEach(function (i) { row(h("tr", null, mb), [[i.name], [i.type], [cents(i.value)], [cents(i.low) + " to " + cents(i.high)], [date(i.date)]]); });
+      M2.forEach(function (i) { row(h("tr", null, mb), [[i.name.replace("graphics chip", "graphics memory chip")], [i.type], [cents(i.value)], [cents(i.low) + " to " + cents(i.high)], [date(i.date)]]); });
       h("p", "Gb is gigabits: eight 16Gb chips hold 16 gigabytes. Source: TrendForce, © TrendForce, all rights reserved.", l, "note");
     }
     h("h3", "Memory chip export price index, Japan", r);
@@ -802,7 +802,7 @@
     };
   }
   var LICENSE = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "MIT": "https://github.com/BerriAI/litellm/blob/main/LICENSE" };
-  var MARKET = { sec: "Capital spending", gpu_prices: "GPU rental prices", trendforce: "Memory prices", memory_index: "Memory chip price index" };
+  var MARKET = { sec: "Capital expenditures (capex)", gpu_prices: "GPU rental prices", trendforce: "DRAM prices", memory_index: "Memory chip export price index" };
   function usedFor(k) { return MARKET[k] || MEASURES.filter(function (m) { return m.src === k; }).map(function (m) { return m.name; }).join(", "); }
   function sources() {
     var p = h("div", null, view, "page"); h("h2", "Sources and definitions", p); var t = h("table", null, h("div", null, p, "scroll"), "words"), hr = h("tr", null, h("thead", null, t)); t.style.marginTop = "12px";
