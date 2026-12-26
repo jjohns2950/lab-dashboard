@@ -1,0 +1,1816 @@
+{
+ "source": {
+  "name": "GetDeploying GPU rental price history",
+  "url": "https://getdeploying.com/dataset/gpu-prices",
+  "license": "CC BY 4.0",
+  "credit": "GetDeploying",
+  "fetched_at": "2026-12-26T04:17:35+00:00",
+  "as_of": "2026-12-21",
+  "notes": "Advertised prices per GPU per hour, not confirmed as available. Median of the providers' medians, by week starting Monday; the latest week can still change. Weeks and terms with fewer than 5 providers are left out."
+ },
+ "week": "2026-12-21",
+ "week_end": "2026-12-27",
+ "min_providers": 5,
+ "gpus": [
+  {
+   "id": "nvidia-h100",
+   "name": "H100",
+   "on_demand": [
+    {
+     "week": "2025-12-22",
+     "value": 2.99,
+     "providers": 38
+    },
+    {
+     "week": "2025-12-29",
+     "value": 2.99,
+     "providers": 38
+    },
+    {
+     "week": "2026-01-05",
+     "value": 2.99,
+     "providers": 38
+    },
+    {
+     "week": "2026-01-12",
+     "value": 2.99,
+     "providers": 38
+    },
+    {
+     "week": "2026-01-19",
+     "value": 2.99,
+     "providers": 38
+    },
+    {
+     "week": "2026-01-26",
+     "value": 2.99,
+     "providers": 38
+    },
+    {
+     "week": "2026-02-02",
+     "value": 2.99,
+     "providers": 34
+    },
+    {
+     "week": "2026-02-09",
+     "value": 2.98,
+     "providers": 34
+    },
+    {
+     "week": "2026-02-16",
+     "value": 2.99,
+     "providers": 35
+    },
+    {
+     "week": "2026-02-23",
+     "value": 2.96,
+     "providers": 36
+    },
+    {
+     "week": "2026-03-02",
+     "value": 2.9613,
+     "providers": 36
+    },
+    {
+     "week": "2026-03-09",
+     "value": 2.9313,
+     "providers": 36
+    },
+    {
+     "week": "2026-03-16",
+     "value": 2.92,
+     "providers": 36
+    },
+    {
+     "week": "2026-03-23",
+     "value": 2.935,
+     "providers": 36
+    },
+    {
+     "week": "2026-03-30",
+     "value": 2.925,
+     "providers": 36
+    },
+    {
+     "week": "2026-04-06",
+     "value": 2.9263,
+     "providers": 36
+    },
+    {
+     "week": "2026-04-13",
+     "value": 2.99,
+     "providers": 37
+    },
+    {
+     "week": "2026-04-20",
+     "value": 2.99,
+     "providers": 37
+    },
+    {
+     "week": "2026-04-27",
+     "value": 2.95,
+     "providers": 37
+    },
+    {
+     "week": "2026-05-04",
+     "value": 2.99,
+     "providers": 37
+    },
+    {
+     "week": "2026-05-11",
+     "value": 2.99,
+     "providers": 37
+    },
+    {
+     "week": "2026-05-18",
+     "value": 2.99,
+     "providers": 37
+    },
+    {
+     "week": "2026-05-25",
+     "value": 2.97,
+     "providers": 38
+    },
+    {
+     "week": "2026-06-01",
+     "value": 3.0,
+     "providers": 39
+    },
+    {
+     "week": "2026-06-08",
+     "value": 2.995,
+     "providers": 40
+    },
+    {
+     "week": "2026-06-15",
+     "value": 2.99,
+     "providers": 39
+    },
+    {
+     "week": "2026-06-22",
+     "value": 2.995,
+     "providers": 38
+    },
+    {
+     "week": "2026-06-29",
+     "value": 3.0706,
+     "providers": 40
+    },
+    {
+     "week": "2026-07-06",
+     "value": 3.3165,
+     "providers": 39
+    },
+    {
+     "week": "2026-07-13",
+     "value": 3.0759,
+     "providers": 40
+    },
+    {
+     "week": "2026-07-20",
+     "value": 3.1963,
+     "providers": 40
+    },
+    {
+     "week": "2026-07-27",
+     "value": 3.355,
+     "providers": 40
+    },
+    {
+     "week": "2026-08-03",
+     "value": 3.38,
+     "providers": 40
+    },
+    {
+     "week": "2026-08-10",
+     "value": 3.37,
+     "providers": 39
+    },
+    {
+     "week": "2026-08-17",
+     "value": 3.3819,
+     "providers": 41
+    },
+    {
+     "week": "2026-08-24",
+     "value": 3.37,
+     "providers": 41
+    },
+    {
+     "week": "2026-08-31",
+     "value": 3.32,
+     "providers": 40
+    },
+    {
+     "week": "2026-09-07",
+     "value": 3.34,
+     "providers": 40
+    },
+    {
+     "week": "2026-09-14",
+     "value": 3.34,
+     "providers": 39
+    },
+    {
+     "week": "2026-09-21",
+     "value": 3.3788,
+     "providers": 43
+    },
+    {
+     "week": "2026-09-28",
+     "value": 3.3819,
+     "providers": 41
+    },
+    {
+     "week": "2026-10-05",
+     "value": 3.49,
+     "providers": 41
+    },
+    {
+     "week": "2026-10-12",
+     "value": 3.5,
+     "providers": 40
+    },
+    {
+     "week": "2026-10-19",
+     "value": 3.715,
+     "providers": 40
+    },
+    {
+     "week": "2026-10-26",
+     "value": 3.83,
+     "providers": 39
+    },
+    {
+     "week": "2026-11-02",
+     "value": 3.935,
+     "providers": 45
+    },
+    {
+     "week": "2026-11-09",
+     "value": 3.93,
+     "providers": 44
+    },
+    {
+     "week": "2026-11-16",
+     "value": 3.97,
+     "providers": 46
+    },
+    {
+     "week": "2026-11-23",
+     "value": 3.95,
+     "providers": 47
+    },
+    {
+     "week": "2026-11-30",
+     "value": 3.77,
+     "providers": 51
+    },
+    {
+     "week": "2026-12-07",
+     "value": 3.72,
+     "providers": 53
+    },
+    {
+     "week": "2026-12-14",
+     "value": 3.67,
+     "providers": 53
+    },
+    {
+     "week": "2026-12-21",
+     "value": 3.72,
+     "providers": 51
+    }
+   ],
+   "spot": [
+    {
+     "week": "2026-02-23",
+     "value": 1.56,
+     "providers": 6
+    },
+    {
+     "week": "2026-03-02",
+     "value": 1.56,
+     "providers": 6
+    },
+    {
+     "week": "2026-03-09",
+     "value": 1.56,
+     "providers": 6
+    },
+    {
+     "week": "2026-03-16",
+     "value": 1.56,
+     "providers": 6
+    },
+    {
+     "week": "2026-03-23",
+     "value": 1.56,
+     "providers": 6
+    },
+    {
+     "week": "2026-03-30",
+     "value": 1.56,
+     "providers": 6
+    },
+    {
+     "week": "2026-04-06",
+     "value": 1.56,
+     "providers": 6
+    },
+    {
+     "week": "2026-04-13",
+     "value": 1.52,
+     "providers": 7
+    },
+    {
+     "week": "2026-04-20",
+     "value": 1.52,
+     "providers": 7
+    },
+    {
+     "week": "2026-04-27",
+     "value": 1.52,
+     "providers": 7
+    },
+    {
+     "week": "2026-05-04",
+     "value": 1.52,
+     "providers": 7
+    },
+    {
+     "week": "2026-05-11",
+     "value": 1.6258,
+     "providers": 8
+    },
+    {
+     "week": "2026-05-18",
+     "value": 1.5444,
+     "providers": 8
+    },
+    {
+     "week": "2026-05-25",
+     "value": 1.5689,
+     "providers": 9
+    },
+    {
+     "week": "2026-06-01",
+     "value": 1.6,
+     "providers": 9
+    },
+    {
+     "week": "2026-06-08",
+     "value": 1.7541,
+     "providers": 9
+    },
+    {
+     "week": "2026-06-15",
+     "value": 1.7541,
+     "providers": 9
+    },
+    {
+     "week": "2026-06-22",
+     "value": 1.7541,
+     "providers": 9
+    },
+    {
+     "week": "2026-06-29",
+     "value": 1.677,
+     "providers": 10
+    },
+    {
+     "week": "2026-07-06",
+     "value": 1.65,
+     "providers": 10
+    },
+    {
+     "week": "2026-07-13",
+     "value": 1.912,
+     "providers": 9
+    },
+    {
+     "week": "2026-07-20",
+     "value": 1.9431,
+     "providers": 10
+    },
+    {
+     "week": "2026-07-27",
+     "value": 1.8862,
+     "providers": 11
+    },
+    {
+     "week": "2026-08-03",
+     "value": 1.7272,
+     "providers": 10
+    },
+    {
+     "week": "2026-08-10",
+     "value": 1.7931,
+     "providers": 10
+    },
+    {
+     "week": "2026-08-17",
+     "value": 1.9412,
+     "providers": 10
+    },
+    {
+     "week": "2026-08-24",
+     "value": 1.7912,
+     "providers": 12
+    },
+    {
+     "week": "2026-08-31",
+     "value": 1.94,
+     "providers": 10
+    },
+    {
+     "week": "2026-09-07",
+     "value": 2.075,
+     "providers": 10
+    },
+    {
+     "week": "2026-09-14",
+     "value": 2.0,
+     "providers": 11
+    },
+    {
+     "week": "2026-09-21",
+     "value": 2.2074,
+     "providers": 9
+    },
+    {
+     "week": "2026-09-28",
+     "value": 2.0,
+     "providers": 11
+    },
+    {
+     "week": "2026-10-05",
+     "value": 2.1037,
+     "providers": 8
+    },
+    {
+     "week": "2026-10-12",
+     "value": 2.4638,
+     "providers": 9
+    },
+    {
+     "week": "2026-10-19",
+     "value": 2.3238,
+     "providers": 10
+    },
+    {
+     "week": "2026-10-26",
+     "value": 2.39,
+     "providers": 11
+    },
+    {
+     "week": "2026-11-02",
+     "value": 2.434,
+     "providers": 12
+    },
+    {
+     "week": "2026-11-09",
+     "value": 2.4788,
+     "providers": 12
+    },
+    {
+     "week": "2026-11-16",
+     "value": 2.434,
+     "providers": 12
+    },
+    {
+     "week": "2026-11-23",
+     "value": 2.4069,
+     "providers": 12
+    },
+    {
+     "week": "2026-11-30",
+     "value": 2.781,
+     "providers": 12
+    },
+    {
+     "week": "2026-12-07",
+     "value": 2.78,
+     "providers": 13
+    },
+    {
+     "week": "2026-12-14",
+     "value": 2.78,
+     "providers": 13
+    },
+    {
+     "week": "2026-12-21",
+     "value": 2.57,
+     "providers": 13
+    }
+   ],
+   "reserved": [
+    {
+     "months": 1,
+     "value": 3.5149,
+     "providers": 10
+    },
+    {
+     "months": 3,
+     "value": 3.39,
+     "providers": 9
+    },
+    {
+     "months": 6,
+     "value": 3.09,
+     "providers": 9
+    },
+    {
+     "months": 12,
+     "value": 3.21,
+     "providers": 15
+    },
+    {
+     "months": 24,
+     "value": 2.8727,
+     "providers": 6
+    },
+    {
+     "months": 36,
+     "value": 3.2862,
+     "providers": 6
+    }
+   ]
+  },
+  {
+   "id": "nvidia-h200",
+   "name": "H200",
+   "on_demand": [
+    {
+     "week": "2025-12-22",
+     "value": 3.495,
+     "providers": 24
+    },
+    {
+     "week": "2025-12-29",
+     "value": 3.495,
+     "providers": 24
+    },
+    {
+     "week": "2026-01-05",
+     "value": 3.495,
+     "providers": 24
+    },
+    {
+     "week": "2026-01-12",
+     "value": 3.495,
+     "providers": 24
+    },
+    {
+     "week": "2026-01-19",
+     "value": 3.495,
+     "providers": 24
+    },
+    {
+     "week": "2026-01-26",
+     "value": 3.5,
+     "providers": 24
+    },
+    {
+     "week": "2026-02-02",
+     "value": 3.59,
+     "providers": 19
+    },
+    {
+     "week": "2026-02-09",
+     "value": 3.545,
+     "providers": 20
+    },
+    {
+     "week": "2026-02-16",
+     "value": 3.545,
+     "providers": 20
+    },
+    {
+     "week": "2026-02-23",
+     "value": 3.5,
+     "providers": 22
+    },
+    {
+     "week": "2026-03-02",
+     "value": 3.5,
+     "providers": 22
+    },
+    {
+     "week": "2026-03-09",
+     "value": 3.5,
+     "providers": 22
+    },
+    {
+     "week": "2026-03-16",
+     "value": 3.5,
+     "providers": 22
+    },
+    {
+     "week": "2026-03-23",
+     "value": 3.5,
+     "providers": 23
+    },
+    {
+     "week": "2026-03-30",
+     "value": 3.5,
+     "providers": 23
+    },
+    {
+     "week": "2026-04-06",
+     "value": 3.5,
+     "providers": 23
+    },
+    {
+     "week": "2026-04-13",
+     "value": 3.5,
+     "providers": 25
+    },
+    {
+     "week": "2026-04-20",
+     "value": 3.495,
+     "providers": 24
+    },
+    {
+     "week": "2026-04-27",
+     "value": 3.49,
+     "providers": 25
+    },
+    {
+     "week": "2026-05-04",
+     "value": 3.5,
+     "providers": 23
+    },
+    {
+     "week": "2026-05-11",
+     "value": 3.5,
+     "providers": 23
+    },
+    {
+     "week": "2026-05-18",
+     "value": 3.79,
+     "providers": 23
+    },
+    {
+     "week": "2026-05-25",
+     "value": 3.975,
+     "providers": 23
+    },
+    {
+     "week": "2026-06-01",
+     "value": 4.004,
+     "providers": 24
+    },
+    {
+     "week": "2026-06-08",
+     "value": 4.0,
+     "providers": 25
+    },
+    {
+     "week": "2026-06-15",
+     "value": 4.29,
+     "providers": 25
+    },
+    {
+     "week": "2026-06-22",
+     "value": 4.29,
+     "providers": 25
+    },
+    {
+     "week": "2026-06-29",
+     "value": 4.29,
+     "providers": 25
+    },
+    {
+     "week": "2026-07-06",
+     "value": 4.29,
+     "providers": 23
+    },
+    {
+     "week": "2026-07-13",
+     "value": 4.11,
+     "providers": 26
+    },
+    {
+     "week": "2026-07-20",
+     "value": 4.0,
+     "providers": 27
+    },
+    {
+     "week": "2026-07-27",
+     "value": 4.29,
+     "providers": 26
+    },
+    {
+     "week": "2026-08-03",
+     "value": 4.29,
+     "providers": 27
+    },
+    {
+     "week": "2026-08-10",
+     "value": 4.47,
+     "providers": 26
+    },
+    {
+     "week": "2026-08-17",
+     "value": 4.48,
+     "providers": 28
+    },
+    {
+     "week": "2026-08-24",
+     "value": 4.38,
+     "providers": 30
+    },
+    {
+     "week": "2026-08-31",
+     "value": 4.4,
+     "providers": 30
+    },
+    {
+     "week": "2026-09-07",
+     "value": 4.4,
+     "providers": 33
+    },
+    {
+     "week": "2026-09-14",
+     "value": 4.4434,
+     "providers": 33
+    },
+    {
+     "week": "2026-09-21",
+     "value": 4.442,
+     "providers": 35
+    },
+    {
+     "week": "2026-09-28",
+     "value": 4.5,
+     "providers": 35
+    },
+    {
+     "week": "2026-10-05",
+     "value": 4.6288,
+     "providers": 33
+    },
+    {
+     "week": "2026-10-12",
+     "value": 4.875,
+     "providers": 34
+    },
+    {
+     "week": "2026-10-19",
+     "value": 5.0,
+     "providers": 34
+    },
+    {
+     "week": "2026-10-26",
+     "value": 4.875,
+     "providers": 35
+    },
+    {
+     "week": "2026-11-02",
+     "value": 5.0,
+     "providers": 38
+    },
+    {
+     "week": "2026-11-09",
+     "value": 5.0,
+     "providers": 35
+    },
+    {
+     "week": "2026-11-16",
+     "value": 4.9,
+     "providers": 37
+    },
+    {
+     "week": "2026-11-23",
+     "value": 4.875,
+     "providers": 40
+    },
+    {
+     "week": "2026-11-30",
+     "value": 4.6738,
+     "providers": 41
+    },
+    {
+     "week": "2026-12-07",
+     "value": 4.59,
+     "providers": 41
+    },
+    {
+     "week": "2026-12-14",
+     "value": 4.77,
+     "providers": 42
+    },
+    {
+     "week": "2026-12-21",
+     "value": 4.5913,
+     "providers": 42
+    }
+   ],
+   "spot": [
+    {
+     "week": "2026-05-11",
+     "value": 3.6082,
+     "providers": 6
+    },
+    {
+     "week": "2026-05-18",
+     "value": 3.6132,
+     "providers": 5
+    },
+    {
+     "week": "2026-05-25",
+     "value": 3.285,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-01",
+     "value": 3.285,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-08",
+     "value": 3.3306,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-15",
+     "value": 3.285,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-22",
+     "value": 3.285,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-29",
+     "value": 3.285,
+     "providers": 6
+    },
+    {
+     "week": "2026-07-06",
+     "value": 2.58,
+     "providers": 7
+    },
+    {
+     "week": "2026-07-13",
+     "value": 3.5709,
+     "providers": 6
+    },
+    {
+     "week": "2026-07-20",
+     "value": 3.4754,
+     "providers": 7
+    },
+    {
+     "week": "2026-07-27",
+     "value": 3.3031,
+     "providers": 6
+    },
+    {
+     "week": "2026-08-03",
+     "value": 2.45,
+     "providers": 7
+    },
+    {
+     "week": "2026-08-10",
+     "value": 2.6162,
+     "providers": 6
+    },
+    {
+     "week": "2026-08-17",
+     "value": 2.9771,
+     "providers": 6
+    },
+    {
+     "week": "2026-08-24",
+     "value": 2.985,
+     "providers": 6
+    },
+    {
+     "week": "2026-08-31",
+     "value": 2.9771,
+     "providers": 6
+    },
+    {
+     "week": "2026-09-07",
+     "value": 2.9889,
+     "providers": 6
+    },
+    {
+     "week": "2026-09-14",
+     "value": 2.941,
+     "providers": 8
+    },
+    {
+     "week": "2026-09-21",
+     "value": 3.0681,
+     "providers": 9
+    },
+    {
+     "week": "2026-09-28",
+     "value": 3.3379,
+     "providers": 7
+    },
+    {
+     "week": "2026-10-05",
+     "value": 3.3379,
+     "providers": 8
+    },
+    {
+     "week": "2026-10-12",
+     "value": 3.3477,
+     "providers": 9
+    },
+    {
+     "week": "2026-10-19",
+     "value": 3.4425,
+     "providers": 10
+    },
+    {
+     "week": "2026-10-26",
+     "value": 3.395,
+     "providers": 10
+    },
+    {
+     "week": "2026-11-02",
+     "value": 3.4621,
+     "providers": 10
+    },
+    {
+     "week": "2026-11-09",
+     "value": 3.4689,
+     "providers": 10
+    },
+    {
+     "week": "2026-11-16",
+     "value": 3.4449,
+     "providers": 10
+    },
+    {
+     "week": "2026-11-23",
+     "value": 3.4524,
+     "providers": 10
+    },
+    {
+     "week": "2026-11-30",
+     "value": 3.4995,
+     "providers": 10
+    },
+    {
+     "week": "2026-12-07",
+     "value": 3.44,
+     "providers": 12
+    },
+    {
+     "week": "2026-12-14",
+     "value": 3.5176,
+     "providers": 12
+    },
+    {
+     "week": "2026-12-21",
+     "value": 3.095,
+     "providers": 10
+    }
+   ],
+   "reserved": [
+    {
+     "months": 1,
+     "value": 4.5,
+     "providers": 3
+    },
+    {
+     "months": 3,
+     "value": 4.98,
+     "providers": 5
+    },
+    {
+     "months": 6,
+     "value": 3.79,
+     "providers": 7
+    },
+    {
+     "months": 12,
+     "value": 4.19,
+     "providers": 13
+    },
+    {
+     "months": 24,
+     "value": 4.165,
+     "providers": 4
+    },
+    {
+     "months": 36,
+     "value": 4.47,
+     "providers": 7
+    }
+   ]
+  },
+  {
+   "id": "nvidia-b200",
+   "name": "B200",
+   "on_demand": [
+    {
+     "week": "2025-12-22",
+     "value": 5.445,
+     "providers": 12
+    },
+    {
+     "week": "2025-12-29",
+     "value": 5.42,
+     "providers": 12
+    },
+    {
+     "week": "2026-01-05",
+     "value": 5.42,
+     "providers": 12
+    },
+    {
+     "week": "2026-01-12",
+     "value": 5.42,
+     "providers": 12
+    },
+    {
+     "week": "2026-01-19",
+     "value": 5.4375,
+     "providers": 12
+    },
+    {
+     "week": "2026-01-26",
+     "value": 5.4375,
+     "providers": 12
+    },
+    {
+     "week": "2026-02-02",
+     "value": 5.395,
+     "providers": 8
+    },
+    {
+     "week": "2026-02-09",
+     "value": 5.32,
+     "providers": 10
+    },
+    {
+     "week": "2026-02-16",
+     "value": 5.32,
+     "providers": 10
+    },
+    {
+     "week": "2026-02-23",
+     "value": 5.5,
+     "providers": 11
+    },
+    {
+     "week": "2026-03-02",
+     "value": 5.5,
+     "providers": 13
+    },
+    {
+     "week": "2026-03-09",
+     "value": 5.5,
+     "providers": 12
+    },
+    {
+     "week": "2026-03-16",
+     "value": 5.5,
+     "providers": 12
+    },
+    {
+     "week": "2026-03-23",
+     "value": 5.5,
+     "providers": 12
+    },
+    {
+     "week": "2026-03-30",
+     "value": 5.5,
+     "providers": 12
+    },
+    {
+     "week": "2026-04-06",
+     "value": 5.245,
+     "providers": 12
+    },
+    {
+     "week": "2026-04-13",
+     "value": 5.495,
+     "providers": 12
+    },
+    {
+     "week": "2026-04-20",
+     "value": 5.49,
+     "providers": 13
+    },
+    {
+     "week": "2026-04-27",
+     "value": 5.5,
+     "providers": 13
+    },
+    {
+     "week": "2026-05-04",
+     "value": 5.5,
+     "providers": 12
+    },
+    {
+     "week": "2026-05-11",
+     "value": 5.495,
+     "providers": 12
+    },
+    {
+     "week": "2026-05-18",
+     "value": 5.5,
+     "providers": 12
+    },
+    {
+     "week": "2026-05-25",
+     "value": 5.5,
+     "providers": 13
+    },
+    {
+     "week": "2026-06-01",
+     "value": 6.11,
+     "providers": 15
+    },
+    {
+     "week": "2026-06-08",
+     "value": 6.11,
+     "providers": 17
+    },
+    {
+     "week": "2026-06-15",
+     "value": 6.665,
+     "providers": 16
+    },
+    {
+     "week": "2026-06-22",
+     "value": 6.3,
+     "providers": 14
+    },
+    {
+     "week": "2026-06-29",
+     "value": 6.11,
+     "providers": 13
+    },
+    {
+     "week": "2026-07-06",
+     "value": 6.7,
+     "providers": 14
+    },
+    {
+     "week": "2026-07-13",
+     "value": 6.25,
+     "providers": 15
+    },
+    {
+     "week": "2026-07-20",
+     "value": 6.25,
+     "providers": 15
+    },
+    {
+     "week": "2026-07-27",
+     "value": 6.19,
+     "providers": 17
+    },
+    {
+     "week": "2026-08-03",
+     "value": 6.64,
+     "providers": 15
+    },
+    {
+     "week": "2026-08-10",
+     "value": 6.37,
+     "providers": 16
+    },
+    {
+     "week": "2026-08-17",
+     "value": 6.79,
+     "providers": 16
+    },
+    {
+     "week": "2026-08-24",
+     "value": 6.37,
+     "providers": 18
+    },
+    {
+     "week": "2026-08-31",
+     "value": 6.006,
+     "providers": 16
+    },
+    {
+     "week": "2026-09-07",
+     "value": 6.25,
+     "providers": 19
+    },
+    {
+     "week": "2026-09-14",
+     "value": 6.52,
+     "providers": 17
+    },
+    {
+     "week": "2026-09-21",
+     "value": 6.49,
+     "providers": 19
+    },
+    {
+     "week": "2026-09-28",
+     "value": 6.79,
+     "providers": 20
+    },
+    {
+     "week": "2026-10-05",
+     "value": 6.79,
+     "providers": 19
+    },
+    {
+     "week": "2026-10-12",
+     "value": 7.99,
+     "providers": 20
+    },
+    {
+     "week": "2026-10-19",
+     "value": 7.99,
+     "providers": 20
+    },
+    {
+     "week": "2026-10-26",
+     "value": 7.99,
+     "providers": 22
+    },
+    {
+     "week": "2026-11-02",
+     "value": 8.01,
+     "providers": 24
+    },
+    {
+     "week": "2026-11-09",
+     "value": 8.135,
+     "providers": 23
+    },
+    {
+     "week": "2026-11-16",
+     "value": 8.19,
+     "providers": 25
+    },
+    {
+     "week": "2026-11-23",
+     "value": 8.5,
+     "providers": 25
+    },
+    {
+     "week": "2026-11-30",
+     "value": 8.3316,
+     "providers": 30
+    },
+    {
+     "week": "2026-12-07",
+     "value": 8.5,
+     "providers": 29
+    },
+    {
+     "week": "2026-12-14",
+     "value": 8.5,
+     "providers": 33
+    },
+    {
+     "week": "2026-12-21",
+     "value": 8.5,
+     "providers": 33
+    }
+   ],
+   "spot": [
+    {
+     "week": "2026-05-11",
+     "value": 3.538,
+     "providers": 6
+    },
+    {
+     "week": "2026-05-18",
+     "value": 2.9386,
+     "providers": 5
+    },
+    {
+     "week": "2026-05-25",
+     "value": 3.4879,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-01",
+     "value": 4.2172,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-08",
+     "value": 4.0129,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-15",
+     "value": 4.0129,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-22",
+     "value": 4.0129,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-29",
+     "value": 4.0129,
+     "providers": 6
+    },
+    {
+     "week": "2026-07-06",
+     "value": 4.2172,
+     "providers": 6
+    },
+    {
+     "week": "2026-07-13",
+     "value": 4.2172,
+     "providers": 6
+    },
+    {
+     "week": "2026-07-20",
+     "value": 4.1698,
+     "providers": 6
+    },
+    {
+     "week": "2026-07-27",
+     "value": 4.1698,
+     "providers": 6
+    },
+    {
+     "week": "2026-08-03",
+     "value": 4.0758,
+     "providers": 5
+    },
+    {
+     "week": "2026-08-10",
+     "value": 4.0758,
+     "providers": 5
+    },
+    {
+     "week": "2026-08-17",
+     "value": 4.1698,
+     "providers": 6
+    },
+    {
+     "week": "2026-08-24",
+     "value": 4.2637,
+     "providers": 5
+    },
+    {
+     "week": "2026-08-31",
+     "value": 4.2637,
+     "providers": 5
+    },
+    {
+     "week": "2026-09-07",
+     "value": 4.2637,
+     "providers": 5
+    },
+    {
+     "week": "2026-09-14",
+     "value": 4.2637,
+     "providers": 6
+    },
+    {
+     "week": "2026-09-21",
+     "value": 4.8184,
+     "providers": 6
+    },
+    {
+     "week": "2026-09-28",
+     "value": 4.5194,
+     "providers": 6
+    },
+    {
+     "week": "2026-10-05",
+     "value": 4.775,
+     "providers": 5
+    },
+    {
+     "week": "2026-10-12",
+     "value": 4.3769,
+     "providers": 5
+    },
+    {
+     "week": "2026-10-19",
+     "value": 4.2638,
+     "providers": 6
+    },
+    {
+     "week": "2026-10-26",
+     "value": 4.3769,
+     "providers": 7
+    },
+    {
+     "week": "2026-11-02",
+     "value": 4.5298,
+     "providers": 8
+    },
+    {
+     "week": "2026-11-09",
+     "value": 4.7494,
+     "providers": 8
+    },
+    {
+     "week": "2026-11-16",
+     "value": 4.65,
+     "providers": 5
+    },
+    {
+     "week": "2026-11-23",
+     "value": 4.8015,
+     "providers": 8
+    },
+    {
+     "week": "2026-11-30",
+     "value": 5.195,
+     "providers": 9
+    },
+    {
+     "week": "2026-12-07",
+     "value": 5.2292,
+     "providers": 9
+    },
+    {
+     "week": "2026-12-14",
+     "value": 5.01,
+     "providers": 9
+    },
+    {
+     "week": "2026-12-21",
+     "value": 4.83,
+     "providers": 9
+    }
+   ],
+   "reserved": [
+    {
+     "months": 1,
+     "value": 6.8919,
+     "providers": 5
+    },
+    {
+     "months": 3,
+     "value": 7.87,
+     "providers": 4
+    },
+    {
+     "months": 6,
+     "value": 7.408,
+     "providers": 2
+    },
+    {
+     "months": 12,
+     "value": 8.985,
+     "providers": 7
+    },
+    {
+     "months": 24,
+     "value": 5.0975,
+     "providers": 5
+    },
+    {
+     "months": 36,
+     "value": 4.95,
+     "providers": 7
+    },
+    {
+     "months": 48,
+     "value": 4.0775,
+     "providers": 2
+    },
+    {
+     "months": 60,
+     "value": 4.55,
+     "providers": 3
+    }
+   ]
+  },
+  {
+   "id": "nvidia-b300",
+   "name": "B300",
+   "on_demand": [
+    {
+     "week": "2026-03-30",
+     "value": 7.0,
+     "providers": 5
+    },
+    {
+     "week": "2026-04-06",
+     "value": 7.0,
+     "providers": 5
+    },
+    {
+     "week": "2026-04-13",
+     "value": 7.245,
+     "providers": 6
+    },
+    {
+     "week": "2026-04-20",
+     "value": 7.245,
+     "providers": 6
+    },
+    {
+     "week": "2026-04-27",
+     "value": 7.249,
+     "providers": 7
+    },
+    {
+     "week": "2026-05-04",
+     "value": 7.5,
+     "providers": 7
+    },
+    {
+     "week": "2026-05-11",
+     "value": 7.245,
+     "providers": 6
+    },
+    {
+     "week": "2026-05-18",
+     "value": 7.5,
+     "providers": 5
+    },
+    {
+     "week": "2026-05-25",
+     "value": 8.4171,
+     "providers": 6
+    },
+    {
+     "week": "2026-06-01",
+     "value": 7.675,
+     "providers": 8
+    },
+    {
+     "week": "2026-06-08",
+     "value": 8.165,
+     "providers": 8
+    },
+    {
+     "week": "2026-06-15",
+     "value": 7.92,
+     "providers": 8
+    },
+    {
+     "week": "2026-06-22",
+     "value": 7.99,
+     "providers": 9
+    },
+    {
+     "week": "2026-06-29",
+     "value": 7.675,
+     "providers": 6
+    },
+    {
+     "week": "2026-07-06",
+     "value": 8.2327,
+     "providers": 8
+    },
+    {
+     "week": "2026-07-13",
+     "value": 8.175,
+     "providers": 6
+    },
+    {
+     "week": "2026-07-20",
+     "value": 7.85,
+     "providers": 7
+    },
+    {
+     "week": "2026-07-27",
+     "value": 7.85,
+     "providers": 9
+    },
+    {
+     "week": "2026-08-03",
+     "value": 7.99,
+     "providers": 9
+    },
+    {
+     "week": "2026-08-10",
+     "value": 7.92,
+     "providers": 12
+    },
+    {
+     "week": "2026-08-17",
+     "value": 7.89,
+     "providers": 11
+    },
+    {
+     "week": "2026-08-24",
+     "value": 7.87,
+     "providers": 10
+    },
+    {
+     "week": "2026-08-31",
+     "value": 7.89,
+     "providers": 11
+    },
+    {
+     "week": "2026-09-07",
+     "value": 7.89,
+     "providers": 12
+    },
+    {
+     "week": "2026-09-14",
+     "value": 7.87,
+     "providers": 13
+    },
+    {
+     "week": "2026-09-21",
+     "value": 7.89,
+     "providers": 14
+    },
+    {
+     "week": "2026-09-28",
+     "value": 8.625,
+     "providers": 16
+    },
+    {
+     "week": "2026-10-05",
+     "value": 8.99,
+     "providers": 15
+    },
+    {
+     "week": "2026-10-12",
+     "value": 8.99,
+     "providers": 15
+    },
+    {
+     "week": "2026-10-19",
+     "value": 8.99,
+     "providers": 15
+    },
+    {
+     "week": "2026-10-26",
+     "value": 9.15,
+     "providers": 17
+    },
+    {
+     "week": "2026-11-02",
+     "value": 9.5,
+     "providers": 14
+    },
+    {
+     "week": "2026-11-09",
+     "value": 9.5,
+     "providers": 17
+    },
+    {
+     "week": "2026-11-16",
+     "value": 9.5,
+     "providers": 19
+    },
+    {
+     "week": "2026-11-23",
+     "value": 9.5,
+     "providers": 18
+    },
+    {
+     "week": "2026-11-30",
+     "value": 9.95,
+     "providers": 23
+    },
+    {
+     "week": "2026-12-07",
+     "value": 9.5,
+     "providers": 23
+    },
+    {
+     "week": "2026-12-14",
+     "value": 9.7,
+     "providers": 26
+    },
+    {
+     "week": "2026-12-21",
+     "value": 9.7,
+     "providers": 24
+    }
+   ],
+   "spot": [
+    {
+     "week": "2026-08-17",
+     "value": 4.9629,
+     "providers": 6
+    },
+    {
+     "week": "2026-08-31",
+     "value": 5.8278,
+     "providers": 5
+    },
+    {
+     "week": "2026-09-07",
+     "value": 5.8455,
+     "providers": 5
+    },
+    {
+     "week": "2026-09-28",
+     "value": 5.265,
+     "providers": 6
+    },
+    {
+     "week": "2026-10-05",
+     "value": 5.265,
+     "providers": 5
+    },
+    {
+     "week": "2026-10-12",
+     "value": 5.6275,
+     "providers": 6
+    },
+    {
+     "week": "2026-10-19",
+     "value": 5.7175,
+     "providers": 6
+    },
+    {
+     "week": "2026-10-26",
+     "value": 5.5269,
+     "providers": 8
+    },
+    {
+     "week": "2026-11-02",
+     "value": 5.265,
+     "providers": 6
+    },
+    {
+     "week": "2026-11-09",
+     "value": 5.7175,
+     "providers": 6
+    },
+    {
+     "week": "2026-11-16",
+     "value": 6.2625,
+     "providers": 6
+    },
+    {
+     "week": "2026-11-23",
+     "value": 6.17,
+     "providers": 7
+    },
+    {
+     "week": "2026-11-30",
+     "value": 6.4725,
+     "providers": 8
+    },
+    {
+     "week": "2026-12-07",
+     "value": 6.6724,
+     "providers": 8
+    },
+    {
+     "week": "2026-12-14",
+     "value": 6.37,
+     "providers": 9
+    },
+    {
+     "week": "2026-12-21",
+     "value": 6.355,
+     "providers": 9
+    }
+   ],
+   "reserved": [
+    {
+     "months": 1,
+     "value": 10.236,
+     "providers": 2
+    },
+    {
+     "months": 3,
+     "value": 9.8781,
+     "providers": 2
+    },
+    {
+     "months": 6,
+     "value": 5.0688,
+     "providers": 3
+    },
+    {
+     "months": 12,
+     "value": 6.95,
+     "providers": 9
+    },
+    {
+     "months": 24,
+     "value": 8.6763,
+     "providers": 4
+    },
+    {
+     "months": 36,
+     "value": 5.595,
+     "providers": 6
+    },
+    {
+     "months": 48,
+     "value": 5.35,
+     "providers": 3
+    },
+    {
+     "months": 60,
+     "value": 5.0,
+     "providers": 3
+    }
+   ]
+  }
+ ]
+}

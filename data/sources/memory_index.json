@@ -1,0 +1,201 @@
+{
+ "source": {
+  "name": "Bank of Japan Time-Series Data Search",
+  "url": "https://www.stat-search.boj.or.jp/index_en.html",
+  "license": "Free with credit, non-commercial (\u00a9 Bank of Japan)",
+  "credit": "Bank of Japan",
+  "fetched_at": "2026-12-26T04:17:37+00:00",
+  "as_of": "2026-11-30",
+  "notes": "Export price index for MOS memory integrated circuits, contract currency basis, 2020 = 100. Prices charged by exporters in Japan, not import prices. All memory chip types together; the Bank does not give the split between DRAM and flash. Recent months can be revised."
+ },
+ "months": [
+  {
+   "date": "2023-01-31",
+   "value": 65.1
+  },
+  {
+   "date": "2023-02-28",
+   "value": 61.8
+  },
+  {
+   "date": "2023-03-31",
+   "value": 61.7
+  },
+  {
+   "date": "2023-04-30",
+   "value": 57.1
+  },
+  {
+   "date": "2023-05-31",
+   "value": 57.5
+  },
+  {
+   "date": "2023-06-30",
+   "value": 54.5
+  },
+  {
+   "date": "2023-07-31",
+   "value": 55.6
+  },
+  {
+   "date": "2023-08-31",
+   "value": 53.9
+  },
+  {
+   "date": "2023-09-30",
+   "value": 57.1
+  },
+  {
+   "date": "2023-10-31",
+   "value": 58.0
+  },
+  {
+   "date": "2023-11-30",
+   "value": 57.1
+  },
+  {
+   "date": "2023-12-31",
+   "value": 56.6
+  },
+  {
+   "date": "2024-01-31",
+   "value": 71.2
+  },
+  {
+   "date": "2024-02-29",
+   "value": 73.9
+  },
+  {
+   "date": "2024-03-31",
+   "value": 77.5
+  },
+  {
+   "date": "2024-04-30",
+   "value": 82.3
+  },
+  {
+   "date": "2024-05-31",
+   "value": 89.8
+  },
+  {
+   "date": "2024-06-30",
+   "value": 91.0
+  },
+  {
+   "date": "2024-07-31",
+   "value": 91.4
+  },
+  {
+   "date": "2024-08-31",
+   "value": 91.5
+  },
+  {
+   "date": "2024-09-30",
+   "value": 90.1
+  },
+  {
+   "date": "2024-10-31",
+   "value": 79.5
+  },
+  {
+   "date": "2024-11-30",
+   "value": 82.5
+  },
+  {
+   "date": "2024-12-31",
+   "value": 76.2
+  },
+  {
+   "date": "2025-01-31",
+   "value": 70.1
+  },
+  {
+   "date": "2025-02-28",
+   "value": 71.7
+  },
+  {
+   "date": "2025-03-31",
+   "value": 65.9
+  },
+  {
+   "date": "2025-04-30",
+   "value": 70.1
+  },
+  {
+   "date": "2025-05-31",
+   "value": 69.2
+  },
+  {
+   "date": "2025-06-30",
+   "value": 70.0
+  },
+  {
+   "date": "2025-07-31",
+   "value": 70.2
+  },
+  {
+   "date": "2025-08-31",
+   "value": 70.2
+  },
+  {
+   "date": "2025-09-30",
+   "value": 73.7
+  },
+  {
+   "date": "2025-10-31",
+   "value": 67.5
+  },
+  {
+   "date": "2025-11-30",
+   "value": 72.5
+  },
+  {
+   "date": "2025-12-31",
+   "value": 84.4
+  },
+  {
+   "date": "2026-01-31",
+   "value": 111.3
+  },
+  {
+   "date": "2026-02-28",
+   "value": 180.3
+  },
+  {
+   "date": "2026-03-31",
+   "value": 153.9
+  },
+  {
+   "date": "2026-04-30",
+   "value": 177.3
+  },
+  {
+   "date": "2026-05-31",
+   "value": 247.6
+  },
+  {
+   "date": "2026-06-30",
+   "value": 279.5
+  },
+  {
+   "date": "2026-07-31",
+   "value": 286.5
+  },
+  {
+   "date": "2026-08-31",
+   "value": 293.4
+  },
+  {
+   "date": "2026-09-30",
+   "value": 332.5
+  },
+  {
+   "date": "2026-10-31",
+   "value": 333.1
+  },
+  {
+   "date": "2026-11-30",
+   "value": 341.9
+  }
+ ]
+}
