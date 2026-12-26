@@ -40,6 +40,7 @@
   function dot(p, id) { h("i", null, p).style.background = ink(id); }
 
   function showTip(e, title, rows) {
+    if (busy) return;
     tip.textContent = ""; h("div", null, tip).appendChild(h("span", title));
     rows.forEach(function (r) { if (!r) return; var d = h("div", null, tip); if (r[0]) h("strong", r[0], d); h("span", r[1], d); });
     tip.hidden = false;
@@ -131,13 +132,15 @@
     return labs.map(function (l) { return { lab: l, x: m.get(l) }; }).filter(function (r) { return r.x && r.x.v != null; })
       .sort(function (a, b) { return (m.low ? a.x.v - b.x.v : b.x.v - a.x.v); });
   }
-  function rankText(m, l) {
+  // one plain rank by value; exact ties share it. Near-ties, which the measure cannot separate, are named beside it
+  function ordinal(n) { var t = n % 100; return n + (t > 10 && t < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"); }
+  function rank(m, l) {
     var rs = rows(m), me = rs.filter(function (r) { return r.lab === l; })[0];
     if (!me) return null;
-    var up = 0, down = 0;
-    rs.forEach(function (r) { if (r === me) return; var s = above(m, r, me); if (s > 0) up++; if (s < 0) down++; });
-    var a = up + 1, b = rs.length - down;
-    return (a === b ? String(a) : a + "–" + b) + " of " + rs.length;
+    var names = function (f) { return list(rs.filter(function (r) { return r !== me && f(r); }).map(function (r) { return short(r.lab); })); };
+    var better = rs.filter(function (r) { return m.low ? r.x.v < me.x.v : r.x.v > me.x.v; }).length;
+    var tied = names(function (r) { return r.x.v === me.x.v; }), close = names(function (r) { return r.x.v !== me.x.v && above(m, r, me) === 0; });
+    return { text: ordinal(better + 1) + " of " + rs.length, note: [tied && "tied with " + tied, close && "too close to call with " + close].filter(Boolean).join("; ") };
   }
 
   /* ---------- small pieces ---------- */
@@ -156,41 +159,180 @@
     if (out.length > 6) out = out.filter(function (_, i) { return i % 2 === 0; });
     return out;
   }
-  function scale(m, xs, useLog, a, b) {
+  function zoomTicks(lo, hi, useLog) {
+    if (!useLog) return niceTicks(lo, hi, 5).filter(function (v) { return v <= hi; });
+    var a = Math.pow(10, lo), b = Math.pow(10, hi), out = [], inside = function (v) { return v >= a * 0.9999 && v <= b * 1.0001; };
+    for (var e = Math.floor(lo); e <= hi; e++) [1, 2, 5].forEach(function (k) { out.push(+(k * Math.pow(10, e)).toPrecision(6)); });
+    out = out.filter(inside);
+    if (out.length > 7) return logTicks(a, b).filter(inside);
+    return out.length > 2 ? out : niceTicks(a, b, 5).filter(inside);
+  }
+  // zoom is the range to show, in axis units (log10 on a log scale); without it the axis covers every value
+  function scale(m, xs, useLog, a, b, zoom) {
     var lo = Infinity, hi = -Infinity;
     xs.forEach(function (x) { [x.v, x.lo, x.hi, useLog ? null : x.was].forEach(function (v) { if (v != null) { lo = Math.min(lo, v); hi = Math.max(hi, v); } }); });
     var f = function (v) { return v; }, ticks;
     if (useLog) { f = Math.log10; ticks = logTicks(lo, hi); lo = Math.min(lo, ticks[0]); hi = Math.max(hi, ticks[ticks.length - 1]); }
     else {
       if (m.zero) lo = 0; if (m.max) hi = m.max;
+      if (hi === lo) hi = lo + 1;
       ticks = niceTicks(lo, hi, 5); var st = ticks[1] - ticks[0];
       if (!m.zero && ticks[0] > lo) ticks.unshift(+(ticks[0] - st).toPrecision(10));
       if (ticks[ticks.length - 1] < hi - 1e-9) ticks.push(+(ticks[ticks.length - 1] + st).toPrecision(10));
       lo = Math.min(lo, ticks[0]); hi = Math.max(hi, ticks[ticks.length - 1]);
     }
-    var s = function (v) { return a + (f(v) - f(lo)) / (f(hi) - f(lo)) * (b - a); };
-    s.ticks = ticks; return s;
+    var full = [f(lo), f(hi)], cur = zoom || full;
+    if (zoom) { ticks = zoomTicks(cur[0], cur[1], useLog); if (m.fmt === whole) ticks = ticks.filter(function (t) { return t % 1 === 0; }); }
+    var s = function (v) { return a + (f(v) - cur[0]) / (cur[1] - cur[0]) * (b - a); }, tol = (cur[1] - cur[0]) * 1e-6;
+    s.ticks = ticks; s.has = function (v) { return f(v) >= cur[0] - tol && f(v) <= cur[1] + tol; };
+    s.clamp = function (v) { return Math.max(Math.min(a, b), Math.min(Math.max(a, b), s(v))); };
+    s.axis = { full: full, cur: cur, a: a, b: b, min: m.fmt === whole ? 3 : 0 };
+    return s;
   }
+  var ticksf = new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 3 });
   function tickText(m, v) {
-    if (m.id === "behind") return String(v);
-    if (m.fmt === pct) return Math.round(v * 100) + "%";
-    if (m.fmt === one) return String(v);
-    if (m.id === "input" && v === 0) return "0";
-    return m.fmt(v).replace(/\.00M$/, "M");
+    if (m.fmt === pct) return +(v * 100).toFixed(2) + "%";
+    if (m.fmt === usd || m.fmt === price) return "$" + (v >= 1000 ? ticksf.format(v) : +v.toFixed(3));
+    if (m.fmt === num || m.id === "input") return ticksf.format(v);
+    return String(+v.toFixed(3));
   }
   // what to print for a value: the top lab reads "Leader" where the others show months behind
   function show(m, x) { return x.text || m.fmt(x.v); }
+  /* ---------- zooming, shared by every chart ----------
+     draw(view) redraws the chart into box and returns {svg, x, y}, where each axis is {full, cur, a, b}: the whole range,
+     the range shown, and the pixels it spans. view is null, or {x: [lo, hi], y: [lo, hi] or null}.
+     opts.y: "both" zooms the two axes together, "box" zooms y only when a box is dragged, none leaves y alone.
+     opts.end: the buttons zoom toward the right edge (the latest date) instead of the point nearest the middle. */
+  var views = {}, busy = false, touch = matchMedia("(pointer: coarse)").matches;
+  function zoomChart(box, key, opts, draw) {
+    var bar = h("div", null, null, "zoom"), hint = h("p", null, bar, "hint"), tools = h("div", null, bar, "tools"), g = null, at = {}, start = null, quiet = false, buttons = [];
+    box.parentNode.insertBefore(bar, box); box.classList.add("zoomable");
+    tools.setAttribute("role", "group"); tools.setAttribute("aria-label", "Zoom " + opts.name);
+    var width = function (r) { return r[1] - r[0]; };
+    var value = function (ax, px, r) { r = r || ax.cur; return r[0] + (px - ax.a) / (ax.b - ax.a) * width(r); };
+    // keep a range inside the axis and no narrower than 1/60 of it; null means all of it
+    function fit(ax, lo, hi) {
+      var all = width(ax.full), w = Math.max(hi - lo, all / 60, Math.min(ax.min || 0, all)), mid = (lo + hi) / 2;
+      if (w >= all * 0.999) return null;
+      lo = Math.max(ax.full[0], Math.min(ax.full[1] - w, mid - w / 2)); return [lo, lo + w];
+    }
+    function set(x, y) {
+      if (opts.y === "both" && (x || y)) { x = x || g.x.full; y = y || g.y.full; }
+      if (x || y) views[key] = { x: x || g.x.full, y: y || null }; else delete views[key];
+      hideTip(); render();
+    }
+    var ys = function () { return opts.y === "both" || (views[key] && views[key].y); };
+    function zoom(k, px, py) {
+      var one = function (ax, p) { var v = value(ax, p), c = ax.cur; return fit(ax, v - (v - c[0]) / k, v + (c[1] - v) / k); };
+      set(one(g.x, px), ys() ? one(g.y, py) : null);
+    }
+    function move(fx, fy) {
+      if (!views[key]) return; var one = function (ax, f) { var d = f * width(ax.cur); return fit(ax, ax.cur[0] + d, ax.cur[1] + d); };
+      set(one(g.x, fx), ys() ? one(g.y, fy) : null);
+    }
+    function step(k) {
+      var mx = (g.x.a + g.x.b) / 2, my = g.y ? (g.y.a + g.y.b) / 2 : 0, p = [mx, my];
+      if (opts.end) p = [g.x.b, my];
+      else if (g.pts && g.pts.length) p = g.pts.slice().sort(function (a, b) { return Math.hypot(a[0] - mx, a[1] - my) - Math.hypot(b[0] - mx, b[1] - my); })[0];
+      zoom(k, p[0], p[1]);
+    }
+    function button(txt, label, fn, always) {
+      var b = h("button", txt, tools); b.type = "button"; b.title = label; if (txt.length < 2) b.setAttribute("aria-label", label);
+      b.onclick = function () { if (b.getAttribute("aria-disabled") !== "true") fn(); }; buttons.push([b, always]);
+    }
+    button("+", "Zoom in", function () { step(1.6); }, true); button("−", "Zoom out", function () { step(1 / 1.6); });
+    button("←", "Move left", function () { move(-0.25, 0); }); button("→", "Move right", function () { move(0.25, 0); });
+    if (opts.y === "both") { button("↑", "Move up", function () { move(0, 0.25); }); button("↓", "Move down", function () { move(0, -0.25); }); }
+    button("Reset", "Show the whole chart", function () { set(null, null); });
+    function render() {
+      g = draw(views[key] || null); bar.hidden = !g; if (!g) return;
+      var on = !!views[key]; box.classList.toggle("zoomed", on);
+      buttons.forEach(function (b) { b[0].setAttribute("aria-disabled", String(!b[1] && !on)); });
+      hint.textContent = on ? (touch ? "Swipe sideways to move." : "Drag to move. Double-click to reset.") + (g.note ? " " + g.note : "")
+        : touch ? "Pinch or press + to zoom. Tap for details." : "Drag across the chart to zoom in. Hover for details.";
+    }
+    var spot = function (e) { var b = g.svg.getBoundingClientRect(); return { x: e.clientX - b.left, y: e.clientY - b.top }; };
+    function begin() { var ids = Object.keys(at), v = views[key]; start = { p: ids.map(function (i) { return at[i]; }), x: g.x.cur, y: g.y && g.y.cur, on: !!v, ys: ys() }; }
+    function grab() { busy = quiet = true; hideTip(); Object.keys(at).forEach(function (i) { try { box.setPointerCapture(+i); } catch (err) { /* already released */ } }); }
+    function end(e) {
+      if (!at[e.pointerId]) return; var s = start, p = at[e.pointerId]; delete at[e.pointerId];
+      if (s && s.band && e.type === "pointerup") {
+        var b = s.band; s.rect.remove();
+        if (b.x1 - b.x0 > 8 && (opts.y !== "both" || b.y1 - b.y0 > 8)) set(fit(g.x, value(g.x, b.x0), value(g.x, b.x1)), b.tall ? fit(g.y, value(g.y, b.y1), value(g.y, b.y0)) : null);
+      } else if (s && s.rect) s.rect.remove();
+      if (Object.keys(at).length) begin(); else { start = null; busy = false; setTimeout(function () { quiet = false; }, 0); }
+    }
+    box.addEventListener("pointerdown", function (e) {
+      if (!g || e.button || !g.svg.contains(e.target)) return;
+      if (e.isPrimary) at = {};
+      at[e.pointerId] = spot(e); begin(); if (start.p.length === 2) grab();
+    });
+    box.addEventListener("pointermove", function (e) {
+      if (!at[e.pointerId] || !start) return;
+      if (e.pointerType === "mouse" && !e.buttons) { end(e); return; }
+      var p = at[e.pointerId] = spot(e), s = start, all = Object.keys(at).map(function (i) { return at[i]; });
+      if (all.length === 2) {
+        var far = function (q) { return Math.max(20, Math.hypot(q[0].x - q[1].x, q[0].y - q[1].y)); }, mid = function (q, k) { return (q[0][k] + q[1][k]) / 2; }, k = far(all) / far(s.p);
+        var pinch = function (ax, r, d) { var v = value(ax, mid(s.p, d), r), w = width(r) / k, lo = v - (mid(all, d) - ax.a) / (ax.b - ax.a) * w; return fit(ax, lo, lo + w); };
+        set(pinch(g.x, s.x, "x"), s.ys ? pinch(g.y, s.y, "y") : null); return;
+      }
+      if (all.length !== 1 || (!s.on && e.pointerType === "touch")) return;
+      var o = s.p[0], dx = p.x - o.x, dy = p.y - o.y;
+      if (!s.moved) { if (Math.hypot(dx, dy) < 6) return; s.moved = true; grab(); }
+      if (s.on) {
+        var pan = function (ax, r, d) { var by = d / (ax.b - ax.a) * width(r); return fit(ax, r[0] - by, r[1] - by); };
+        set(pan(g.x, s.x, dx), s.ys ? pan(g.y, s.y, dy) : null); return;
+      }
+      var inX = function (v) { return Math.max(g.x.a, Math.min(g.x.b, v)); }, top = g.y ? g.y.b : 0, foot = g.y ? g.y.a : g.bottom, inY = function (v) { return Math.max(top, Math.min(foot, v)); };
+      var tall = opts.y === "both" || (opts.y === "box" && Math.abs(dy) > 40);
+      s.band = { x0: inX(Math.min(o.x, p.x)), x1: inX(Math.max(o.x, p.x)), y0: tall ? inY(Math.min(o.y, p.y)) : top, y1: tall ? inY(Math.max(o.y, p.y)) : foot, tall: tall };
+      s.rect = s.rect || el("rect", { "class": "band" }, g.svg);
+      var b = s.band, r = { x: b.x0, y: b.y0, width: b.x1 - b.x0, height: b.y1 - b.y0 }; for (var a in r) s.rect.setAttribute(a, r[a]);
+    });
+    box.addEventListener("pointerup", end); box.addEventListener("pointercancel", end);
+    box.addEventListener("click", function (e) { if (quiet) { e.preventDefault(); e.stopPropagation(); } }, true);
+    box.addEventListener("dragstart", function (e) { e.preventDefault(); });
+    box.addEventListener("dblclick", function () { if (views[key]) set(null, null); });
+    // a plain scroll always scrolls the page; only Ctrl or Cmd with the wheel (or a trackpad pinch) zooms
+    box.addEventListener("wheel", function (e) {
+      if (!g) return; var p = spot(e);
+      if (e.ctrlKey || e.metaKey) { e.preventDefault(); zoom(Math.exp(-Math.max(-40, Math.min(40, e.deltaY)) * 0.01), p.x, p.y); }
+      else if (views[key] && Math.abs(e.deltaX) > Math.abs(e.deltaY)) { e.preventDefault(); move(e.deltaX / (g.x.b - g.x.a), 0); }
+    }, { passive: false });
+    chart(render);
+  }
+  // buttons that show or hide each lab (or company); the last one showing cannot be hidden
+  function toggles(p, label, items, on, change) {
+    var row = h("div", null, p, "pick"), bs = []; row.setAttribute("role", "group"); row.setAttribute("aria-label", label);
+    var sync = function () { bs.forEach(function (b, i) { b.setAttribute("aria-pressed", String(on(items[i].id))); }); all.setAttribute("aria-disabled", String(items.every(function (i) { return on(i.id); }))); };
+    items.forEach(function (it) {
+      var b = h("button", null, row); b.type = "button"; h("i", null, b).style.background = it.color; h("span", it.name, b); bs.push(b);
+      b.onclick = function () { var shown = items.filter(function (i) { return on(i.id); }); if (on(it.id) && shown.length < 2) return; change(it.id, !on(it.id)); sync(); redraw(); };
+    });
+    var all = h("button", "Show all", row, "all"); all.type = "button"; all.onclick = function () { items.forEach(function (i) { if (!on(i.id)) change(i.id, true); }); sync(); redraw(); };
+    sync();
+  }
+  // end-of-line labels: at least 19px apart, inside the plot
+  function spread(ends, top, bottom) {
+    ends.sort(function (a, b) { return a.at - b.at; }); var y = top - 19;
+    ends.forEach(function (e) { e.y = y = Math.max(e.at, y + 19); });
+    for (var i = ends.length - 1, m = bottom; i >= 0 && ends[i].y > m; i--) { ends[i].y = m; m -= 19; }
+    return ends;
+  }
   function tipRows(m, x) {
     return [[show(m, x), x.model || (x.est ? "median estimate" : "")], x.lo != null && [m.fmt(x.lo) + " to " + m.fmt(x.hi), x.est ? "90% range" : "interval"],
       x.was != null && [m.fmt(x.was), monthYear(x.wasDate)], x.more && ["", x.more], x.date && ["", date(x.date)]];
   }
 
   /* ---------- chart: one measure, labs in order, on a labeled axis ---------- */
-  function barChart(box, m, useLog, hold) {
+  function barChart(box, m, useLog, hold, zoom, skip) {
     box.textContent = "";
-    if (!rows(m).length) { h("p", D.sources[m.src] ? "No data for any lab." : "Not yet fetched.", box); return; }
-    var rs = rows(m), W = box.clientWidth || 700, narrow = W < 480, ml = narrow ? 82 : 100, mr = narrow ? 62 : 84, rh = hold || 44, H = rs.length * rh + 34;
-    var x = scale(m, rs.map(function (r) { return r.x; }), useLog, ml, W - mr), bars = m.zero && !useLog && !rs.some(function (r) { return r.x.lo != null; });
+    var rs = rows(m).filter(function (r) { return !skip || !skip[r.lab.id]; });
+    if (!rs.length) { h("p", D.sources[m.src] ? "No data for any lab." : "Not yet fetched.", box); return null; }
+    var W = box.clientWidth || 700, narrow = W < 480, ml = narrow ? 82 : 100, mr = narrow ? 62 : 84, rh = hold || 44, H = rs.length * rh + 34;
+    var x = scale(m, rs.map(function (r) { return r.x; }), useLog, ml, W - mr, zoom);
+    // a bar's length means its value only if the axis starts at zero, so zooming past zero switches to dots
+    var bars = m.zero && !useLog && !rs.some(function (r) { return r.x.lo != null; }) && x.axis.cur[0] <= 0;
     var svg = el("svg", { width: W, height: H, viewBox: "0 0 " + W + " " + H, role: "group", "aria-label": m.name + " by lab" }, box), base = rs.length * rh;
     var tk = x.ticks; if (narrow && tk.length > 5) tk = tk.filter(function (_, i) { return i % 2 === 0; });
     tk.forEach(function (t) {
@@ -202,16 +344,18 @@
       var g = el("g", { tabindex: 0, role: "img", "aria-label": r.lab.name + ": " + show(m, q) + (q.lo != null ? ", " + m.fmt(q.lo) + " to " + m.fmt(q.hi) : "") }, svg);
       var a = el("a", { href: "#lab-" + r.lab.id }, svg);
       el("text", { x: 0, y: y + 5, "class": "lab" }, a, short(r.lab));
-      if (bars) el("rect", { x: x(0), y: y - 9, width: Math.max(1.5, x(q.v) - x(0)), height: 18, fill: c, opacity: stale ? 0.45 : 1 }, g);
-      if (q.was != null && !(useLog && q.was <= 0)) el("line", { x1: x(q.was), x2: x(q.was), y1: y - 13, y2: y + 13, stroke: "var(--ink)", "stroke-width": 3, opacity: useLog ? 0 : 1 }, g);
+      if (bars) el("rect", { x: x(0), y: y - 9, width: Math.max(1.5, x.clamp(q.v) - x(0)), height: 18, fill: c, opacity: stale ? 0.45 : 1 }, g);
+      if (q.was != null && !(useLog && q.was <= 0) && x.has(q.was)) el("line", { x1: x(q.was), x2: x(q.was), y1: y - 13, y2: y + 13, stroke: "var(--ink)", "stroke-width": 3, opacity: useLog ? 0 : 1 }, g);
       if (!bars) {
-        if (q.lo != null) el("line", { x1: x(q.lo), x2: x(q.hi), y1: y, y2: y, stroke: c, "stroke-width": 4, opacity: 0.45 }, g);
-        el("circle", { cx: x(q.v), cy: y, r: 7, fill: stale ? "var(--bg)" : c, stroke: c, "stroke-width": 2.5 }, g);
+        if (q.lo != null && x.clamp(q.lo) < x.clamp(q.hi)) el("line", { x1: x.clamp(q.lo), x2: x.clamp(q.hi), y1: y, y2: y, stroke: c, "stroke-width": 4, opacity: 0.45 }, g);
+        if (x.has(q.v)) el("circle", { cx: x(q.v), cy: y, r: 7, fill: stale ? "var(--bg)" : c, stroke: c, "stroke-width": 2.5 }, g);
       }
+      if (!x.has(q.v)) { var left = x(q.v) < ml; el("path", { d: left ? "M" + (ml + 9) + "," + (y - 6) + "l-8,6l8,6Z" : "M" + (W - mr - 9) + "," + (y - 6) + "l8,6l-8,6Z", fill: c, stroke: "var(--bg)" }, g); }
       el("text", { x: W, y: y + 5, "text-anchor": "end", "class": "lab b" }, svg, show(m, q));
       el("rect", { x: ml, y: y - rh / 2, width: W - ml, height: rh, "class": "hit" }, g);
       hover(g, function (e) { showTip(e, r.lab.name, tipRows(m, q)); });
     });
+    return { svg: svg, x: x.axis, bottom: base, pts: rs.map(function (r, i) { return [x(r.x.v), i * rh + rh / 2]; }).filter(function (p) { return p[0] >= ml && p[0] <= W - mr; }), note: rs.some(function (r) { return !x.has(r.x.v); }) ? "Arrows point to values outside the view." : "" };
   }
   function finding(m) {
     var rs = rows(m), top = rs[0];
@@ -233,7 +377,7 @@
   }
 
   /* ---------- chart: two measures ---------- */
-  function scatter(box, mx, my) {
+  function scatter(box, mx, my, zoom, skip) {
     box.textContent = "";
     // price and maximum input belong to the flagship, so they are plotted against the flagship's own score, not the lab's best
     var flag = function (m, other) { return m.id === "eci" && (other.id === "price" || other.id === "input"); };
@@ -242,11 +386,13 @@
       var f = l.flagship_eci;
       return f && { v: f.value, lo: f.ci[0], hi: f.ci[1], model: f.model, date: f.date };
     };
-    var ps = labs.map(function (l) { return { lab: l, x: val(mx, my, l), y: val(my, mx, l) }; }).filter(function (p) { return p.x && p.y; });
-    if (ps.length < 2) { h("p", "Fewer than two labs report both.", box); return ""; }
+    var ps = labs.map(function (l) { return { lab: l, x: val(mx, my, l), y: val(my, mx, l) }; }).filter(function (p) { return p.x && p.y; }), both = ps.length;
+    ps = ps.filter(function (p) { return !skip || !skip[p.lab.id]; });
+    if (both < 2 || !ps.length) { h("p", both < 2 ? "Fewer than two labs report both." : "Every lab that reports both is hidden.", box); return null; }
     var W = box.clientWidth || 700, H = Math.min(460, Math.max(340, W * 0.55)), ml = 58, mr = 24, mt = 26, mb = 46;
     var strip = function (o) { return { v: o.v, lo: o.lo, hi: o.hi }; };
-    var x = scale(mx, ps.map(function (p) { return strip(p.x); }), mx.log, ml, W - mr), y = scale(my, ps.map(function (p) { return strip(p.y); }), my.log, H - mb, mt);
+    var x = scale(mx, ps.map(function (p) { return strip(p.x); }), mx.log, ml, W - mr, zoom && zoom.x), y = scale(my, ps.map(function (p) { return strip(p.y); }), my.log, H - mb, mt, zoom && zoom.y), count = ps.length;
+    ps = ps.filter(function (p) { return x.has(p.x.v) && y.has(p.y.v); });
     var svg = el("svg", { width: W, height: H, viewBox: "0 0 " + W + " " + H, role: "group", "aria-label": my.name + " against " + mx.name }, box);
     var tx = x.ticks; if (W < 480 && tx.length > 5) tx = tx.filter(function (_, i) { return i % 2 === 0; });
     tx.forEach(function (t) { el("line", { x1: x(t), x2: x(t), y1: mt, y2: H - mb, "class": "gl" }, svg); el("text", { x: x(t), y: H - mb + 18, "text-anchor": "middle", "class": "tick" }, svg, tickText(mx, t)); });
@@ -256,8 +402,8 @@
     var placed = ps.map(function (p) { return [x(p.x.v) - 9, y(p.y.v) - 9, x(p.x.v) + 9, y(p.y.v) + 9]; });
     ps.forEach(function (p) {
       var cx = x(p.x.v), cy = y(p.y.v), c = ink(p.lab.id), g = el("g", { tabindex: 0, role: "img", "aria-label": p.lab.name + ": " + mx.fmt(p.x.v) + ", " + my.fmt(p.y.v) }, svg);
-      if (p.x.lo != null) el("line", { x1: x(p.x.lo), x2: x(p.x.hi), y1: cy, y2: cy, stroke: c, "stroke-width": 2, opacity: 0.5 }, g);
-      if (p.y.lo != null) el("line", { x1: cx, x2: cx, y1: y(p.y.lo), y2: y(p.y.hi), stroke: c, "stroke-width": 2, opacity: 0.5 }, g);
+      if (p.x.lo != null) el("line", { x1: x.clamp(p.x.lo), x2: x.clamp(p.x.hi), y1: cy, y2: cy, stroke: c, "stroke-width": 2, opacity: 0.5 }, g);
+      if (p.y.lo != null) el("line", { x1: cx, x2: cx, y1: y.clamp(p.y.lo), y2: y.clamp(p.y.hi), stroke: c, "stroke-width": 2, opacity: 0.5 }, g);
       el("circle", { cx: cx, cy: cy, r: 8, fill: c, stroke: "var(--bg)", "stroke-width": 2 }, g);
       el("circle", { cx: cx, cy: cy, r: 16, "class": "hit" }, g);
       hover(g, function (e) { showTip(e, p.lab.name, [["", mx.name]].concat(tipRows(mx, p.x), [["", my.name]], tipRows(my, p.y))); });
@@ -272,7 +418,8 @@
       placed.push(best.b);
       el("text", { x: cx + best.s[0], y: cy + best.s[1], "class": "lab halo", "pointer-events": "none" }, svg, name);
     });
-    return ps.length + " labs report both" + (flag(mx, my) || flag(my, mx) ? ", and each score is for the same model as the " + (mx.id === "input" || my.id === "input" ? "input limit" : "price") : "") + ". That is too few points to support a trend line, so none is drawn.";
+    var text = both + " labs report both" + (flag(mx, my) || flag(my, mx) ? ", and each score is for the same model as the " + (mx.id === "input" || my.id === "input" ? "input limit" : "price") : "") + ". That is too few points to support a trend line, so none is drawn.";
+    return { svg: svg, x: x.axis, y: y.axis, text: text, pts: ps.map(function (p) { return [x(p.x.v), y(p.y.v)]; }), note: ps.length < count ? count - ps.length + " of " + count + " labs are outside the view." : "" };
   }
 
   /* ---------- chart: capability over time ---------- */
@@ -283,43 +430,74 @@
     if (cur != null) { if (!pts.length) pts.push([t0, cur]); pts.push([t1, cur]); }
     return pts;
   }
-  function raceChart(box, picked, from, tall, ribbon) {
+  // date labels at a spacing that fits: years, then quarters, months, weeks and days as the span narrows
+  function timeTicks(t0, t1, room) {
+    var out = [], months = [1, 3, 6, 12].filter(function (k) { return (t1 - t0) / DAY / 30.44 / k <= room; })[0] || 24, d = new Date(t0), days;
+    if ((t1 - t0) / DAY < 75) {
+      days = [1, 2, 7, 14].filter(function (k) { return (t1 - t0) / DAY / k <= room; })[0] || 28;
+      for (var t = Math.ceil(t0 / DAY) * DAY; t <= t1; t += days * DAY) out.push({ t: t, text: day(new Date(t).toISOString(), { month: "short", day: "numeric" }) + (out.length ? "" : ", " + new Date(t).getUTCFullYear()) });
+      return out;
+    }
+    d = new Date(Date.UTC(d.getUTCFullYear(), Math.floor(d.getUTCMonth() / months) * months, 1));
+    for (; d.getTime() <= t1; d.setUTCMonth(d.getUTCMonth() + months)) if (d.getTime() >= t0) out.push({ t: d.getTime(), text: months >= 12 ? String(d.getUTCFullYear()) : d.toLocaleDateString("en-US", { month: "short", timeZone: "UTC" }) + (!out.length || d.getUTCMonth() === 0 ? " " + d.getUTCFullYear() : "") });
+    return out;
+  }
+  // the value of a stepped line at time t
+  function stepAt(s, t) { var v = null; s.forEach(function (p) { if (p.t <= t) v = p; }); return v; }
+  var clips = 0;
+  function clipTo(svg, x, y, w, hh) { var id = "clip" + clips++; el("rect", { x: x, y: y, width: w, height: hh }, el("clipPath", { id: id }, svg)); return el("g", { "clip-path": "url(#" + id + ")" }, svg); }
+  function raceChart(box, picked, from, tall, ribbon, zoom) {
     box.textContent = "";
     picked = picked.filter(function (id) { return byId[id] && byId[id].eci; });
-    if (!frontier.length) { h("p", "Not yet fetched.", box); return; }
+    if (!frontier.length) { h("p", "Not yet fetched.", box); return null; }
     var W = box.clientWidth || 800, narrow = W < 520, H = tall, ml = 38, mr = narrow ? 112 : 124, mt = 26, mb = ribbon ? 66 : 26, t0 = T(from), t1 = T(D.generated_at);
     var pts = D.eci_series.filter(function (r) { return T(r.date) >= t0; }), front = stepPts(frontier, t0, t1, "v");
     var lo = Math.min.apply(null, pts.map(function (r) { return r.eci; })), hi = Math.max.apply(null, picked.map(function (id) { var b = best(id); return b[b.length - 1].hi; }).concat([frontier[frontier.length - 1].hi]));
-    lo = Math.max(lo, front[0][1] - 40); var ticks = niceTicks(lo, hi, 6); lo = Math.min(lo, ticks[0]) - 1;
-    var sx = function (t) { return ml + (t - t0) / (t1 - t0) * (W - ml - mr); }, sy = function (v) { return mt + (hi - v) / (hi - lo) * (H - mt - mb); };
+    lo = Math.max(lo, front[0][1] - 40);
+    picked.forEach(function (id) { var b = best(id); lo = Math.min(lo, b[b.length - 1].v); });
+    var ticks = niceTicks(lo, hi, 6); lo = Math.min(lo, ticks[0]) - 1;
+    var yFull = [lo, hi], x0 = zoom ? zoom.x[0] : t0, x1 = zoom ? zoom.x[1] : t1;
+    if (zoom) {
+      if (zoom.y) { lo = zoom.y[0]; hi = zoom.y[1]; }
+      else { // fit the scores to the dates in view
+        var seen = pts.filter(function (r) { return T(r.date) >= x0 && T(r.date) <= x1; }).map(function (r) { return r.eci; }), f0 = stepAt(frontier, x0), f1 = stepAt(frontier, x1), top = Math.max.apply(null, seen.concat(f1 ? f1.v : []));
+        lo = Math.max(Math.min.apply(null, seen.concat(f0 ? f0.v : [])), (f0 ? f0.v : top) - 40);
+        picked.forEach(function (id) { var a = stepAt(best(id), x1); if (a) { lo = Math.min(lo, a.v); if (picked.length === 1) { lo = Math.min(lo, a.lo); top = Math.max(top, a.hi); } } });
+        if (!isFinite(top)) { lo = yFull[0]; top = yFull[1]; }
+        var gap = Math.max(1, (top - lo) * 0.06); lo = Math.max(yFull[0], lo - gap); hi = Math.min(yFull[1], top + gap);
+      }
+      ticks = niceTicks(lo, hi, 6).filter(function (v) { return v <= hi; });
+    }
+    var sx = function (t) { return ml + (t - x0) / (x1 - x0) * (W - ml - mr); }, sy = function (v) { return mt + (hi - v) / (hi - lo) * (H - mt - mb); };
     var svg = el("svg", { width: W, height: H, viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": "Epoch Capabilities Index over time" }, box);
     el("text", { x: 0, y: 11, "class": "tick" }, svg, "Epoch Capabilities Index");
     ticks.forEach(function (v) { el("line", { x1: ml, x2: W - mr, y1: sy(v), y2: sy(v), "class": "gl" }, svg); el("text", { x: 0, y: sy(v) + 5, "class": "tick" }, svg, v); });
-    var span = (t1 - t0) / DAY / 365, d = new Date(t0), yb = H - mb;
-    for (; d.getTime() < t1; d.setUTCMonth(d.getUTCMonth() + (span > 2.2 ? 12 : narrow ? 6 : 3))) {
-      el("line", { x1: sx(d), x2: sx(d), y1: yb, y2: yb + 5, "class": "ax" }, svg);
-      if (sx(d) < W - mr - 20) el("text", { x: sx(d), y: yb + 19, "class": "tick" }, svg, span > 2.2 ? d.getUTCFullYear() : d.toLocaleDateString("en-US", { month: "short", timeZone: "UTC" }) + (d.getUTCMonth() === 0 || d.getTime() === t0 ? " " + d.getUTCFullYear() : ""));
-    }
+    var yb = H - mb;
+    timeTicks(x0, x1, (W - ml - mr) / 74).forEach(function (k) {
+      el("line", { x1: sx(k.t), x2: sx(k.t), y1: yb, y2: yb + 5, "class": "ax" }, svg);
+      if (sx(k.t) < W - mr - 20) el("text", { x: sx(k.t), y: yb + 19, "class": "tick" }, svg, k.text);
+    });
+    var plot = clipTo(svg, ml, zoom ? mt : 0, W - ml - mr, yb - (zoom ? mt : 0));
     var path = function (p) { return p.map(function (q, i) { return (i ? "L" : "M") + sx(q[0]).toFixed(1) + "," + sy(q[1]).toFixed(1); }).join(""); };
-    el("path", { d: path(front), fill: "none", stroke: "var(--band)", "stroke-width": 11, "stroke-linejoin": "round" }, svg);
-    var vis = pts.filter(function (r) { return r.eci >= lo; });
+    el("path", { d: path(front), fill: "none", stroke: "var(--band)", "stroke-width": 11, "stroke-linejoin": "round" }, plot);
+    var vis = pts.filter(function (r) { return r.eci >= lo && r.eci <= hi && T(r.date) >= x0 && T(r.date) <= x1; });
     vis.forEach(function (r) { if (picked.indexOf(r.lab) < 0) el("circle", { cx: sx(T(r.date)), cy: sy(r.eci), r: 3, fill: "var(--mute)" }, svg); });
     var ends = [];
     picked.forEach(function (id, i) {
-      var s = best(id), last = s[s.length - 1];
-      if (picked.length === 1) { var up = stepPts(s, t0, t1, "hi"), dn = stepPts(s, t0, t1, "lo").reverse(); el("path", { d: path(up) + path(dn).replace("M", "L") + "Z", fill: ink(id), opacity: 0.14 }, svg); }
-      el("path", { d: path(stepPts(s, t0, t1, "v")), fill: "none", stroke: ink(id), "stroke-width": 2.5, "stroke-linejoin": "round", "stroke-dasharray": i === 1 ? "8 4" : i === 2 ? "2 4" : "none" }, svg);
+      var s = best(id), last = stepAt(s, x1);
+      if (picked.length === 1) { var up = stepPts(s, t0, t1, "hi"), dn = stepPts(s, t0, t1, "lo").reverse(); el("path", { d: path(up) + path(dn).replace("M", "L") + "Z", fill: ink(id), opacity: 0.14 }, plot); }
+      el("path", { d: path(stepPts(s, t0, t1, "v")), fill: "none", stroke: ink(id), "stroke-width": 2.5, "stroke-linejoin": "round", "stroke-dasharray": ["none", "8 4", "2 4", "12 4 2 4"][i % 4] }, plot);
       vis.forEach(function (r) { if (r.lab === id) el("circle", { cx: sx(T(r.date)), cy: sy(r.eci), r: 4, fill: ink(id), stroke: "var(--bg)", "stroke-width": 1.5 }, svg); });
-      ends.push({ id: id, name: short(byId[id]) + " " + one(last.v), at: sy(last.v) });
+      if (last && last.v >= lo && last.v <= hi) ends.push({ id: id, name: short(byId[id]) + " " + one(last.v), at: sy(last.v) });
     });
-    if (!picked.some(function (id) { return id === frontier[frontier.length - 1].lab; })) ends.push({ name: "Frontier " + one(frontier[frontier.length - 1].v), at: sy(frontier[frontier.length - 1].v) });
-    ends.sort(function (a, b) { return a.at - b.at; }); var y = -99;
-    ends.forEach(function (e) { y = Math.max(e.at, y + 19); el("path", { d: "M" + (W - mr + 2) + "," + e.at + "L" + (W - mr + 10) + "," + y, stroke: e.id ? ink(e.id) : "var(--mute)", "stroke-width": 2 }, svg); el("text", { x: W - mr + 14, y: y + 5, "class": "b" }, svg, e.name); });
+    var ft = stepAt(frontier, x1);
+    if (ft && ft.v >= lo && ft.v <= hi && picked.indexOf(ft.lab) < 0) ends.push({ name: "Frontier " + one(ft.v), at: sy(ft.v) });
+    spread(ends, 0, yb).forEach(function (e) { el("path", { d: "M" + (W - mr + 2) + "," + e.at + "L" + (W - mr + 10) + "," + e.y, stroke: e.id ? ink(e.id) : "var(--mute)", "stroke-width": 2 }, svg); el("text", { x: W - mr + 14, y: e.y + 5, "class": "b" }, svg, e.name); });
     if (ribbon) {
       var ry = H - 30, runs = [];
       frontier.forEach(function (f) { var r = runs[runs.length - 1]; if (r && r.lab === f.lab) return; if (r) r.end = f.t; runs.push({ lab: f.lab, t: f.t, end: t1 }); });
       runs.forEach(function (r) {
-        if (r.end <= t0) return; var a = sx(Math.max(t0, r.t)), b = sx(r.end), w = Math.max(1.5, b - a - 1.5), nm = short(byId[r.lab]);
+        if (r.end <= x0 || r.t >= x1) return; var a = sx(Math.max(x0, r.t)), b = sx(Math.min(x1, r.end)), w = Math.max(1.5, b - a - 1.5), nm = short(byId[r.lab]);
         var q = el("rect", { x: a, y: ry, width: w, height: 24, fill: fill(r.lab) }, svg);
         if (w > nm.length * 7.6 + 8) { var t = el("text", { x: a + 6, y: ry + 17, "pointer-events": "none" }, svg, nm); t.style.fill = "#111"; }
         hover(q, function (e) { showTip(e, nm + " held the top score", [["", date(new Date(r.t).toISOString().slice(0, 10)) + " to " + (r.end === t1 ? "now" : date(new Date(r.end).toISOString().slice(0, 10)))]]); });
@@ -336,6 +514,7 @@
       showTip(e, short(byId[n.lab]) + ", " + date(n.date), [[one(n.eci), n.model], [one(n.ci_low) + " to " + one(n.ci_high), "90% interval"]]);
     });
     hit.addEventListener("pointerleave", function () { ring.setAttribute("visibility", "hidden"); });
+    return { svg: svg, x: { full: [t0, t1], cur: [x0, x1], a: ml, b: W - mr }, y: { full: yFull, cur: [lo, hi], a: yb, b: mt }, note: x1 < t1 - DAY / 2 ? "Labels at the right give the best score on " + date(new Date(x1).toISOString()) + "." : "" };
   }
 
   /* ---------- views ---------- */
@@ -361,7 +540,7 @@
     var p = h("div", null, view, "page"), two = h("div", null, p, "two"), a = h("section", null, two), b = h("section", null, two);
     h("h2", "How far behind is each lab?", a);
     h("p", finding(M.eci) + " The chart shows how long ago any lab first reached the same score.", a, "sub");
-    var c = h("div", null, a, "chart"); c.style.marginTop = "14px"; chart(function () { barChart(c, M.behind, false, 32); });
+    var c = h("div", null, a, "chart"); c.style.marginTop = "14px"; zoomChart(c, "behind", { name: M.behind.name }, function (z) { return barChart(c, M.behind, false, 32, z && z.x); });
     h("p", "Months, calculated from Epoch's index; lines carry through its 90% interval. Labs can tie because the top score moves in steps.", a, "note");
     h("h2", "Latest models and their scores", b);
     var ul = h("ul", null, b, "feed"), cut = t1 - 30 * DAY, bests = {}; labs.forEach(function (l) { best(l.id).forEach(function (s) { bests[l.id + s.model] = 1; }); });
@@ -377,17 +556,14 @@
   function capability() {
     var p = h("div", null, view, "page"), two = h("div", null, p, "two"), a = h("section", null, two), b = h("section", null, two);
     h("h2", "Who is ahead, and by how much?", a);
-    h("p", "Every dot is a model Epoch has scored. The gray band is the best score by any lab. Pick up to three labs to trace.", a, "sub");
+    h("p", "Every dot is a model Epoch has scored. The gray band is the best score by any lab. Pick the labs to trace.", a, "sub");
     var ctl = h("div", null, a, "controls");
-    seg(ctl, "Time range", [["2023-02-01", "Since 2023"], ["2025-01-01", "Since 2025"], ["2026-01-01", "2026"]], since, function (v) { since = v; route(); });
-    var pick = h("div", null, ctl, "pick");
-    labs.forEach(function (l) {
-      var x = h("button", null, pick); x.type = "button"; x.setAttribute("aria-pressed", String(pickedRace.indexOf(l.id) >= 0)); dot(x, l.id); h("span", short(l), x);
-      x.onclick = function () { var i = pickedRace.indexOf(l.id); if (i >= 0) { if (pickedRace.length > 1) pickedRace.splice(i, 1); } else { pickedRace.push(l.id); if (pickedRace.length > 3) pickedRace.shift(); } route(); };
-    });
-    var c = h("div", null, a, "chart"); chart(function () { raceChart(c, pickedRace, since, 470, true); });
+    seg(ctl, "Time range", [["2023-02-01", "Since 2023"], ["2025-01-01", "Since 2025"], ["2026-01-01", "2026"]], since, function (v) { since = v; views = {}; route(); });
+    toggles(ctl, "Labs to trace", labs.filter(function (l) { return l.eci; }).map(function (l) { return { id: l.id, name: short(l), color: ink(l.id) }; }), function (id) { return pickedRace.indexOf(id) >= 0; },
+      function (id, on) { if (on) pickedRace.push(id); else pickedRace.splice(pickedRace.indexOf(id), 1); });
+    var c = h("div", null, a, "chart"); zoomChart(c, "race", { name: "scores over time", y: "box", end: true }, function (z) { return raceChart(c, pickedRace, since, 470, true, z); });
     h("h2", "Is the order settled?", b); h("p", finding(M.eci), b, "sub");
-    var d = h("div", null, b, "chart"); d.style.marginTop = "14px"; chart(function () { barChart(d, M.eci, false, 38); });
+    var d = h("div", null, b, "chart"); d.style.marginTop = "14px"; zoomChart(d, "order", { name: M.eci.name }, function (z) { return barChart(d, M.eci, false, 38, z && z.x); });
     var close = [], es = rows(M.eci);
     es.forEach(function (r, i) { es.slice(i + 1).forEach(function (q) { var pr = chance(r.lab.id, q.lab.id); if (pr != null && pr < 0.95) close.push([r, q, pr]); }); });
     if (close.length) {
@@ -397,7 +573,7 @@
     if (BEATS) h("p", "Chances are calculated from Epoch's " + D.lead.draws + " joint draws of every model's score: the share of draws in which one lab's best model, whichever model that is, beats the other lab's. Two intervals can overlap while the order is still clear, because errors are shared between models. Every other pair is above 95%. " + source("epoch_benchmarks"), b, "note");
   }
 
-  var useLog = {}, against = "";
+  var useLog = {}, against = "", hidden = {};
   function compare(id) {
     var m = M[id] || M[DEFAULT_MEASURE], p = h("div", null, view, "page"), g = h("div", null, p, "compare"), rail = h("nav", null, g, "rail"), main = h("section", null, g), grp = "";
     rail.setAttribute("aria-label", "Measures");
@@ -411,17 +587,18 @@
     h("h2", m.name, main).style.marginTop = "0"; h("p", m.about, main, "sub");
     var ctl = h("div", null, main, "controls"), lb = h("label", "Plot against", ctl, "f"), s2 = h("select", null, lb); s2.id = "against";
     [["", "Nothing, just rank the labs"]].concat(MEASURES.filter(function (x) { return x !== m; }).map(function (x) { return [x.id, x.name]; })).forEach(function (o) { var q = h("option", o[1], s2); q.value = o[0]; q.selected = o[0] === against; });
-    s2.onchange = function () { against = s2.value; route(); };
+    s2.onchange = function () { against = s2.value; views = {}; route(); };
     var other = against && against !== m.id ? M[against] : null;
-    if (m.log && !other) seg(ctl, "Scale", [[false, "Linear"], [true, "Log"]], !!useLog[m.id], function (v) { useLog[m.id] = v; route(); });
+    if (m.log && !other) seg(ctl, "Scale", [[false, "Linear"], [true, "Log"]], !!useLog[m.id], function (v) { useLog[m.id] = v; views = {}; route(); });
     if (!other) { h("p", finding(m), main, "finding"); h("p", m.unit.charAt(0).toUpperCase() + m.unit.slice(1) + (useLog[m.id] ? " (log scale: each gridline is a multiple of the last)" : ""), main, "unit"); }
-    var c = h("div", null, main, "chart"), n = h("p", "", main, "note"); c.style.marginTop = "16px";
-    if (other) chart(function () { n.textContent = scatter(c, other, m) + " " + source(m.src) + " " + source(other.src); });
-    else {
-      chart(function () { barChart(c, m, !!useLog[m.id]); });
-      var miss = labs.filter(function (l) { var x = m.get(l); return !x || x.v == null; }).map(short);
-      n.textContent = (miss.length ? "Not shown: " + list(miss) + " (" + (m.none || "no data") + "). " : "") + source(m.src);
-    }
+    var has = function (q) { return function (l) { var x = q.get(l); return x && x.v != null; }; }, able = labs.filter(has(m)); if (other) able = able.filter(has(other));
+    if (able.length > 1) { if (able.every(function (l) { return hidden[l.id]; })) hidden = {}; toggles(h("div", null, main, "controls"), "Labs shown", able.map(function (l) { return { id: l.id, name: short(l), color: ink(l.id) }; }), function (id) { return !hidden[id]; }, function (id, on) { hidden[id] = !on; }); }
+    var c = h("div", null, main, "chart"), n = h("p", "", main, "note"), miss = labs.filter(function (l) { return able.indexOf(l) < 0; }).map(short);
+    zoomChart(c, "compare", { name: m.name, y: other ? "both" : "" }, function (z) {
+      var g = other ? scatter(c, other, m, z, hidden) : barChart(c, m, !!useLog[m.id], 0, z && z.x, hidden), off = able.filter(function (l) { return hidden[l.id]; }).map(short);
+      n.textContent = (off.length ? "Hidden by you: " + list(off) + (other ? ". " : "; the sentence above still covers every lab. ") : "") + (other ? (g ? g.text + " " : "") + source(m.src) + " " + source(other.src) : (miss.length ? "Not shown: " + list(miss) + " (" + (m.none || "no data") + "). " : "") + source(m.src));
+      return g;
+    });
   }
 
   var vs = {};
@@ -437,7 +614,7 @@
     var p = h("div", null, view, "page"), half = h("div", null, p, "half"), a = h("section", null, half), b = h("section", null, half);
     h("h3", "Capability over time", a);
     h("p", o ? (chance(l.id, o.id) == null ? "" : "Chance that " + short(l) + " is ahead of " + short(o) + ": " + prob(chance(l.id, o.id)) + ".") : e ? (M.behind.get(l).v ? "Another lab first matched this score " + (M.behind.get(l).v < 1 ? "less than a month" : one(M.behind.get(l).v) + " months") + " ago." : short(l) + " holds the top score.") : "", a, "sub");
-    var c = h("div", null, a, "chart"); c.style.marginTop = "10px"; chart(function () { raceChart(c, o ? [l.id, o.id] : [l.id], "2025-01-01", 320); });
+    var c = h("div", null, a, "chart"); c.style.marginTop = "10px"; zoomChart(c, "lab", { name: "scores over time", y: "box", end: true }, function (z) { return raceChart(c, o ? [l.id, o.id] : [l.id], "2025-01-01", 320, false, z); });
     h("p", (o ? "" : "Shading is the 90% interval of the lab's best model. ") + "The gray band is the best score by any lab; gray dots are other labs' models.", a, "note");
     var mine = D.eci_series.filter(function (r) { return r.lab === l.id; }).sort(function (x, y) { return x.date < y.date ? 1 : -1; }).slice(0, 6);
     h("h3", "Latest models and their scores", a).style.marginTop = "22px";
@@ -454,35 +631,56 @@
       var td = h("td", x ? show(m, x) : m.none || "–", tr, x ? "" : "dim");
       if (x && x.date && old(x.date)) h("span", " " + monthYear(x.date), td, "dim");
       if (x && x.url) { td.textContent = ""; link(m.fmt(x.v), x.url, td).rel = "noopener"; if (old(x.date)) h("span", " " + monthYear(x.date), td, "dim"); }
-      if (o) h("td", y ? show(m, y) : m.none || "–", tr, y ? "" : "dim"); else h("td", x ? rankText(m, l) : "–", tr, "dim nw");
+      if (o) h("td", y ? show(m, y) : m.none || "–", tr, y ? "" : "dim"); else { var rk = rank(m, l), rc = h("td", rk ? rk.text : "–", tr, "dim rank"); if (rk && rk.note) h("span", rk.note, rc, "u"); }
     });
-    h("p", (o ? "" : "Rank 1 is the highest value, or the shortest time behind. A span such as 1–3 means a tie, or that the measure cannot settle the order. ") + "Linked figures open their source.", b, "note");
+    h("p", (o ? "" : "Ranks go by value, highest first, or shortest time behind first. “Too close to call” means the gap is within the measure's published uncertainty, so the order could be the other way round. ") + "Linked figures open their source.", b, "note");
     var par = D.sec.filter(function (s) { return s.company === PARENT[l.id]; })[0], r4 = par && last(shares(par));
     if (r4) { var q = h("p", null, b, "sub"); q.appendChild(document.createTextNode(par.company + ", " + par.role.charAt(0).toLowerCase() + par.role.slice(1) + ", put " + Math.round(r4.value * 100) + "% of its operating cash flow into capital spending over the last four quarters. ")); link("See spending", "#spending", q); }
   }
 
   /* ---------- spending ---------- */
-  var COMPANY = { Alphabet: "google", Meta: "meta", Microsoft: "openai", Amazon: "anthropic" };
-  function lines(box, series, f, ref, tf) {
+  var offCo = {}, COMPANY = { Alphabet: "google", Meta: "meta", Microsoft: "openai", Amazon: "anthropic" };
+  // height of a line between two quarters, where it crosses the edge of the view
+  function lineAt(p, t) { for (var i = 1; i < p.length; i++) { var a = T(p[i - 1].end), b = T(p[i].end); if (t >= a && t <= b) return p[i - 1].value + (p[i].value - p[i - 1].value) * (t - a) / (b - a); } return null; }
+  function lines(box, series, f, ref, tf, zoom) {
     box.textContent = "";
-    if (!series.length) { h("p", "No valid figures for the latest quarter.", box); return; }
+    if (!series.length) { h("p", "No valid figures for the latest quarter.", box); return null; }
     var W = box.clientWidth || 560, H = 380, ml = 44, mr = 118, mt = 10, mb = 28, all = []; series.forEach(function (s) { s.p.forEach(function (q) { all.push(q); }); });
     var t0 = Math.min.apply(null, all.map(function (q) { return T(q.end); })), t1 = Math.max.apply(null, all.map(function (q) { return T(q.end); })), hi = Math.max.apply(null, all.map(function (q) { return q.value; }).concat(ref ? [1] : []));
     var tk = niceTicks(0, hi, 5); if (tk[tk.length - 1] < hi) tk.push(tk[tk.length - 1] + tk[1]); hi = tk[tk.length - 1];
-    var sx = function (d) { return ml + (T(d) - t0) / (t1 - t0) * (W - ml - mr); }, sy = function (v) { return mt + (hi - v) / hi * (H - mt - mb); };
+    var lo = 0, yFull = [0, hi], x0 = zoom ? zoom.x[0] : t0, x1 = zoom ? zoom.x[1] : t1, inX = function (q) { return T(q.end) >= x0 - DAY && T(q.end) <= x1 + DAY; };
+    if (zoom) {
+      if (zoom.y) { lo = zoom.y[0]; hi = zoom.y[1]; }
+      else { // fit the amounts to the quarters in view
+        var seen = []; series.forEach(function (s) { seen = seen.concat(s.p.filter(inX).map(function (q) { return q.value; }), [lineAt(s.p, x0), lineAt(s.p, x1)].filter(function (v) { return v != null; })); });
+        if (seen.length) { var a = Math.min.apply(null, seen), b = Math.max.apply(null, seen), gap = (b - a) * 0.08 || b * 0.05; lo = Math.max(0, a - gap); hi = Math.min(hi, b + gap); }
+      }
+      tk = niceTicks(lo, hi, 5).filter(function (v) { return v <= hi; });
+    }
+    var sx = function (d) { return ml + (T(d) - x0) / (x1 - x0) * (W - ml - mr); }, sy = function (v) { return mt + (hi - v) / (hi - lo) * (H - mt - mb); };
     var svg = el("svg", { width: W, height: H, viewBox: "0 0 " + W + " " + H, role: "group", "aria-label": "Lines by company" }, box);
     tk.forEach(function (v) { el("line", { x1: ml, x2: W - mr, y1: sy(v), y2: sy(v), "class": v ? "gl" : "ax" }, svg); el("text", { x: 0, y: sy(v) + 5, "class": "tick" }, svg, tf(v)); });
-    if (ref) { el("line", { x1: ml, x2: W - mr, y1: sy(1), y2: sy(1), stroke: "var(--ink-2)", "stroke-width": 1.5, "stroke-dasharray": "6 4" }, svg); el("text", { x: ml + 4, y: sy(1) - 7, "class": "tick halo" }, svg, W < 480 ? "All cash flow" : "All operating cash flow"); }
-    var qs = series[0].p.map(function (q) { return q.end; }); qs.forEach(function (d, i) { if ((qs.length - 1 - i) % (W < 480 || qs.length > 6 ? 2 : 1) === 0) el("text", { x: sx(d), y: H - 6, "text-anchor": "middle", "class": "tick" }, svg, day(d, { month: "short", year: "2-digit" }).replace(" ", " ’")); });
-    var y = -99;
-    series.slice().sort(function (a, b) { return b.p[b.p.length - 1].value - a.p[a.p.length - 1].value; }).forEach(function (s) {
-      var c = COMPANY[s.name] ? ink(COMPANY[s.name]) : "var(--ink)", L = s.p[s.p.length - 1];
-      el("path", { d: s.p.map(function (q, i) { return (i ? "L" : "M") + sx(q.end) + "," + sy(q.value); }).join(""), fill: "none", stroke: c, "stroke-width": 2.5 }, svg);
-      s.p.forEach(function (q) { el("circle", { cx: sx(q.end), cy: sy(q.value), r: 4, fill: c, stroke: "var(--bg)", "stroke-width": 1.5 }, svg);
+    var refText; if (ref && lo <= 1 && hi >= 1) { el("line", { x1: ml, x2: W - mr, y1: sy(1), y2: sy(1), stroke: "var(--ink-2)", "stroke-width": 1.5, "stroke-dasharray": "6 4" }, svg); refText = el("text", { x: ml + 4, y: sy(1) + 17, "class": "tick halo", "pointer-events": "none" }, svg, W < 480 ? "All cash flow" : "All operating cash flow"); }
+    // label the quarter ends that most of the companies share
+    var count = {}; all.filter(inX).forEach(function (q) { count[q.end] = (count[q.end] || 0) + 1; });
+    var most = Math.max.apply(null, Object.keys(count).map(function (d) { return count[d]; })), qs = Object.keys(count).filter(function (d) { return count[d] === most; }).sort(), every = Math.ceil(qs.length / Math.max(1, (W - ml - mr) / 58));
+    qs.forEach(function (d, i) { if ((qs.length - 1 - i) % every === 0) el("text", { x: sx(d), y: H - 6, "text-anchor": "middle", "class": "tick" }, svg, day(d, { month: "short", year: "2-digit" }).replace(" ", " ’")); });
+    var plot = clipTo(svg, ml - 5, mt - 6, W - ml - mr + 10, H - mt - mb + 12), ends = [];
+    series.forEach(function (s) {
+      var c = COMPANY[s.name] ? ink(COMPANY[s.name]) : "var(--ink)", L = last(s.p), at = L && T(L.end) <= x1 + DAY ? L.value : lineAt(s.p, x1);
+      el("path", { d: s.p.map(function (q, i) { return (i ? "L" : "M") + sx(q.end) + "," + sy(q.value); }).join(""), fill: "none", stroke: c, "stroke-width": 2.5 }, plot);
+      s.p.forEach(function (q) {
+        if (!inX(q) || q.value < lo || q.value > hi) return;
+        el("circle", { cx: sx(q.end), cy: sy(q.value), r: 4, fill: c, stroke: "var(--bg)", "stroke-width": 1.5 }, svg);
         var z = el("circle", { cx: sx(q.end), cy: sy(q.value), r: 13, "class": "hit", tabindex: 0, role: "img", "aria-label": s.name + ", " + date(q.end) + ": " + f(q.value) }, svg);
-        hover(z, function (e) { showTip(e, s.name, [[f(q.value), "to " + date(q.end)], q.method && ["", q.method === "calculated" ? "calculated from year-to-date filings" : "reported"]]); }); });
-      y = Math.max(sy(L.value), y + 18); el("text", { x: sx(L.end) + 12, y: y + 5, "class": "b" }, svg, s.name + " " + f(L.value));
+        hover(z, function (e) { showTip(e, s.name, [[f(q.value), "to " + date(q.end)], q.method && ["", q.method === "calculated" ? "calculated from year-to-date filings" : "reported"]]); });
+      });
+      // a value is printed only for the latest quarter; between quarters the label is just the name
+      if (at != null && at >= lo && at <= hi) ends.push({ name: s.name + (at === L.value ? " " + f(at) : ""), at: sy(at), x: at === L.value ? sx(L.end) : 0 });
     });
+    spread(ends, mt, H - mb).forEach(function (e) { el("text", { x: Math.max(e.x, W - mr) + 12, y: e.y + 5, "class": "b" }, svg, e.name); });
+    if (refText) svg.appendChild(refText);
+    return { svg: svg, x: { full: [t0, t1], cur: [x0, x1], a: ml, b: W - mr }, y: { full: yFull, cur: [lo, hi], a: H - mb, b: mt } };
   }
   // trailing four-quarter shares, or none if the company's latest quarter has no valid share
   function shares(c) {
@@ -498,11 +696,12 @@
       var now = last(top.p), was = top.p.filter(function (q) { var d = (T(now.end) - T(q.end)) / DAY; return d > 350 && d < 380; })[0], w = function (v) { return Math.round(v * 100) + "%"; };
       h("p", top.name + " spent " + w(now.value) + " of the cash its business generated on capital projects over the last four quarters" + (was ? ", compared with " + w(was.value) + " a year earlier" : "") + ".", p, "finding");
     }
-    var half = h("div", null, p, "half"), a = h("section", null, half), b = h("section", null, half); half.style.marginTop = "20px";
+    toggles(h("div", null, p, "controls"), "Companies shown", D.sec.map(function (s) { return { id: s.company, name: s.company, color: COMPANY[s.company] ? ink(COMPANY[s.company]) : "var(--ink)" }; }), function (id) { return !offCo[id]; }, function (id, on) { offCo[id] = !on; });
+    var shown = function (s) { return !offCo[s.name]; }, half = h("div", null, p, "half"), a = h("section", null, half), b = h("section", null, half); half.style.marginTop = "20px";
     h("h3", "Share of operating cash flow, trailing four quarters", a); var c = h("div", null, a, "chart"); c.style.marginTop = "12px";
-    chart(function () { lines(c, sr, function (v) { return Math.round(v * 100) + "%"; }, true, function (v) { return Math.round(v * 100) + "%"; }); });
+    zoomChart(c, "share", { name: "share of cash flow", y: "box", end: true }, function (z) { return lines(c, sr.filter(shown), function (v) { return Math.round(v * 100) + "%"; }, true, function (v) { return +(v * 100).toFixed(1) + "%"; }, z); });
     h("h3", "Capital spending per quarter, US$ billions", b); var d = h("div", null, b, "chart"); d.style.marginTop = "12px";
-    chart(function () { lines(d, D.sec.map(function (s) { return { name: s.company, p: s.capex.quarters }; }).filter(function (s) { return s.p.length; }), function (v) { return "$" + (v / 1e9).toFixed(1) + "B"; }, false, function (v) { return "$" + v / 1e9 + "B"; }); });
+    zoomChart(d, "capex", { name: "capital spending", y: "box", end: true }, function (z) { return lines(d, D.sec.map(function (s) { return { name: s.company, p: s.capex.quarters }; }).filter(function (s) { return s.p.length && shown(s); }), function (v) { return "$" + (v / 1e9).toFixed(1) + "B"; }, false, function (v) { return "$" + +(v / 1e9).toFixed(2) + "B"; }, z); });
     h("p", D.sec.map(function (s) { return s.company + ": " + s.role.charAt(0).toLowerCase() + s.role.slice(1); }).join(". ") + ". Covers all capital spending, not only AI, and leaves out assets acquired through leases. Shares are calculated. " + source("sec"), p, "note");
     var dt = h("details", null, p); h("summary", "Every quarter as a table", dt); var t = h("table", null, h("div", null, dt, "scroll"), "nums"), hr = h("tr", null, h("thead", null, t));
     ["Company", "Quarter ending", "Revenue", "Capital spending", "Method", "Operating cash flow", "Method", "Share, quarter (calculated)", "Share, four quarters (calculated)", "SEC tag"].forEach(function (x) { h("th", x, hr); }); var tb = h("tbody", null, t), bn = function (q) { return q ? "$" + (q.value / 1e9).toFixed(1) + "B" : "–"; };
@@ -542,14 +741,15 @@
   /* ---------- routing ---------- */
   var TABS = [["overview", "Overview"], ["capability", "Capability"], ["compare", "Compare"], ["spending", "Spending"], ["numbers", "Table"], ["sources", "Sources"]], draws = [], lastHash = null;
   function chart(fn) { draws.push(fn); }
+  function redraw() { draws.forEach(function (f) { f(); }); }
   function route() {
     var id = location.hash.slice(1) || "overview", y = scrollY, same = id === lastHash, act = document.activeElement && document.activeElement.id; lastHash = id;
-    hideTip(); view.textContent = ""; draws = [];
+    hideTip(); view.textContent = ""; draws = []; busy = false; if (!same) views = {};
     var tab = id.split("-")[0];
     if (tab === "lab" && byId[id.slice(4)]) lab(byId[id.slice(4)]);
     else if (tab === "capability") capability(); else if (tab === "compare") compare(id.slice(8)); else if (tab === "spending") spending();
     else if (tab === "numbers") numbers(); else if (tab === "sources") sources(); else { tab = "overview"; overview(); }
-    draws.forEach(function (f) { f(); });
+    redraw();
     var nav = document.getElementById("tabs"); nav.textContent = "";
     TABS.forEach(function (t) { var a = link(t[1], "#" + t[0], nav); if (t[0] === tab || (tab === "lab" && t[0] === "overview")) a.setAttribute("aria-current", "page"); });
     document.title = (tab === "overview" ? "" : tab === "lab" ? byId[id.slice(4)].name + ", " : TABS.filter(function (t) { return t[0] === tab; })[0][1] + ", ") + "AI Lab Monitor";
@@ -568,6 +768,6 @@
       h("span", (src ? "Stale: " : "Missing: ") + usedFor(k) + (src ? " (last updated " + date(st.last_success || src.fetched_at) + ")" : ""), c);
     });
     addEventListener("hashchange", route); route();
-    var w = innerWidth, tm; addEventListener("resize", function () { if (innerWidth === w) return; w = innerWidth; clearTimeout(tm); tm = setTimeout(function () { draws.forEach(function (f) { f(); }); }, 120); });
+    var w = innerWidth, tm; addEventListener("resize", function () { if (innerWidth === w) return; w = innerWidth; clearTimeout(tm); tm = setTimeout(redraw, 120); });
   }).catch(function (e) { h("p", "Could not load data: " + e.message, view, "page"); });
 })();
