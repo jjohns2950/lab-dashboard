@@ -642,9 +642,11 @@
   var offCo = {}, COMPANY = { Alphabet: "google", Meta: "meta", Microsoft: "openai", Amazon: "anthropic" };
   // height of a line between two quarters, where it crosses the edge of the view
   function lineAt(p, t) { for (var i = 1; i < p.length; i++) { var a = T(p[i - 1].end), b = T(p[i].end); if (t >= a && t <= b) return p[i - 1].value + (p[i].value - p[i - 1].value) * (t - a) / (b - a); } return null; }
-  function lines(box, series, f, ref, tf, zoom) {
+  // o (optional): {label, none: message without data, color: {name: css}, dense: many points, so no dots or tab stops, tip(point)}
+  function lines(box, series, f, ref, tf, zoom, o) {
+    o = o || {};
     box.textContent = "";
-    if (!series.length) { h("p", "No valid figures for the latest quarter.", box); return null; }
+    if (!series.length) { h("p", o.none || "No valid figures for the latest quarter.", box); return null; }
     var W = box.clientWidth || 560, H = 380, ml = 44, mr = 118, mt = 10, mb = 28, all = []; series.forEach(function (s) { s.p.forEach(function (q) { all.push(q); }); });
     var t0 = Math.min.apply(null, all.map(function (q) { return T(q.end); })), t1 = Math.max.apply(null, all.map(function (q) { return T(q.end); })), hi = Math.max.apply(null, all.map(function (q) { return q.value; }).concat(ref ? [1] : []));
     var tk = niceTicks(0, hi, 5); if (tk[tk.length - 1] < hi) tk.push(tk[tk.length - 1] + tk[1]); hi = tk[tk.length - 1];
@@ -658,22 +660,26 @@
       tk = niceTicks(lo, hi, 5).filter(function (v) { return v <= hi; });
     }
     var sx = function (d) { return ml + (T(d) - x0) / (x1 - x0) * (W - ml - mr); }, sy = function (v) { return mt + (hi - v) / (hi - lo) * (H - mt - mb); };
-    var svg = el("svg", { width: W, height: H, viewBox: "0 0 " + W + " " + H, role: "group", "aria-label": "Lines by company" }, box);
+    var svg = el("svg", { width: W, height: H, viewBox: "0 0 " + W + " " + H, role: "group", "aria-label": o.label || "Lines by company" }, box);
     tk.forEach(function (v) { el("line", { x1: ml, x2: W - mr, y1: sy(v), y2: sy(v), "class": v ? "gl" : "ax" }, svg); el("text", { x: 0, y: sy(v) + 5, "class": "tick" }, svg, tf(v)); });
     var refText; if (ref && lo <= 1 && hi >= 1) { el("line", { x1: ml, x2: W - mr, y1: sy(1), y2: sy(1), stroke: "var(--ink-2)", "stroke-width": 1.5, "stroke-dasharray": "6 4" }, svg); refText = el("text", { x: ml + 4, y: sy(1) + 17, "class": "tick halo", "pointer-events": "none" }, svg, W < 480 ? "All cash flow" : "All operating cash flow"); }
     // label the quarter ends that most of the companies share
     var count = {}; all.filter(inX).forEach(function (q) { count[q.end] = (count[q.end] || 0) + 1; });
     var most = Math.max.apply(null, Object.keys(count).map(function (d) { return count[d]; })), qs = Object.keys(count).filter(function (d) { return count[d] === most; }).sort(), every = Math.ceil(qs.length / Math.max(1, (W - ml - mr) / 58));
-    qs.forEach(function (d, i) { if ((qs.length - 1 - i) % every === 0) el("text", { x: sx(d), y: H - 6, "text-anchor": "middle", "class": "tick" }, svg, day(d, { month: "short", year: "2-digit" }).replace(" ", " ’")); });
+    if (o.dense) { // dates are not shared evenly, so pick labels by the room between them, from the latest back
+      var room = Infinity; every = 1;
+      qs = Object.keys(count).sort().reverse().filter(function (d) { var ok = room - sx(d) >= 58; if (ok) room = sx(d); return ok; }).reverse();
+    }
+    qs.forEach(function (d, i) { if ((qs.length - 1 - i) % every === 0) el("text", { x: sx(d), y: H - 6, "text-anchor": "middle", "class": "tick" }, svg, o.dense && x1 - x0 < 200 * DAY ? day(d, { month: "short", day: "numeric" }) : day(d, { month: "short", year: "2-digit" }).replace(" ", " ’")); });
     var plot = clipTo(svg, ml - 5, mt - 6, W - ml - mr + 10, H - mt - mb + 12), ends = [];
     series.forEach(function (s) {
-      var c = COMPANY[s.name] ? ink(COMPANY[s.name]) : "var(--ink)", L = last(s.p), at = L && T(L.end) <= x1 + DAY ? L.value : lineAt(s.p, x1);
+      var c = o.color ? o.color[s.name] : COMPANY[s.name] ? ink(COMPANY[s.name]) : "var(--ink)", L = last(s.p), at = L && T(L.end) <= x1 + DAY ? L.value : lineAt(s.p, x1);
       el("path", { d: s.p.map(function (q, i) { return (i ? "L" : "M") + sx(q.end) + "," + sy(q.value); }).join(""), fill: "none", stroke: c, "stroke-width": 2.5 }, plot);
       s.p.forEach(function (q) {
         if (!inX(q) || q.value < lo || q.value > hi) return;
-        el("circle", { cx: sx(q.end), cy: sy(q.value), r: 4, fill: c, stroke: "var(--bg)", "stroke-width": 1.5 }, svg);
-        var z = el("circle", { cx: sx(q.end), cy: sy(q.value), r: 13, "class": "hit", tabindex: 0, role: "img", "aria-label": s.name + ", " + date(q.end) + ": " + f(q.value) }, svg);
-        hover(z, function (e) { showTip(e, s.name, [[f(q.value), "to " + date(q.end)], q.method && ["", q.method === "calculated" ? "calculated from year-to-date filings" : "reported"]]); });
+        if (!o.dense || q === L) el("circle", { cx: sx(q.end), cy: sy(q.value), r: 4, fill: c, stroke: "var(--bg)", "stroke-width": 1.5 }, svg);
+        var z = el("circle", Object.assign({ cx: sx(q.end), cy: sy(q.value), r: o.dense ? 8 : 13, "class": "hit" }, o.dense ? {} : { tabindex: 0, role: "img", "aria-label": s.name + ", " + date(q.end) + ": " + f(q.value) }), svg);
+        hover(z, function (e) { if (o.tip) showTip(e, s.name, o.tip(q)); else showTip(e, s.name, [[f(q.value), "to " + date(q.end)], q.method && ["", q.method === "calculated" ? "calculated from year-to-date filings" : "reported"]]); });
       });
       // a value is printed only for the latest quarter; between quarters the label is just the name
       if (at != null && at >= lo && at <= hi) ends.push({ name: s.name + (at === L.value ? " " + f(at) : ""), at: sy(at), x: at === L.value ? sx(L.end) : 0 });
@@ -709,6 +715,72 @@
       [s.company, date(q.end), bn(at(s.revenue.quarters)), bn(q), q.method, bn(o), o ? o.method : "–", r1 ? pct(r1.value) : "–", r ? pct(r.value) : "–", s.capex.tag || "–"].forEach(function (v) { h("td", v, tr); }); }); });
   }
 
+  /* ---------- hardware costs: market-wide prices, not tied to a lab ---------- */
+  var offGpu = {}, gpuKind = "on_demand", GPU = { H100: "var(--g-1)", H200: "var(--g-2)", B200: "var(--g-3)", B300: "var(--g-4)" }, TERMS = [1, 3, 6, 12, 24, 36];
+  var cents = function (v) { return "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+  // the point about a year before the last one, or null
+  function yearAgo(p, key) { var n = T(last(p)[key]); return p.filter(function (q) { var d = (n - T(q[key])) / DAY; return d > 355 && d < 376; })[0] || null; }
+  function change(a, b) { var c = Math.round((b / a - 1) * 100); return c === 0 ? "unchanged" : (c > 0 ? "up " : "down ") + Math.abs(c) + "%"; }
+  function row(tr, cells) { cells.forEach(function (c) { var td = h("td", c[0], tr); if (c[1]) h("span", c[1], td, "u"); }); }
+  function head(t, names) { var hr = h("tr", null, h("thead", null, t)); names.forEach(function (n) { var pair = Array.isArray(n), th = h("th", pair ? n[0] : n, hr); if (pair) h("span", n[1], th, "u"); }); return h("tbody", null, t); }
+  function hardware() {
+    var X = D.hardware || {}, G = X.gpus, p = h("div", null, view, "page"); h("h2", "What AI hardware costs", p);
+    h("p", "Market prices for the chips and memory every lab depends on. They are not what any one lab pays.", p, "sub");
+    if (!G) h("p", "GPU prices: not yet fetched.", p);
+    else {
+      var first = G.gpus.filter(function (g) { return g.on_demand.length; })[0];
+      if (first) {
+        var now = last(first.on_demand), was = yearAgo(first.on_demand, "week");
+        h("p", "Renting one " + first.name + " lists at a median of " + cents(now.value) + " an hour with no commitment" + (was ? ", " + change(was.value, now.value) + " from a year earlier" : "") + ".", p, "finding");
+      }
+      var bar = h("div", null, p, "controls"), seg = h("div", null, bar, "seg"); seg.setAttribute("role", "group"); seg.setAttribute("aria-label", "Price type");
+      [["on_demand", "On-demand"], ["spot", "Spot"]].forEach(function (k) { var b = h("button", k[1], seg); b.type = "button"; b.id = "kind-" + k[0]; b.setAttribute("aria-pressed", String(gpuKind === k[0])); b.onclick = function () { gpuKind = k[0]; route(); }; });
+      toggles(bar, "GPUs shown", G.gpus.map(function (g) { return { id: g.name, name: g.name, color: GPU[g.name] }; }), function (id) { return !offGpu[id]; }, function (id, on) { offGpu[id] = !on; });
+      var half = h("div", null, p, "half"), a = h("section", null, half), b = h("section", null, half);
+      h("h3", (gpuKind === "spot" ? "Spot" : "On-demand") + " rental, US$ per GPU per hour", a);
+      h("p", gpuKind === "spot" ? "Spare capacity the provider can take back at short notice. Not a commodity-style spot price." : "Pay by the hour with no commitment. The nearest thing to a market spot price.", a, "sub");
+      var c = h("div", null, a, "chart"), kind = gpuKind; c.style.marginTop = "12px";
+      zoomChart(c, "gpu-" + kind, { name: "GPU rental prices", y: "box", end: true }, function (z) {
+        return lines(c, G.gpus.filter(function (g) { return !offGpu[g.name] && g[kind].length; }).map(function (g) { return { name: g.name, p: g[kind].map(function (q) { return { end: q.week, value: q.value, n: q.providers }; }) }; }),
+          cents, false, function (v) { return "$" + +v.toFixed(2); }, z, { label: "GPU rental price by week", color: GPU, dense: true, none: "No week has enough providers.", tip: function (q) { return [[cents(q.value), "week of " + date(q.end)], ["", "median of " + q.n + " providers"]]; } });
+      });
+      h("h3", "Price today by length of commitment", b); h("p", "US$ per GPU per hour, with the number of providers in brackets. Longer terms are what a buyer pays today to lock in capacity, not a forecast.", b, "sub");
+      var t = h("table", null, h("div", null, b, "scroll"), "nums"), tb = head(t, ["Term"].concat(G.gpus.map(function (g) { return g.name; }))); t.style.marginTop = "12px";
+      var cell = function (q) { return q && q.providers >= G.min_providers ? [cents(q.value), "(" + q.providers + ")"] : ["–", "too few"]; };
+      var newest = function (g, k) { var q = last(g[k]); return q && q.week === G.week ? q : null; };
+      row(h("tr", null, tb), [["On-demand"]].concat(G.gpus.map(function (g) { return cell(newest(g, "on_demand")); })));
+      TERMS.forEach(function (m) { row(h("tr", null, tb), [[m === 1 ? "1 month" : m + " months"]].concat(G.gpus.map(function (g) { return cell(g.reserved.filter(function (q) { return q.months === m; })[0]); }))); });
+      h("p", "Week of " + date(G.week) + ". Different providers quote different terms, so prices do not fall evenly with length. No exchange publishes a GPU forward curve that this site can show.", b, "note");
+      h("p", "These are advertised prices, not completed deals. Each is the median of the providers' own medians; weeks and terms with fewer than " + G.min_providers + " providers are left out. A median also moves when providers join or leave the list, and the latest week can still change. " + source("gpu_prices"), p, "note");
+      var dt = h("details", null, p); h("summary", "Every week as a table", dt); var wt = h("table", null, h("div", null, dt, "scroll"), "nums"), cols = [];
+      G.gpus.forEach(function (g) { cols.push([g, "on_demand", "on-demand"], [g, "spot", "spot"]); });
+      var wb = head(wt, ["Week of"].concat(cols.map(function (k) { return [k[0].name, k[2]]; }))), weeks = {};
+      cols.forEach(function (k) { k[0][k[1]].forEach(function (q) { weeks[q.week] = 1; }); });
+      Object.keys(weeks).sort().reverse().forEach(function (w) { row(h("tr", null, wb), [[date(w)]].concat(cols.map(function (k) { var q = k[0][k[1]].filter(function (q) { return q.week === w; })[0]; return [q ? cents(q.value) : "–"]; }))); });
+    }
+    var mem = h("div", null, p, "half"), l = h("section", null, mem), r = h("section", null, mem), I = X.memory_index || [], M2 = X.memory || []; mem.style.marginTop = "36px";
+    h("h3", "Memory prices, US$ each", l);
+    if (!M2.length) h("p", "Not yet fetched.", l);
+    else {
+      h("p", "Spot is for immediate purchase. Contract is what large buyers negotiate.", l, "sub");
+      var mt = h("table", null, h("div", null, l, "scroll"), "nums"), mb = head(mt, ["Item", "Type", "Average", "Low to high", "As of"]); mt.style.marginTop = "12px";
+      M2.forEach(function (i) { row(h("tr", null, mb), [[i.name], [i.type], [cents(i.value)], [cents(i.low) + " to " + cents(i.high)], [date(i.date)]]); });
+      h("p", "Gb is gigabits: eight 16Gb chips hold 16 gigabytes. Source: TrendForce, © TrendForce, all rights reserved.", l, "note");
+    }
+    h("h3", "Memory chip export price index, Japan", r);
+    if (!I.length) h("p", "Not yet fetched.", r);
+    else {
+      var im = last(I), iy = yearAgo(I, "date");
+      h("p", "What exporters in Japan charge, before any buyer's import duties. Monthly, 2020 = 100." + (iy ? " In " + monthYear(im.date) + " it was " + change(iy.value, im.value) + " from a year earlier." : ""), r, "sub");
+      var ic = h("div", null, r, "chart"); ic.style.marginTop = "12px";
+      zoomChart(ic, "memory", { name: "memory price index", y: "box", end: true }, function (z) {
+        return lines(ic, [{ name: "Memory", p: I.map(function (q) { return { end: q.date, value: q.value }; }) }], one, false, function (v) { return String(+v.toFixed(1)); }, z,
+          { label: "Memory chip export price index by month", color: { Memory: "var(--ink)" }, dense: true, tip: function (q) { return [[one(q.value), monthYear(q.end)]]; } });
+      });
+      h("p", "Covers all types of memory chip together; the split between DRAM and flash is not published. In the currency of each contract, so changes in the yen do not distort it. " + source("memory_index"), r, "note");
+    }
+  }
+
   /* ---------- table, sources ---------- */
   var sort = { id: "eci", up: false };
   function numbers() {
@@ -730,7 +802,8 @@
     };
   }
   var LICENSE = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "MIT": "https://github.com/BerriAI/litellm/blob/main/LICENSE" };
-  function usedFor(k) { return k === "sec" ? "Capital spending" : MEASURES.filter(function (m) { return m.src === k; }).map(function (m) { return m.name; }).join(", "); }
+  var MARKET = { sec: "Capital spending", gpu_prices: "GPU rental prices", trendforce: "Memory prices", memory_index: "Memory chip price index" };
+  function usedFor(k) { return MARKET[k] || MEASURES.filter(function (m) { return m.src === k; }).map(function (m) { return m.name; }).join(", "); }
   function sources() {
     var p = h("div", null, view, "page"); h("h2", "Sources and definitions", p); var t = h("table", null, h("div", null, p, "scroll"), "words"), hr = h("tr", null, h("thead", null, t)); t.style.marginTop = "12px";
     ["Used for", "Source", "License", "As of", "Fetched", "Notes"].forEach(function (x) { h("th", x, hr); }); var tb = h("tbody", null, t);
@@ -739,7 +812,7 @@
     h("p", "Labs, packages, organizations and flagship models are listed in config/labs.json in the repository. Data is fetched by scheduled scripts in GitHub Actions; no AI agent collects or edits it. Models that Epoch lists without an organization, mostly from 2023 and earlier, are not attributed to any lab.", p, "note");
   }
   /* ---------- routing ---------- */
-  var TABS = [["overview", "Overview"], ["capability", "Capability"], ["compare", "Compare"], ["spending", "Spending"], ["numbers", "Table"], ["sources", "Sources"]], draws = [], lastHash = null;
+  var TABS = [["overview", "Overview"], ["capability", "Capability"], ["compare", "Compare"], ["spending", "Spending"], ["hardware", "Hardware"], ["numbers", "Table"], ["sources", "Sources"]], draws = [], lastHash = null;
   function chart(fn) { draws.push(fn); }
   function redraw() { draws.forEach(function (f) { f(); }); }
   function route() {
@@ -747,7 +820,7 @@
     hideTip(); view.textContent = ""; draws = []; busy = false; if (!same) views = {};
     var tab = id.split("-")[0];
     if (tab === "lab" && byId[id.slice(4)]) lab(byId[id.slice(4)]);
-    else if (tab === "capability") capability(); else if (tab === "compare") compare(id.slice(8)); else if (tab === "spending") spending();
+    else if (tab === "capability") capability(); else if (tab === "compare") compare(id.slice(8)); else if (tab === "spending") spending(); else if (tab === "hardware") hardware();
     else if (tab === "numbers") numbers(); else if (tab === "sources") sources(); else { tab = "overview"; overview(); }
     redraw();
     var nav = document.getElementById("tabs"); nav.textContent = "";
@@ -760,7 +833,7 @@
     labs = D.labs.slice().sort(function (a, b) { return ((b.eci || {}).value || 0) - ((a.eci || {}).value || 0); }); labs.forEach(function (l) { byId[l.id] = l; });
     var m = -1; D.eci_series.slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : b.eci - a.eci; }).forEach(function (s) { if (s.eci > m) { m = s.eci; frontier.push({ t: T(s.date), v: s.eci, hi: s.ci_high, lab: s.lab, model: s.model }); } });
     document.getElementById("meta").textContent = "Updated " + date(D.generated_at);
-    document.getElementById("foot").textContent = "Data: Epoch AI (CC BY 4.0), APEX-Agents by Mercor, Arena (CC BY 4.0), LiteLLM (MIT), OpenRouter (CC BY 4.0), SEC EDGAR, pypistats.org, npm, Hugging Face, Ramp AI Index (© Ramp Business Corporation). Changes: best values per lab, sums, shares, intervals, months behind and probabilities are calculated from these sources.";
+    document.getElementById("foot").textContent = "Data: Epoch AI (CC BY 4.0), APEX-Agents by Mercor, Arena (CC BY 4.0), LiteLLM (MIT), OpenRouter (CC BY 4.0), SEC EDGAR, pypistats.org, npm, Hugging Face, Ramp AI Index (© Ramp Business Corporation), GetDeploying (CC BY 4.0), TrendForce (© TrendForce), Bank of Japan. This service uses the API provided by the Bank of Japan Time-Series Data Search. The Bank of Japan does not guarantee the content of the service. Changes: best values per lab, sums, shares, intervals, months behind and probabilities are calculated from these sources.";
     Object.keys(D.sources).forEach(function (k) {
       var st = D.status[k], src = D.sources[k];
       if (!st || st.ok) return;

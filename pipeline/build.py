@@ -180,7 +180,8 @@ def update_history(table):
 
 def main():
     cfg = load_config()
-    names = ["epoch_benchmarks", "epoch_models", "epoch_companies", "epoch_compute", "epoch_hiring", "arena", "sec", "prices", "downloads", "huggingface", "openrouter", "ramp"]
+    names = ["epoch_benchmarks", "epoch_models", "epoch_companies", "epoch_compute", "epoch_hiring", "arena", "sec", "prices", "downloads", "huggingface", "openrouter", "ramp",
+             "gpu_prices", "trendforce", "memory_index"]
     src = {n: _load(n) for n in names}
     try:
         status = json.loads((SOURCES_DIR / "_status.json").read_text())
@@ -197,6 +198,11 @@ def main():
         "lead": (src["epoch_benchmarks"] or {}).get("lead"),
         "releases": [r for r in (src["epoch_models"] or {}).get("releases", []) if r["date"] >= "2023-01-01"],
         "sec": (src["sec"] or {}).get("companies", []),
+        "hardware": {  # market-wide prices, not tied to a lab
+            "gpus": {k: src["gpu_prices"][k] for k in ("week", "week_end", "min_providers", "gpus")} if src["gpu_prices"] else None,
+            "memory": (src["trendforce"] or {}).get("items", []),
+            "memory_index": (src["memory_index"] or {}).get("months", []),
+        },
         "history": history,
         "sources": {n: (s or {}).get("source") for n, s in src.items()},
         "status": status,
