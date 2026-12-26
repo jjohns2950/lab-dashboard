@@ -8,7 +8,7 @@
   /* ===== settings: change these to swap benchmarks or the order of anything ===== */
   // the capability score behind the tiles, the Capability view and the lab pages is Epoch's index;
   // everything else on the site is a row in MEASURES, and these lists only name rows
-  var TILE_ROWS = ["behind", "revenue", "price"];
+  var TILE_ROWS = ["behind", "revenue", "business", "price"];
   var DEFAULT_MEASURE = "eci";
   var SCORES = ["eci", "apex", "mirrorcode"];
   // the parent or main backer named on a lab's page; its figures come from the SEC data
@@ -519,8 +519,32 @@
   }
 
   /* ---------- views ---------- */
+  // one headline per area of the site; each links to its own view. Spending and hardware are not lab measures, so they are read directly
+  function headlines() {
+    var g = h("section", null, view, "heads"), my = function (x) { return monthYear(x.date); }; g.setAttribute("aria-label", "Headline metrics");
+    var add = function (area, href, big, title, text) { var a = link(null, href, g, "headline"), p; h("h2", area, a); h("div", big, a, "fig"); p = h("p", null, a); h("b", title, p); h("span", text, p); };
+    var lead = function (area, id, href, fmt, title, text) {
+      var m = M[id], rs = rows(m); if (!rs.length) return;
+      var x = rs[0].x, top = rs.filter(function (r) { return r.x.v === x.v; }), next = rs[top.length], close = next && x.lo != null && above(m, rs[0], next) === 0;
+      add(area, href, fmt(x.v), list(top.map(function (r) { return short(r.lab); })) + ", " + title + ".", text(x) + (next ? close ? " Too close to call with " + short(next.lab) + " at " + fmt(next.x.v) + "." : " " + short(next.lab) + " is next at " + fmt(next.x.v) + "." : ""));
+    };
+    lead("Capability", "eci", "#capability", whole, "best capability score", function (x) { return "Epoch Capabilities Index, " + x.model + (x.more ? " (limited access)" : "") + ", " + my(x) + "."; });
+    lead("Economics", "revenue", "#compare-revenue", usd, "highest annualized revenue", function (x) { return "Reported, " + my(x) + "."; });
+    lead("Use", "business", "#compare-business", pct, "highest business adoption", function (x) { return "Share of Ramp's U.S. business customers paying the lab, " + my(x) + "."; });
+    var cos = D.sec.map(function (s) { return { name: s.company, p: shares(s) }; }).filter(function (c) { return c.p.length; }).sort(function (a, b) { return last(b.p).value - last(a.p).value; });
+    if (cos.length) {
+      var q = last(cos[0].p), was = yearAgo(cos[0].p, "end"), w = function (v) { return Math.round(v * 100) + "%"; };
+      add("Spending", "#spending", w(q.value), cos[0].name + "'s capex as a share of its operating cash flow.", "Highest of " + cos.length + " companies, four quarters to " + monthYear(q.end) + "." + (was ? " A year earlier: " + w(was.value) + "." : ""));
+    }
+    var gpu = D.hardware && D.hardware.gpus && D.hardware.gpus.gpus.filter(function (x) { return x.on_demand.length; })[0];
+    if (gpu) {
+      var n = last(gpu.on_demand), y = yearAgo(gpu.on_demand, "week"), c = y && change(y.value, n.value);
+      add("Hardware", "#hardware", cents(n.value), "An hour to rent one Nvidia " + gpu.name + " GPU.", "Median on-demand list price, week of " + day(n.week, { month: "short", day: "numeric" }) + (n.week === D.hardware.gpus.week && T(D.generated_at) < T(D.hardware.gpus.week_end) + DAY ? " so far" : "") + "." + (c ? " " + c.charAt(0).toUpperCase() + c.slice(1) + " from a year earlier." : ""));
+    }
+  }
   function overview() {
-    h("p", "The large number is each lab's best score on the Epoch Capabilities Index, which combines results from many AI benchmarks. Higher is better. It is not a percentage: for scale, Claude 3.5 Sonnet (June 2024) is set at 130 and GPT-5 (August 2025) at 150.", view, "intro");
+    headlines();
+    h("p", "The large number on each tile is the lab's best score on the Epoch Capabilities Index, which combines results from many AI benchmarks. Higher is better. It is not a percentage: for scale, Claude 3.5 Sonnet (June 2024) is set at 130 and GPT-5 (August 2025) at 150.", view, "intro");
     var g = h("section", null, view, "tiles"), t0 = T("2025-01-01"), t1 = T(D.generated_at), W = 300, H = 52, lo = 118, hi = 180;
     var pth = function (p) { return p.map(function (q, i) { return (i ? "L" : "M") + ((q[0] - t0) / (t1 - t0) * W).toFixed(1) + "," + Math.max(1, Math.min(H, (hi - q[1]) / (hi - lo) * H)).toFixed(1); }).join(""); };
     var front = stepPts(frontier, t0, t1, "v");
@@ -529,7 +553,7 @@
       h("h2", short(l), a); var sc = h("div", null, a, "score"); h("div", e ? whole(e.value) : "–", sc, "big"); h("span", "Capability score", sc);
       var dl = h("dl", null, a);
       TILE_ROWS.forEach(function (id) {
-        var m = M[id], x = m.get(l); h("dt", { behind: x && x.text ? "Position" : "Time behind", revenue: "Annualized revenue", price: "Output price, 1M tokens" }[id] || m.name, dl).textContent += x && old(x.date) && m.src !== "epoch_benchmarks" ? ", " + monthYear(x.date) : "";
+        var m = M[id], x = m.get(l); h("dt", { behind: x && x.text ? "Position" : "Time behind", revenue: "Annualized revenue", business: "Business adoption", price: "Output price, 1M tokens" }[id] || m.name, dl).textContent += x && old(x.date) && m.src !== "epoch_benchmarks" ? ", " + monthYear(x.date) : "";
         h("dd", x ? show(m, x) : "n/a", dl);
       });
       h("p", e ? e.model + (e.access === "Limited access" ? " (limited access)" : "") + ", 90% credible interval " + whole(e.ci[0]) + "–" + whole(e.ci[1]) : "No score yet", a);
@@ -538,25 +562,23 @@
       el("path", { d: pth(front) + pth(s.slice().reverse()).replace("M", "L") + "Z", fill: "#111", opacity: 0.16 }, svg);
       el("path", { d: pth(s), fill: "none", stroke: "#111", "stroke-width": 2.5, "vector-effect": "non-scaling-stroke" }, svg);
     });
-    var p = h("div", null, view, "page"), two = h("div", null, p, "two"), a = h("section", null, two), b = h("section", null, two);
-    h("h2", "How far behind is each lab?", a);
-    h("p", finding(M.eci) + " The chart shows how long ago any lab first reached the same score.", a, "sub");
-    var c = h("div", null, a, "chart"); c.style.marginTop = "14px"; zoomChart(c, "behind", { name: M.behind.name }, function (z) { return barChart(c, M.behind, false, 32, z && z.x); });
-    h("p", "Months, calculated from Epoch's index; lines show the range of times implied by its 90% credible interval. Labs can tie because the top score moves in steps.", a, "note");
+    var p = h("div", null, view, "page"), b = h("section", null, p);
     h("h2", "Latest models and their scores", b);
-    var ul = h("ul", null, b, "feed"), cut = t1 - 30 * DAY, bests = {}; labs.forEach(function (l) { best(l.id).forEach(function (s) { bests[l.id + s.model] = 1; }); });
+    var ul = h("ul", null, b, "feed cols"), cut = t1 - 30 * DAY, bests = {}; labs.forEach(function (l) { best(l.id).forEach(function (s) { bests[l.id + s.model] = 1; }); });
     var fr = {}; frontier.forEach(function (f) { fr[f.lab + f.model] = 1; });
-    D.eci_series.filter(function (r) { return T(r.date) >= cut; }).sort(function (x, y) { return x.date < y.date ? 1 : x.date > y.date ? -1 : y.eci - x.eci; }).slice(0, 7).forEach(function (r) {
+    D.eci_series.filter(function (r) { return T(r.date) >= cut; }).sort(function (x, y) { return x.date < y.date ? 1 : x.date > y.date ? -1 : y.eci - x.eci; }).slice(0, 8).forEach(function (r) {
       var li = h("li", null, ul), k = r.lab + r.model; h("time", day(r.date, { month: "short", day: "numeric" }), li);
       var s = h("span", null, li); h("span", null, s, "sw").style.background = ink(r.lab); link(r.model, "#lab-" + r.lab, s); h("span", fr[k] ? " new top score" : bests[k] ? " its lab's best" : "", s, "dim"); h("b", one(r.eci), li);
     });
-    var dt = h("details", null, p); h("summary", "What the tile numbers mean, and sources", dt); var dl = h("dl", null, dt, "defs");
+    var dt = h("details", null, p); h("summary", "What these numbers mean, and sources", dt); var dl = h("dl", null, dt, "defs");
     [["90% credible interval", "Epoch's model gives a 90% probability that the true score is in this range."],
       ["Line and shading", "The lab's best score since January 2025, and its gap to the best score by any lab."],
-      ["Time behind", "How long ago any lab first matched the score. Calculated."],
+      ["Time behind", "How long ago any lab first matched the score. Calculated; the chart is under Compare."],
       ["Annualized revenue", "Usually a recent period's revenue scaled to a full year. Reported, not audited. n/a: part of a larger company."],
+      ["Business adoption", "Share of Ramp's U.S. business customers that paid the lab in the month. A business can pay several labs. n/a: not reported by Ramp."],
+      ["Capex", "Capital expenditures: cash paid for property and equipment, for every purpose and not only AI. The share of operating cash flow is calculated."],
       ["Output price", "US$ per million tokens (word pieces) the lab's flagship model writes."],
-      ["Sources", ["eci"].concat(TILE_ROWS).filter(function (id, i, a) { return a.findIndex(function (q) { return M[q].src === M[id].src; }) === i; }).map(function (id) { return M[id].name + ": " + source(M[id].src).replace("Source: ", ""); }).join(" ")]
+      ["Sources", ["eci"].concat(TILE_ROWS).filter(function (id, i, a) { return a.findIndex(function (q) { return M[q].src === M[id].src; }) === i; }).map(function (id) { return M[id].name + ": " + source(M[id].src).replace("Source: ", ""); }).concat(["sec", "gpu_prices"].filter(function (k) { return D.sources[k]; }).map(function (k) { return MARKET[k] + ": " + source(k).replace("Source: ", ""); })).join(" ")]
     ].forEach(function (d) { h("dt", d[0], dl); h("dd", d[1], dl); });
   }
 
