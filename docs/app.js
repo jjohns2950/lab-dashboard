@@ -10,6 +10,7 @@
   // everything else on the site is a row in MEASURES, and these lists only name rows
   var TILE_ROWS = ["behind", "revenue", "price"];
   var DEFAULT_MEASURE = "eci";
+  var SCORES = ["eci", "apex", "mirrorcode"];
   // the parent or main backer named on a lab's page; its figures come from the SEC data
   var PARENT = { google: "Alphabet", openai: "Microsoft", anthropic: "Amazon", meta: "Meta" };
 
@@ -559,6 +560,34 @@
     ].forEach(function (d) { h("dt", d[0], dl); h("dd", d[1], dl); });
   }
 
+  // labs in index order, split wherever every lab above the line is at least 95% likely to be ahead of every lab below it; null without the draws
+  function groups() {
+    if (!BEATS) return null;
+    var rs = rows(M.eci), out = [];
+    rs.forEach(function (r, i) {
+      var split = rs.slice(0, i).every(function (a) { return rs.slice(i).every(function (b) { return chance(a.lab.id, b.lab.id) >= 0.95; }); });
+      if (split) out.push([]);
+      out[out.length - 1].push(short(r.lab));
+    });
+    return out;
+  }
+  function groupText(gs) {
+    if (gs.length < 2) return "No: Epoch's scores are too close to separate the labs into groups.";
+    var n = ["", "", "two", "three", "four", "five", "six", "seven", "eight"][gs.length] || gs.length;
+    // neighbors in a group can still be clearly ordered, so only claim what the draws show
+    var rs = rows(M.eci), k = 0, tight = gs.every(function (g) { var start = k; k += g.length; return g.every(function (_, i) { return !i || chance(rs[start + i - 1].lab.id, rs[start + i].lab.id) < 0.95; }); });
+    return "Epoch's scores put the labs in " + n + " clear groups: " + gs.map(list).join("; then ") + "." + (gs.length === rs.length ? "" : tight ? " Within a group, each lab is too close to call with the next." : " Within a group, some labs are too close to call.");
+  }
+  // who has the top score on each test, then who is too close to that score to call
+  function topText(ms) {
+    var tops = [], close = [], names = function (a) { return list(a.map(function (r) { return short(r.lab); })); };
+    ms.forEach(function (m) {
+      var rs = rows(m), top = rs.filter(function (r) { return r.x.v === rs[0].x.v; }), near = rs.slice(top.length).filter(function (r) { return above(m, rs[0], r) === 0; }), on = " on " + (m.id === "eci" ? "the Epoch index" : m.name);
+      tops.push(names(top) + on); if (near.length) close.push(names(near) + on);
+    });
+    return list(tops) + "." + (close.length ? " Too close behind to call: " + close.join("; ") + "." : "");
+  }
+
   var pickedRace = ["openai", "anthropic", "google"], since = "2025-01-01";
   function capability() {
     var p = h("div", null, view, "page"), two = h("div", null, p, "two"), a = h("section", null, two), b = h("section", null, two);
@@ -569,15 +598,25 @@
     toggles(ctl, "Labs to trace", labs.filter(function (l) { return l.eci; }).map(function (l) { return { id: l.id, name: short(l), color: ink(l.id) }; }), function (id) { return pickedRace.indexOf(id) >= 0; },
       function (id, on) { if (on) pickedRace.push(id); else pickedRace.splice(pickedRace.indexOf(id), 1); });
     var c = h("div", null, a, "chart"); zoomChart(c, "race", { name: "scores over time", y: "box", end: true }, function (z) { return raceChart(c, pickedRace, since, 470, true, z); });
-    h("h2", "Is the order settled?", b); h("p", finding(M.eci), b, "sub");
+    var gs = groups();
+    h("h2", "Is the order settled?", b); h("p", gs ? groupText(gs) : finding(M.eci), b, "sub");
     var d = h("div", null, b, "chart"); d.style.marginTop = "14px"; zoomChart(d, "order", { name: M.eci.name }, function (z) { return barChart(d, M.eci, false, 38, z && z.x); });
-    var close = [], es = rows(M.eci);
-    es.forEach(function (r, i) { es.slice(i + 1).forEach(function (q) { var pr = chance(r.lab.id, q.lab.id); if (pr != null && pr < 0.95) close.push([r, q, pr]); }); });
-    if (close.length) {
-      h("h3", "Too close to call: chance of being ahead", b).style.marginTop = "18px"; var ul = h("ul", null, b, "feed");
-      close.forEach(function (z) { var li = h("li", null, ul); li.style.gridTemplateColumns = "minmax(0,1fr) auto"; h("span", short(z[0].lab) + " ahead of " + short(z[1].lab), li); h("b", prob(z[2]), li); });
-    }
-    if (BEATS) h("p", "Chances are calculated from Epoch's " + D.lead.draws + " posterior draws, each one plausible set of scores for every model: the share of draws in which one lab's best model, whichever model that is, beats the other lab's. Two intervals can overlap while the order is still clear, because errors are shared between models. Every other pair is at least 95%. " + source("epoch_benchmarks"), b, "note");
+    if (gs) h("p", "Two labs fall in different groups only if the higher one's best model wins in at least 95% of Epoch's " + D.lead.draws + " posterior draws, each one plausible set of scores for every model (calculated). Lines can overlap between groups because errors are shared between models. " + source("epoch_benchmarks"), b, "note");
+    var ts = SCORES.map(function (id) { return M[id]; }).filter(function (m) { return rows(m).length; }), ls = rows(M.eci).map(function (r) { return r.lab; });
+    h("h2", "Who has the top score on each test?", a).style.marginTop = "28px";
+    h("p", topText(ts), a, "sub");
+    var t = h("table", null, h("div", null, a, "scroll"), "nums"), hr = h("tr", null, h("thead", null, t)), tb = h("tbody", null, t); t.style.marginTop = "10px";
+    h("th", "Test", hr); ls.forEach(function (l) { link(short(l), "#lab-" + l.id, h("th", null, hr)); });
+    ts.forEach(function (m) {
+      var tr = h("tr", null, tb), nm = h("td", null, tr), top = rows(m)[0].x.v; link(m.id === "eci" ? "Epoch index" : m.name, "#compare-" + m.id, nm);
+      ls.forEach(function (l) {
+        var x = m.get(l), td = h("td", null, tr), end = function (v) { return whole(m.max === 1 ? v * 100 : v); };
+        if (!x) { td.textContent = "–"; td.className = "dim"; return; }
+        h(x.v === top ? "b" : "span", m.fmt(x.v), td);
+        if (x.lo != null) h("span", end(x.lo) + "–" + end(x.hi), td, "u");
+      });
+    });
+    h("p", "Bold marks the top score; the range under each score is its 90% interval, approximate and calculated for APEX-Agents and MirrorCode. The index is in points, the other two in % of attempts passed. Each score is the lab's best on that test, so the model can differ between rows. APEX-Agents and MirrorCode also feed into Epoch's index. " + source("epoch_benchmarks"), a, "note");
   }
 
   var useLog = {}, against = "", hidden = {};
