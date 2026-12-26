@@ -13,7 +13,8 @@
       "openrouter_orgs": ["openai"],
       "epoch_company": "OpenAI",
       "epoch_compute": "OpenAI",
-      "epoch_hiring": "OpenAI"
+      "epoch_hiring": "OpenAI",
+      "ramp_vendor": "OpenAI"
     },
     {
       "id": "anthropic",
@@ -27,7 +28,8 @@
       "openrouter_orgs": ["anthropic"],
       "epoch_company": "Anthropic",
       "epoch_compute": "Anthropic",
-      "epoch_hiring": "Anthropic"
+      "epoch_hiring": "Anthropic",
+      "ramp_vendor": "Anthropic"
     },
     {
       "id": "google",
@@ -41,7 +43,8 @@
       "openrouter_orgs": ["google"],
       "epoch_company": null,
       "epoch_compute": "Google DeepMind",
-      "epoch_hiring": null
+      "epoch_hiring": null,
+      "ramp_vendor": null
     },
     {
       "id": "meta",
@@ -55,7 +58,8 @@
       "openrouter_orgs": ["meta"],
       "epoch_company": null,
       "epoch_compute": "Meta Superintelligence Labs",
-      "epoch_hiring": null
+      "epoch_hiring": null,
+      "ramp_vendor": null
     },
     {
       "id": "xai",
@@ -69,7 +73,8 @@
       "openrouter_orgs": ["x-ai"],
       "epoch_company": "xAI",
       "epoch_compute": "SpaceXAI",
-      "epoch_hiring": null
+      "epoch_hiring": null,
+      "ramp_vendor": "xAI"
     },
     {
       "id": "mistral",
@@ -83,7 +88,8 @@
       "openrouter_orgs": ["mistralai"],
       "epoch_company": "Mistral AI",
       "epoch_compute": null,
-      "epoch_hiring": null
+      "epoch_hiring": null,
+      "ramp_vendor": "Mistral AI"
     },
     {
       "id": "deepseek",
@@ -97,7 +103,8 @@
       "openrouter_orgs": ["deepseek"],
       "epoch_company": "DeepSeek",
       "epoch_compute": null,
-      "epoch_hiring": null
+      "epoch_hiring": null,
+      "ramp_vendor": "DeepSeek"
     },
     {
       "id": "alibaba",
@@ -111,7 +118,8 @@
       "openrouter_orgs": ["qwen"],
       "epoch_company": null,
       "epoch_compute": null,
-      "epoch_hiring": null
+      "epoch_hiring": null,
+      "ramp_vendor": null
     }
   ],
   "sec_companies": [

@@ -209,7 +209,7 @@
     return "Source: " + (SHORT[key] || s.credit) + when;
   }
   var SHORT = { epoch_benchmarks: "Epoch AI", epoch_models: "Epoch AI", epoch_companies: "Epoch AI", epoch_compute: "Epoch AI", epoch_hiring: "Epoch AI", arena: "Arena leaderboard",
-                prices: "LiteLLM price file", downloads: "pypistats.org and npm", huggingface: "Hugging Face", openrouter: "OpenRouter", sec: "SEC EDGAR" };
+                prices: "LiteLLM price file", downloads: "pypistats.org and npm", huggingface: "Hugging Face", openrouter: "OpenRouter", ramp: "Ramp AI Index", sec: "SEC EDGAR" };
   var LICENSE_URL = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "MIT": "https://github.com/BerriAI/litellm/blob/main/LICENSE" };
   function monthsOld(d) { return d ? (Date.now() - Date.parse(d + "T00:00:00Z")) / (1000 * 3600 * 24 * 30.4) : 0; }
   function monthYear(d) { return new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" }); }
@@ -332,6 +332,7 @@
       ["Compute, H100e (est.)", function (l) { return l.compute; }, fmt.mil],
       ["SDK downloads, 7 d", function (l) { return l.sdk_week; }, fmt.num],
       ["HF downloads, 30 d", function (l) { return l.hf_30d; }, fmt.num],
+      ["Businesses paying (Ramp)", function (l) { return l.paying_businesses; }, fmt.pct],
       ["OpenRouter tokens, 30 d", function (l) { return l.token_share; }, fmt.pct],
       ["Valuation", function (l) { return l.valuation; }, fmt.usd],
       ["Ann. revenue", function (l) { return l.revenue; }, fmt.usd],
@@ -484,6 +485,7 @@
     downloads: "SDK downloads",
     huggingface: "Open-weight downloads",
     openrouter: "Share of OpenRouter tokens",
+    ramp: "Businesses paying each lab",
     sec: "Capital expenditure, share of operating cash flow"
   };
 
@@ -534,7 +536,7 @@
     secChart(data);
     sources(data);
     document.getElementById("foot").textContent =
-      "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0). " +
+      "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0); Ramp AI Index (ramp.com, © Ramp Business Corporation). " +
       "Typeface: Archivo (SIL Open Font License). Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts, open-posting totals, single-quarter SEC values and capital expenditure as a share of operating cash flow are calculated. " +
       "Company figures from Epoch are compiled from media reports and are not audited.";
   }
@@ -611,6 +613,16 @@
     stripChart("bar-rel", L, function (l) { return l.releases_12m; }, {
       title: "Notable releases", label: function (v) { return String(v.value); }, source: "epoch_models",
       tip: function (l, v) { return [{ value: String(v.value), label: l.name, color: color(l.id) }, { value: "", label: (v.models || []).slice(0, 6).join(", ") + ((v.models || []).length > 6 ? ", …" : "") }]; }
+    });
+    stripChart("bar-ramp", L, function (l) { return l.paying_businesses; }, {
+      title: "Businesses on Ramp paying each lab", label: function (v) { return fmt.pct(v.value); }, source: "ramp",
+      missingText: data.sources.ramp ? "not reported by Ramp" : "not yet fetched",
+      tip: function (l, v) {
+        var rows = [{ value: fmt.pct(v.value), label: l.name + ", " + monthYear(v.date), color: color(l.id) }];
+        if (v.previous != null) rows.push({ value: fmt.pct(v.previous), label: monthYear(v.previous_date) });
+        if (v.year_ago != null) rows.push({ value: fmt.pct(v.year_ago), label: "a year earlier" });
+        return rows;
+      }
     });
     stripChart("bar-tokens", L, function (l) { return l.token_share; }, {
       title: "Share of OpenRouter tokens (calculated)", label: function (v) { return fmt.pct(v.value); }, missingText: data.sources.openrouter ? "not in daily top 50" : "not yet fetched", source: "openrouter",

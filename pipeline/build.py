@@ -98,6 +98,15 @@ def build_table(cfg, src):
                 labs[r["lab"]]["token_share"] = {"value": r["share"], "tokens": r["tokens_30d"], "method": "calculated",
                                                  "days": r["days_in_top50"], "window": router["days"], "top": r["top_model"]}
 
+    ramp = src.get("ramp")
+    if ramp:
+        frac = lambda pct: None if pct is None else round(pct / 100, 6)
+        for r in ramp["rows"]:
+            if r["share_pct"] is not None:
+                labs[r["lab"]]["paying_businesses"] = {"value": frac(r["share_pct"]), "date": r["date"],
+                                                       "previous": frac(r["previous_pct"]), "previous_date": r["previous_date"],
+                                                       "year_ago": frac(r["year_ago_pct"])}
+
     comp = src.get("epoch_companies")
     if comp:
         for r in comp["companies"]:
@@ -134,6 +143,7 @@ HISTORY_KPIS = {
     "sdk_week": lambda l: l.get("sdk_week", {}).get("value"),
     "hf_30d": lambda l: l.get("hf_30d", {}).get("value"),
     "token_share_30d": lambda l: l.get("token_share", {}).get("value"),
+    "ramp_paying_share": lambda l: l.get("paying_businesses", {}).get("value"),
     "max_input_tokens": lambda l: l.get("context", {}).get("value"),
     "valuation": lambda l: l.get("valuation", {}).get("value"),
     "revenue": lambda l: l.get("revenue", {}).get("value"),
@@ -164,7 +174,7 @@ def update_history(table):
 
 def main():
     cfg = load_config()
-    names = ["epoch_benchmarks", "epoch_models", "epoch_companies", "epoch_compute", "epoch_hiring", "arena", "sec", "prices", "downloads", "huggingface", "openrouter"]
+    names = ["epoch_benchmarks", "epoch_models", "epoch_companies", "epoch_compute", "epoch_hiring", "arena", "sec", "prices", "downloads", "huggingface", "openrouter", "ramp"]
     src = {n: _load(n) for n in names}
     try:
         status = json.loads((SOURCES_DIR / "_status.json").read_text())
