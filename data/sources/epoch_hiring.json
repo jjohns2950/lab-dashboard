@@ -4,7 +4,7 @@
   "url": "https://epoch.ai/data/frontier-lab-hiring",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-  "fetched_at": "2026-12-26T04:17:30+00:00",
+  "fetched_at": "2026-12-26T04:33:15+00:00",
   "as_of": "2026-12-18",
   "notes": "Calculated: job postings open on the lab's own careers site, summed over Epoch's categories. Epoch publishes counts seven days late and tracks only Anthropic and OpenAI. A posting is not always one job, and a language model assigns the categories."
  },

@@ -4,9 +4,9 @@
   "url": "https://epoch.ai/data/benchmark_data.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data); APEX-Agents by Mercor",
-  "fetched_at": "2026-12-26T04:17:29+00:00",
+  "fetched_at": "2026-12-26T04:33:14+00:00",
   "as_of": "2026-12-26",
-  "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's joint draws."
+  "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's posterior draws."
  },
  "eci": [
   {

@@ -4,7 +4,7 @@
   "url": "https://www.stat-search.boj.or.jp/index_en.html",
   "license": "Free with credit, non-commercial (\u00a9 Bank of Japan)",
   "credit": "Bank of Japan",
-  "fetched_at": "2026-12-26T04:17:37+00:00",
+  "fetched_at": "2026-12-26T04:33:21+00:00",
   "as_of": "2026-11-30",
   "notes": "Export price index for MOS memory integrated circuits, contract currency basis, 2020 = 100. Prices charged by exporters in Japan, not import prices. All memory chip types together; the Bank does not give the split between DRAM and flash. Recent months can be revised."
  },
