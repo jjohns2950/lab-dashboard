@@ -38,6 +38,9 @@ def validate(name, res, cfg):
     if name == "epoch_benchmarks":
         checks = [("ECI labs", len(_labs(res["eci"])), n_labs - 1)]
         checks += [(k + " labs", len(_labs(b["rows"])), n_labs - 2) for k, b in res["benchmarks"].items()]
+        checks += [(k + " scores between 0 and 1", int(all(0 <= r["score"] <= 1 for r in b["rows"])), 1) for k, b in res["benchmarks"].items()]
+        checks += [("apex_agents standard errors", sum(1 for r in res["benchmarks"]["apex_agents"]["rows"] if r["stderr"] and 0 < r["stderr"] < 0.5),
+                    len(res["benchmarks"]["apex_agents"]["rows"]))]
     elif name == "epoch_models":
         checks = [("release labs", len(_labs(res["releases"])), n_labs - 1)]
     elif name == "epoch_companies":
