@@ -57,6 +57,9 @@ h3 { font-size: 20px; }
 .tile p { margin: 4px 0 6px; font-size: 13px; grid-column: 1 / -1; }
 .tile svg { grid-column: 1 / -1; display: block; width: calc(100% + 2 * var(--pad)); height: 52px; margin: 0 calc(-1 * var(--pad)); }
 
+.intro { margin: 0; padding: 6px var(--pad) 14px; max-width: 130ch; }
+.score span { font-size: 13px; font-weight: 700; }
+
 /* controls */
 .controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 14px 0; }
 .seg { display: inline-flex; border: 2px solid var(--rule); }
@@ -84,6 +87,9 @@ label.f { font-size: 14px; display: inline-flex; gap: 8px; align-items: center; 
 .halo { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
 .hit { fill: transparent; }
 .finding { font-size: 17px; margin: 12px 0 0; max-width: 72ch; }
+
+.unit { font-weight: 700; font-size: 14px; margin: 18px 0 0; }
+.u { display: block; font-size: 12px; font-weight: 400; color: var(--ink-2); white-space: normal; }
 
 /* compare */
 .compare { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 36px; align-items: start; }
@@ -113,6 +119,9 @@ th[aria-sort] button { color: var(--ink); text-decoration: underline; text-under
 .nums td { white-space: nowrap; }
 .nums td, .nums th { padding: 8px 6px; font-size: 13px; }
 .nums td:first-child, .nums th:first-child { position: sticky; left: 0; background: var(--bg); font-weight: 700; }
+.half td { padding: 6px 8px; }
+.half td .u { display: inline; margin-left: 8px; }
+th.grp { padding: 14px 8px 4px; font-size: 16px; font-weight: 800; color: var(--ink); }
 .dim { color: var(--ink-2); }
 .words td, .words th { text-align: left; vertical-align: top; }
 .words { min-width: 760px; }
@@ -142,6 +151,7 @@ details { margin-top: 14px; } summary { cursor: pointer; font-weight: 600; paddi
   .tile dl { font-size: 13px; margin-top: 4px; }
   .tile svg { height: 34px; }
   .big { font-size: 48px; }
+  .half td .u { display: block; margin: 0; }
   .compare { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .rail { display: none; } label.railpick { display: flex; margin-bottom: 14px; }
 }
