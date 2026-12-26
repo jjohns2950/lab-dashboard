@@ -1,6 +1,6 @@
 # AI Lab Monitor
 
-A static dashboard of capability, economics and use KPIs for eight AI labs (OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral AI, DeepSeek, Alibaba/Qwen). It is built from free public data, openly licensed except where the table says otherwise, and refreshed daily by scripts in GitHub Actions. No AI agent fetches or edits the data.
+A static dashboard of capability, economics and use KPIs for eight AI labs (OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral AI, DeepSeek, Alibaba). It is built from free public data, openly licensed except where the table says otherwise, and refreshed daily by scripts in GitHub Actions. No AI agent fetches or edits the data.
 
 The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` folder). It reads one file, `docs/data/kpis.json`, and shows one view at a time, chosen by the address: `#overview`, `#capability`, `#compare-<measure>`, `#spending`, `#hardware`, `#numbers`, `#sources` and a page per lab, such as `#lab-anthropic`.
 
