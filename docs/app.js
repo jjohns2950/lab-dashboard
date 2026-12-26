@@ -780,7 +780,7 @@
             { label: "Server DDR5 spot price in US$ per GB by date", color: { DDR5: "var(--ink)" }, dense: true, tip: function (q) { return [[cents(q.value) + " per GB", date(q.end)]]; } });
         });
       } else h("p", "The chart starts when TrendForce posts its next price for this module. Earlier prices are for its members only.", r);
-      h("p", "AI servers use this memory alongside the high-bandwidth memory (HBM) on the GPUs. HBM sells under private contracts, and we found no open, regularly updated price for it. Price per GB is calculated. " + source("trendforce"), r, "note");
+      h("p", "AI servers use this memory alongside the high-bandwidth memory (HBM) on the GPUs. HBM sells under private contracts, and no open, regularly updated price for it was found. Price per GB is calculated. Source: TrendForce, as of " + date(s1.end) + ".", r, "note");
     }
   }
 
@@ -836,7 +836,7 @@
     labs = D.labs.slice().sort(function (a, b) { return ((b.eci || {}).value || 0) - ((a.eci || {}).value || 0); }); labs.forEach(function (l) { byId[l.id] = l; });
     var m = -1; D.eci_series.slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : b.eci - a.eci; }).forEach(function (s) { if (s.eci > m) { m = s.eci; frontier.push({ t: T(s.date), v: s.eci, hi: s.ci_high, lab: s.lab, model: s.model }); } });
     document.getElementById("meta").textContent = "Updated " + date(D.generated_at);
-    document.getElementById("foot").textContent = "Data: Epoch AI (CC BY 4.0), APEX-Agents by Mercor, Arena (CC BY 4.0), LiteLLM (MIT), OpenRouter (CC BY 4.0), SEC EDGAR, pypistats.org, npm, Hugging Face, Ramp AI Index (© Ramp Business Corporation), GetDeploying (CC BY 4.0), TrendForce (© TrendForce), Bank of Japan. This service uses the API provided by the Bank of Japan Time-Series Data Search. The Bank of Japan does not guarantee the content of the service. Changes: best values per lab, sums, shares, intervals, months behind and probabilities are calculated from these sources.";
+    document.getElementById("foot").textContent = "Data: Epoch AI (CC BY 4.0), APEX-Agents by Mercor, Arena (CC BY 4.0), LiteLLM (MIT), OpenRouter (CC BY 4.0), SEC EDGAR, pypistats.org, npm, Hugging Face, Ramp AI Index (© Ramp Business Corporation), GetDeploying (CC BY 4.0), TrendForce (© TrendForce). Changes: best values per lab, sums, shares, intervals, months behind, probabilities and memory prices per GB are calculated from these sources.";
     Object.keys(D.sources).forEach(function (k) {
       var st = D.status[k], src = D.sources[k];
       if (!st || st.ok) return;
