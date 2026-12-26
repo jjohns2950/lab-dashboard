@@ -4,7 +4,7 @@
   "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
   "license": "MIT",
   "credit": "BerriAI/litellm contributors",
-  "fetched_at": "2026-12-26T00:28:15+00:00",
+  "fetched_at": "2026-12-26T03:50:55+00:00",
   "as_of": null,
   "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
  },

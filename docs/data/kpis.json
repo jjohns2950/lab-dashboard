@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:28:19+00:00",
+ "generated_at": "2026-12-26T03:50:59+00:00",
  "labs": [
   {
    "id": "openai",
@@ -83,9 +83,9 @@
     "model": "gpt-6.3-astra"
    },
    "sdk_week": {
-    "value": 160421530,
+    "value": 157887060,
     "pypi": {
-     "openai": 96345474
+     "openai": 93811004
     },
     "npm": {
      "openai": 64076056
@@ -94,7 +94,7 @@
    "hf_30d": {
     "value": 48242445,
     "models": 39,
-    "likes": 32169,
+    "likes": 32172,
     "orgs": [
      "openai"
     ],
@@ -104,14 +104,14 @@
     }
    },
    "token_share": {
-    "value": 0.059087,
-    "tokens": 68033307494879,
+    "value": 0.05826,
+    "tokens": 67314773952241,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "openai/gpt-6-luna-20260922",
-     "tokens": 33875193500694
+     "tokens": 33572007576828
     }
    },
    "paying_businesses": {
@@ -236,23 +236,23 @@
     "model": "claude-fable-5-2"
    },
    "sdk_week": {
-    "value": 135179463,
+    "value": 133173453,
     "pypi": {
-     "anthropic": 52032311
+     "anthropic": 50026301
     },
     "npm": {
      "@anthropic-ai/sdk": 83147152
     }
    },
    "token_share": {
-    "value": 0.062955,
-    "tokens": 72486916647202,
+    "value": 0.06203,
+    "tokens": 71670122988579,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "anthropic/claude-opus-5.5-20260921",
-     "tokens": 37658020094564
+     "tokens": 36990259261884
     }
    },
    "paying_businesses": {
@@ -379,9 +379,9 @@
     "model": "gemini/gemini-4-carbon"
    },
    "sdk_week": {
-    "value": 76340991,
+    "value": 74496254,
     "pypi": {
-     "google-genai": 39855177
+     "google-genai": 38010440
     },
     "npm": {
      "@google/genai": 36485814
@@ -390,7 +390,7 @@
    "hf_30d": {
     "value": 49001002,
     "models": 1145,
-    "likes": 92209,
+    "likes": 92216,
     "orgs": [
      "google"
     ],
@@ -400,14 +400,14 @@
     }
    },
    "token_share": {
-    "value": 0.031127,
-    "tokens": 35839481670140,
+    "value": 0.030706,
+    "tokens": 35477726618315,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "google/gemini-4-neon-20261118",
-     "tokens": 14775612996950
+     "tokens": 14809493125195
     }
    },
    "compute": {
@@ -489,9 +489,9 @@
     "model": "meta/muse-wonder-1.0"
    },
    "sdk_week": {
-    "value": 54174,
+    "value": 52323,
     "pypi": {
-     "llama-api-client": 53344
+     "llama-api-client": 51493
     },
     "npm": {
      "llama-api-client": 830
@@ -500,7 +500,7 @@
    "hf_30d": {
     "value": 60242331,
     "models": 2445,
-    "likes": 135188,
+    "likes": 135222,
     "orgs": [
      "meta-llama",
      "facebook"
@@ -511,8 +511,8 @@
     }
    },
    "token_share": {
-    "value": 0.040757,
-    "tokens": 46928489436119,
+    "value": 0.040818,
+    "tokens": 47162189814368,
     "method": "calculated",
     "days": 30,
     "window": 30,
@@ -597,9 +597,9 @@
     "model": "xai/grok-4.7"
    },
    "sdk_week": {
-    "value": 812985,
+    "value": 734375,
     "pypi": {
-     "xai-sdk": 812985
+     "xai-sdk": 734375
     },
     "npm": {}
    },
@@ -613,6 +613,17 @@
     "top": {
      "id": "xai-org/grok-2",
      "downloads": 3288
+    }
+   },
+   "token_share": {
+    "value": 5.2e-05,
+    "tokens": 59974329979,
+    "method": "calculated",
+    "days": 1,
+    "window": 30,
+    "top": {
+     "id": "x-ai/grok-4.7-20260916",
+     "tokens": 59974329979
     }
    },
    "paying_businesses": {
@@ -717,9 +728,9 @@
     "model": "mistral/mistral-large-4"
    },
    "sdk_week": {
-    "value": 7885557,
+    "value": 7626105,
     "pypi": {
-     "mistralai": 2969363
+     "mistralai": 2709911
     },
     "npm": {
      "@mistralai/mistralai": 4916194
@@ -728,7 +739,7 @@
    "hf_30d": {
     "value": 8914207,
     "models": 88,
-    "likes": 50170,
+    "likes": 50176,
     "orgs": [
      "mistralai"
     ],
@@ -738,14 +749,14 @@
     }
    },
    "token_share": {
-    "value": 0.004018,
-    "tokens": 4626477029701,
+    "value": 0.004764,
+    "tokens": 5504866468144,
     "method": "calculated",
-    "days": 10,
+    "days": 11,
     "window": 30,
     "top": {
      "id": "mistralai/mistral-5-flash-20261217",
-     "tokens": 2629764883703
+     "tokens": 3363504550532
     }
    },
    "paying_businesses": {
@@ -840,7 +851,7 @@
    "hf_30d": {
     "value": 25601917,
     "models": 107,
-    "likes": 91361,
+    "likes": 91371,
     "orgs": [
      "deepseek-ai"
     ],
@@ -850,14 +861,14 @@
     }
    },
    "token_share": {
-    "value": 0.489588,
-    "tokens": 563718422403333,
+    "value": 0.493847,
+    "tokens": 570599048008315,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "deepseek/deepseek-v4.1-flash-20261017",
-     "tokens": 316094427730057
+     "tokens": 306153766278354
     }
    },
    "paying_businesses": {
@@ -959,16 +970,16 @@
     "model": "dashscope/qwen4-max"
    },
    "sdk_week": {
-    "value": 357213,
+    "value": 351570,
     "pypi": {
-     "dashscope": 357213
+     "dashscope": 351570
     },
     "npm": {}
    },
    "hf_30d": {
     "value": 193075448,
     "models": 545,
-    "likes": 171142,
+    "likes": 171161,
     "orgs": [
      "Qwen",
      "Alibaba-NLP"
@@ -979,14 +990,14 @@
     }
    },
    "token_share": {
-    "value": 0.009296,
-    "tokens": 10703204676645,
+    "value": 0.009234,
+    "tokens": 10669293473599,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "qwen/qwen4-35b-a3b-20261203",
-     "tokens": 5500632343384
+     "tokens": 5829254290547
     }
    }
   }
@@ -11556,7 +11567,7 @@
    "date": "2026-12-26",
    "lab": "openai",
    "kpi": "sdk_week",
-   "value": 160421530
+   "value": 157887060
   },
   {
    "date": "2026-12-26",
@@ -11568,7 +11579,7 @@
    "date": "2026-12-26",
    "lab": "openai",
    "kpi": "token_share_30d",
-   "value": 0.059087
+   "value": 0.05826
   },
   {
    "date": "2026-12-26",
@@ -11652,13 +11663,13 @@
    "date": "2026-12-26",
    "lab": "anthropic",
    "kpi": "sdk_week",
-   "value": 135179463
+   "value": 133173453
   },
   {
    "date": "2026-12-26",
    "lab": "anthropic",
    "kpi": "token_share_30d",
-   "value": 0.062955
+   "value": 0.06203
   },
   {
    "date": "2026-12-26",
@@ -11742,7 +11753,7 @@
    "date": "2026-12-26",
    "lab": "google",
    "kpi": "sdk_week",
-   "value": 76340991
+   "value": 74496254
   },
   {
    "date": "2026-12-26",
@@ -11754,7 +11765,7 @@
    "date": "2026-12-26",
    "lab": "google",
    "kpi": "token_share_30d",
-   "value": 0.031127
+   "value": 0.030706
   },
   {
    "date": "2026-12-26",
@@ -11814,7 +11825,7 @@
    "date": "2026-12-26",
    "lab": "meta",
    "kpi": "sdk_week",
-   "value": 54174
+   "value": 52323
   },
   {
    "date": "2026-12-26",
@@ -11826,7 +11837,7 @@
    "date": "2026-12-26",
    "lab": "meta",
    "kpi": "token_share_30d",
-   "value": 0.040757
+   "value": 0.040818
   },
   {
    "date": "2026-12-26",
@@ -11886,13 +11897,19 @@
    "date": "2026-12-26",
    "lab": "xai",
    "kpi": "sdk_week",
-   "value": 812985
+   "value": 734375
   },
   {
    "date": "2026-12-26",
    "lab": "xai",
    "kpi": "hf_30d",
    "value": 5537
+  },
+  {
+   "date": "2026-12-26",
+   "lab": "xai",
+   "kpi": "token_share_30d",
+   "value": 5.2e-05
   },
   {
    "date": "2026-12-26",
@@ -11970,7 +11987,7 @@
    "date": "2026-12-26",
    "lab": "mistral",
    "kpi": "sdk_week",
-   "value": 7885557
+   "value": 7626105
   },
   {
    "date": "2026-12-26",
@@ -11982,7 +11999,7 @@
    "date": "2026-12-26",
    "lab": "mistral",
    "kpi": "token_share_30d",
-   "value": 0.004018
+   "value": 0.004764
   },
   {
    "date": "2026-12-26",
@@ -12060,7 +12077,7 @@
    "date": "2026-12-26",
    "lab": "deepseek",
    "kpi": "token_share_30d",
-   "value": 0.489588
+   "value": 0.493847
   },
   {
    "date": "2026-12-26",
@@ -12132,7 +12149,7 @@
    "date": "2026-12-26",
    "lab": "alibaba",
    "kpi": "sdk_week",
-   "value": 357213
+   "value": 351570
   },
   {
    "date": "2026-12-26",
@@ -12144,7 +12161,7 @@
    "date": "2026-12-26",
    "lab": "alibaba",
    "kpi": "token_share_30d",
-   "value": 0.009296
+   "value": 0.009234
   },
   {
    "date": "2026-12-26",
@@ -12159,7 +12176,7 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data); APEX-Agents by Mercor",
-   "fetched_at": "2026-12-26T00:28:13+00:00",
+   "fetched_at": "2026-12-26T03:50:54+00:00",
    "as_of": "2026-12-26",
    "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's joint draws."
   },
@@ -12168,7 +12185,7 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:28:14+00:00",
+   "fetched_at": "2026-12-26T03:50:54+00:00",
    "as_of": "2026-12-26",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
@@ -12177,7 +12194,7 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:28:14+00:00",
+   "fetched_at": "2026-12-26T03:50:54+00:00",
    "as_of": "2026-12-26",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
@@ -12186,7 +12203,7 @@
    "url": "https://epoch.ai/data/ai-chip-users",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:28:14+00:00",
+   "fetched_at": "2026-12-26T03:50:54+00:00",
    "as_of": "2025-12-31",
    "notes": "Epoch's model estimates (file dated 2026-09-09), not disclosures: median and 90% range of the compute each lab was using, owned or rented, in H100 equivalents. Google DeepMind and Meta Superintelligence Labs exclude their parents' other uses. xAI is listed as SpaceXAI. Epoch publishes no estimate for the other labs."
   },
@@ -12195,7 +12212,7 @@
    "url": "https://epoch.ai/data/frontier-lab-hiring",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:28:14+00:00",
+   "fetched_at": "2026-12-26T03:50:54+00:00",
    "as_of": "2026-12-18",
    "notes": "Calculated: job postings open on the lab's own careers site, summed over Epoch's categories. Epoch publishes counts seven days late and tracks only Anthropic and OpenAI. A posting is not always one job, and a language model assigns the categories."
   },
@@ -12204,7 +12221,7 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-26T00:28:14+00:00",
+   "fetched_at": "2026-12-26T03:50:55+00:00",
    "as_of": "2026-12-24",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
@@ -12213,7 +12230,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-26T00:28:15+00:00",
+   "fetched_at": "2026-12-26T03:50:55+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing. Capital spending as a share of operating cash flow is calculated from the two reported lines."
   },
@@ -12222,7 +12239,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-26T00:28:15+00:00",
+   "fetched_at": "2026-12-26T03:50:55+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -12231,7 +12248,7 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-26T00:28:16+00:00",
+   "fetched_at": "2026-12-26T03:50:57+00:00",
    "as_of": "2026-12-24",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
@@ -12240,7 +12257,7 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-26T00:28:17+00:00",
+   "fetched_at": "2026-12-26T03:50:58+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   },
@@ -12249,8 +12266,8 @@
    "url": "https://openrouter.ai/rankings",
    "license": "CC BY 4.0",
    "credit": "OpenRouter",
-   "fetched_at": "2026-12-26T00:28:17+00:00",
-   "as_of": "2026-12-24",
+   "fetched_at": "2026-12-26T03:50:58+00:00",
+   "as_of": "2026-12-25",
    "notes": "Calculated: each lab's prompt and completion tokens over 30 days, divided by all public OpenRouter tokens. Shares are minimums, because models outside a day's top 50 are only reported as \"other\". Covers OpenRouter traffic, not the whole market. Each provider counts tokens with its own tokenizer."
   },
   "ramp": {
@@ -12258,82 +12275,82 @@
    "url": "https://ramp.com/data/ai-index",
    "license": "No license published",
    "credit": "Ramp AI Index",
-   "fetched_at": "2026-12-26T00:28:19+00:00",
+   "fetched_at": "2026-12-26T03:50:59+00:00",
    "as_of": "2026-11-30",
    "notes": "Copyright Ramp Business Corporation. Share of U.S. businesses on Ramp with a payment to the lab in the month. Ramp customers only, not all businesses. A business can pay several labs. Ramp does not report Google, Meta or Alibaba in this table."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-26T00:28:13+00:00",
+   "last_attempt": "2026-12-26T03:50:54+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:13+00:00",
+   "last_success": "2026-12-26T03:50:54+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-26T00:28:14+00:00",
+   "last_attempt": "2026-12-26T03:50:54+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:14+00:00",
+   "last_success": "2026-12-26T03:50:54+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-26T00:28:14+00:00",
+   "last_attempt": "2026-12-26T03:50:54+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:14+00:00",
+   "last_success": "2026-12-26T03:50:54+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-26T00:28:14+00:00",
+   "last_attempt": "2026-12-26T03:50:54+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-26T00:28:14+00:00"
+   "last_success": "2026-12-26T03:50:54+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-26T00:28:14+00:00",
+   "last_attempt": "2026-12-26T03:50:55+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-26T00:28:14+00:00"
+   "last_success": "2026-12-26T03:50:55+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-26T00:28:15+00:00",
+   "last_attempt": "2026-12-26T03:50:55+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:15+00:00",
+   "last_success": "2026-12-26T03:50:55+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-26T00:28:15+00:00",
+   "last_attempt": "2026-12-26T03:50:55+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:15+00:00",
+   "last_success": "2026-12-26T03:50:55+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-26T00:28:16+00:00",
+   "last_attempt": "2026-12-26T03:50:57+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:16+00:00",
+   "last_success": "2026-12-26T03:50:57+00:00",
    "error": null
   },
   "openrouter": {
-   "last_attempt": "2026-12-26T00:28:17+00:00",
+   "last_attempt": "2026-12-26T03:50:58+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:17+00:00",
+   "last_success": "2026-12-26T03:50:58+00:00",
    "error": null
   },
   "epoch_compute": {
-   "last_attempt": "2026-12-26T00:28:14+00:00",
+   "last_attempt": "2026-12-26T03:50:54+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:14+00:00",
+   "last_success": "2026-12-26T03:50:54+00:00",
    "error": null
   },
   "epoch_hiring": {
-   "last_attempt": "2026-12-26T00:28:14+00:00",
+   "last_attempt": "2026-12-26T03:50:54+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:14+00:00",
+   "last_success": "2026-12-26T03:50:54+00:00",
    "error": null
   },
   "ramp": {
-   "last_attempt": "2026-12-26T00:28:17+00:00",
+   "last_attempt": "2026-12-26T03:50:58+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:28:17+00:00",
+   "last_success": "2026-12-26T03:50:58+00:00",
    "error": null
   }
  }
