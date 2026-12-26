@@ -2,7 +2,7 @@
 
 A static dashboard of capability, economics and use KPIs for eight AI labs (OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral AI, DeepSeek, Alibaba/Qwen). It is built from free public data, openly licensed except where the table says otherwise, and refreshed daily by scripts in GitHub Actions. No AI agent fetches or edits the data.
 
-The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` folder). It reads one file, `docs/data/kpis.json`, and shows one view at a time, chosen by the address: `#overview`, `#capability`, `#compare-<measure>`, `#spending`, `#numbers`, `#sources` and a page per lab, such as `#lab-anthropic`.
+The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` folder). It reads one file, `docs/data/kpis.json`, and shows one view at a time, chosen by the address: `#overview`, `#capability`, `#compare-<measure>`, `#spending`, `#hardware`, `#numbers`, `#sources` and a page per lab, such as `#lab-anthropic`.
 
 Every measure on the page is one entry in `MEASURES` in `docs/app.js`. To swap a benchmark, change its entry there and in `BENCHMARKS` in `pipeline/fetch_epoch.py`; the Compare view, lab pages, table and CSV follow. `TILE_ROWS` sets the small figures on the lab tiles.
 
@@ -28,6 +28,9 @@ Every chart is drawn through `zoomChart` in `docs/app.js`, which handles draggin
 | Open-weight model downloads, last 30 days | [Hugging Face Hub API](https://huggingface.co/docs/hub/api) | No license published |
 | Share of OpenRouter tokens, last 30 days (calculated) | [OpenRouter daily rankings dataset](https://openrouter.ai/api/v1/datasets/exports/README.md) | CC BY 4.0 |
 | Share of U.S. businesses on Ramp that pay each lab, by month | [Ramp AI Index](https://ramp.com/data/ai-index) | No license published (© Ramp Business Corporation) |
+| GPU rental prices: on-demand, spot and reserved by term (H100, H200, B200, B300) | [GetDeploying GPU rental price history](https://getdeploying.com/dataset/gpu-prices) | CC BY 4.0 |
+| DRAM spot and contract prices | [TrendForce](https://www.trendforce.com/price/dram/dram_spot) | All rights reserved (© TrendForce) |
+| DRAM export price index, Korea, monthly | [Bank of Korea ECOS](https://ecos.bok.or.kr/) | Bank of Korea terms; credit required |
 
 Definitions and caveats:
 
@@ -50,6 +53,11 @@ Definitions and caveats:
 - **SDK downloads** count only the official packages listed in `config/labs.json`. DeepSeek has none.
 - **Share of OpenRouter tokens** is calculated: a lab's prompt and completion tokens over the last 30 complete days, divided by all public tokens on OpenRouter. It covers OpenRouter traffic, not the whole market. OpenRouter names only each day's top 50 models and groups the rest as "other", so every share is a minimum, and a lab with no model in the top 50 shows "not in daily top 50" rather than 0%. Each provider counts tokens with its own tokenizer, so counts are not perfectly comparable. Labs are matched by `openrouter_orgs` in `config/labs.json`.
 - **Businesses paying each lab** is Ramp's adoption rate: the share of U.S. businesses on Ramp with a payment to the lab in the month, by card, invoice or bank transfer. It covers Ramp customers, not all businesses, and misses free use and spending outside Ramp. A business can pay several labs, so shares do not add up to 100%. Ramp publishes each month in the middle of the next one. Its table does not list Google, Meta or Alibaba. The script reads the data embedded in the index page, so a page redesign can break it; the last good values then stay, marked "Stale". Labs are matched by `ramp_vendor` in `config/labs.json`.
+- **GPU rental prices** are advertised prices per GPU per hour, not completed deals. Each is GetDeploying's median of the providers' own medians for the week. "Spot" is spare cloud capacity that the provider can take back, not a commodity spot price. Weeks and terms with fewer than five providers are left out. Reserved prices by term show what a buyer pays today to lock in capacity; they are not forward prices. GetDeploying's file holds 53 weeks, so the script keeps older weeks in `data/sources/gpu_prices.json`.
+- **Memory prices** are TrendForce's session averages from its public page, each with its own date. The page has no public history, so the script keeps each day's value in `data/sources/trendforce.json` from its first run. The script reads the page's tables, so a page redesign can break it; the last good values then stay, marked "Stale".
+- **DRAM export price index** is table 402Y016, item 30911201AA, dollar basis (2020 = 100). It needs a free ECOS key, set as the repository secret `ECOS_API_KEY`.
+
+Not covered: exchange-traded GPU forward prices. CME's GPU rental futures were still under regulatory review on December 26, 2026.
 
 Not covered: output speed and latency. [OpenRouter's benchmark exports](https://openrouter.ai/api/v1/datasets/exports/README.md) (CC BY 4.0) would allow a speed calculation, but on December 25, 2026 they had results for only two of the eight flagship models.
 
@@ -75,4 +83,4 @@ python -m http.server -d docs 8000   # then open http://localhost:8000
 
 ## Credits
 
-Epoch AI, "Data on AI" (CC BY 4.0). APEX-Agents scores: Mercor, via Epoch AI. Arena (lmarena-ai) leaderboard dataset (CC BY 4.0). BerriAI/litellm contributors (MIT). U.S. Securities and Exchange Commission, EDGAR. pypistats.org. npm, Inc. Hugging Face. OpenRouter (openrouter.ai), daily rankings dataset, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); lab shares are calculated from it. Ramp AI Index (ramp.com/data/ai-index), copyright Ramp Business Corporation.
+Epoch AI, "Data on AI" (CC BY 4.0). APEX-Agents scores: Mercor, via Epoch AI. Arena (lmarena-ai) leaderboard dataset (CC BY 4.0). BerriAI/litellm contributors (MIT). U.S. Securities and Exchange Commission, EDGAR. pypistats.org. npm, Inc. Hugging Face. OpenRouter (openrouter.ai), daily rankings dataset, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); lab shares are calculated from it. Ramp AI Index (ramp.com/data/ai-index), copyright Ramp Business Corporation. GetDeploying, GPU rental price history, https://getdeploying.com/gpus, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). TrendForce, copyright TrendForce. Bank of Korea, ECOS.

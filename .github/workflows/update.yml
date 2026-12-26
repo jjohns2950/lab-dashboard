@@ -41,6 +41,7 @@ jobs:
       - name: Fetch sources and build site data
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
         run: python -m pipeline.run_all
 
       - name: Commit updated data

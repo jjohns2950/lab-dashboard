@@ -50,11 +50,11 @@ _EMAIL = re.compile(r"[\w.+-]+@[\w-]+(\.[\w-]+)+")
 def redact(text):
     """Remove secret values and email addresses from text that may be written to the repo."""
     text = str(text)
-    secret = os.environ.get("SEC_USER_AGENT") or ""
-    for part in [secret, clean_header(secret) or ""] + secret.splitlines():
-        part = part.strip()
-        if len(part) >= 4:
-            text = text.replace(part, "[redacted]")
+    for secret in (os.environ.get("SEC_USER_AGENT") or "", os.environ.get("ECOS_API_KEY") or ""):
+        for part in [secret, clean_header(secret) or ""] + secret.splitlines():
+            part = part.strip()
+            if len(part) >= 4:
+                text = text.replace(part, "[redacted]")
     return _EMAIL.sub("[redacted email]", text)
 
 

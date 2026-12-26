@@ -8,7 +8,8 @@ import json
 import sys
 import traceback
 
-from . import build, fetch_arena, fetch_downloads, fetch_epoch, fetch_hf, fetch_openrouter, fetch_prices, fetch_ramp, fetch_sec
+from . import (build, fetch_arena, fetch_downloads, fetch_dram_index, fetch_epoch, fetch_gpu_prices, fetch_hf, fetch_openrouter,
+               fetch_prices, fetch_ramp, fetch_sec, fetch_trendforce)
 from .common import SOURCES_DIR, load_config, now_iso, redact, session, today, write_json
 
 FETCHERS = {
@@ -24,6 +25,9 @@ FETCHERS = {
     "huggingface": fetch_hf.fetch,
     "openrouter": fetch_openrouter.fetch,
     "ramp": fetch_ramp.fetch,
+    "gpu_prices": fetch_gpu_prices.fetch,
+    "trendforce": fetch_trendforce.fetch,
+    "dram_index": fetch_dram_index.fetch,
 }
 
 
@@ -85,6 +89,19 @@ def validate(name, res, cfg):
         checks = [("Ramp labs", len(found), sum(1 for lab in cfg["labs"] if lab["ramp_vendor"])),
                   ("shares between 0% and 100%", sum(1 for v in found if 0 <= v <= 100), len(found)),
                   ("last month ended at most 75 days ago", int(age <= 75), 1)]
+    elif name == "gpu_prices":
+        now = [g["on_demand"][-1] for g in res["gpus"] if g["on_demand"] and g["on_demand"][-1]["week"] == res["week"]]
+        every = [p["value"] for g in res["gpus"] for p in g["on_demand"] + g["spot"] + g["reserved"]]
+        checks = [("GPUs with enough providers this week", len(now), len(res["gpus"])),
+                  ("latest week began at most 14 days ago", int((today() - dt.date.fromisoformat(res["week"])).days <= 14), 1),
+                  ("prices between $0.10 and $100", sum(1 for v in every if 0.1 <= v <= 100), len(every))]
+    elif name == "trendforce":
+        limit = {"spot": 45, "contract": 100}  # days; some spot tables and all contract tables update slowly
+        checks = [("averages inside their range", sum(1 for i in res["items"] if 0 < i["low"] <= i["value"] <= i["high"]), len(res["items"])),
+                  ("prices recent enough", sum(1 for i in res["items"] if (today() - dt.date.fromisoformat(i["date"])).days <= limit[i["type"]]), len(res["items"]))]
+    elif name == "dram_index":
+        checks = [("months", len(res["months"]), 24), ("positive values", sum(1 for m in res["months"] if m["value"] > 0), len(res["months"])),
+                  ("last month ended at most 75 days ago", int((today() - dt.date.fromisoformat(res["source"]["as_of"])).days <= 75), 1)]
     bad = [f"{label}: {got} < {need}" for label, got, need in checks if (got or 0) < need]
     if bad:
         raise ValueError("validation failed: " + "; ".join(bad))
