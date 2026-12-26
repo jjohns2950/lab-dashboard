@@ -4,9 +4,9 @@
   "url": "https://epoch.ai/data/benchmark_data.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data); APEX-Agents by Mercor",
-  "fetched_at": "2026-12-26T04:33:14+00:00",
+  "fetched_at": "2026-12-26T04:35:19+00:00",
   "as_of": "2026-12-26",
-  "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's posterior draws."
+  "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column); their published margins are read as 95% margins, which Mercor does not state. ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's posterior draws."
  },
  "eci": [
   {
@@ -2026,413 +2026,413 @@
      "lab": "google",
      "model": "Gemini 4 Carbon",
      "score": 0.8420000000000001,
-     "stderr": 0.043,
+     "stderr": 0.02193877551020408,
      "release_date": "2026-11-10"
     },
     {
      "lab": "google",
      "model": "Gemini 4 Neon",
      "score": 0.8290000000000001,
-     "stderr": 0.046,
+     "stderr": 0.02346938775510204,
      "release_date": "2026-11-18"
     },
     {
      "lab": "google",
      "model": "Gemini 4 Neon (High)",
      "score": 0.8270000000000001,
-     "stderr": 0.046,
+     "stderr": 0.02346938775510204,
      "release_date": "2026-11-18"
     },
     {
      "lab": "google",
      "model": "Gemini 4 Argon",
      "score": 0.8240000000000001,
-     "stderr": 0.043,
+     "stderr": 0.02193877551020408,
      "release_date": "2026-10-13"
     },
     {
      "lab": "anthropic",
      "model": "Fable 5.2",
      "score": 0.8009999999999999,
-     "stderr": 0.047,
+     "stderr": 0.023979591836734697,
      "release_date": "2026-11-09"
     },
     {
      "lab": "openai",
      "model": "GPT-6.3 Astra",
      "score": 0.799,
-     "stderr": 0.046,
+     "stderr": 0.02346938775510204,
      "release_date": "2026-12-11"
     },
     {
      "lab": "google",
      "model": "Gemini 4 Hydrogen",
      "score": 0.78,
-     "stderr": 0.048,
+     "stderr": 0.02448979591836735,
      "release_date": "2026-11-12"
     },
     {
      "lab": "anthropic",
      "model": "Sonnet 5.5",
      "score": 0.755,
-     "stderr": 0.047,
+     "stderr": 0.023979591836734697,
      "release_date": "2026-09-28"
     },
     {
      "lab": "anthropic",
      "model": "Opus 5.5",
      "score": 0.735,
-     "stderr": 0.049,
+     "stderr": 0.025000000000000005,
      "release_date": "2026-09-22"
     },
     {
      "lab": "openai",
      "model": "GPT-6.2 Astra",
      "score": 0.7220000000000001,
-     "stderr": 0.052000000000000005,
+     "stderr": 0.02653061224489796,
      "release_date": "2026-11-17"
     },
     {
      "lab": "xai",
      "model": "Grok 4.7",
      "score": 0.7000000000000001,
-     "stderr": 0.051,
+     "stderr": 0.026020408163265306,
      "release_date": "2026-09-21"
     },
     {
      "lab": "deepseek",
      "model": "DeepSeek-V4.1-Flash-1017",
      "score": 0.698,
-     "stderr": 0.049,
+     "stderr": 0.025000000000000005,
      "release_date": "2026-10-17"
     },
     {
      "lab": "anthropic",
      "model": "Fable 5.1",
      "score": 0.6859999999999999,
-     "stderr": 0.049,
+     "stderr": 0.025000000000000005,
      "release_date": "2026-09-01"
     },
     {
      "lab": "openai",
      "model": "GPT-6.1 Terra",
      "score": 0.6829999999999999,
-     "stderr": 0.052000000000000005,
+     "stderr": 0.02653061224489796,
      "release_date": "2026-10-26"
     },
     {
      "lab": "google",
      "model": "Gemini 3.7 Flash",
      "score": 0.6779999999999999,
-     "stderr": 0.051,
+     "stderr": 0.026020408163265306,
      "release_date": "2026-08-13"
     },
     {
      "lab": "alibaba",
      "model": "Qwen4-Max",
      "score": 0.674,
-     "stderr": 0.047,
+     "stderr": 0.023979591836734697,
      "release_date": "2026-11-16"
     },
     {
      "lab": "openai",
      "model": "GPT-6.2 Sol",
      "score": 0.6659999999999999,
-     "stderr": 0.053,
+     "stderr": 0.027040816326530614,
      "release_date": "2026-11-17"
     },
     {
      "lab": "meta",
      "model": "Muse Wonder 1.0",
      "score": 0.6609999999999999,
-     "stderr": 0.053,
+     "stderr": 0.027040816326530614,
      "release_date": "2026-10-12"
     },
     {
      "lab": "anthropic",
      "model": "Opus 5",
      "score": 0.658,
-     "stderr": 0.051,
+     "stderr": 0.026020408163265306,
      "release_date": "2026-07-24"
     },
     {
      "lab": "xai",
      "model": "Grok 4.6",
      "score": 0.653,
-     "stderr": 0.052000000000000005,
+     "stderr": 0.02653061224489796,
      "release_date": "2026-08-12"
     },
     {
      "lab": "openai",
      "model": "GPT-6 Astra",
      "score": 0.647,
-     "stderr": 0.055999999999999994,
+     "stderr": 0.02857142857142857,
      "release_date": "2026-09-03"
     },
     {
      "lab": "google",
      "model": "Gemini 3.8 Flash",
      "score": 0.643,
-     "stderr": 0.052000000000000005,
+     "stderr": 0.02653061224489796,
      "release_date": "2026-09-02"
     },
     {
      "lab": "meta",
      "model": "Muse Ember",
      "score": 0.643,
-     "stderr": 0.051,
+     "stderr": 0.026020408163265306,
      "release_date": "2026-11-09"
     },
     {
      "lab": "anthropic",
      "model": "Fable 5",
      "score": 0.636,
-     "stderr": 0.053,
+     "stderr": 0.027040816326530614,
      "release_date": "2026-06-09"
     },
     {
      "lab": "alibaba",
      "model": "Qwen3.8-Max",
      "score": 0.633,
-     "stderr": 0.049,
+     "stderr": 0.025000000000000005,
      "release_date": "2026-08-02"
     },
     {
      "lab": "openai",
      "model": "GPT-6.1 Sol",
      "score": 0.6,
-     "stderr": 0.055999999999999994,
+     "stderr": 0.02857142857142857,
      "release_date": "2026-09-29"
     },
     {
      "lab": "anthropic",
      "model": "Fable 5.1 (High)",
      "score": 0.5970000000000001,
-     "stderr": 0.055999999999999994,
+     "stderr": 0.02857142857142857,
      "release_date": "2026-09-01"
     },
     {
      "lab": "meta",
      "model": "Muse Spark 1.3",
      "score": 0.5860000000000001,
-     "stderr": 0.055,
+     "stderr": 0.028061224489795922,
      "release_date": "2026-09-02"
     },
     {
      "lab": "openai",
      "model": "GPT-5.6 Terra",
      "score": 0.5820000000000001,
-     "stderr": 0.053,
+     "stderr": 0.027040816326530614,
      "release_date": "2026-07-09"
     },
     {
      "lab": "xai",
      "model": "Grok 4.5",
      "score": 0.562,
-     "stderr": 0.054000000000000006,
+     "stderr": 0.02755102040816327,
      "release_date": "2026-07-08"
     },
     {
      "lab": "anthropic",
      "model": "Haiku 5.5",
      "score": 0.561,
-     "stderr": 0.052000000000000005,
+     "stderr": 0.02653061224489796,
      "release_date": "2026-10-07"
     },
     {
      "lab": "openai",
      "model": "GPT-5.5",
      "score": 0.551,
-     "stderr": 0.055,
+     "stderr": 0.028061224489795922,
      "release_date": "2026-04-23"
     },
     {
      "lab": "anthropic",
      "model": "Sonnet 5",
      "score": 0.545,
-     "stderr": 0.055,
+     "stderr": 0.028061224489795922,
      "release_date": "2026-06-30"
     },
     {
      "lab": "openai",
      "model": "GPT-6 Sol",
      "score": 0.543,
-     "stderr": 0.055999999999999994,
+     "stderr": 0.02857142857142857,
      "release_date": "2026-09-22"
     },
     {
      "lab": "anthropic",
      "model": "Opus 5.5",
      "score": 0.525,
-     "stderr": 0.055999999999999994,
+     "stderr": 0.02857142857142857,
      "release_date": "2026-09-22"
     },
     {
      "lab": "openai",
      "model": "GPT-5.4",
      "score": 0.524,
-     "stderr": 0.053,
+     "stderr": 0.027040816326530614,
      "release_date": "2026-03-05"
     },
     {
      "lab": "mistral",
      "model": "Mistral Large 4",
      "score": 0.516,
-     "stderr": 0.052000000000000005,
+     "stderr": 0.02653061224489796,
      "release_date": "2026-10-06"
     },
     {
      "lab": "openai",
      "model": "GPT-5.6 Sol",
      "score": 0.514,
-     "stderr": 0.055,
+     "stderr": 0.028061224489795922,
      "release_date": "2026-07-09"
     },
     {
      "lab": "anthropic",
      "model": "Opus 4.7",
      "score": 0.49200000000000005,
-     "stderr": 0.054000000000000006,
+     "stderr": 0.02755102040816327,
      "release_date": "2026-04-16"
     },
     {
      "lab": "anthropic",
      "model": "Opus 4.8",
      "score": 0.489,
-     "stderr": 0.055,
+     "stderr": 0.028061224489795922,
      "release_date": "2026-05-28"
     },
     {
      "lab": "meta",
      "model": "Muse Spark 1.3 (Max)",
      "score": 0.47600000000000003,
-     "stderr": 0.057,
+     "stderr": 0.02908163265306123,
      "release_date": "2026-09-02"
     },
     {
      "lab": "alibaba",
      "model": "Qwen 3.8 27B",
      "score": 0.47500000000000003,
-     "stderr": 0.049,
+     "stderr": 0.025000000000000005,
      "release_date": "2026-08-14"
     },
     {
      "lab": "deepseek",
      "model": "DeepSeek-V4-Pro-0813",
      "score": 0.473,
-     "stderr": 0.055999999999999994,
+     "stderr": 0.02857142857142857,
      "release_date": "2026-08-13"
     },
     {
      "lab": "google",
      "model": "Gemini 3.6 Flash",
      "score": 0.469,
-     "stderr": 0.052000000000000005,
+     "stderr": 0.02653061224489796,
      "release_date": "2026-07-21"
     },
     {
      "lab": "anthropic",
      "model": "Opus 4.6",
      "score": 0.46299999999999997,
-     "stderr": 0.055,
+     "stderr": 0.028061224489795922,
      "release_date": "2026-02-05"
     },
     {
      "lab": "meta",
      "model": "Muse Spark 1.2",
      "score": 0.454,
-     "stderr": 0.05,
+     "stderr": 0.025510204081632654,
      "release_date": "2026-08-05"
     },
     {
      "lab": "anthropic",
      "model": "Sonnet 5.5 (Medium)",
      "score": 0.446,
-     "stderr": 0.055999999999999994,
+     "stderr": 0.02857142857142857,
      "release_date": "2026-09-28"
     },
     {
      "lab": "openai",
      "model": "GPT-6 Luna",
      "score": 0.443,
-     "stderr": 0.055,
+     "stderr": 0.028061224489795922,
      "release_date": "2026-09-22"
     },
     {
      "lab": "anthropic",
      "model": "Sonnet 4.6",
      "score": 0.43,
-     "stderr": 0.055,
+     "stderr": 0.028061224489795922,
      "release_date": "2026-02-17"
     },
     {
      "lab": "openai",
      "model": "GPT-5.6 Luna",
      "score": 0.43,
-     "stderr": 0.054000000000000006,
+     "stderr": 0.02755102040816327,
      "release_date": "2026-07-09"
     },
     {
      "lab": "deepseek",
      "model": "DeepSeek-V4.1-Flash",
      "score": 0.395,
-     "stderr": 0.049,
+     "stderr": 0.025000000000000005,
      "release_date": "2026-09-09"
     },
     {
      "lab": "google",
      "model": "Gemini 3.1 Pro",
      "score": 0.35100000000000003,
-     "stderr": 0.05,
+     "stderr": 0.025510204081632654,
      "release_date": "2026-02-19"
     },
     {
      "lab": "meta",
      "model": "Muse Spark Open",
      "score": 0.334,
-     "stderr": 0.053,
+     "stderr": 0.027040816326530614,
      "release_date": "2026-10-15"
     },
     {
      "lab": "meta",
      "model": "Muse Spark 1.1",
      "score": 0.318,
-     "stderr": 0.051,
+     "stderr": 0.026020408163265306,
      "release_date": "2026-07-09"
     },
     {
      "lab": "google",
      "model": "Gemini 3.5 Flash Lite",
      "score": 0.29300000000000004,
-     "stderr": 0.049,
+     "stderr": 0.025000000000000005,
      "release_date": "2026-07-21"
     },
     {
      "lab": "google",
      "model": "Gemini 3.5 Flash",
      "score": 0.275,
-     "stderr": 0.05,
+     "stderr": 0.025510204081632654,
      "release_date": "2026-05-19"
     },
     {
      "lab": "alibaba",
      "model": "Qwen3.5",
      "score": 0.249,
-     "stderr": 0.047,
+     "stderr": 0.023979591836734697,
      "release_date": "2026-02-13"
     },
     {
      "lab": "deepseek",
      "model": "DeepSeek-V3.2",
      "score": 0.21300000000000002,
-     "stderr": 0.040999999999999995,
+     "stderr": 0.020918367346938777,
      "release_date": "2025-12-01"
     },
     {
      "lab": "openai",
      "model": "GPT-OSS-120B",
      "score": 0.044000000000000004,
-     "stderr": 0.02,
+     "stderr": 0.010204081632653062,
      "release_date": "2025-08-05"
     }
    ]
