@@ -758,7 +758,7 @@
       cols.forEach(function (k) { k[0][k[1]].forEach(function (q) { weeks[q.week] = 1; }); });
       Object.keys(weeks).sort().reverse().forEach(function (w) { row(h("tr", null, wb), [[date(w)]].concat(cols.map(function (k) { var q = k[0][k[1]].filter(function (q) { return q.week === w; })[0]; return [q ? cents(q.value) : "–"]; }))); });
     }
-    var mem = h("div", null, p, "half"), l = h("section", null, mem), r = h("section", null, mem), I = X.memory_index || [], M2 = X.memory || []; mem.style.marginTop = "36px";
+    var mem = h("div", null, p, "half"), l = h("section", null, mem), r = h("section", null, mem), M2 = X.memory || []; mem.style.marginTop = "36px";
     h("h3", "DRAM (working memory) prices, US$ per chip or module", l);
     if (!M2.length) h("p", "Not yet fetched.", l);
     else {
@@ -767,17 +767,20 @@
       M2.forEach(function (i) { row(h("tr", null, mb), [[i.name.replace("graphics chip", "graphics memory chip")], [i.type], [cents(i.value)], [cents(i.low) + " to " + cents(i.high)], [date(i.date)]]); });
       h("p", "Gb is gigabits: eight 16Gb chips hold 16 gigabytes. Source: TrendForce, © TrendForce, all rights reserved.", l, "note");
     }
-    h("h3", "Memory chip export price index, Japan", r);
-    if (!I.length) h("p", "Not yet fetched.", r);
+    h("h3", "Server memory (DDR5) price, US$ per GB", r);
+    var sv = M2.filter(function (i) { return i.gb; })[0];
+    if (!sv) h("p", "Not yet fetched.", r);
     else {
-      var im = last(I), iy = yearAgo(I, "date");
-      h("p", "What exporters in Japan charge, before any buyer's import duties. Monthly, 2020 = 100." + (iy ? " In " + monthYear(im.date) + " it was " + change(iy.value, im.value) + " from a year earlier." : ""), r, "sub");
-      var ic = h("div", null, r, "chart"); ic.style.marginTop = "12px";
-      zoomChart(ic, "memory", { name: "memory price index", y: "box", end: true }, function (z) {
-        return lines(ic, [{ name: "Memory", p: I.map(function (q) { return { end: q.date, value: q.value }; }) }], one, false, function (v) { return String(+v.toFixed(1)); }, z,
-          { label: "Memory chip export price index by month", color: { Memory: "var(--ink)" }, dense: true, tip: function (q) { return [[one(q.value), monthYear(q.end)]]; } });
-      });
-      h("p", "Covers all types of memory chip together; the split between DRAM and flash is not published. In the currency of each contract, so changes in the yen do not distort it. " + source("memory_index"), r, "note");
+      var S = sv.history.map(function (q) { return { end: q.date, value: q.value / sv.gb }; }), s0 = S[0], s1 = last(S), sy = yearAgo(S, "end");
+      h("p", "Spot price of a " + sv.gb + "GB DDR5 server module (RDIMM), divided by its " + sv.gb + " GB. " + cents(s1.value) + " per GB on " + date(s1.end) + (sy ? ", " + change(sy.value, s1.value) + " from a year earlier." : S.length > 1 ? ", " + change(s0.value, s1.value) + " since " + date(s0.end) + "." : "."), r, "sub");
+      if (S.length > 1) {
+        var ic = h("div", null, r, "chart"); ic.style.marginTop = "12px";
+        zoomChart(ic, "memory", { name: "server memory price", y: "box", end: true }, function (z) {
+          return lines(ic, [{ name: "DDR5", p: S }], cents, false, function (v) { return "$" + +v.toFixed(2); }, z,
+            { label: "Server DDR5 spot price in US$ per GB by date", color: { DDR5: "var(--ink)" }, dense: true, tip: function (q) { return [[cents(q.value) + " per GB", date(q.end)]]; } });
+        });
+      } else h("p", "The chart starts when TrendForce posts its next price for this module. Earlier prices are for its members only.", r);
+      h("p", "AI servers use this memory alongside the high-bandwidth memory (HBM) on the GPUs. HBM sells under private contracts, and no open, regularly updated price for it was found. Price per GB is calculated. Source: TrendForce, as of " + date(s1.end) + ".", r, "note");
     }
   }
 
@@ -802,7 +805,7 @@
     };
   }
   var LICENSE = { "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/", "MIT": "https://github.com/BerriAI/litellm/blob/main/LICENSE" };
-  var MARKET = { sec: "Capital expenditures (capex)", gpu_prices: "GPU rental prices", trendforce: "DRAM prices", memory_index: "Memory chip export price index" };
+  var MARKET = { sec: "Capital expenditures (capex)", gpu_prices: "GPU rental prices", trendforce: "DRAM prices" };
   function usedFor(k) { return MARKET[k] || MEASURES.filter(function (m) { return m.src === k; }).map(function (m) { return m.name; }).join(", "); }
   function sources() {
     var p = h("div", null, view, "page"); h("h2", "Sources and definitions", p); var t = h("table", null, h("div", null, p, "scroll"), "words"), hr = h("tr", null, h("thead", null, t)); t.style.marginTop = "12px";
@@ -833,7 +836,7 @@
     labs = D.labs.slice().sort(function (a, b) { return ((b.eci || {}).value || 0) - ((a.eci || {}).value || 0); }); labs.forEach(function (l) { byId[l.id] = l; });
     var m = -1; D.eci_series.slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : b.eci - a.eci; }).forEach(function (s) { if (s.eci > m) { m = s.eci; frontier.push({ t: T(s.date), v: s.eci, hi: s.ci_high, lab: s.lab, model: s.model }); } });
     document.getElementById("meta").textContent = "Updated " + date(D.generated_at);
-    document.getElementById("foot").textContent = "Data: Epoch AI (CC BY 4.0), APEX-Agents by Mercor, Arena (CC BY 4.0), LiteLLM (MIT), OpenRouter (CC BY 4.0), SEC EDGAR, pypistats.org, npm, Hugging Face, Ramp AI Index (© Ramp Business Corporation), GetDeploying (CC BY 4.0), TrendForce (© TrendForce), Bank of Japan. This service uses the API provided by the Bank of Japan Time-Series Data Search. The Bank of Japan does not guarantee the content of the service. Changes: best values per lab, sums, shares, intervals, months behind and probabilities are calculated from these sources.";
+    document.getElementById("foot").textContent = "Data: Epoch AI (CC BY 4.0), APEX-Agents by Mercor, Arena (CC BY 4.0), LiteLLM (MIT), OpenRouter (CC BY 4.0), SEC EDGAR, pypistats.org, npm, Hugging Face, Ramp AI Index (© Ramp Business Corporation), GetDeploying (CC BY 4.0), TrendForce (© TrendForce). Changes: best values per lab, sums, shares, intervals, months behind, probabilities and memory prices per GB are calculated from these sources.";
     Object.keys(D.sources).forEach(function (k) {
       var st = D.status[k], src = D.sources[k];
       if (!st || st.ok) return;
