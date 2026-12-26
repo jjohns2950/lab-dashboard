@@ -1,6 +1,6 @@
 # AI Lab Monitor
 
-A static dashboard of performance, economic and adoption KPIs for eight AI labs (OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral AI, DeepSeek, Alibaba/Qwen). It is built from open data only and refreshed daily by scripts in GitHub Actions. No AI agent fetches or edits the data.
+A static dashboard of performance, economic and adoption KPIs for eight AI labs (OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral AI, DeepSeek, Alibaba/Qwen). It is built from free public data, openly licensed except where the table says otherwise, and refreshed daily by scripts in GitHub Actions. No AI agent fetches or edits the data.
 
 The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` folder). It reads one file, `docs/data/kpis.json`.
 
@@ -21,6 +21,7 @@ The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` fold
 | SDK downloads, last 7 days | [pypistats.org](https://pypistats.org/), [npm downloads API](https://github.com/npm/registry/blob/main/docs/download-counts.md) | No license published |
 | Open-weight model downloads, last 30 days | [Hugging Face Hub API](https://huggingface.co/docs/hub/api) | No license published |
 | Share of OpenRouter tokens, last 30 days (calculated) | [OpenRouter daily rankings dataset](https://openrouter.ai/api/v1/datasets/exports/README.md) | CC BY 4.0 |
+| Share of U.S. businesses on Ramp that pay each lab, by month | [Ramp AI Index](https://ramp.com/data/ai-index) | No license published (© Ramp Business Corporation) |
 
 Definitions and caveats:
 
@@ -34,6 +35,7 @@ Definitions and caveats:
 - **Hugging Face downloads** sum every public model under the organizations listed in `config/labs.json`, research organizations included (for Meta, `meta-llama` and `facebook`; for Alibaba, `Qwen` and `Alibaba-NLP`).
 - **SDK downloads** count only the official packages listed in `config/labs.json`. DeepSeek has none.
 - **Share of OpenRouter tokens** is calculated: a lab's prompt and completion tokens over the last 30 complete days, divided by all public tokens on OpenRouter. It covers OpenRouter traffic, not the whole market. OpenRouter names only each day's top 50 models and groups the rest as "other", so every share is a minimum, and a lab with no model in the top 50 shows "not in daily top 50" rather than 0%. Each provider counts tokens with its own tokenizer, so counts are not perfectly comparable. Labs are matched by `openrouter_orgs` in `config/labs.json`.
+- **Businesses paying each lab** is Ramp's adoption rate: the share of U.S. businesses on Ramp with a payment to the lab in the month, by card, invoice or bank transfer. It covers Ramp customers, not all businesses, and misses free use and spending outside Ramp. A business can pay several labs, so shares do not add up to 100%. Ramp publishes each month in the middle of the next one. Its table does not list Google, Meta or Alibaba. The script reads the data embedded in the index page, so a page redesign can break it; the last good values then stay, marked "Stale". Labs are matched by `ramp_vendor` in `config/labs.json`.
 
 Not covered: output speed and latency. [OpenRouter's benchmark exports](https://openrouter.ai/api/v1/datasets/exports/README.md) (CC BY 4.0) would allow a speed calculation, but on December 25, 2026 they had results for only two of the eight flagship models.
 
@@ -59,4 +61,4 @@ python -m http.server -d docs 8000   # then open http://localhost:8000
 
 ## Credits
 
-Epoch AI, "Data on AI" (CC BY 4.0). Arena (lmarena-ai) leaderboard dataset (CC BY 4.0). BerriAI/litellm contributors (MIT). U.S. Securities and Exchange Commission, EDGAR. pypistats.org. npm, Inc. Hugging Face. OpenRouter (openrouter.ai), daily rankings dataset, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); lab shares are calculated from it.
+Epoch AI, "Data on AI" (CC BY 4.0). Arena (lmarena-ai) leaderboard dataset (CC BY 4.0). BerriAI/litellm contributors (MIT). U.S. Securities and Exchange Commission, EDGAR. pypistats.org. npm, Inc. Hugging Face. OpenRouter (openrouter.ai), daily rankings dataset, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); lab shares are calculated from it. Ramp AI Index (ramp.com/data/ai-index), copyright Ramp Business Corporation.
