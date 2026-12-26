@@ -33,7 +33,7 @@
   var price = function (v) { return "$" + v.toFixed(2).replace(/\.00$/, ""); };
   var one = function (v) { return v.toFixed(1); };
   var whole = function (v) { return String(Math.round(v)); };
-  var months = function (v) { return v < 0.05 ? "level" : v < 1 ? "<1 mo" : one(v) + " mo"; };
+  var months = function (v) { return v === 0 ? "0 mo" : v < 1 ? "<1 mo" : one(v) + " mo"; };
   function prob(p) { return p > 0.99 ? "more than 99%" : p < 0.01 ? "less than 1%" : Math.round(p * 100) + "%"; }
   // chance that lab a's best model is ahead of lab b's, calculated by the pipeline from Epoch's joint draws; null if missing
   function chance(a, b) { var c = BEATS && BEATS[a] && BEATS[a][b]; return c == null ? null : c; }
@@ -115,9 +115,9 @@
   function behind(l) {
     var e = l.eci, now = T(D.generated_at);
     if (!e) return null;
-    var ago = function (s) { var t = firstAt(s); return t == null ? 0 : (now - t) / DAY / 30.44; }, lead = frontier[frontier.length - 1];
-    var v = lead.lab === l.id ? 0 : ago(e.value);
-    return { v: v, lo: Math.min(v, ago(e.ci[1])), hi: Math.max(v, ago(e.ci[0])), date: e.date, model: e.model };
+    var ago = function (s) { var t = firstAt(s); return t == null ? 0 : (now - t) / DAY / 30.44; }, lead = e.value >= frontier[frontier.length - 1].v;
+    var v = lead ? 0 : ago(e.value);
+    return { v: v, text: lead ? "Leader" : null, lo: Math.min(v, ago(e.ci[1])), hi: Math.max(v, ago(e.ci[0])), date: e.date, model: e.model };
   }
   // is a's value above b's by more than their intervals allow? no intervals: any difference counts
   function above(m, a, b) {
@@ -178,8 +178,10 @@
     if (m.id === "input" && v === 0) return "0";
     return m.fmt(v).replace(/\.00M$/, "M");
   }
+  // what to print for a value: the top lab reads "Leader" where the others show months behind
+  function show(m, x) { return x.text || m.fmt(x.v); }
   function tipRows(m, x) {
-    return [[m.fmt(x.v), x.model || (x.est ? "median estimate" : "")], x.lo != null && [m.fmt(x.lo) + " to " + m.fmt(x.hi), x.est ? "90% range" : "interval"],
+    return [[show(m, x), x.model || (x.est ? "median estimate" : "")], x.lo != null && [m.fmt(x.lo) + " to " + m.fmt(x.hi), x.est ? "90% range" : "interval"],
       x.was != null && [m.fmt(x.was), monthYear(x.wasDate)], x.more && ["", x.more], x.date && ["", date(x.date)]];
   }
 
@@ -197,7 +199,7 @@
     });
     rs.forEach(function (r, i) {
       var y = i * rh + rh / 2, c = ink(r.lab.id), q = r.x, stale = old(q.date) && m.src !== "epoch_benchmarks" && !q.est;
-      var g = el("g", { tabindex: 0, role: "img", "aria-label": r.lab.name + ": " + m.fmt(q.v) + (q.lo != null ? ", " + m.fmt(q.lo) + " to " + m.fmt(q.hi) : "") }, svg);
+      var g = el("g", { tabindex: 0, role: "img", "aria-label": r.lab.name + ": " + show(m, q) + (q.lo != null ? ", " + m.fmt(q.lo) + " to " + m.fmt(q.hi) : "") }, svg);
       var a = el("a", { href: "#lab-" + r.lab.id }, svg);
       el("text", { x: 0, y: y + 5, "class": "lab" }, a, short(r.lab));
       if (bars) el("rect", { x: x(0), y: y - 9, width: Math.max(1.5, x(q.v) - x(0)), height: 18, fill: c, opacity: stale ? 0.45 : 1 }, g);
@@ -206,7 +208,7 @@
         if (q.lo != null) el("line", { x1: x(q.lo), x2: x(q.hi), y1: y, y2: y, stroke: c, "stroke-width": 4, opacity: 0.45 }, g);
         el("circle", { cx: x(q.v), cy: y, r: 7, fill: stale ? "var(--bg)" : c, stroke: c, "stroke-width": 2.5 }, g);
       }
-      el("text", { x: W, y: y + 5, "text-anchor": "end", "class": "lab b" }, svg, m.fmt(q.v));
+      el("text", { x: W, y: y + 5, "text-anchor": "end", "class": "lab b" }, svg, show(m, q));
       el("rect", { x: ml, y: y - rh / 2, width: W - ml, height: rh, "class": "hit" }, g);
       hover(g, function (e) { showTip(e, r.lab.name, tipRows(m, q)); });
     });
@@ -346,8 +348,8 @@
       h("h2", short(l), a); h("div", e ? whole(e.value) : "–", a, "big");
       var dl = h("dl", null, a);
       TILE_ROWS.forEach(function (id) {
-        var m = M[id], x = m.get(l); h("dt", { behind: "Behind", revenue: "Revenue", price: "Output price" }[id] || m.name, dl).textContent += x && old(x.date) && m.src !== "epoch_benchmarks" ? ", " + monthYear(x.date) : "";
-        h("dd", x ? m.fmt(x.v) : "n/a", dl);
+        var m = M[id], x = m.get(l); h("dt", { behind: x && x.text ? "Capability" : "Behind", revenue: "Revenue", price: "Output price" }[id] || m.name, dl).textContent += x && old(x.date) && m.src !== "epoch_benchmarks" ? ", " + monthYear(x.date) : "";
+        h("dd", x ? show(m, x) : "n/a", dl);
       });
       h("p", e ? e.model + (e.access === "Limited access" ? " (limited access)" : "") + ", 90% range " + whole(e.ci[0]) + "–" + whole(e.ci[1]) : "No score yet", a);
       if (!e) return;
@@ -447,10 +449,10 @@
     MEASURES.forEach(function (m) {
       var x = m.get(l), y = o && m.get(o); if (o && !x && !y) return;
       var tr = h("tr", null, tb); link(m.name, "#compare-" + m.id, h("td", null, tr));
-      var td = h("td", x ? m.fmt(x.v) : m.none || "–", tr, x ? "" : "dim");
+      var td = h("td", x ? show(m, x) : m.none || "–", tr, x ? "" : "dim");
       if (x && x.date && old(x.date)) h("span", " " + monthYear(x.date), td, "dim");
       if (x && x.url) { td.textContent = ""; link(m.fmt(x.v), x.url, td).rel = "noopener"; if (old(x.date)) h("span", " " + monthYear(x.date), td, "dim"); }
-      if (o) h("td", y ? m.fmt(y.v) : m.none || "–", tr, y ? "" : "dim"); else h("td", x ? rankText(m, l) : "–", tr, "dim nw");
+      if (o) h("td", y ? show(m, y) : m.none || "–", tr, y ? "" : "dim"); else h("td", x ? rankText(m, l) : "–", tr, "dim nw");
     });
     h("p", (o ? "" : "Rank 1 is the highest value, or the shortest time behind. A span such as 1–3 means a tie, or that the measure cannot settle the order. ") + "Linked figures open their source.", b, "note");
     var par = D.sec.filter(function (s) { return s.company === PARENT[l.id]; })[0], r4 = par && last(shares(par));
@@ -517,7 +519,7 @@
     var tb = h("tbody", null, t), v = function (l) { var x = M[sort.id].get(l); return x ? x.v : null; };
     labs.slice().sort(function (a, b) { var x = v(a), y = v(b); return x == null ? 1 : y == null ? -1 : sort.up ? x - y : y - x; }).forEach(function (l) {
       var tr = h("tr", null, tb), td = h("td", null, tr); h("span", null, td, "sw").style.background = ink(l.id); link(short(l), "#lab-" + l.id, td);
-      MEASURES.forEach(function (m) { var x = m.get(l), c = h("td", x ? m.fmt(x.v) : "–", tr, x ? "" : "dim"); if (x) hover(c, function (e) { showTip(e, short(l) + ", " + m.name, tipRows(m, x)); }); });
+      MEASURES.forEach(function (m) { var x = m.get(l), c = h("td", x ? show(m, x) : "–", tr, x ? "" : "dim"); if (x) hover(c, function (e) { showTip(e, short(l) + ", " + m.name, tipRows(m, x)); }); });
     });
     btn.onclick = function () {
       var q = function (s) { return '"' + String(s == null ? "" : s).replace(/"/g, '""') + '"'; }, out = ["lab,measure,unit,value,low,high,date,model,source"];
