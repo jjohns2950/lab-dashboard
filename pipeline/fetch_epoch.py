@@ -5,6 +5,7 @@ Epoch AI data is CC BY 4.0: https://epoch.ai/data
 import csv
 import datetime as dt
 import io
+import json
 
 from .common import get, get_zip, match_lab, source_block
 
@@ -22,8 +23,6 @@ CREDIT = "Epoch AI, Data on AI (epoch.ai/data)"
 BENCHMARKS = {
     "apex_agents": {"file": "apex_agents_external.csv", "label": "APEX-Agents (Pass@1)", "score": "Pass@1 score",
                     "stderr": "Pass@1 Standard Error", "stderr_scale": 0.01, "model": "Name"},
-    "frontiermath": {"file": "frontiermath_tier_4_v2.csv", "label": "FrontierMath Tier 4 (v2)", "score": "mean_score",
-                     "stderr": "stderr", "stderr_scale": 1, "model": "Model version"},
     "mirrorcode": {"file": "mirrorcode.csv", "label": "MirrorCode", "score": "mean_score",
                    "stderr": "stderr", "stderr_scale": 1, "model": "Model version"},
 }
@@ -43,6 +42,44 @@ def _num(x):
         return float(x)
     except (TypeError, ValueError):
         return None
+
+
+def _lead_chances(zf, eci_rows):
+    """How often each lab's best model beats another lab's, over Epoch's joint draws of every model's index score.
+
+    Models are compared within one draw, because their errors are shared. The draws are already on the index
+    scale, so the file's scaling factors are not applied again.
+    """
+    with zf.open("epoch_capabilities_index/eci_bootstraps.json") as f:
+        boot = json.load(f)
+    if boot.get("eci_scaled") is not True:
+        raise ValueError("ECI draws are not on the index scale")
+    column = {name: i for i, name in enumerate(boot["model"]["names"])}
+    draws = boot["model"]["capability_samples"]
+    models = {}
+    for r in eci_rows:
+        if r["model"] in column:
+            models.setdefault(r["lab"], []).append(column[r["model"]])
+
+    # each lab's current best must have draws that reproduce its published interval, or the files are out of step
+    best = {}
+    for r in eci_rows:
+        if r["lab"] not in best or r["eci"] > best[r["lab"]]["eci"]:
+            best[r["lab"]] = r
+    gap = 0
+    for r in best.values():
+        if r["model"] not in column:
+            raise ValueError(f"no ECI draws for {r['model']}")
+        v = sorted(d[column[r["model"]]] for d in draws)
+        gap = max(gap, abs(v[int(0.05 * len(v))] - r["ci_low"]), abs(v[int(0.95 * len(v)) - 1] - r["ci_high"]))
+
+    top = [{lab: max(d[i] for i in cols) for lab, cols in models.items()} for d in draws]
+    return {
+        "method": "calculated",
+        "draws": len(draws),
+        "interval_gap": round(gap, 3),
+        "beats": {a: {b: sum(t[a] > t[b] for t in top) / len(top) for b in models if b != a} for a in models},
+    }
 
 
 def fetch_benchmarks(sess, cfg):
@@ -95,9 +132,10 @@ def fetch_benchmarks(sess, cfg):
     return {
         "source": source_block(
             "Epoch AI Benchmarking Hub and Epoch Capabilities Index", BENCH_URL, LICENSE, CREDIT + "; APEX-Agents by Mercor", as_of,
-            "FrontierMath and MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval."),
+            "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's joint draws."),
         "eci": eci_rows,
         "benchmarks": bench,
+        "lead": _lead_chances(zf, eci_rows),
     }
 
 

@@ -44,6 +44,9 @@ def validate(name, res, cfg):
                     len(res["benchmarks"]["mirrorcode"]["rows"]))]
         checks += [("apex_agents standard errors", sum(1 for r in res["benchmarks"]["apex_agents"]["rows"] if r["stderr"] and 0 < r["stderr"] < 0.5),
                     len(res["benchmarks"]["apex_agents"]["rows"]))]
+        checks += [("ECI draws", res["lead"]["draws"], 100),
+                   ("ECI draws match the published intervals", int(res["lead"]["interval_gap"] < 1), 1),
+                   ("labs with chances of being ahead", len(res["lead"]["beats"]), len(_labs(res["eci"])))]
     elif name == "epoch_models":
         checks = [("release labs", len(_labs(res["releases"])), n_labs - 1)]
     elif name == "epoch_companies":
