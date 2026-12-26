@@ -785,17 +785,22 @@
   }
 
   /* ---------- table, sources ---------- */
-  var sort = { id: "eci", up: false };
-  function numbers() {
+  // one group of measures at a time, so the columns stay wide enough to read; each group keeps its own sort
+  var sorts = {};
+  function numbers(key) {
+    var groups = []; MEASURES.forEach(function (m) { if (groups.indexOf(m.group) < 0) groups.push(m.group); });
+    var grp = groups.filter(function (g) { return g.toLowerCase() === key; })[0] || groups[0], ms = MEASURES.filter(function (m) { return m.group === grp; });
+    var sort = sorts[grp] || { id: ms[0].id, up: !!ms[0].low };
     var p = h("div", null, view, "page"), top = h("div", null, p, "controls"); top.style.marginTop = 0; h("h2", "All the numbers", top);
     var btn = h("button", "Download CSV", top, "btn"); btn.type = "button";
-    h("p", "Click a heading to sort, a lab for its page. Hover a figure for its model and date.", p, "sub");
-    var t = h("table", null, h("div", null, p, "scroll"), "nums"), hr = h("tr", null, h("thead", null, t)); h("th", "Lab", hr); t.style.marginTop = "10px";
-    MEASURES.forEach(function (m) { var th = h("th", null, hr), b = h("button", m.name, th); b.type = "button"; h("span", m.unit, th, "u"); if (sort.id === m.id) th.setAttribute("aria-sort", sort.up ? "ascending" : "descending"); b.onclick = function () { sort = { id: m.id, up: sort.id === m.id ? !sort.up : !!m.low }; route(); }; });
+    seg(p, "Measures shown", groups.map(function (g) { return [g, g]; }), grp, function (g) { location.hash = "numbers-" + g.toLowerCase(); });
+    h("p", "Click a heading to sort, a lab for its page. Hover over or tap a figure for its details. The CSV has every measure.", p, "sub").style.maxWidth = "none";
+    var t = h("table", null, h("div", null, p, "scroll"), "nums wide"), hr = h("tr", null, h("thead", null, t)); h("th", "Lab", hr);
+    ms.forEach(function (m) { var th = h("th", null, hr), b = h("button", m.name, th), on = sort.id === m.id; b.type = "button"; b.id = "sort-" + m.id; h("span", m.unit, th, "u"); if (on) { th.setAttribute("aria-sort", sort.up ? "ascending" : "descending"); h("span", sort.up ? " \u2191" : " \u2193", b).setAttribute("aria-hidden", "true"); } b.onclick = function () { sorts[grp] = { id: m.id, up: sort.id === m.id ? !sort.up : !!m.low }; route(); }; });
     var tb = h("tbody", null, t), v = function (l) { var x = M[sort.id].get(l); return x ? x.v : null; };
     labs.slice().sort(function (a, b) { var x = v(a), y = v(b); return x == null ? 1 : y == null ? -1 : sort.up ? x - y : y - x; }).forEach(function (l) {
       var tr = h("tr", null, tb), td = h("td", null, tr); h("span", null, td, "sw").style.background = ink(l.id); link(short(l), "#lab-" + l.id, td);
-      MEASURES.forEach(function (m) { var x = m.get(l), c = h("td", x ? show(m, x) : "–", tr, x ? "" : "dim"); if (x) hover(c, function (e) { showTip(e, short(l) + ", " + m.name, tipRows(m, x)); }); });
+      ms.forEach(function (m) { var x = m.get(l), c = h("td", x ? show(m, x) : m.none || "–", tr, (x ? "" : "dim") + (sort.id === m.id ? " on" : "")); if (x) hover(c, function (e) { showTip(e, short(l) + ", " + m.name, tipRows(m, x)); }); });
     });
     btn.onclick = function () {
       var q = function (s) { return '"' + String(s == null ? "" : s).replace(/"/g, '""') + '"'; }, out = ["lab,measure,unit,value,low,high,date,model,source"];
@@ -824,7 +829,7 @@
     var tab = id.split("-")[0];
     if (tab === "lab" && byId[id.slice(4)]) lab(byId[id.slice(4)]);
     else if (tab === "capability") capability(); else if (tab === "compare") compare(id.slice(8)); else if (tab === "spending") spending(); else if (tab === "hardware") hardware();
-    else if (tab === "numbers") numbers(); else if (tab === "sources") sources(); else { tab = "overview"; overview(); }
+    else if (tab === "numbers") numbers(id.slice(8)); else if (tab === "sources") sources(); else { tab = "overview"; overview(); }
     redraw();
     var nav = document.getElementById("tabs"); nav.textContent = "";
     TABS.forEach(function (t) { var a = link(t[1], "#" + t[0], nav); if (t[0] === tab || (tab === "lab" && t[0] === "overview")) a.setAttribute("aria-current", "page"); });
