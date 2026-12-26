@@ -4,7 +4,7 @@
   "url": "https://huggingface.co/docs/hub/api",
   "license": "Free public data; no license published",
   "credit": "Hugging Face",
-  "fetched_at": "2026-12-26T03:50:58+00:00",
+  "fetched_at": "2026-12-26T04:04:48+00:00",
   "as_of": null,
   "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
  },
@@ -44,7 +44,7 @@
    },
    "models": 1145,
    "downloads_30d": 49001002,
-   "likes": 92216,
+   "likes": 92217,
    "top_model": {
     "id": "google/gemma-4-31B-it",
     "downloads": 4481551
@@ -62,7 +62,7 @@
    },
    "models": 2445,
    "downloads_30d": 60242331,
-   "likes": 135222,
+   "likes": 135223,
    "top_model": {
     "id": "facebook/contriever",
     "downloads": 8146364
@@ -110,7 +110,7 @@
    },
    "models": 107,
    "downloads_30d": 25601917,
-   "likes": 91371,
+   "likes": 91373,
    "top_model": {
     "id": "deepseek-ai/DeepSeek-V3.2",
     "downloads": 13714879

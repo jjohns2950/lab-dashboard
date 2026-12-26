@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:50:59+00:00",
+ "generated_at": "2026-12-26T04:04:49+00:00",
  "labs": [
   {
    "id": "openai",
@@ -390,7 +390,7 @@
    "hf_30d": {
     "value": 49001002,
     "models": 1145,
-    "likes": 92216,
+    "likes": 92217,
     "orgs": [
      "google"
     ],
@@ -500,7 +500,7 @@
    "hf_30d": {
     "value": 60242331,
     "models": 2445,
-    "likes": 135222,
+    "likes": 135223,
     "orgs": [
      "meta-llama",
      "facebook"
@@ -851,7 +851,7 @@
    "hf_30d": {
     "value": 25601917,
     "models": 107,
-    "likes": 91371,
+    "likes": 91373,
     "orgs": [
      "deepseek-ai"
     ],
@@ -899,7 +899,7 @@
   },
   {
    "id": "alibaba",
-   "name": "Alibaba (Qwen)",
+   "name": "Alibaba",
    "eci": {
     "value": 159.55,
     "model": "Qwen4-Max",
@@ -12176,7 +12176,7 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data); APEX-Agents by Mercor",
-   "fetched_at": "2026-12-26T03:50:54+00:00",
+   "fetched_at": "2026-12-26T04:04:44+00:00",
    "as_of": "2026-12-26",
    "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's joint draws."
   },
@@ -12185,7 +12185,7 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T03:50:54+00:00",
+   "fetched_at": "2026-12-26T04:04:45+00:00",
    "as_of": "2026-12-26",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
@@ -12194,7 +12194,7 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T03:50:54+00:00",
+   "fetched_at": "2026-12-26T04:04:45+00:00",
    "as_of": "2026-12-26",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
@@ -12203,7 +12203,7 @@
    "url": "https://epoch.ai/data/ai-chip-users",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T03:50:54+00:00",
+   "fetched_at": "2026-12-26T04:04:45+00:00",
    "as_of": "2025-12-31",
    "notes": "Epoch's model estimates (file dated 2026-09-09), not disclosures: median and 90% range of the compute each lab was using, owned or rented, in H100 equivalents. Google DeepMind and Meta Superintelligence Labs exclude their parents' other uses. xAI is listed as SpaceXAI. Epoch publishes no estimate for the other labs."
   },
@@ -12212,7 +12212,7 @@
    "url": "https://epoch.ai/data/frontier-lab-hiring",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T03:50:54+00:00",
+   "fetched_at": "2026-12-26T04:04:45+00:00",
    "as_of": "2026-12-18",
    "notes": "Calculated: job postings open on the lab's own careers site, summed over Epoch's categories. Epoch publishes counts seven days late and tracks only Anthropic and OpenAI. A posting is not always one job, and a language model assigns the categories."
   },
@@ -12221,7 +12221,7 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-26T03:50:55+00:00",
+   "fetched_at": "2026-12-26T04:04:45+00:00",
    "as_of": "2026-12-24",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
@@ -12230,7 +12230,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-26T03:50:55+00:00",
+   "fetched_at": "2026-12-26T04:04:46+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing. Capital spending as a share of operating cash flow is calculated from the two reported lines."
   },
@@ -12239,7 +12239,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-26T03:50:55+00:00",
+   "fetched_at": "2026-12-26T04:04:46+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -12248,7 +12248,7 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-26T03:50:57+00:00",
+   "fetched_at": "2026-12-26T04:04:47+00:00",
    "as_of": "2026-12-24",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
@@ -12257,7 +12257,7 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-26T03:50:58+00:00",
+   "fetched_at": "2026-12-26T04:04:48+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   },
@@ -12266,7 +12266,7 @@
    "url": "https://openrouter.ai/rankings",
    "license": "CC BY 4.0",
    "credit": "OpenRouter",
-   "fetched_at": "2026-12-26T03:50:58+00:00",
+   "fetched_at": "2026-12-26T04:04:48+00:00",
    "as_of": "2026-12-25",
    "notes": "Calculated: each lab's prompt and completion tokens over 30 days, divided by all public OpenRouter tokens. Shares are minimums, because models outside a day's top 50 are only reported as \"other\". Covers OpenRouter traffic, not the whole market. Each provider counts tokens with its own tokenizer."
   },
@@ -12275,82 +12275,82 @@
    "url": "https://ramp.com/data/ai-index",
    "license": "No license published",
    "credit": "Ramp AI Index",
-   "fetched_at": "2026-12-26T03:50:59+00:00",
+   "fetched_at": "2026-12-26T04:04:49+00:00",
    "as_of": "2026-11-30",
    "notes": "Copyright Ramp Business Corporation. Share of U.S. businesses on Ramp with a payment to the lab in the month. Ramp customers only, not all businesses. A business can pay several labs. Ramp does not report Google, Meta or Alibaba in this table."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-26T03:50:54+00:00",
+   "last_attempt": "2026-12-26T04:04:44+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:54+00:00",
+   "last_success": "2026-12-26T04:04:44+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-26T03:50:54+00:00",
+   "last_attempt": "2026-12-26T04:04:44+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:54+00:00",
+   "last_success": "2026-12-26T04:04:44+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-26T03:50:54+00:00",
+   "last_attempt": "2026-12-26T04:04:45+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:54+00:00",
+   "last_success": "2026-12-26T04:04:45+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-26T03:50:54+00:00",
+   "last_attempt": "2026-12-26T04:04:45+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-26T03:50:54+00:00"
+   "last_success": "2026-12-26T04:04:45+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-26T03:50:55+00:00",
+   "last_attempt": "2026-12-26T04:04:45+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-26T03:50:55+00:00"
+   "last_success": "2026-12-26T04:04:45+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-26T03:50:55+00:00",
+   "last_attempt": "2026-12-26T04:04:46+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:55+00:00",
+   "last_success": "2026-12-26T04:04:46+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-26T03:50:55+00:00",
+   "last_attempt": "2026-12-26T04:04:46+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:55+00:00",
+   "last_success": "2026-12-26T04:04:46+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-26T03:50:57+00:00",
+   "last_attempt": "2026-12-26T04:04:47+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:57+00:00",
+   "last_success": "2026-12-26T04:04:47+00:00",
    "error": null
   },
   "openrouter": {
-   "last_attempt": "2026-12-26T03:50:58+00:00",
+   "last_attempt": "2026-12-26T04:04:48+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:58+00:00",
+   "last_success": "2026-12-26T04:04:48+00:00",
    "error": null
   },
   "epoch_compute": {
-   "last_attempt": "2026-12-26T03:50:54+00:00",
+   "last_attempt": "2026-12-26T04:04:45+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:54+00:00",
+   "last_success": "2026-12-26T04:04:45+00:00",
    "error": null
   },
   "epoch_hiring": {
-   "last_attempt": "2026-12-26T03:50:54+00:00",
+   "last_attempt": "2026-12-26T04:04:45+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:54+00:00",
+   "last_success": "2026-12-26T04:04:45+00:00",
    "error": null
   },
   "ramp": {
-   "last_attempt": "2026-12-26T03:50:58+00:00",
+   "last_attempt": "2026-12-26T04:04:48+00:00",
    "ok": true,
-   "last_success": "2026-12-26T03:50:58+00:00",
+   "last_success": "2026-12-26T04:04:48+00:00",
    "error": null
   }
  }
