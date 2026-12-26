@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Lab Monitor</title>
-<meta name="description" content="Performance, economic and adoption KPIs for eight AI labs, refreshed daily from open data.">
+<meta name="description" content="Performance, economic and adoption KPIs for eight AI labs, refreshed daily from public data.">
 <meta name="color-scheme" content="light dark">
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -62,6 +62,7 @@
     <div class="strip"><div><h4>Open job postings</h4><p>Calculated by adding up Epoch's counts for each type of work. Epoch tracks only Anthropic and OpenAI, and publishes counts seven days late.</p></div><div id="bar-hiring"></div></div>
 
     <h3 class="group">Adoption and output</h3>
+    <div class="strip"><div><h4>Businesses paying each lab</h4><p>Share of U.S. businesses on Ramp, a corporate card and bill payment service, that paid the lab in the month. Ramp customers only, and a business can pay several labs.</p></div><div id="bar-ramp"></div></div>
     <div class="strip"><div><h4>SDK downloads, last 7 days</h4><p>Official PyPI and npm packages combined.</p></div><div id="bar-sdk"></div></div>
     <div class="strip"><div><h4>Open-weight downloads, last 30 days</h4><p>All models under the lab's Hugging Face organizations, including research organizations.</p></div><div id="bar-hf"></div></div>
     <div class="strip"><div><h4>Share of OpenRouter tokens, last 30 days</h4><p>Calculated. OpenRouter traffic only, not the whole market. Shares are minimums: only each day's top 50 models are named.</p></div><div id="bar-tokens"></div></div>
