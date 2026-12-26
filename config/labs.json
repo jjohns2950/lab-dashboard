@@ -115,7 +115,7 @@
     },
     {
       "id": "alibaba",
-      "name": "Alibaba (Qwen)",
+      "name": "Alibaba",
       "epoch_orgs": ["Alibaba"],
       "arena_orgs": ["alibaba", "qwen"],
       "hf_orgs": ["Qwen", "Alibaba-NLP"],
