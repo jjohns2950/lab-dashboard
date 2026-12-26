@@ -20,9 +20,11 @@ LICENSE = "CC BY 4.0"
 CREDIT = "Epoch AI, Data on AI (epoch.ai/data)"
 
 # Epoch's own runs and the scores it collects from others use different columns, and different units for the error.
+# APEX-Agents: the "Standard Error" column copies the ± on Mercor's leaderboard, in points. It is read as a 95% margin (1.96
+# standard errors), because all of its values exceed the largest standard error that 240 independent tasks allow, sqrt(p(1-p)/240).
 BENCHMARKS = {
     "apex_agents": {"file": "apex_agents_external.csv", "label": "APEX-Agents (Pass@1)", "score": "Pass@1 score",
-                    "stderr": "Pass@1 Standard Error", "stderr_scale": 0.01, "model": "Name"},
+                    "stderr": "Pass@1 Standard Error", "stderr_scale": 0.01 / 1.96, "model": "Name"},
     "mirrorcode": {"file": "mirrorcode.csv", "label": "MirrorCode", "score": "mean_score",
                    "stderr": "stderr", "stderr_scale": 1, "model": "Model version"},
 }
@@ -132,7 +134,7 @@ def fetch_benchmarks(sess, cfg):
     return {
         "source": source_block(
             "Epoch AI Benchmarking Hub and Epoch Capabilities Index", BENCH_URL, LICENSE, CREDIT + "; APEX-Agents by Mercor", as_of,
-            "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's posterior draws."),
+            "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column); their published margins are read as 95% margins, which Mercor does not state. ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's posterior draws."),
         "eci": eci_rows,
         "benchmarks": bench,
         "lead": _lead_chances(zf, eci_rows),
