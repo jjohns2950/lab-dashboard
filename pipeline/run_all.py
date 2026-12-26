@@ -52,7 +52,10 @@ def validate(name, res, cfg):
     elif name == "arena":
         checks = [("arena labs", len(_labs(res["rows"])), n_labs - 2), ("arena models", res["total_models"], 50)]
     elif name == "sec":
-        checks = [(c["company"] + " " + k, len(c[k]["quarters"]), 4) for c in res["companies"] for k in ("revenue", "capex")]
+        checks = [(c["company"] + " " + k, len(c[k]["quarters"]), 4) for c in res["companies"] for k in ("revenue", "capex", "operating_cash_flow")]
+        checks += [(c["company"] + " capex and cash flow end on the same quarter",
+                    int(c["capex"]["quarters"][-1:] != [] and c["operating_cash_flow"]["quarters"][-1:] != []
+                        and c["capex"]["quarters"][-1]["end"] == c["operating_cash_flow"]["quarters"][-1]["end"]), 1) for c in res["companies"]]
     elif name == "prices":
         checks = [("prices found", sum(1 for r in res["rows"] if r.get("key")), n_labs - 2),
                   ("context lengths", sum(1 for r in res["rows"] if r.get("context_tokens")), n_labs - 2)]

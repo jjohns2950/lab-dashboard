@@ -364,6 +364,55 @@
     });
   }
 
+  /* ---------- capital expenditure as a share of operating cash flow ---------- */
+  function ratioChart(data) {
+    var node = document.getElementById("ratio-chart");
+    node.textContent = "";
+    var rows = data.sec.map(function (c) {
+      var t = (c.capex_ratio || {}).trailing_4q || [], last = t[t.length - 1] || null;
+      // show nothing rather than an older period if the latest four quarters have no valid ratio
+      var latest = c.capex.quarters[c.capex.quarters.length - 1];
+      if (last && latest && last.end !== latest.end) last = null;
+      var before = last && t.filter(function (q) { var d = (Date.parse(last.end) - Date.parse(q.end)) / 864e5; return d > 350 && d < 380; })[0];
+      return { c: c, now: last, before: before || null };
+    }).sort(function (a, b) { return (b.now ? b.now.value : -1) - (a.now ? a.now.value : -1); });
+    if (!rows.some(function (r) { return r.now; })) { h("p", "Not yet fetched.", node, "note"); return; }
+    var max = 1;
+    rows.forEach(function (r) { [r.now, r.before].forEach(function (q) { if (q) max = Math.max(max, q.value); }); });
+    max *= 1.04;
+    var whole = function (v) { return Math.round(v * 100) + "%"; }, bn = function (v) { return "$" + (v / 1e9).toFixed(1) + "B"; };
+    rows.forEach(function (r) {
+      var box = h("div", null, node, "ratio");
+      h("b", r.c.company, box);
+      var track = h("div", null, box, "track"), val = h("div", null, box, "val");
+      h("span", null, track, "full").style.left = 100 / max + "%";
+      if (!r.now) { val.textContent = "No ratio for the latest four quarters"; return; }
+      var bar = h("button", null, track, "bar");
+      bar.type = "button";
+      bar.style.width = r.now.value / max * 100 + "%";
+      bar.setAttribute("aria-label", r.c.company + ": " + whole(r.now.value) + " of operating cash flow" + (r.before ? ", " + whole(r.before.value) + " a year earlier" : ""));
+      if (r.before) h("span", null, track, "was").style.left = r.before.value / max * 100 + "%";
+      h("strong", whole(r.now.value), val);
+      if (r.before) h("span", " from " + whole(r.before.value), val);
+      bindTip(bar, function () {
+        var q = r.c.capex_ratio.quarters.filter(function (x) { return x.end === r.now.end; })[0];
+        var out = [{ value: fmt.pct(r.now.value), label: "calculated, four quarters to " + fmt.date(r.now.end) },
+                   { value: bn(r.now.capex), label: "capital expenditure" },
+                   { value: bn(r.now.operating_cash_flow), label: "operating cash flow" }];
+        if (r.before) out.push({ value: fmt.pct(r.before.value), label: "a year earlier" });
+        if (q) out.push({ value: fmt.pct(q.value), label: "latest quarter alone" });
+        return out;
+      }, r.c.company);
+    });
+    var foot = h("div", null, node, "ratio");
+    h("span", null, foot);
+    var axis = h("div", null, foot, "axis");
+    h("span", "100%", axis).style.left = 100 / max + "%";
+    var ends = rows.filter(function (r) { return r.now; }).map(function (r) { return r.now.end; }).sort();
+    h("p", "The orange mark is a year earlier; the dashed line is 100%. Four quarters to " + fmt.date(ends[0]) +
+      (ends[ends.length - 1] !== ends[0] ? " (" + rows.filter(function (r) { return r.now && r.now.end !== ends[0]; }).map(function (r) { return r.c.company + ": " + fmt.date(r.now.end); }).join(", ") + ")" : "") + ".", node, "note");
+  }
+
   /* ---------- SEC small multiples ---------- */
   function secChart(data) {
     var node = document.getElementById("sec-chart");
@@ -400,9 +449,11 @@
     var tbl = document.getElementById("sec-table");
     tbl.textContent = "";
     var hr = h("tr", null, h("thead", null, tbl));
-    ["Company", "Quarter ending", "Revenue", "Capex", "Capex method", "SEC tag (capex)"].forEach(function (c) { h("th", c, hr); });
+    ["Company", "Quarter ending", "Revenue", "Capex", "Capex method", "Operating cash flow", "Cash flow method", "Capex share of cash flow (calculated)", "Four-quarter share (calculated)", "SEC tag (capex)"].forEach(function (c) { h("th", c, hr); });
     var tb = h("tbody", null, tbl);
     data.sec.forEach(function (c) {
+      var byEnd = function (qs) { var m = {}; (qs || []).forEach(function (q) { m[q.end] = q; }); return m; };
+      var ratio = c.capex_ratio || {}, cash = byEnd((c.operating_cash_flow || {}).quarters), one = byEnd(ratio.quarters), four = byEnd(ratio.trailing_4q);
       var rev = {};
       c.revenue.quarters.forEach(function (q) { rev[q.end] = q; });
       c.capex.quarters.slice().reverse().forEach(function (q) {
@@ -412,6 +463,11 @@
         h("td", rev[q.end] ? "$" + (rev[q.end].value / 1e9).toFixed(1) + "B" : "–", tr);
         h("td", "$" + (q.value / 1e9).toFixed(1) + "B", tr);
         h("td", q.method, tr);
+        var o = cash[q.end];
+        h("td", o ? "$" + (o.value / 1e9).toFixed(1) + "B" : "–", tr);
+        h("td", o ? o.method : "–", tr);
+        h("td", fmt.pct((one[q.end] || {}).value), tr);
+        h("td", fmt.pct((four[q.end] || {}).value), tr);
         h("td", c.capex.tag || "–", tr);
       });
     });
@@ -430,7 +486,7 @@
     huggingface: "Open-weight downloads",
     openrouter: "Share of OpenRouter tokens",
     ramp: "Businesses paying each lab",
-    sec: "Capital expenditure"
+    sec: "Capital expenditure, share of operating cash flow"
   };
 
   function sources(data) {
@@ -476,11 +532,12 @@
     scorecard(data);
     eciChart(data);
     strips(data);
+    ratioChart(data);
     secChart(data);
     sources(data);
     document.getElementById("foot").textContent =
       "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0); Ramp AI Index (ramp.com, © Ramp Business Corporation). " +
-      "Typeface: Archivo (SIL Open Font License). Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts, open-posting totals and single-quarter SEC values are calculated. " +
+      "Typeface: Archivo (SIL Open Font License). Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts, open-posting totals, single-quarter SEC values and capital expenditure as a share of operating cash flow are calculated. " +
       "Company figures from Epoch are compiled from media reports and are not audited.";
   }
 
