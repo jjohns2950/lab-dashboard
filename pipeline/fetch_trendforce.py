@@ -20,6 +20,7 @@ ITEMS = [
     ("Module Spot Price", "DDR5 RDIMM 32GB 4800/5600", "DDR5 32GB server module", "spot"),
     ("GDDR Spot Price", "GDDR6 8Gb", "GDDR6 8Gb graphics chip", "spot"),
 ]
+GB = {"DDR5 32GB server module": 32}  # capacity, for the items the site also shows as a price per GB
 _TAG = re.compile(r"<[^>]+>")
 
 
@@ -65,7 +66,7 @@ def fetch(sess, cfg):
         history = {p["date"]: p["value"] for p in saved.get((name, kind), [])}
         history[date] = value
         items.append({
-            "name": name, "type": kind, "item": item, "date": date, "value": value,
+            "name": name, "type": kind, "item": item, "gb": GB.get(name), "date": date, "value": value,
             "low": num(row["Session Low"]), "high": num(row["Session High"]),
             "period": full[len(title) + 2:-1] if full != title else None,
             "history": [{"date": d, "value": history[d]} for d in sorted(history)],

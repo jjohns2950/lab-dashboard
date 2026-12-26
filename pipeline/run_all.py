@@ -8,7 +8,7 @@ import json
 import sys
 import traceback
 
-from . import (build, fetch_arena, fetch_downloads, fetch_epoch, fetch_gpu_prices, fetch_hf, fetch_memory_index, fetch_openrouter,
+from . import (build, fetch_arena, fetch_downloads, fetch_epoch, fetch_gpu_prices, fetch_hf, fetch_openrouter,
                fetch_prices, fetch_ramp, fetch_sec, fetch_trendforce)
 from .common import SOURCES_DIR, load_config, now_iso, redact, session, today, write_json
 
@@ -27,7 +27,6 @@ FETCHERS = {
     "ramp": fetch_ramp.fetch,
     "gpu_prices": fetch_gpu_prices.fetch,
     "trendforce": fetch_trendforce.fetch,
-    "memory_index": fetch_memory_index.fetch,
 }
 
 
@@ -99,9 +98,6 @@ def validate(name, res, cfg):
         limit = {"spot": 45, "contract": 100}  # days; some spot tables and all contract tables update slowly
         checks = [("averages inside their range", sum(1 for i in res["items"] if 0 < i["low"] <= i["value"] <= i["high"]), len(res["items"])),
                   ("prices recent enough", sum(1 for i in res["items"] if (today() - dt.date.fromisoformat(i["date"])).days <= limit[i["type"]]), len(res["items"]))]
-    elif name == "memory_index":
-        checks = [("months", len(res["months"]), 24), ("positive values", sum(1 for m in res["months"] if m["value"] > 0), len(res["months"])),
-                  ("last month ended at most 75 days ago", int((today() - dt.date.fromisoformat(res["source"]["as_of"])).days <= 75), 1)]
     bad = [f"{label}: {got} < {need}" for label, got, need in checks if (got or 0) < need]
     if bad:
         raise ValueError("validation failed: " + "; ".join(bad))
