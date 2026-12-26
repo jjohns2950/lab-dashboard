@@ -18,9 +18,12 @@ HIRING_PAGE = "https://epoch.ai/data/frontier-lab-hiring"
 LICENSE = "CC BY 4.0"
 CREDIT = "Epoch AI, Data on AI (epoch.ai/data)"
 
+# Epoch's own runs and the scores it collects from others use different columns, and different units for the error.
 BENCHMARKS = {
-    "gpqa_diamond": ("gpqa_diamond.csv", "GPQA Diamond"),
-    "frontiermath": ("frontiermath_tier_4_v2.csv", "FrontierMath Tier 4 (v2)"),
+    "apex_agents": {"file": "apex_agents_external.csv", "label": "APEX-Agents (Pass@1)", "score": "Pass@1 score",
+                    "stderr": "Pass@1 Standard Error", "stderr_scale": 0.01, "model": "Name"},
+    "frontiermath": {"file": "frontiermath_tier_4_v2.csv", "label": "FrontierMath Tier 4 (v2)", "score": "mean_score",
+                     "stderr": "stderr", "stderr_scale": 1, "model": "Model version"},
 }
 
 
@@ -68,27 +71,28 @@ def fetch_benchmarks(sess, cfg):
         })
 
     bench = {}
-    for key, (fname, label) in BENCHMARKS.items():
+    for key, b in BENCHMARKS.items():
         out = []
-        for r in _rows(zf, fname):
+        for r in _rows(zf, b["file"]):
             lab = match_lab(r.get("Organization"), labs, "epoch_orgs")
-            score = _num(r.get("mean_score"))
+            score = _num(r.get(b["score"]))
             # "fallback" runs let another model answer filtered questions, so they are not the lab's own score
             if not lab or score is None or "fallback" in (r.get("Model version") or "").lower():
                 continue
+            stderr = _num(r.get(b["stderr"]))
             out.append({
                 "lab": lab,
-                "model": r.get("Model version"),
+                "model": (r.get(b["model"]) or r.get("Model version") or "").split(" [")[0],
                 "score": score,
-                "stderr": _num(r.get("stderr")),
+                "stderr": None if stderr is None else stderr * b["stderr_scale"],
                 "release_date": r.get("Release date"),
             })
-        bench[key] = {"label": label, "file": fname, "rows": out}
+        bench[key] = {"label": b["label"], "file": b["file"], "rows": out}
 
     return {
         "source": source_block(
-            "Epoch AI Benchmarking Hub and Epoch Capabilities Index", BENCH_URL, LICENSE, CREDIT, as_of,
-            "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."),
+            "Epoch AI Benchmarking Hub and Epoch Capabilities Index", BENCH_URL, LICENSE, CREDIT + "; APEX-Agents by Mercor", as_of,
+            "FrontierMath scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's confidence interval."),
         "eci": eci_rows,
         "benchmarks": bench,
     }

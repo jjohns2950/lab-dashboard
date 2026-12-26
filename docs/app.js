@@ -324,7 +324,7 @@
     var cols = [
       ["ECI", function (l) { return l.eci; }, fmt.eci],
       ["Arena", function (l) { return l.arena; }, function (v) { return Math.round(v); }],
-      ["GPQA Diamond", function (l) { return l.gpqa_diamond; }, fmt.pct],
+      ["APEX-Agents", function (l) { return l.apex_agents; }, fmt.pct],
       ["FrontierMath T4", function (l) { return l.frontiermath; }, fmt.pct],
       ["Max input, tokens", function (l) { return l.context; }, fmt.tok],
       ["Releases, 12 mo", function (l) { return l.releases_12m; }, fmt.int],
@@ -354,6 +354,7 @@
         var t = [v.model, v.date ? fmt.date(v.date) : null].filter(Boolean).join(" · ");
         if (v.window) t = "Calculated · in the daily top 50 on " + v.days + " of " + v.window + " days";
         if (v.method === "estimate") t = "Epoch estimate, 90% range " + fmt.mil(v.range[0]) + "–" + fmt.mil(v.range[1]) + " · " + t;
+        if (v.stderr && l.apex_agents === v) t = "Standard error " + (v.stderr * 100).toFixed(1) + " points · " + t;
         if (v.rank) t = "Rank " + v.rank + " · " + t;
         if (v.kind) t = v.kind + " · " + t;
         if (v.type) t = v.type + " · " + t;
@@ -418,7 +419,7 @@
 
   /* ---------- sources, status, meta ---------- */
   var SOURCE_NAMES = {
-    epoch_benchmarks: "Capabilities index, GPQA Diamond, FrontierMath",
+    epoch_benchmarks: "Capabilities index, APEX-Agents, FrontierMath",
     arena: "Arena rating",
     epoch_models: "Notable releases",
     epoch_companies: "Valuation, revenue, equity raised",
@@ -477,7 +478,7 @@
     secChart(data);
     sources(data);
     document.getElementById("foot").textContent =
-      "Data credits: Epoch AI (CC BY 4.0); Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0). " +
+      "Data credits: Epoch AI (CC BY 4.0), including APEX-Agents scores by Mercor; Arena (CC BY 4.0); LiteLLM (MIT); U.S. SEC EDGAR; pypistats.org; npm, Inc.; Hugging Face; OpenRouter (openrouter.ai, CC BY 4.0). " +
       "Typeface: Archivo (SIL Open Font License). Changes made to the source data: the best value per lab is selected, and download totals, token shares, release counts, open-posting totals and single-quarter SEC values are calculated. " +
       "Company figures from Epoch are compiled from media reports and are not audited.";
   }
@@ -499,7 +500,8 @@
       missingText: "not yet fetched", source: "arena"
     });
     var pctTip = function (l, v) { return [{ value: fmt.pct(v.value), label: l.name, color: color(l.id) }, { value: v.model, label: "released " + fmt.date(v.date) }]; };
-    stripChart("bar-gpqa", L, function (l) { return l.gpqa_diamond; }, { title: "GPQA Diamond", label: function (v) { return fmt.pct(v.value); }, tip: pctTip, source: "epoch_benchmarks" });
+    stripChart("bar-apex", L, function (l) { return l.apex_agents; }, { title: "APEX-Agents, tasks passed", label: function (v) { return fmt.pct(v.value); }, missingText: "not yet fetched", source: "epoch_benchmarks",
+      tip: function (l, v) { var rows = pctTip(l, v); if (v.stderr) rows.splice(1, 0, { value: "± " + (v.stderr * 100).toFixed(1), label: "points, standard error" }); return rows; } });
     stripChart("bar-fm", L, function (l) { return l.frontiermath; }, { title: "FrontierMath", label: function (v) { return fmt.pct(v.value); }, tip: pctTip, source: "epoch_benchmarks" });
     stripChart("bar-context", L, function (l) { return l.context; }, {
       title: "Maximum input tokens", label: function (v) { return fmt.tok(v.value); }, source: "prices",

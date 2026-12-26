@@ -51,7 +51,7 @@ def build_table(cfg, src):
             labs[lab]["eci"] = {"value": r["eci"], "model": r["model"], "ci": [r["ci_low"], r["ci_high"]], "date": r["date"]}
         for key, b in bench["benchmarks"].items():
             for lab, r in _best(b["rows"], "score", "release_date").items():
-                labs[lab][key] = {"value": r["score"], "model": r["model"], "date": r["release_date"]}
+                labs[lab][key] = {"value": r["score"], "model": r["model"], "date": r["release_date"], "stderr": r["stderr"]}
 
     arena = src.get("arena")
     if arena:
@@ -126,7 +126,7 @@ def build_table(cfg, src):
 HISTORY_KPIS = {
     "eci": lambda l: l.get("eci", {}).get("value"),
     "arena": lambda l: l.get("arena", {}).get("value"),
-    "gpqa_diamond": lambda l: l.get("gpqa_diamond", {}).get("value"),
+    "apex_agents": lambda l: l.get("apex_agents", {}).get("value"),
     "frontiermath_t4": lambda l: l.get("frontiermath", {}).get("value"),
     "releases_12m": lambda l: l.get("releases_12m", {}).get("value"),
     "price_input": lambda l: l.get("price", {}).get("input"),
