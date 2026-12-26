@@ -70,7 +70,7 @@
     { id: "apex", group: "Capability", name: "APEX-Agents", unit: "tasks passed on one attempt", fmt: pct, max: 1, zero: true, src: "epoch_benchmarks",
       about: "Multi-step banking, consulting and law tasks. Mercor's scores, collected by Epoch and graded by a language model. Lines show a 90% interval, calculated from the published standard error.",
       get: function (l) { var a = l.apex_agents; return a && { v: a.value, lo: margin(a, -1), hi: margin(a, 1), date: a.date, model: a.model }; } },
-    { id: "mirrorcode", group: "Capability", name: "MirrorCode", unit: "Epoch's score", fmt: pct, max: 1, zero: true, src: "epoch_benchmarks",
+    { id: "mirrorcode", group: "Capability", name: "MirrorCode", unit: "attempts that pass every test", fmt: pct, max: 1, zero: true, src: "epoch_benchmarks",
       about: "Rebuilds whole programs without seeing the source code; Epoch's own runs. Lines show a 90% interval, calculated from the published standard error.",
       get: function (l) { var a = l.mirrorcode; return a && { v: a.value, lo: margin(a, -1), hi: margin(a, 1), date: a.date, model: a.model }; } },
     { id: "releases", group: "Capability", name: "Notable releases, 12 months", unit: "models", fmt: whole, zero: true, src: "epoch_models",
@@ -89,7 +89,7 @@
     { id: "input", group: "Money and product", name: "Flagship maximum input", unit: "tokens per request", fmt: function (v) { return v >= 1e6 ? (v / 1e6).toFixed(2) + "M" : Math.round(v / 1e3) + "K"; }, zero: true, src: "prices",
       about: "A specification, not a result: seven of eight labs sit near 1M.", get: function (l) { return l.context && { v: l.context.value, model: l.context.model.replace(/^.*\//, "") }; } },
     { id: "compute", group: "Money and product", name: "AI compute in use", unit: "H100 equivalents, end of 2025", fmt: num, zero: true, src: "epoch_compute", none: "no estimate",
-      about: "Epoch's estimates, not disclosures. Lines show the 90% range; the upright tick is a year earlier.",
+      about: "Epoch's estimates, not disclosures, in H100 equivalents: the number of Nvidia H100 chips that would do the same work. Lines show the 90% range; the upright tick is a year earlier.",
       get: function (l) { var c = l.compute; return c && { v: c.value, lo: c.range[0], hi: c.range[1], date: c.date, was: c.previous, wasDate: c.previous_date, est: true }; } },
     { id: "roles", group: "Money and product", name: "Open job postings", unit: "postings, calculated", fmt: whole, zero: true, src: "epoch_hiring", none: "not tracked",
       about: "Epoch tracks two of the eight labs and publishes counts seven days late.", get: function (l) { return l.open_roles && { v: l.open_roles.value, date: l.open_roles.date }; } },
@@ -340,15 +340,16 @@
 
   /* ---------- views ---------- */
   function overview() {
+    h("p", "The large number is each lab's best score on the Epoch Capabilities Index, which combines results from many AI benchmarks. Higher is better. It is not a percentage: for scale, Claude 3.5 Sonnet (June 2024) is set at 130 and GPT-5 (August 2025) at 150.", view, "intro");
     var g = h("section", null, view, "tiles"), t0 = T("2025-01-01"), t1 = T(D.generated_at), W = 300, H = 52, lo = 118, hi = 180;
     var pth = function (p) { return p.map(function (q, i) { return (i ? "L" : "M") + ((q[0] - t0) / (t1 - t0) * W).toFixed(1) + "," + Math.max(1, Math.min(H, (hi - q[1]) / (hi - lo) * H)).toFixed(1); }).join(""); };
     var front = stepPts(frontier, t0, t1, "v");
     labs.forEach(function (l) {
       var a = link(null, "#lab-" + l.id, g, "tile"), e = l.eci; a.style.background = fill(l.id);
-      h("h2", short(l), a); h("div", e ? whole(e.value) : "–", a, "big");
+      h("h2", short(l), a); var sc = h("div", null, a, "score"); h("div", e ? whole(e.value) : "–", sc, "big"); h("span", "Capability score", sc);
       var dl = h("dl", null, a);
       TILE_ROWS.forEach(function (id) {
-        var m = M[id], x = m.get(l); h("dt", { behind: x && x.text ? "Capability" : "Behind", revenue: "Revenue", price: "Output price" }[id] || m.name, dl).textContent += x && old(x.date) && m.src !== "epoch_benchmarks" ? ", " + monthYear(x.date) : "";
+        var m = M[id], x = m.get(l); h("dt", { behind: x && x.text ? "Position" : "Time behind", revenue: "Yearly revenue", price: "Price, 1M tokens" }[id] || m.name, dl).textContent += x && old(x.date) && m.src !== "epoch_benchmarks" ? ", " + monthYear(x.date) : "";
         h("dd", x ? show(m, x) : "n/a", dl);
       });
       h("p", e ? e.model + (e.access === "Limited access" ? " (limited access)" : "") + ", 90% range " + whole(e.ci[0]) + "–" + whole(e.ci[1]) : "No score yet", a);
@@ -362,14 +363,14 @@
     h("p", finding(M.eci) + " The chart shows how long ago any lab first reached the same score.", a, "sub");
     var c = h("div", null, a, "chart"); c.style.marginTop = "14px"; chart(function () { barChart(c, M.behind, false, 32); });
     h("p", "Months, calculated from Epoch's index; lines carry through its 90% interval. Labs can tie because the top score moves in steps.", a, "note");
-    h("h2", "Latest models scored", b);
+    h("h2", "Latest models and their scores", b);
     var ul = h("ul", null, b, "feed"), cut = t1 - 30 * DAY, bests = {}; labs.forEach(function (l) { best(l.id).forEach(function (s) { bests[l.id + s.model] = 1; }); });
     var fr = {}; frontier.forEach(function (f) { fr[f.lab + f.model] = 1; });
     D.eci_series.filter(function (r) { return T(r.date) >= cut; }).sort(function (x, y) { return x.date < y.date ? 1 : x.date > y.date ? -1 : y.eci - x.eci; }).slice(0, 7).forEach(function (r) {
       var li = h("li", null, ul), k = r.lab + r.model; h("time", day(r.date, { month: "short", day: "numeric" }), li);
       var s = h("span", null, li); h("span", null, s, "sw").style.background = ink(r.lab); link(r.model, "#lab-" + r.lab, s); h("span", fr[k] ? " new top score" : bests[k] ? " its lab's best" : "", s, "dim"); h("b", one(r.eci), li);
     });
-    h("p", "Click a tile for that lab's page. The large number is the lab's best Epoch Capabilities Index score. The shaded wedge is the gap to the best score by any lab since January 2025. Revenue is annualized, reported and not audited; n/a means the lab is part of a larger company. " + TILE_ROWS.map(function (id) { return M[id].src; }).concat("epoch_benchmarks").filter(function (k, i, a) { return a.indexOf(k) === i; }).map(source).join(" "), p, "note");
+    h("p", "Click a tile for that lab's page. The 90% range is where Epoch's model puts the score with 90% probability. Time behind is how long ago any lab first matched the score. The line is the lab's best score since January 2025, and the shaded wedge is the gap to the best score by any lab. Revenue is annualized, reported and not audited; n/a means the lab is part of a larger company. Price is US$ per million output tokens for the lab's flagship model. " + TILE_ROWS.map(function (id) { return M[id].src; }).concat("epoch_benchmarks").filter(function (k, i, a) { return a.indexOf(k) === i; }).map(source).join(" "), p, "note");
   }
 
   var pickedRace = ["openai", "anthropic", "google"], since = "2025-01-01";
@@ -390,7 +391,7 @@
     var close = [], es = rows(M.eci);
     es.forEach(function (r, i) { es.slice(i + 1).forEach(function (q) { var pr = chance(r.lab.id, q.lab.id); if (pr != null && pr < 0.95) close.push([r, q, pr]); }); });
     if (close.length) {
-      h("h3", "Pairs too close to call", b).style.marginTop = "18px"; var ul = h("ul", null, b, "feed");
+      h("h3", "Too close to call: chance of being ahead", b).style.marginTop = "18px"; var ul = h("ul", null, b, "feed");
       close.forEach(function (z) { var li = h("li", null, ul); li.style.gridTemplateColumns = "minmax(0,1fr) auto"; h("span", short(z[0].lab) + " ahead of " + short(z[1].lab), li); h("b", prob(z[2]), li); });
     }
     if (BEATS) h("p", "Chances are calculated from Epoch's " + D.lead.draws + " joint draws of every model's score: the share of draws in which one lab's best model, whichever model that is, beats the other lab's. Two intervals can overlap while the order is still clear, because errors are shared between models. Every other pair is above 95%. " + source("epoch_benchmarks"), b, "note");
@@ -413,13 +414,13 @@
     s2.onchange = function () { against = s2.value; route(); };
     var other = against && against !== m.id ? M[against] : null;
     if (m.log && !other) seg(ctl, "Scale", [[false, "Linear"], [true, "Log"]], !!useLog[m.id], function (v) { useLog[m.id] = v; route(); });
-    if (!other) h("p", finding(m), main, "finding");
+    if (!other) { h("p", finding(m), main, "finding"); h("p", m.unit.charAt(0).toUpperCase() + m.unit.slice(1) + (useLog[m.id] ? " (log scale: each gridline is a multiple of the last)" : ""), main, "unit"); }
     var c = h("div", null, main, "chart"), n = h("p", "", main, "note"); c.style.marginTop = "16px";
     if (other) chart(function () { n.textContent = scatter(c, other, m) + " " + source(m.src) + " " + source(other.src); });
     else {
       chart(function () { barChart(c, m, !!useLog[m.id]); });
       var miss = labs.filter(function (l) { var x = m.get(l); return !x || x.v == null; }).map(short);
-      n.textContent = "Unit: " + m.unit + (useLog[m.id] ? ", log scale, where each gridline is a multiple of the last" : "") + ". " + (miss.length ? "Not shown: " + list(miss) + " (" + (m.none || "no data") + "). " : "") + source(m.src);
+      n.textContent = (miss.length ? "Not shown: " + list(miss) + " (" + (m.none || "no data") + "). " : "") + source(m.src);
     }
   }
 
@@ -439,7 +440,7 @@
     var c = h("div", null, a, "chart"); c.style.marginTop = "10px"; chart(function () { raceChart(c, o ? [l.id, o.id] : [l.id], "2025-01-01", 320); });
     h("p", (o ? "" : "Shading is the 90% interval of the lab's best model. ") + "The gray band is the best score by any lab; gray dots are other labs' models.", a, "note");
     var mine = D.eci_series.filter(function (r) { return r.lab === l.id; }).sort(function (x, y) { return x.date < y.date ? 1 : -1; }).slice(0, 6);
-    h("h3", "Latest scored models", a).style.marginTop = "22px";
+    h("h3", "Latest models and their scores", a).style.marginTop = "22px";
     var ul = h("ul", null, a, "feed");
     mine.forEach(function (r) { var li = h("li", null, ul); li.style.gridTemplateColumns = "96px minmax(0,1fr) auto"; h("time", date(r.date), li); h("span", r.model, li); h("b", one(r.eci), li); });
     h("h3", o ? short(l) + " and " + short(o) : "Where it stands on every measure", b);
@@ -448,7 +449,7 @@
     var tb = h("tbody", null, t);
     MEASURES.forEach(function (m) {
       var x = m.get(l), y = o && m.get(o); if (o && !x && !y) return;
-      var tr = h("tr", null, tb); link(m.name, "#compare-" + m.id, h("td", null, tr));
+      var tr = h("tr", null, tb); var nm = h("td", null, tr); link(m.name, "#compare-" + m.id, nm); h("span", m.unit, nm, "u");
       var td = h("td", x ? show(m, x) : m.none || "–", tr, x ? "" : "dim");
       if (x && x.date && old(x.date)) h("span", " " + monthYear(x.date), td, "dim");
       if (x && x.url) { td.textContent = ""; link(m.fmt(x.v), x.url, td).rel = "noopener"; if (old(x.date)) h("span", " " + monthYear(x.date), td, "dim"); }
@@ -515,7 +516,7 @@
     var btn = h("button", "Download CSV", top, "btn"); btn.type = "button";
     h("p", "Click a heading to sort, a lab for its page. Hover a figure for its model and date.", p, "sub");
     var t = h("table", null, h("div", null, p, "scroll"), "nums"), hr = h("tr", null, h("thead", null, t)); h("th", "Lab", hr); t.style.marginTop = "10px";
-    MEASURES.forEach(function (m) { var th = h("th", null, hr), b = h("button", m.name, th); b.type = "button"; if (sort.id === m.id) th.setAttribute("aria-sort", sort.up ? "ascending" : "descending"); b.onclick = function () { sort = { id: m.id, up: sort.id === m.id ? !sort.up : !!m.low }; route(); }; });
+    MEASURES.forEach(function (m) { var th = h("th", null, hr), b = h("button", m.name, th); b.type = "button"; h("span", m.unit, th, "u"); if (sort.id === m.id) th.setAttribute("aria-sort", sort.up ? "ascending" : "descending"); b.onclick = function () { sort = { id: m.id, up: sort.id === m.id ? !sort.up : !!m.low }; route(); }; });
     var tb = h("tbody", null, t), v = function (l) { var x = M[sort.id].get(l); return x ? x.v : null; };
     labs.slice().sort(function (a, b) { var x = v(a), y = v(b); return x == null ? 1 : y == null ? -1 : sort.up ? x - y : y - x; }).forEach(function (l) {
       var tr = h("tr", null, tb), td = h("td", null, tr); h("span", null, td, "sw").style.background = ink(l.id); link(short(l), "#lab-" + l.id, td);
