@@ -133,6 +133,7 @@ th button { border: 0; background: none; padding: 4px 0; font-weight: 600; curso
 th[aria-sort] button { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .nums td { white-space: nowrap; }
 .nums td, .nums th { padding: 8px 6px; font-size: 13px; }
+.nums:not(.wide) td .u { white-space: nowrap; }
 .nums th { vertical-align: top; }
 .nums th button { padding: 0 0 8px; }
 .nums td:first-child, .nums th:first-child { position: sticky; left: 0; background: var(--bg); font-weight: 700; }
