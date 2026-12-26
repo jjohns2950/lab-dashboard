@@ -119,6 +119,7 @@ th[aria-sort] button { color: var(--ink); text-decoration: underline; text-under
 .nums td { white-space: nowrap; }
 .nums td, .nums th { padding: 8px 6px; font-size: 13px; }
 .nums td:first-child, .nums th:first-child { position: sticky; left: 0; background: var(--bg); font-weight: 700; }
+th.grp { padding: 22px 8px 6px; font-size: 16px; font-weight: 800; color: var(--ink); }
 .dim { color: var(--ink-2); }
 .words td, .words th { text-align: left; vertical-align: top; }
 .words { min-width: 760px; }

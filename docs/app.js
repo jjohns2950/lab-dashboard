@@ -446,9 +446,10 @@
     h("h3", o ? short(l) + " and " + short(o) : "Where it stands on every measure", b);
     var t = h("table", null, h("div", null, b, "scroll")), hr = h("tr", null, h("thead", null, t)); t.style.marginTop = "10px";
     ["Measure", short(l), o ? short(o) : "Rank", ""].slice(0, 3).forEach(function (x) { h("th", x, hr); });
-    var tb = h("tbody", null, t);
+    var tb, grp;
     MEASURES.forEach(function (m) {
       var x = m.get(l), y = o && m.get(o); if (o && !x && !y) return;
+      if (m.group !== grp) { grp = m.group; tb = h("tbody", null, t); var gh = h("th", grp, h("tr", null, tb), "grp"); gh.colSpan = 3; gh.scope = "rowgroup"; }
       var tr = h("tr", null, tb); var nm = h("td", null, tr); link(m.name, "#compare-" + m.id, nm); h("span", m.unit, nm, "u");
       var td = h("td", x ? show(m, x) : m.none || "–", tr, x ? "" : "dim");
       if (x && x.date && old(x.date)) h("span", " " + monthYear(x.date), td, "dim");
