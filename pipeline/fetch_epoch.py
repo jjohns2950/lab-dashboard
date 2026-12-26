@@ -24,6 +24,8 @@ BENCHMARKS = {
                     "stderr": "Pass@1 Standard Error", "stderr_scale": 0.01, "model": "Name"},
     "frontiermath": {"file": "frontiermath_tier_4_v2.csv", "label": "FrontierMath Tier 4 (v2)", "score": "mean_score",
                      "stderr": "stderr", "stderr_scale": 1, "model": "Model version"},
+    "mirrorcode": {"file": "mirrorcode.csv", "label": "MirrorCode", "score": "mean_score",
+                   "stderr": "stderr", "stderr_scale": 1, "model": "Model version"},
 }
 
 
@@ -68,6 +70,7 @@ def fetch_benchmarks(sess, cfg):
             "ci_low": _num(r.get("eci_ci_low")),
             "ci_high": _num(r.get("eci_ci_high")),
             "date": r.get("date"),
+            "access": r.get("Model accessibility") or None,
         })
 
     bench = {}
@@ -92,7 +95,7 @@ def fetch_benchmarks(sess, cfg):
     return {
         "source": source_block(
             "Epoch AI Benchmarking Hub and Epoch Capabilities Index", BENCH_URL, LICENSE, CREDIT + "; APEX-Agents by Mercor", as_of,
-            "FrontierMath scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's confidence interval."),
+            "FrontierMath and MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval."),
         "eci": eci_rows,
         "benchmarks": bench,
     }

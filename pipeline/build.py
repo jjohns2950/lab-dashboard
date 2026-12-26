@@ -48,7 +48,8 @@ def build_table(cfg, src):
     bench = src.get("epoch_benchmarks")
     if bench:
         for lab, r in _best(bench["eci"], "eci", "date").items():
-            labs[lab]["eci"] = {"value": r["eci"], "model": r["model"], "ci": [r["ci_low"], r["ci_high"]], "date": r["date"]}
+            labs[lab]["eci"] = {"value": r["eci"], "model": r["model"], "ci": [r["ci_low"], r["ci_high"]], "date": r["date"],
+                                "access": r.get("access")}
         for key, b in bench["benchmarks"].items():
             for lab, r in _best(b["rows"], "score", "release_date").items():
                 labs[lab][key] = {"value": r["score"], "model": r["model"], "date": r["release_date"], "stderr": r["stderr"]}
@@ -137,6 +138,7 @@ HISTORY_KPIS = {
     "arena": lambda l: l.get("arena", {}).get("value"),
     "apex_agents": lambda l: l.get("apex_agents", {}).get("value"),
     "frontiermath_t4": lambda l: l.get("frontiermath", {}).get("value"),
+    "mirrorcode": lambda l: l.get("mirrorcode", {}).get("value"),
     "releases_12m": lambda l: l.get("releases_12m", {}).get("value"),
     "price_input": lambda l: l.get("price", {}).get("input"),
     "price_output": lambda l: l.get("price", {}).get("output"),
