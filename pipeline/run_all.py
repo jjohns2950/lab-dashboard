@@ -8,7 +8,7 @@ import json
 import sys
 import traceback
 
-from . import build, fetch_arena, fetch_downloads, fetch_epoch, fetch_hf, fetch_openrouter, fetch_prices, fetch_sec
+from . import build, fetch_arena, fetch_downloads, fetch_epoch, fetch_hf, fetch_openrouter, fetch_prices, fetch_ramp, fetch_sec
 from .common import SOURCES_DIR, load_config, now_iso, redact, session, today, write_json
 
 FETCHERS = {
@@ -23,6 +23,7 @@ FETCHERS = {
     "downloads": fetch_downloads.fetch,
     "huggingface": fetch_hf.fetch,
     "openrouter": fetch_openrouter.fetch,
+    "ramp": fetch_ramp.fetch,
 }
 
 
@@ -66,6 +67,12 @@ def validate(name, res, cfg):
                   ("daily shares sum to 1", int(abs(lo - 1) < 0.001 and abs(hi - 1) < 0.001), 1),
                   ("last day is at most 3 days old", int(age <= 3), 1),
                   ("token share labs", sum(1 for r in res["rows"] if r["share"]), 5)]
+    elif name == "ramp":
+        age = (today() - dt.date.fromisoformat(res["source"]["as_of"])).days
+        found = [r["share_pct"] for r in res["rows"] if r["share_pct"] is not None]
+        checks = [("Ramp labs", len(found), sum(1 for lab in cfg["labs"] if lab["ramp_vendor"])),
+                  ("shares between 0% and 100%", sum(1 for v in found if 0 <= v <= 100), len(found)),
+                  ("last month ended at most 75 days ago", int(age <= 75), 1)]
     bad = [f"{label}: {got} < {need}" for label, got, need in checks if (got or 0) < need]
     if bad:
         raise ValueError("validation failed: " + "; ".join(bad))
