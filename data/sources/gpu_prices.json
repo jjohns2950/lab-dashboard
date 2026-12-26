@@ -4,7 +4,7 @@
   "url": "https://getdeploying.com/dataset/gpu-prices",
   "license": "CC BY 4.0",
   "credit": "GetDeploying",
-  "fetched_at": "2026-12-26T04:35:23+00:00",
+  "fetched_at": "2026-12-26T08:45:21+00:00",
   "as_of": "2026-12-21",
   "notes": "Advertised prices per GPU per hour, not confirmed as available. Median of the providers' medians, by week starting Monday; the latest week can still change. Weeks and terms with fewer than 5 providers are left out."
  },

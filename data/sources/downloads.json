@@ -4,8 +4,8 @@
   "url": "https://pypistats.org/",
   "license": "Free public data; no license published",
   "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-  "fetched_at": "2026-12-26T04:35:21+00:00",
-  "as_of": "2026-12-24",
+  "fetched_at": "2026-12-26T08:45:17+00:00",
+  "as_of": "2026-12-25",
   "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
  },
  "rows": [
@@ -15,10 +15,10 @@
     "openai": 93811004
    },
    "npm": {
-    "openai": 64076056
+    "openai": 61309452
    },
    "pypi_week": 93811004,
-   "npm_week": 64076056
+   "npm_week": 61309452
   },
   {
    "lab": "anthropic",
@@ -26,10 +26,10 @@
     "anthropic": 50026301
    },
    "npm": {
-    "@anthropic-ai/sdk": 83147152
+    "@anthropic-ai/sdk": 80865854
    },
    "pypi_week": 50026301,
-   "npm_week": 83147152
+   "npm_week": 80865854
   },
   {
    "lab": "google",
@@ -37,10 +37,10 @@
     "google-genai": 38010440
    },
    "npm": {
-    "@google/genai": 36485814
+    "@google/genai": 35226238
    },
    "pypi_week": 38010440,
-   "npm_week": 36485814
+   "npm_week": 35226238
   },
   {
    "lab": "meta",
@@ -48,10 +48,10 @@
     "llama-api-client": 51493
    },
    "npm": {
-    "llama-api-client": 830
+    "llama-api-client": 856
    },
    "pypi_week": 51493,
-   "npm_week": 830
+   "npm_week": 856
   },
   {
    "lab": "xai",
@@ -68,10 +68,10 @@
     "mistralai": 2709911
    },
    "npm": {
-    "@mistralai/mistralai": 4916194
+    "@mistralai/mistralai": 4739292
    },
    "pypi_week": 2709911,
-   "npm_week": 4916194
+   "npm_week": 4739292
   },
   {
    "lab": "deepseek",
