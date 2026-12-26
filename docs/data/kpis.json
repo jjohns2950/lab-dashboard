@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:06:22+00:00",
+ "generated_at": "2026-12-26T00:07:32+00:00",
  "labs": [
   {
    "id": "openai",
@@ -13,15 +13,17 @@
     ],
     "date": "2026-12-21"
    },
-   "gpqa_diamond": {
-    "value": 0.9684343434343434,
-    "model": "gpt-6.2-astra_max",
-    "date": "2026-11-17"
+   "apex_agents": {
+    "value": 0.799,
+    "model": "GPT-6.3 Astra",
+    "date": "2026-12-11",
+    "stderr": 0.046
    },
    "frontiermath": {
     "value": 1.0,
     "model": "gpt-ada_max = gpt-6.3-astra_max = gpt-6.2-astra_max = gpt-6.1-sol_max",
-    "date": "2026-12-21"
+    "date": "2026-12-21",
+    "stderr": 0.0
    },
    "arena": {
     "value": 1551.563928533007,
@@ -165,15 +167,17 @@
     ],
     "date": "2026-12-21"
    },
-   "gpqa_diamond": {
-    "value": 0.9558080808080808,
-    "model": "claude-sonnet-5-5_max",
-    "date": "2026-09-28"
+   "apex_agents": {
+    "value": 0.8009999999999999,
+    "model": "Fable 5.2",
+    "date": "2026-11-09",
+    "stderr": 0.047
    },
    "frontiermath": {
     "value": 1.0,
     "model": "claude-fable-5-2_max",
-    "date": "2026-11-09"
+    "date": "2026-11-09",
+    "stderr": 0.0
    },
    "arena": {
     "value": 1505.2851623440074,
@@ -297,15 +301,17 @@
     ],
     "date": "2026-11-18"
    },
-   "gpqa_diamond": {
-    "value": 0.9678030303030303,
-    "model": "gemini-4-hydrogen_xhigh",
-    "date": "2026-11-12"
+   "apex_agents": {
+    "value": 0.8420000000000001,
+    "model": "Gemini 4 Carbon",
+    "date": "2026-11-10",
+    "stderr": 0.043
    },
    "frontiermath": {
     "value": 0.975609756097561,
     "model": "gemini-4-neon_xhigh",
-    "date": "2026-11-18"
+    "date": "2026-11-18",
+    "stderr": 0.024390243902439025
    },
    "arena": {
     "value": 1528.6040757822723,
@@ -399,15 +405,17 @@
     ],
     "date": "2026-10-12"
    },
-   "gpqa_diamond": {
-    "value": 0.922979797979798,
-    "model": "muse-ember-1.1_max",
-    "date": "2026-12-08"
+   "apex_agents": {
+    "value": 0.6609999999999999,
+    "model": "Muse Wonder 1.0",
+    "date": "2026-10-12",
+    "stderr": 0.053
    },
    "frontiermath": {
     "value": 0.7073170731707317,
     "model": "muse-wonder-1.0_max",
-    "date": "2026-10-12"
+    "date": "2026-10-12",
+    "stderr": 0.07194088392074452
    },
    "arena": {
     "value": 1514.7963102120937,
@@ -498,15 +506,17 @@
     ],
     "date": "2026-08-12"
    },
-   "gpqa_diamond": {
-    "value": 0.9400252525252525,
-    "model": "grok-4.6_high",
-    "date": "2026-08-12"
+   "apex_agents": {
+    "value": 0.7000000000000001,
+    "model": "Grok 4.7",
+    "date": "2026-09-21",
+    "stderr": 0.051
    },
    "frontiermath": {
     "value": 0.3170731707317073,
     "model": "grok-4.6_xhigh",
-    "date": "2026-08-12"
+    "date": "2026-08-12",
+    "stderr": 0.07357611282438223
    },
    "arena": {
     "value": 1474.9726470382357,
@@ -605,15 +615,17 @@
     ],
     "date": "2026-12-17"
    },
-   "gpqa_diamond": {
-    "value": 0.9362373737373737,
-    "model": "mistral-5-0-flash_max",
-    "date": "2026-12-17"
+   "apex_agents": {
+    "value": 0.516,
+    "model": "Mistral Large 4",
+    "date": "2026-10-06",
+    "stderr": 0.052000000000000005
    },
    "frontiermath": {
     "value": 0.5609756097560976,
     "model": "mistral-5-0-flash_max",
-    "date": "2026-12-17"
+    "date": "2026-12-17",
+    "stderr": 0.07846686801046543
    },
    "arena": {
     "value": 1443.223412683312,
@@ -714,15 +726,17 @@
     ],
     "date": "2026-10-17"
    },
-   "gpqa_diamond": {
-    "value": 0.9318181818181818,
-    "model": "deepseek-v4.1-flash-1017_max",
-    "date": "2026-10-17"
+   "apex_agents": {
+    "value": 0.698,
+    "model": "DeepSeek-V4.1-Flash-1017",
+    "date": "2026-10-17",
+    "stderr": 0.049
    },
    "frontiermath": {
     "value": 0.43902439024390244,
     "model": "deepseek-v4.1-flash-1017_max",
-    "date": "2026-10-17"
+    "date": "2026-10-17",
+    "stderr": 0.07846686801046544
    },
    "arena": {
     "value": 1463.946964232151,
@@ -756,7 +770,7 @@
    "hf_30d": {
     "value": 25601917,
     "models": 107,
-    "likes": 91357,
+    "likes": 91358,
     "orgs": [
      "deepseek-ai"
     ],
@@ -814,15 +828,17 @@
     ],
     "date": "2026-11-16"
    },
-   "gpqa_diamond": {
-    "value": 0.9400252525252525,
-    "model": "qwen4-max_xhigh",
-    "date": "2026-11-16"
+   "apex_agents": {
+    "value": 0.674,
+    "model": "Qwen4-Max",
+    "date": "2026-11-16",
+    "stderr": 0.047
    },
    "frontiermath": {
     "value": 0.5365853658536586,
     "model": "qwen4-max_xhigh",
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "stderr": 0.07884502378168105
    },
    "arena": {
     "value": 1484.8674074754485,
@@ -11127,8 +11143,8 @@
   {
    "date": "2026-12-26",
    "lab": "openai",
-   "kpi": "gpqa_diamond",
-   "value": 0.9684343434343434
+   "kpi": "apex_agents",
+   "value": 0.799
   },
   {
    "date": "2026-12-26",
@@ -11223,8 +11239,8 @@
   {
    "date": "2026-12-26",
    "lab": "anthropic",
-   "kpi": "gpqa_diamond",
-   "value": 0.9558080808080808
+   "kpi": "apex_agents",
+   "value": 0.8009999999999999
   },
   {
    "date": "2026-12-26",
@@ -11313,8 +11329,8 @@
   {
    "date": "2026-12-26",
    "lab": "google",
-   "kpi": "gpqa_diamond",
-   "value": 0.9678030303030303
+   "kpi": "apex_agents",
+   "value": 0.8420000000000001
   },
   {
    "date": "2026-12-26",
@@ -11385,8 +11401,8 @@
   {
    "date": "2026-12-26",
    "lab": "meta",
-   "kpi": "gpqa_diamond",
-   "value": 0.922979797979798
+   "kpi": "apex_agents",
+   "value": 0.6609999999999999
   },
   {
    "date": "2026-12-26",
@@ -11457,8 +11473,8 @@
   {
    "date": "2026-12-26",
    "lab": "xai",
-   "kpi": "gpqa_diamond",
-   "value": 0.9400252525252525
+   "kpi": "apex_agents",
+   "value": 0.7000000000000001
   },
   {
    "date": "2026-12-26",
@@ -11541,8 +11557,8 @@
   {
    "date": "2026-12-26",
    "lab": "mistral",
-   "kpi": "gpqa_diamond",
-   "value": 0.9362373737373737
+   "kpi": "apex_agents",
+   "value": 0.516
   },
   {
    "date": "2026-12-26",
@@ -11625,8 +11641,8 @@
   {
    "date": "2026-12-26",
    "lab": "deepseek",
-   "kpi": "gpqa_diamond",
-   "value": 0.9318181818181818
+   "kpi": "apex_agents",
+   "value": 0.698
   },
   {
    "date": "2026-12-26",
@@ -11703,8 +11719,8 @@
   {
    "date": "2026-12-26",
    "lab": "alibaba",
-   "kpi": "gpqa_diamond",
-   "value": 0.9400252525252525
+   "kpi": "apex_agents",
+   "value": 0.674
   },
   {
    "date": "2026-12-26",
@@ -11760,17 +11776,17 @@
    "name": "Epoch AI Benchmarking Hub and Epoch Capabilities Index",
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
-   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:06:18+00:00",
+   "credit": "Epoch AI, Data on AI (epoch.ai/data); APEX-Agents by Mercor",
+   "fetched_at": "2026-12-26T00:07:26+00:00",
    "as_of": "2026-12-25",
-   "notes": "Scores are Epoch's own runs (mean_score column), excluding runs with a fallback model. ECI shown with Epoch's confidence interval."
+   "notes": "FrontierMath scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's confidence interval."
   },
   "epoch_models": {
    "name": "Epoch AI, Notable AI Models",
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:06:18+00:00",
+   "fetched_at": "2026-12-26T00:07:26+00:00",
    "as_of": "2026-12-25",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
@@ -11779,7 +11795,7 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:06:18+00:00",
+   "fetched_at": "2026-12-26T00:07:27+00:00",
    "as_of": "2026-12-25",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
@@ -11788,7 +11804,7 @@
    "url": "https://epoch.ai/data/ai-chip-users",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:06:18+00:00",
+   "fetched_at": "2026-12-26T00:07:27+00:00",
    "as_of": "2025-12-31",
    "notes": "Epoch's model estimates (file dated 2026-09-09), not disclosures: median and 90% range of the compute each lab was using, owned or rented, in H100 equivalents. Google DeepMind and Meta Superintelligence Labs exclude their parents' other uses. xAI is listed as SpaceXAI. Epoch publishes no estimate for the other labs."
   },
@@ -11797,7 +11813,7 @@
    "url": "https://epoch.ai/data/frontier-lab-hiring",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-26T00:06:18+00:00",
+   "fetched_at": "2026-12-26T00:07:27+00:00",
    "as_of": "2026-12-18",
    "notes": "Calculated: job postings open on the lab's own careers site, summed over Epoch's categories. Epoch publishes counts seven days late and tracks only Anthropic and OpenAI. A posting is not always one job, and a language model assigns the categories."
   },
@@ -11806,7 +11822,7 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-26T00:06:18+00:00",
+   "fetched_at": "2026-12-26T00:07:27+00:00",
    "as_of": "2026-12-24",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
@@ -11815,7 +11831,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-26T00:06:19+00:00",
+   "fetched_at": "2026-12-26T00:07:28+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing. Capital spending as a share of operating cash flow is calculated from the two reported lines."
   },
@@ -11824,7 +11840,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-26T00:06:19+00:00",
+   "fetched_at": "2026-12-26T00:07:28+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -11833,7 +11849,7 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-26T00:06:19+00:00",
+   "fetched_at": "2026-12-26T00:07:29+00:00",
    "as_of": "2026-12-24",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
@@ -11842,7 +11858,7 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-26T00:06:20+00:00",
+   "fetched_at": "2026-12-26T00:07:30+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   },
@@ -11851,7 +11867,7 @@
    "url": "https://openrouter.ai/rankings",
    "license": "CC BY 4.0",
    "credit": "OpenRouter",
-   "fetched_at": "2026-12-26T00:06:20+00:00",
+   "fetched_at": "2026-12-26T00:07:31+00:00",
    "as_of": "2026-12-24",
    "notes": "Calculated: each lab's prompt and completion tokens over 30 days, divided by all public OpenRouter tokens. Shares are minimums, because models outside a day's top 50 are only reported as \"other\". Covers OpenRouter traffic, not the whole market. Each provider counts tokens with its own tokenizer."
   },
@@ -11860,82 +11876,82 @@
    "url": "https://ramp.com/data/ai-index",
    "license": "No license published",
    "credit": "Ramp AI Index",
-   "fetched_at": "2026-12-26T00:06:22+00:00",
+   "fetched_at": "2026-12-26T00:07:32+00:00",
    "as_of": "2026-11-30",
    "notes": "Copyright Ramp Business Corporation. Share of U.S. businesses on Ramp with a payment to the lab in the month. Ramp customers only, not all businesses. A business can pay several labs. Ramp does not report Google, Meta or Alibaba in this table."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-26T00:06:18+00:00",
+   "last_attempt": "2026-12-26T00:07:26+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:18+00:00",
+   "last_success": "2026-12-26T00:07:26+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-26T00:06:18+00:00",
+   "last_attempt": "2026-12-26T00:07:26+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:18+00:00",
+   "last_success": "2026-12-26T00:07:26+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-26T00:06:18+00:00",
+   "last_attempt": "2026-12-26T00:07:26+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:18+00:00",
+   "last_success": "2026-12-26T00:07:26+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-26T00:06:18+00:00",
+   "last_attempt": "2026-12-26T00:07:27+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-26T00:06:18+00:00"
+   "last_success": "2026-12-26T00:07:27+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-26T00:06:18+00:00",
+   "last_attempt": "2026-12-26T00:07:27+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-26T00:06:18+00:00"
+   "last_success": "2026-12-26T00:07:27+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-26T00:06:19+00:00",
+   "last_attempt": "2026-12-26T00:07:28+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:19+00:00",
+   "last_success": "2026-12-26T00:07:28+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-26T00:06:19+00:00",
+   "last_attempt": "2026-12-26T00:07:28+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:19+00:00",
+   "last_success": "2026-12-26T00:07:28+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-26T00:06:19+00:00",
+   "last_attempt": "2026-12-26T00:07:29+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:19+00:00",
+   "last_success": "2026-12-26T00:07:29+00:00",
    "error": null
   },
   "openrouter": {
-   "last_attempt": "2026-12-26T00:06:20+00:00",
+   "last_attempt": "2026-12-26T00:07:30+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:20+00:00",
+   "last_success": "2026-12-26T00:07:30+00:00",
    "error": null
   },
   "epoch_compute": {
-   "last_attempt": "2026-12-26T00:06:18+00:00",
+   "last_attempt": "2026-12-26T00:07:27+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:18+00:00",
+   "last_success": "2026-12-26T00:07:27+00:00",
    "error": null
   },
   "epoch_hiring": {
-   "last_attempt": "2026-12-26T00:06:18+00:00",
+   "last_attempt": "2026-12-26T00:07:27+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:18+00:00",
+   "last_success": "2026-12-26T00:07:27+00:00",
    "error": null
   },
   "ramp": {
-   "last_attempt": "2026-12-26T00:06:20+00:00",
+   "last_attempt": "2026-12-26T00:07:31+00:00",
    "ok": true,
-   "last_success": "2026-12-26T00:06:20+00:00",
+   "last_success": "2026-12-26T00:07:31+00:00",
    "error": null
   }
  }
