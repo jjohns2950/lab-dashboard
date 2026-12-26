@@ -4,7 +4,7 @@
   "url": "https://openrouter.ai/rankings",
   "license": "CC BY 4.0",
   "credit": "OpenRouter",
-  "fetched_at": "2026-12-26T00:07:31+00:00",
+  "fetched_at": "2026-12-26T00:28:17+00:00",
   "as_of": "2026-12-24",
   "notes": "Calculated: each lab's prompt and completion tokens over 30 days, divided by all public OpenRouter tokens. Shares are minimums, because models outside a day's top 50 are only reported as \"other\". Covers OpenRouter traffic, not the whole market. Each provider counts tokens with its own tokenizer."
  },

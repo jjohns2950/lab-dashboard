@@ -4,7 +4,7 @@
   "url": "https://epoch.ai/data/ai-chip-users",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-  "fetched_at": "2026-12-26T00:07:27+00:00",
+  "fetched_at": "2026-12-26T00:28:14+00:00",
   "as_of": "2025-12-31",
   "notes": "Epoch's model estimates (file dated 2026-09-09), not disclosures: median and 90% range of the compute each lab was using, owned or rented, in H100 equivalents. Google DeepMind and Meta Superintelligence Labs exclude their parents' other uses. xAI is listed as SpaceXAI. Epoch publishes no estimate for the other labs."
  },

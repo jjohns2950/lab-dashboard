@@ -4,9 +4,9 @@
   "url": "https://epoch.ai/data/benchmark_data.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data); APEX-Agents by Mercor",
-  "fetched_at": "2026-12-26T00:07:26+00:00",
-  "as_of": "2026-12-25",
-  "notes": "FrontierMath scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's confidence interval."
+  "fetched_at": "2026-12-26T00:28:13+00:00",
+  "as_of": "2026-12-26",
+  "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column). ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's joint draws."
  },
  "eci": [
   {
@@ -15,7 +15,8 @@
    "eci": 177.25,
    "ci_low": 172.55,
    "ci_high": 182.73,
-   "date": "2026-12-21"
+   "date": "2026-12-21",
+   "access": "Limited access"
   },
   {
    "lab": "anthropic",
@@ -23,7 +24,8 @@
    "eci": 174.7,
    "ci_low": 169.98,
    "ci_high": 180.18,
-   "date": "2026-12-21"
+   "date": "2026-12-21",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -31,7 +33,8 @@
    "eci": 174.66,
    "ci_low": 170.54,
    "ci_high": 179.24,
-   "date": "2026-12-11"
+   "date": "2026-12-11",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -39,7 +42,8 @@
    "eci": 172.09,
    "ci_low": 168.64,
    "ci_high": 175.92,
-   "date": "2026-11-09"
+   "date": "2026-11-09",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -47,7 +51,8 @@
    "eci": 171.04,
    "ci_low": 167.78,
    "ci_high": 174.69,
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -55,7 +60,8 @@
    "eci": 170.89,
    "ci_low": 167.62,
    "ci_high": 174.55,
-   "date": "2026-11-18"
+   "date": "2026-11-18",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -63,7 +69,8 @@
    "eci": 169.61,
    "ci_low": 166.55,
    "ci_high": 173.11,
-   "date": "2026-11-10"
+   "date": "2026-11-10",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -71,7 +78,8 @@
    "eci": 169.43,
    "ci_low": 166.37,
    "ci_high": 172.84,
-   "date": "2026-09-03"
+   "date": "2026-09-03",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -79,7 +87,8 @@
    "eci": 169.33,
    "ci_low": 166.13,
    "ci_high": 172.89,
-   "date": "2026-11-17"
+   "date": "2026-11-17",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -87,7 +96,8 @@
    "eci": 168.94,
    "ci_low": 165.36,
    "ci_high": 172.79,
-   "date": "2026-12-21"
+   "date": "2026-12-21",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -95,7 +105,8 @@
    "eci": 168.29,
    "ci_low": 165.35,
    "ci_high": 171.53,
-   "date": "2026-09-22"
+   "date": "2026-09-22",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -103,7 +114,8 @@
    "eci": 168.0,
    "ci_low": 165.1,
    "ci_high": 171.29,
-   "date": "2026-09-29"
+   "date": "2026-09-29",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -111,7 +123,8 @@
    "eci": 167.52,
    "ci_low": 164.51,
    "ci_high": 170.79,
-   "date": "2026-10-26"
+   "date": "2026-10-26",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -119,7 +132,8 @@
    "eci": 166.72,
    "ci_low": 163.64,
    "ci_high": 170.2,
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "access": "Unknown"
   },
   {
    "lab": "google",
@@ -127,7 +141,8 @@
    "eci": 166.5,
    "ci_low": 163.8,
    "ci_high": 169.61,
-   "date": "2026-10-13"
+   "date": "2026-10-13",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -135,7 +150,8 @@
    "eci": 166.26,
    "ci_low": 163.52,
    "ci_high": 169.16,
-   "date": "2026-09-01"
+   "date": "2026-09-01",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -143,7 +159,8 @@
    "eci": 165.94,
    "ci_low": 163.25,
    "ci_high": 168.92,
-   "date": "2026-09-28"
+   "date": "2026-09-28",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -151,7 +168,8 @@
    "eci": 165.63,
    "ci_low": 162.99,
    "ci_high": 168.51,
-   "date": "2026-11-12"
+   "date": "2026-11-12",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -159,7 +177,8 @@
    "eci": 164.26,
    "ci_low": 161.76,
    "ci_high": 166.94,
-   "date": "2026-07-24"
+   "date": "2026-07-24",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -167,7 +186,8 @@
    "eci": 163.85,
    "ci_low": 161.35,
    "ci_high": 166.57,
-   "date": "2026-09-22"
+   "date": "2026-09-22",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -175,7 +195,8 @@
    "eci": 163.62,
    "ci_low": 161.18,
    "ci_high": 166.31,
-   "date": "2026-06-09"
+   "date": "2026-06-09",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -183,7 +204,8 @@
    "eci": 163.01,
    "ci_low": 160.22,
    "ci_high": 166.08,
-   "date": "2026-04-23"
+   "date": "2026-04-23",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -191,7 +213,8 @@
    "eci": 162.92,
    "ci_low": 160.6,
    "ci_high": 165.55,
-   "date": "2026-07-09"
+   "date": "2026-07-09",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -199,7 +222,8 @@
    "eci": 161.66,
    "ci_low": 159.39,
    "ci_high": 164.2,
-   "date": "2026-10-12"
+   "date": "2026-10-12",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -207,7 +231,8 @@
    "eci": 160.56,
    "ci_low": 158.35,
    "ci_high": 163.09,
-   "date": "2026-07-09"
+   "date": "2026-07-09",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -215,7 +240,8 @@
    "eci": 160.3,
    "ci_low": 157.78,
    "ci_high": 163.12,
-   "date": "2026-03-05"
+   "date": "2026-03-05",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -223,7 +249,8 @@
    "eci": 160.28,
    "ci_low": 157.86,
    "ci_high": 162.97,
-   "date": "2026-12-08"
+   "date": "2026-12-08",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -231,7 +258,8 @@
    "eci": 160.16,
    "ci_low": 158.06,
    "ci_high": 162.5,
-   "date": "2026-04-23"
+   "date": "2026-04-23",
+   "access": "API access"
   },
   {
    "lab": "mistral",
@@ -239,7 +267,8 @@
    "eci": 160.13,
    "ci_low": 157.7,
    "ci_high": 162.71,
-   "date": "2026-12-17"
+   "date": "2026-12-17",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "anthropic",
@@ -247,7 +276,8 @@
    "eci": 160.05,
    "ci_low": 157.88,
    "ci_high": 162.42,
-   "date": "2026-10-07"
+   "date": "2026-10-07",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -255,7 +285,8 @@
    "eci": 159.6,
    "ci_low": 157.59,
    "ci_high": 161.84,
-   "date": "2026-05-28"
+   "date": "2026-05-28",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -263,7 +294,8 @@
    "eci": 159.55,
    "ci_low": 157.32,
    "ci_high": 162.06,
-   "date": "2026-11-16"
+   "date": "2026-11-16",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -271,7 +303,8 @@
    "eci": 158.75,
    "ci_low": 156.64,
    "ci_high": 161.14,
-   "date": "2026-10-17"
+   "date": "2026-10-17",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
@@ -279,7 +312,8 @@
    "eci": 158.32,
    "ci_low": 156.33,
    "ci_high": 160.48,
-   "date": "2026-08-13"
+   "date": "2026-08-13",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -287,7 +321,8 @@
    "eci": 158.17,
    "ci_low": 156.17,
    "ci_high": 160.26,
-   "date": "2026-09-02"
+   "date": "2026-09-02",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -295,7 +330,8 @@
    "eci": 158.15,
    "ci_low": 156.19,
    "ci_high": 160.35,
-   "date": "2026-09-02"
+   "date": "2026-09-02",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -303,7 +339,8 @@
    "eci": 158.09,
    "ci_low": 155.96,
    "ci_high": 160.36,
-   "date": "2026-11-09"
+   "date": "2026-11-09",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -311,7 +348,8 @@
    "eci": 157.69,
    "ci_low": 155.85,
    "ci_high": 159.75,
-   "date": "2026-03-05"
+   "date": "2026-03-05",
+   "access": "API access"
   },
   {
    "lab": "xai",
@@ -319,7 +357,8 @@
    "eci": 157.62,
    "ci_low": 155.66,
    "ci_high": 159.79,
-   "date": "2026-08-12"
+   "date": "2026-08-12",
+   "access": "API access"
   },
   {
    "lab": "mistral",
@@ -327,7 +366,8 @@
    "eci": 157.43,
    "ci_low": 155.23,
    "ci_high": 159.89,
-   "date": "2026-12-17"
+   "date": "2026-12-17",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
@@ -335,7 +375,8 @@
    "eci": 157.4,
    "ci_low": 155.3,
    "ci_high": 159.59,
-   "date": "2026-08-02"
+   "date": "2026-08-02",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -343,7 +384,8 @@
    "eci": 157.21,
    "ci_low": 154.89,
    "ci_high": 159.72,
-   "date": "2025-12-11"
+   "date": "2025-12-11",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -351,7 +393,8 @@
    "eci": 156.92,
    "ci_low": 155.07,
    "ci_high": 158.92,
-   "date": "2026-04-16"
+   "date": "2026-04-16",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -359,7 +402,8 @@
    "eci": 156.86,
    "ci_low": 154.96,
    "ci_high": 158.83,
-   "date": "2026-09-22"
+   "date": "2026-09-22",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -367,7 +411,8 @@
    "eci": 156.81,
    "ci_low": 154.58,
    "ci_high": 159.18,
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -375,7 +420,8 @@
    "eci": 156.71,
    "ci_low": 154.85,
    "ci_high": 158.73,
-   "date": "2026-07-09"
+   "date": "2026-07-09",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -383,7 +429,8 @@
    "eci": 156.7,
    "ci_low": 154.79,
    "ci_high": 158.81,
-   "date": "2026-06-30"
+   "date": "2026-06-30",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -391,7 +438,8 @@
    "eci": 156.66,
    "ci_low": 154.74,
    "ci_high": 158.67,
-   "date": "2026-09-09"
+   "date": "2026-09-09",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "xai",
@@ -399,7 +447,8 @@
    "eci": 156.2,
    "ci_low": 154.32,
    "ci_high": 158.23,
-   "date": "2026-09-21"
+   "date": "2026-09-21",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -407,7 +456,8 @@
    "eci": 155.96,
    "ci_low": 154.23,
    "ci_high": 157.84,
-   "date": "2026-02-05"
+   "date": "2026-02-05",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -415,7 +465,8 @@
    "eci": 155.75,
    "ci_low": 154.06,
    "ci_high": 157.61,
-   "date": "2026-02-19"
+   "date": "2026-02-19",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -423,7 +474,8 @@
    "eci": 155.68,
    "ci_low": 153.8,
    "ci_high": 157.71,
-   "date": "2026-08-13"
+   "date": "2026-08-13",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -431,7 +483,8 @@
    "eci": 155.64,
    "ci_low": 153.58,
    "ci_high": 157.84,
-   "date": "2026-09-01"
+   "date": "2026-09-01",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -439,7 +492,8 @@
    "eci": 155.25,
    "ci_low": 153.21,
    "ci_high": 157.47,
-   "date": "2026-10-15"
+   "date": "2026-10-15",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -447,7 +501,8 @@
    "eci": 154.94,
    "ci_low": 153.12,
    "ci_high": 156.85,
-   "date": "2026-05-19"
+   "date": "2026-05-19",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -455,7 +510,8 @@
    "eci": 154.83,
    "ci_low": 153.04,
    "ci_high": 156.74,
-   "date": "2026-07-21"
+   "date": "2026-07-21",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -463,7 +519,8 @@
    "eci": 154.76,
    "ci_low": 152.44,
    "ci_high": 157.09,
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "xai",
@@ -471,7 +528,8 @@
    "eci": 154.74,
    "ci_low": 152.99,
    "ci_high": 156.67,
-   "date": "2026-07-08"
+   "date": "2026-07-08",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -479,7 +537,8 @@
    "eci": 154.69,
    "ci_low": 152.41,
    "ci_high": 157.12,
-   "date": "2026-08-05"
+   "date": "2026-08-05",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -487,7 +546,8 @@
    "eci": 154.59,
    "ci_low": 152.13,
    "ci_high": 157.27,
-   "date": "2026-07-09"
+   "date": "2026-07-09",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -495,7 +555,8 @@
    "eci": 154.38,
    "ci_low": 152.49,
    "ci_high": 156.32,
-   "date": "2026-05-19"
+   "date": "2026-05-19",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -503,7 +564,8 @@
    "eci": 154.37,
    "ci_low": 152.76,
    "ci_high": 156.16,
-   "date": "2025-12-11"
+   "date": "2025-12-11",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -511,7 +573,8 @@
    "eci": 154.09,
    "ci_low": 152.28,
    "ci_high": 156.08,
-   "date": "2026-07-31"
+   "date": "2026-07-31",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "mistral",
@@ -519,7 +582,8 @@
    "eci": 153.9,
    "ci_low": 151.34,
    "ci_high": 156.51,
-   "date": "2026-10-29"
+   "date": "2026-10-29",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -527,7 +591,8 @@
    "eci": 152.7,
    "ci_low": 151.13,
    "ci_high": 154.37,
-   "date": "2025-11-18"
+   "date": "2025-11-18",
+   "access": "API access"
   },
   {
    "lab": "mistral",
@@ -535,7 +600,8 @@
    "eci": 152.47,
    "ci_low": 150.69,
    "ci_high": 154.28,
-   "date": "2026-10-06"
+   "date": "2026-10-06",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -543,7 +609,8 @@
    "eci": 152.17,
    "ci_low": 150.64,
    "ci_high": 153.79,
-   "date": "2025-12-17"
+   "date": "2025-12-17",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -551,7 +618,8 @@
    "eci": 151.93,
    "ci_low": 150.05,
    "ci_high": 153.91,
-   "date": "2026-04-08"
+   "date": "2026-04-08",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -559,7 +627,8 @@
    "eci": 151.88,
    "ci_low": 150.28,
    "ci_high": 153.66,
-   "date": "2026-02-17"
+   "date": "2026-02-17",
+   "access": "API access"
   },
   {
    "lab": "xai",
@@ -567,7 +636,8 @@
    "eci": 151.69,
    "ci_low": 150.01,
    "ci_high": 153.42,
-   "date": "2026-02-17"
+   "date": "2026-02-17",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -575,7 +645,8 @@
    "eci": 151.48,
    "ci_low": 149.49,
    "ci_high": 153.5,
-   "date": "2025-10-07"
+   "date": "2025-10-07",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -583,7 +654,8 @@
    "eci": 151.12,
    "ci_low": 149.63,
    "ci_high": 152.71,
-   "date": "2025-11-24"
+   "date": "2025-11-24",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -591,7 +663,8 @@
    "eci": 150.88,
    "ci_low": 148.81,
    "ci_high": 152.96,
-   "date": "2026-12-04"
+   "date": "2026-12-04",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -599,7 +672,8 @@
    "eci": 150.7,
    "ci_low": 148.92,
    "ci_high": 152.58,
-   "date": "2026-08-14"
+   "date": "2026-08-14",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -607,7 +681,8 @@
    "eci": 150.67,
    "ci_low": 149.17,
    "ci_high": 152.28,
-   "date": "2025-11-13"
+   "date": "2025-11-13",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -615,7 +690,8 @@
    "eci": 150.0,
    "ci_low": null,
    "ci_high": null,
-   "date": "2025-08-07"
+   "date": "2025-08-07",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -623,7 +699,8 @@
    "eci": 149.94,
    "ci_low": 148.26,
    "ci_high": 151.7,
-   "date": "2026-04-24"
+   "date": "2026-04-24",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "xai",
@@ -631,7 +708,8 @@
    "eci": 149.62,
    "ci_low": 147.82,
    "ci_high": 151.55,
-   "date": "2026-04-17"
+   "date": "2026-04-17",
+   "access": "Hosted access (no API)"
   },
   {
    "lab": "alibaba",
@@ -639,7 +717,8 @@
    "eci": 149.23,
    "ci_low": 147.41,
    "ci_high": 151.13,
-   "date": "2026-04-20"
+   "date": "2026-04-20",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -647,7 +726,8 @@
    "eci": 149.23,
    "ci_low": 147.53,
    "ci_high": 150.89,
-   "date": "2026-03-17"
+   "date": "2026-03-17",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -655,7 +735,8 @@
    "eci": 148.59,
    "ci_low": 146.69,
    "ci_high": 150.51,
-   "date": "2026-03-31"
+   "date": "2026-03-31",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -663,7 +744,8 @@
    "eci": 147.6,
    "ci_low": 145.6,
    "ci_high": 149.7,
-   "date": "2026-06-02"
+   "date": "2026-06-02",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -671,7 +753,8 @@
    "eci": 147.58,
    "ci_low": 145.45,
    "ci_high": 149.79,
-   "date": "2026-02-13"
+   "date": "2026-02-13",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -679,7 +762,8 @@
    "eci": 147.32,
    "ci_low": 145.31,
    "ci_high": 149.33,
-   "date": "2025-06-10"
+   "date": "2025-06-10",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -687,7 +771,8 @@
    "eci": 147.14,
    "ci_low": 145.71,
    "ci_high": 148.59,
-   "date": "2025-09-29"
+   "date": "2025-09-29",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -695,7 +780,8 @@
    "eci": 146.89,
    "ci_low": 145.4,
    "ci_high": 148.42,
-   "date": "2025-04-16"
+   "date": "2025-04-16",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -703,7 +789,8 @@
    "eci": 146.86,
    "ci_low": 145.03,
    "ci_high": 148.67,
-   "date": "2026-02-16"
+   "date": "2026-02-16",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -711,7 +798,8 @@
    "eci": 146.67,
    "ci_low": 144.55,
    "ci_high": 148.83,
-   "date": "2026-04-22"
+   "date": "2026-04-22",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "deepseek",
@@ -719,7 +807,8 @@
    "eci": 146.65,
    "ci_low": 143.42,
    "ci_high": 150.1,
-   "date": "2026-04-24"
+   "date": "2026-04-24",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -727,7 +816,8 @@
    "eci": 146.61,
    "ci_low": 144.85,
    "ci_high": 148.36,
-   "date": "2026-03-17"
+   "date": "2026-03-17",
+   "access": "API access"
   },
   {
    "lab": "xai",
@@ -735,7 +825,8 @@
    "eci": 146.56,
    "ci_low": 145.02,
    "ci_high": 148.11,
-   "date": "2025-07-09"
+   "date": "2025-07-09",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -743,7 +834,8 @@
    "eci": 145.95,
    "ci_low": 144.4,
    "ci_high": 147.46,
-   "date": "2025-12-01"
+   "date": "2025-12-01",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -751,7 +843,8 @@
    "eci": 145.87,
    "ci_low": 144.2,
    "ci_high": 147.49,
-   "date": "2025-08-07"
+   "date": "2025-08-07",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -759,7 +852,8 @@
    "eci": 145.85,
    "ci_low": 144.02,
    "ci_high": 147.66,
-   "date": "2026-04-02"
+   "date": "2026-04-02",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -767,7 +861,8 @@
    "eci": 145.51,
    "ci_low": 143.87,
    "ci_high": 147.2,
-   "date": "2026-07-21"
+   "date": "2026-07-21",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -775,7 +870,8 @@
    "eci": 145.34,
    "ci_low": 143.16,
    "ci_high": 147.55,
-   "date": "2026-06-05"
+   "date": "2026-06-05",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -783,7 +879,8 @@
    "eci": 145.06,
    "ci_low": 143.53,
    "ci_high": 146.58,
-   "date": "2025-04-16"
+   "date": "2025-04-16",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -791,7 +888,8 @@
    "eci": 144.76,
    "ci_low": 143.26,
    "ci_high": 146.22,
-   "date": "2025-06-05"
+   "date": "2025-06-05",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -799,7 +897,8 @@
    "eci": 144.44,
    "ci_low": 142.18,
    "ci_high": 146.82,
-   "date": "2025-09-29"
+   "date": "2025-09-29",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -807,7 +906,8 @@
    "eci": 144.41,
    "ci_low": 142.08,
    "ci_high": 146.73,
-   "date": "2026-07-27"
+   "date": "2026-07-27",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -815,7 +915,8 @@
    "eci": 144.29,
    "ci_low": 142.28,
    "ci_high": 146.3,
-   "date": "2025-03-31"
+   "date": "2025-03-31",
+   "access": "API access"
   },
   {
    "lab": "xai",
@@ -823,7 +924,8 @@
    "eci": 144.29,
    "ci_low": 142.09,
    "ci_high": 146.47,
-   "date": "2025-09-19"
+   "date": "2025-09-19",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -831,7 +933,8 @@
    "eci": 144.23,
    "ci_low": 142.47,
    "ci_high": 145.93,
-   "date": "2025-08-05"
+   "date": "2025-08-05",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -839,7 +942,8 @@
    "eci": 144.2,
    "ci_low": 142.21,
    "ci_high": 146.19,
-   "date": "2026-03-03"
+   "date": "2026-03-03",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -847,7 +951,8 @@
    "eci": 144.06,
    "ci_low": 142.07,
    "ci_high": 146.11,
-   "date": "2026-02-25"
+   "date": "2026-02-25",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -855,7 +960,8 @@
    "eci": 143.98,
    "ci_low": 142.0,
    "ci_high": 145.99,
-   "date": "2026-04-27"
+   "date": "2026-04-27",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -863,7 +969,8 @@
    "eci": 143.91,
    "ci_low": 142.05,
    "ci_high": 145.77,
-   "date": "2026-04-14"
+   "date": "2026-04-14",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -871,7 +978,8 @@
    "eci": 143.87,
    "ci_low": 141.31,
    "ci_high": 146.5,
-   "date": "2026-02-24"
+   "date": "2026-02-24",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -879,7 +987,8 @@
    "eci": 143.58,
    "ci_low": 141.64,
    "ci_high": 145.55,
-   "date": "2025-07-25"
+   "date": "2025-07-25",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "anthropic",
@@ -887,7 +996,8 @@
    "eci": 143.14,
    "ci_low": 141.5,
    "ci_high": 144.69,
-   "date": "2025-05-22"
+   "date": "2025-05-22",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -895,7 +1005,8 @@
    "eci": 142.19,
    "ci_low": 140.0,
    "ci_high": 144.33,
-   "date": "2025-09-24"
+   "date": "2025-09-24",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -903,7 +1014,8 @@
    "eci": 142.0,
    "ci_low": 140.37,
    "ci_high": 143.56,
-   "date": "2025-05-22"
+   "date": "2025-05-22",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -911,7 +1023,8 @@
    "eci": 141.9,
    "ci_low": 139.12,
    "ci_high": 144.56,
-   "date": "2025-09-25"
+   "date": "2025-09-25",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -919,7 +1032,8 @@
    "eci": 141.9,
    "ci_low": 140.08,
    "ci_high": 143.65,
-   "date": "2025-10-15"
+   "date": "2025-10-15",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -927,7 +1041,8 @@
    "eci": 141.48,
    "ci_low": 139.08,
    "ci_high": 143.81,
-   "date": "2025-06-17"
+   "date": "2025-06-17",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -935,7 +1050,8 @@
    "eci": 141.39,
    "ci_low": 139.0,
    "ci_high": 143.58,
-   "date": "2025-05-20"
+   "date": "2025-05-20",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -943,7 +1059,8 @@
    "eci": 141.26,
    "ci_low": 139.54,
    "ci_high": 142.88,
-   "date": "2025-02-24"
+   "date": "2025-02-24",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -951,7 +1068,8 @@
    "eci": 141.17,
    "ci_low": 138.9,
    "ci_high": 143.41,
-   "date": "2026-04-02"
+   "date": "2026-04-02",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -959,7 +1077,8 @@
    "eci": 141.02,
    "ci_low": 139.37,
    "ci_high": 142.65,
-   "date": "2024-12-17"
+   "date": "2024-12-17",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -967,7 +1086,8 @@
    "eci": 140.85,
    "ci_low": 138.95,
    "ci_high": 142.63,
-   "date": "2025-05-28"
+   "date": "2025-05-28",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "deepseek",
@@ -975,7 +1095,8 @@
    "eci": 140.72,
    "ci_low": 137.51,
    "ci_high": 143.9,
-   "date": "2025-08-21"
+   "date": "2025-08-21",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
@@ -983,7 +1104,8 @@
    "eci": 140.63,
    "ci_low": 138.28,
    "ci_high": 142.93,
-   "date": "2025-05-06"
+   "date": "2025-05-06",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -991,7 +1113,8 @@
    "eci": 140.51,
    "ci_low": 137.97,
    "ci_high": 142.86,
-   "date": "2025-04-17"
+   "date": "2025-04-17",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -999,7 +1122,8 @@
    "eci": 140.43,
    "ci_low": 138.6,
    "ci_high": 142.11,
-   "date": "2025-01-31"
+   "date": "2025-01-31",
+   "access": "API access"
   },
   {
    "lab": "xai",
@@ -1007,7 +1131,8 @@
    "eci": 140.31,
    "ci_low": 138.35,
    "ci_high": 142.14,
-   "date": "2025-06-24"
+   "date": "2025-06-24",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -1015,7 +1140,8 @@
    "eci": 139.69,
    "ci_low": 137.82,
    "ci_high": 141.55,
-   "date": "2025-08-05"
+   "date": "2025-08-05",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "mistral",
@@ -1023,7 +1149,8 @@
    "eci": 139.62,
    "ci_low": 136.69,
    "ci_high": 142.57,
-   "date": "2026-04-28"
+   "date": "2026-04-28",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
@@ -1031,7 +1158,8 @@
    "eci": 139.42,
    "ci_low": 137.12,
    "ci_high": 141.67,
-   "date": "2026-02-24"
+   "date": "2026-02-24",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "openai",
@@ -1039,7 +1167,8 @@
    "eci": 138.89,
    "ci_low": 136.84,
    "ci_high": 140.82,
-   "date": "2025-08-07"
+   "date": "2025-08-07",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -1047,7 +1176,8 @@
    "eci": 138.64,
    "ci_low": 136.73,
    "ci_high": 140.49,
-   "date": "2025-01-20"
+   "date": "2025-01-20",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -1055,7 +1185,8 @@
    "eci": 138.4,
    "ci_low": 136.04,
    "ci_high": 140.67,
-   "date": "2025-04-28"
+   "date": "2025-04-28",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -1063,7 +1194,8 @@
    "eci": 138.35,
    "ci_low": 135.92,
    "ci_high": 140.63,
-   "date": "2025-07-25"
+   "date": "2025-07-25",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "xai",
@@ -1071,7 +1203,8 @@
    "eci": 138.18,
    "ci_low": 136.2,
    "ci_high": 140.13,
-   "date": "2025-04-09"
+   "date": "2025-04-09",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -1079,7 +1212,8 @@
    "eci": 138.09,
    "ci_low": 135.63,
    "ci_high": 140.49,
-   "date": "2025-07-30"
+   "date": "2025-07-30",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -1087,7 +1221,8 @@
    "eci": 136.71,
    "ci_low": 134.3,
    "ci_high": 138.93,
-   "date": "2025-04-29"
+   "date": "2025-04-29",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -1095,7 +1230,8 @@
    "eci": 136.7,
    "ci_low": 134.68,
    "ci_high": 138.71,
-   "date": "2025-02-27"
+   "date": "2025-02-27",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -1103,7 +1239,8 @@
    "eci": 136.35,
    "ci_low": 133.78,
    "ci_high": 138.84,
-   "date": "2025-03-05"
+   "date": "2025-03-05",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -1111,7 +1248,8 @@
    "eci": 136.27,
    "ci_low": 134.3,
    "ci_high": 138.14,
-   "date": "2025-04-14"
+   "date": "2025-04-14",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -1119,7 +1257,8 @@
    "eci": 135.9,
    "ci_low": 133.31,
    "ci_high": 138.3,
-   "date": "2025-04-29"
+   "date": "2025-04-29",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "deepseek",
@@ -1127,7 +1266,8 @@
    "eci": 135.35,
    "ci_low": 133.16,
    "ci_high": 137.4,
-   "date": "2025-03-24"
+   "date": "2025-03-24",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -1135,7 +1275,8 @@
    "eci": 135.34,
    "ci_low": 132.67,
    "ci_high": 137.92,
-   "date": "2025-02-05"
+   "date": "2025-02-05",
+   "access": "Hosted access (no API)"
   },
   {
    "lab": "openai",
@@ -1143,7 +1284,8 @@
    "eci": 135.18,
    "ci_low": 132.94,
    "ci_high": 137.29,
-   "date": "2024-09-12"
+   "date": "2024-09-12",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -1151,7 +1293,8 @@
    "eci": 134.74,
    "ci_low": 132.17,
    "ci_high": 137.17,
-   "date": "2025-08-05"
+   "date": "2025-08-05",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -1159,7 +1302,8 @@
    "eci": 134.56,
    "ci_low": 132.27,
    "ci_high": 136.63,
-   "date": "2025-04-14"
+   "date": "2025-04-14",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -1167,7 +1311,8 @@
    "eci": 134.52,
    "ci_low": 131.72,
    "ci_high": 137.25,
-   "date": "2025-07-29"
+   "date": "2025-07-29",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -1175,7 +1320,8 @@
    "eci": 134.06,
    "ci_low": 131.36,
    "ci_high": 136.56,
-   "date": "2025-04-29"
+   "date": "2025-04-29",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
@@ -1183,7 +1329,8 @@
    "eci": 133.8,
    "ci_low": 131.43,
    "ci_high": 136.0,
-   "date": "2025-02-05"
+   "date": "2025-02-05",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -1191,7 +1338,8 @@
    "eci": 133.46,
    "ci_low": 130.49,
    "ci_high": 136.13,
-   "date": "2025-01-21"
+   "date": "2025-01-21",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -1199,7 +1347,8 @@
    "eci": 133.42,
    "ci_low": 130.94,
    "ci_high": 135.8,
-   "date": "2024-09-12"
+   "date": "2024-09-12",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -1207,7 +1356,8 @@
    "eci": 133.12,
    "ci_low": 130.81,
    "ci_high": 135.33,
-   "date": "2024-10-22"
+   "date": "2024-10-22",
+   "access": "API access"
   },
   {
    "lab": "mistral",
@@ -1215,7 +1365,8 @@
    "eci": 133.09,
    "ci_low": 130.32,
    "ci_high": 135.63,
-   "date": "2025-05-07"
+   "date": "2025-05-07",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -1223,7 +1374,8 @@
    "eci": 133.07,
    "ci_low": 129.31,
    "ci_high": 136.65,
-   "date": "2025-06-17"
+   "date": "2025-06-17",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -1231,7 +1383,8 @@
    "eci": 132.27,
    "ci_low": 129.85,
    "ci_high": 134.52,
-   "date": "2025-04-06"
+   "date": "2025-04-06",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
@@ -1239,7 +1392,8 @@
    "eci": 132.0,
    "ci_low": 128.96,
    "ci_high": 134.71,
-   "date": "2025-04-28"
+   "date": "2025-04-28",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "deepseek",
@@ -1247,7 +1401,8 @@
    "eci": 131.74,
    "ci_low": 129.15,
    "ci_high": 134.19,
-   "date": "2024-12-26"
+   "date": "2024-12-26",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
@@ -1255,7 +1410,8 @@
    "eci": 131.24,
    "ci_low": 128.39,
    "ci_high": 133.86,
-   "date": "2025-01-25"
+   "date": "2025-01-25",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -1263,7 +1419,8 @@
    "eci": 130.47,
    "ci_low": 127.92,
    "ci_high": 132.9,
-   "date": "2024-09-24"
+   "date": "2024-09-24",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -1271,7 +1428,8 @@
    "eci": 130.0,
    "ci_low": null,
    "ci_high": null,
-   "date": "2024-06-20"
+   "date": "2024-06-20",
+   "access": "API access"
   },
   {
    "lab": "xai",
@@ -1279,7 +1437,8 @@
    "eci": 129.86,
    "ci_low": 127.06,
    "ci_high": 132.46,
-   "date": "2024-12-12"
+   "date": "2024-12-12",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -1287,7 +1446,8 @@
    "eci": 128.56,
    "ci_low": 125.79,
    "ci_high": 131.16,
-   "date": "2024-05-13"
+   "date": "2024-05-13",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -1295,7 +1455,8 @@
    "eci": 128.45,
    "ci_low": 125.58,
    "ci_high": 131.04,
-   "date": "2024-11-20"
+   "date": "2024-11-20",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -1303,7 +1464,8 @@
    "eci": 128.24,
    "ci_low": 125.28,
    "ci_high": 130.93,
-   "date": "2024-07-23"
+   "date": "2024-07-23",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
@@ -1311,7 +1473,8 @@
    "eci": 128.19,
    "ci_low": 125.14,
    "ci_high": 130.88,
-   "date": "2025-04-05"
+   "date": "2025-04-05",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "mistral",
@@ -1319,7 +1482,8 @@
    "eci": 127.82,
    "ci_low": 124.69,
    "ci_high": 130.62,
-   "date": "2024-11-18"
+   "date": "2024-11-18",
+   "access": "Open weights (non-commercial)"
   },
   {
    "lab": "openai",
@@ -1327,7 +1491,8 @@
    "eci": 127.6,
    "ci_low": 124.66,
    "ci_high": 130.34,
-   "date": "2024-08-06"
+   "date": "2024-08-06",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -1335,7 +1500,8 @@
    "eci": 127.56,
    "ci_low": 124.84,
    "ci_high": 130.11,
-   "date": "2024-09-19"
+   "date": "2024-09-19",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
@@ -1343,7 +1509,8 @@
    "eci": 127.43,
    "ci_low": 124.27,
    "ci_high": 130.25,
-   "date": "2025-03-12"
+   "date": "2025-03-12",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -1351,7 +1518,8 @@
    "eci": 127.16,
    "ci_low": 124.05,
    "ci_high": 130.11,
-   "date": "2024-09-24"
+   "date": "2024-09-24",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -1359,7 +1527,8 @@
    "eci": 127.02,
    "ci_low": 123.8,
    "ci_high": 129.92,
-   "date": "2025-04-14"
+   "date": "2025-04-14",
+   "access": "API access"
   },
   {
    "lab": "mistral",
@@ -1367,7 +1536,8 @@
    "eci": 126.93,
    "ci_low": 123.7,
    "ci_high": 129.82,
-   "date": "2024-07-24"
+   "date": "2024-07-24",
+   "access": "Open weights (non-commercial)"
   },
   {
    "lab": "meta",
@@ -1375,7 +1545,8 @@
    "eci": 126.55,
    "ci_low": 123.49,
    "ci_high": 129.34,
-   "date": "2024-12-06"
+   "date": "2024-12-06",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "mistral",
@@ -1383,7 +1554,8 @@
    "eci": 126.31,
    "ci_low": 123.02,
    "ci_high": 129.3,
-   "date": "2025-03-17"
+   "date": "2025-03-17",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -1391,7 +1563,8 @@
    "eci": 126.25,
    "ci_low": 123.16,
    "ci_high": 129.09,
-   "date": "2024-04-09"
+   "date": "2024-04-09",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -1399,7 +1572,8 @@
    "eci": 125.91,
    "ci_low": 123.03,
    "ci_high": 128.6,
-   "date": "2024-02-29"
+   "date": "2024-02-29",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -1407,7 +1581,8 @@
    "eci": 125.91,
    "ci_low": 122.7,
    "ci_high": 128.86,
-   "date": "2024-05-14"
+   "date": "2024-05-14",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -1415,7 +1590,8 @@
    "eci": 125.07,
    "ci_low": 121.92,
    "ci_high": 128.02,
-   "date": "2024-07-23"
+   "date": "2024-07-23",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "openai",
@@ -1423,7 +1599,8 @@
    "eci": 124.97,
    "ci_low": 121.78,
    "ci_high": 128.0,
-   "date": "2024-01-25"
+   "date": "2024-01-25",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -1431,7 +1608,8 @@
    "eci": 124.62,
    "ci_low": 121.3,
    "ci_high": 127.71,
-   "date": "2024-10-22"
+   "date": "2024-10-22",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -1439,7 +1617,8 @@
    "eci": 123.4,
    "ci_low": 119.91,
    "ci_high": 126.51,
-   "date": "2024-07-18"
+   "date": "2024-07-18",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -1447,7 +1626,8 @@
    "eci": 123.34,
    "ci_low": 119.52,
    "ci_high": 126.83,
-   "date": "2024-09-24"
+   "date": "2024-09-24",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "openai",
@@ -1455,7 +1635,8 @@
    "eci": 122.77,
    "ci_low": 118.86,
    "ci_high": 126.3,
-   "date": "2023-03-14"
+   "date": "2023-03-14",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -1463,7 +1644,8 @@
    "eci": 122.73,
    "ci_low": 119.13,
    "ci_high": 126.08,
-   "date": "2024-06-07"
+   "date": "2024-06-07",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "meta",
@@ -1471,7 +1653,8 @@
    "eci": 121.59,
    "ci_low": 117.78,
    "ci_high": 125.01,
-   "date": "2024-04-18"
+   "date": "2024-04-18",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -1479,7 +1662,8 @@
    "eci": 120.79,
    "ci_low": 116.79,
    "ci_high": 124.27,
-   "date": "2024-05-23"
+   "date": "2024-05-23",
+   "access": "API access"
   },
   {
    "lab": "deepseek",
@@ -1487,7 +1671,8 @@
    "eci": 120.66,
    "ci_low": 113.66,
    "ci_high": 127.73,
-   "date": "2024-05-07"
+   "date": "2024-05-07",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -1495,7 +1680,8 @@
    "eci": 120.61,
    "ci_low": 115.89,
    "ci_high": 124.75,
-   "date": "2025-03-12"
+   "date": "2025-03-12",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "mistral",
@@ -1503,7 +1689,8 @@
    "eci": 120.36,
    "ci_low": 116.19,
    "ci_high": 124.11,
-   "date": "2024-02-26"
+   "date": "2024-02-26",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -1511,7 +1698,8 @@
    "eci": 120.13,
    "ci_low": 116.24,
    "ci_high": 123.83,
-   "date": "2024-02-29"
+   "date": "2024-02-29",
+   "access": "API access"
   },
   {
    "lab": "openai",
@@ -1519,7 +1707,8 @@
    "eci": 119.91,
    "ci_low": 116.01,
    "ci_high": 123.41,
-   "date": "2023-06-13"
+   "date": "2023-06-13",
+   "access": "API access"
   },
   {
    "lab": "mistral",
@@ -1527,7 +1716,8 @@
    "eci": 119.09,
    "ci_low": 114.93,
    "ci_high": 122.84,
-   "date": "2024-04-17"
+   "date": "2024-04-17",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
@@ -1535,7 +1725,8 @@
    "eci": 119.05,
    "ci_low": 114.74,
    "ci_high": 122.88,
-   "date": "2024-06-24"
+   "date": "2024-06-24",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
@@ -1543,7 +1734,8 @@
    "eci": 118.88,
    "ci_low": 109.95,
    "ci_high": 127.46,
-   "date": "2024-09-18"
+   "date": "2024-09-18",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "anthropic",
@@ -1551,7 +1743,8 @@
    "eci": 118.14,
    "ci_low": 113.89,
    "ci_high": 121.93,
-   "date": "2024-03-07"
+   "date": "2024-03-07",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -1559,7 +1752,8 @@
    "eci": 117.43,
    "ci_low": 112.81,
    "ci_high": 121.53,
-   "date": "2023-07-11"
+   "date": "2023-07-11",
+   "access": "API access"
   },
   {
    "lab": "anthropic",
@@ -1567,7 +1761,8 @@
    "eci": 116.5,
    "ci_low": 111.38,
    "ci_high": 121.03,
-   "date": "2023-11-21"
+   "date": "2023-11-21",
+   "access": "API access"
   },
   {
    "lab": "alibaba",
@@ -1575,7 +1770,8 @@
    "eci": 116.37,
    "ci_low": 111.19,
    "ci_high": 121.0,
-   "date": "2024-09-19"
+   "date": "2024-09-19",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
@@ -1583,7 +1779,8 @@
    "eci": 114.58,
    "ci_low": 109.25,
    "ci_high": 119.11,
-   "date": "2023-12-13"
+   "date": "2023-12-13",
+   "access": "API access"
   },
   {
    "lab": "mistral",
@@ -1591,7 +1788,8 @@
    "eci": 114.31,
    "ci_low": 109.19,
    "ci_high": 118.75,
-   "date": "2024-07-18"
+   "date": "2024-07-18",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "anthropic",
@@ -1599,7 +1797,8 @@
    "eci": 114.31,
    "ci_low": 107.53,
    "ci_high": 120.22,
-   "date": "2023-08-09"
+   "date": "2023-08-09",
+   "access": "API access"
   },
   {
    "lab": "mistral",
@@ -1607,7 +1806,8 @@
    "eci": 113.41,
    "ci_low": 108.44,
    "ci_high": 117.88,
-   "date": "2023-12-11"
+   "date": "2023-12-11",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -1615,7 +1815,8 @@
    "eci": 112.23,
    "ci_low": 106.45,
    "ci_high": 117.27,
-   "date": "2023-11-06"
+   "date": "2023-11-06",
+   "access": "API access"
   },
   {
    "lab": "google",
@@ -1623,7 +1824,8 @@
    "eci": 112.06,
    "ci_low": 105.67,
    "ci_high": 117.54,
-   "date": "2024-06-24"
+   "date": "2024-06-24",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "openai",
@@ -1631,7 +1833,8 @@
    "eci": 111.42,
    "ci_low": 105.61,
    "ci_high": 116.59,
-   "date": "2024-01-25"
+   "date": "2024-01-25",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -1639,7 +1842,8 @@
    "eci": 110.83,
    "ci_low": 104.48,
    "ci_high": 116.41,
-   "date": "2024-07-23"
+   "date": "2024-07-23",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
@@ -1647,7 +1851,8 @@
    "eci": 109.8,
    "ci_low": 103.93,
    "ci_high": 115.09,
-   "date": "2024-04-18"
+   "date": "2024-04-18",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
@@ -1655,7 +1860,8 @@
    "eci": 107.28,
    "ci_low": 97.49,
    "ci_high": 116.22,
-   "date": "2024-09-18"
+   "date": "2024-09-18",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
@@ -1663,7 +1869,8 @@
    "eci": 105.36,
    "ci_low": 96.36,
    "ci_high": 112.98,
-   "date": "2023-06-13"
+   "date": "2023-06-13",
+   "access": "API access"
   },
   {
    "lab": "meta",
@@ -1671,7 +1878,8 @@
    "eci": 104.6,
    "ci_low": 97.33,
    "ci_high": 111.04,
-   "date": "2023-07-18"
+   "date": "2023-07-18",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -1679,7 +1887,8 @@
    "eci": 102.62,
    "ci_low": 94.59,
    "ci_high": 109.62,
-   "date": "2024-02-21"
+   "date": "2024-02-21",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "mistral",
@@ -1687,7 +1896,8 @@
    "eci": 102.19,
    "ci_low": 93.83,
    "ci_high": 109.27,
-   "date": "2023-09-27"
+   "date": "2023-09-27",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -1695,7 +1905,8 @@
    "eci": 101.09,
    "ci_low": 92.0,
    "ci_high": 109.0,
-   "date": "2023-09-24"
+   "date": "2023-09-24",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
@@ -1703,7 +1914,8 @@
    "eci": 100.69,
    "ci_low": 91.85,
    "ci_high": 108.37,
-   "date": "2023-02-24"
+   "date": "2023-02-24",
+   "access": "Open weights (non-commercial)"
   },
   {
    "lab": "meta",
@@ -1711,7 +1923,8 @@
    "eci": 95.51,
    "ci_low": 85.53,
    "ci_high": 104.03,
-   "date": "2023-02-24"
+   "date": "2023-02-24",
+   "access": "Open weights (non-commercial)"
   },
   {
    "lab": "meta",
@@ -1719,7 +1932,8 @@
    "eci": 94.53,
    "ci_low": 84.62,
    "ci_high": 103.24,
-   "date": "2023-07-18"
+   "date": "2023-07-18",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
@@ -1727,7 +1941,8 @@
    "eci": 93.12,
    "ci_low": 82.61,
    "ci_high": 101.99,
-   "date": "2023-07-18"
+   "date": "2023-07-18",
+   "access": "Unreleased"
   },
   {
    "lab": "alibaba",
@@ -1735,7 +1950,8 @@
    "eci": 88.25,
    "ci_low": 74.96,
    "ci_high": 99.29,
-   "date": "2024-09-18"
+   "date": "2024-09-18",
+   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
@@ -1743,7 +1959,8 @@
    "eci": 87.81,
    "ci_low": 75.93,
    "ci_high": 97.85,
-   "date": "2023-09-28"
+   "date": "2023-09-28",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
@@ -1751,7 +1968,8 @@
    "eci": 84.08,
    "ci_low": 72.01,
    "ci_high": 94.43,
-   "date": "2023-02-24"
+   "date": "2023-02-24",
+   "access": "Open weights (non-commercial)"
   },
   {
    "lab": "meta",
@@ -1759,7 +1977,8 @@
    "eci": 81.91,
    "ci_low": 69.16,
    "ci_high": 92.81,
-   "date": "2023-07-18"
+   "date": "2023-07-18",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
@@ -1767,7 +1986,8 @@
    "eci": 75.63,
    "ci_low": 61.41,
    "ci_high": 87.75,
-   "date": "2023-02-24"
+   "date": "2023-02-24",
+   "access": "Open weights (non-commercial)"
   },
   {
    "lab": "deepseek",
@@ -1775,7 +1995,8 @@
    "eci": 74.63,
    "ci_low": 58.14,
    "ci_high": 88.29,
-   "date": "2023-11-02"
+   "date": "2023-11-02",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
@@ -1783,7 +2004,8 @@
    "eci": 74.27,
    "ci_low": 59.32,
    "ci_high": 86.76,
-   "date": "2024-02-21"
+   "date": "2024-02-21",
+   "access": "Open weights (restricted use)"
   },
   {
    "lab": "deepseek",
@@ -1791,7 +2013,8 @@
    "eci": 65.53,
    "ci_low": 46.62,
    "ci_high": 81.21,
-   "date": "2023-11-02"
+   "date": "2023-11-02",
+   "access": "Open weights (restricted use)"
   }
  ],
  "benchmarks": {
@@ -2214,634 +2437,475 @@
     }
    ]
   },
-  "frontiermath": {
-   "label": "FrontierMath Tier 4 (v2)",
-   "file": "frontiermath_tier_4_v2.csv",
+  "mirrorcode": {
+   "label": "MirrorCode",
+   "file": "mirrorcode.csv",
    "rows": [
     {
-     "lab": "mistral",
-     "model": "mistral-5-0-nano_max",
-     "score": 0.4634146341463415,
-     "stderr": 0.07884502378168105,
-     "release_date": "2026-12-17"
-    },
-    {
      "lab": "google",
-     "model": "gemini-helium_xhigh",
-     "score": 0.8780487804878049,
-     "stderr": 0.051739520574625435,
-     "release_date": "2026-12-18"
+     "model": "gemini-4-hydrogen_xhigh",
+     "score": 0.5888888888888889,
+     "stderr": 0.11485747628651138,
+     "release_date": "2026-11-12"
     },
     {
-     "lab": "meta",
-     "model": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
-     "score": 0.43902439024390244,
-     "stderr": 0.07846686801046544,
-     "release_date": "2026-12-18"
-    },
-    {
-     "lab": "meta",
-     "model": "Muse-Glimmer-1.5-30B_xhigh",
-     "score": 0.4878048780487805,
-     "stderr": 0.07903342315131537,
-     "release_date": "2026-12-18"
-    },
-    {
-     "lab": "mistral",
-     "model": "mistral-5-0-flash_max",
-     "score": 0.5609756097560976,
-     "stderr": 0.07846686801046543,
-     "release_date": "2026-12-17"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-6.3-astra_max",
-     "score": 1.0,
-     "stderr": 0.0,
-     "release_date": "2026-12-11"
-    },
-    {
-     "lab": "google",
-     "model": "gemma-4-31B-it-qat-w4a16-ct",
-     "score": 0.04878048780487805,
-     "stderr": 0.03405912205797303,
-     "release_date": "2026-06-05"
-    },
-    {
-     "lab": "google",
-     "model": "gemma-4-31B-it-self-hosted",
-     "score": 0.04878048780487805,
-     "stderr": 0.03405912205797303,
-     "release_date": "2026-04-02"
-    },
-    {
-     "lab": "meta",
-     "model": "muse-ember-1.1_max",
-     "score": 0.6585365853658537,
-     "stderr": 0.07497768853141171,
-     "release_date": "2026-12-08"
-    },
-    {
-     "lab": "alibaba",
-     "model": "Qwen4-35B-A3B_xhigh",
-     "score": 0.14634146341463414,
-     "stderr": 0.055885069450680974,
-     "release_date": "2026-12-04"
+     "lab": "anthropic",
+     "model": "claude-opus-4-5-20251101_59K",
+     "score": 0.18888888888888888,
+     "stderr": 0.07946026038592906,
+     "release_date": "2025-11-24"
     },
     {
      "lab": "openai",
      "model": "gpt-ada_max",
-     "score": 1.0,
-     "stderr": 0.0,
+     "score": 0.9111111111111111,
+     "stderr": 0.06875050104034196,
      "release_date": "2026-12-21"
-    },
-    {
-     "lab": "meta",
-     "model": "muse-ember-1.0_max",
-     "score": 0.43902439024390244,
-     "stderr": 0.07846686801046544,
-     "release_date": "2026-11-09"
     },
     {
      "lab": "openai",
      "model": "gpt-6.2-sol_max",
-     "score": 0.9512195121951219,
-     "stderr": 0.03405912205797303,
+     "score": 0.7,
+     "stderr": 0.11055415967851333,
      "release_date": "2026-11-17"
     },
     {
      "lab": "alibaba",
      "model": "qwen4-max_xhigh",
-     "score": 0.5365853658536586,
-     "stderr": 0.07884502378168105,
+     "score": 0.4777777777777778,
+     "stderr": 0.11253061507788,
      "release_date": "2026-11-16"
     },
     {
      "lab": "google",
      "model": "gemini-4-neon_xhigh",
-     "score": 0.975609756097561,
-     "stderr": 0.024390243902439025,
+     "score": 0.6111111111111112,
+     "stderr": 0.1180380472544648,
      "release_date": "2026-11-18"
     },
     {
-     "lab": "google",
-     "model": "gemini-4-hydrogen_xhigh",
-     "score": 0.8780487804878049,
-     "stderr": 0.051739520574625435,
-     "release_date": "2026-11-12"
+     "lab": "meta",
+     "model": "muse-ember-1.0_max",
+     "score": 0.4,
+     "stderr": 0.10640841753710711,
+     "release_date": "2026-11-09"
     },
     {
      "lab": "anthropic",
      "model": "claude-fable-5-2_max",
-     "score": 1.0,
-     "stderr": 0.0,
+     "score": 0.9888888888888889,
+     "stderr": 0.01111111111111111,
      "release_date": "2026-11-09"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-4-carbon_high",
-     "score": 0.9512195121951219,
-     "stderr": 0.03405912205797303,
-     "release_date": "2026-11-10"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-6.2-astra_max",
-     "score": 1.0,
-     "stderr": 0.0,
-     "release_date": "2026-11-17"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-6.1-terra_max",
-     "score": 0.926829268292683,
-     "stderr": 0.04117547077105886,
-     "release_date": "2026-10-26"
-    },
-    {
-     "lab": "deepseek",
-     "model": "deepseek-v4.1-flash-1017_max",
-     "score": 0.43902439024390244,
-     "stderr": 0.07846686801046544,
-     "release_date": "2026-10-17"
-    },
-    {
-     "lab": "meta",
-     "model": "Muse-Spark-Open-816B-A42B_xhigh",
-     "score": 0.3170731707317073,
-     "stderr": 0.07357611282438223,
-     "release_date": "2026-10-15"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-4-argon_high",
-     "score": 0.7804878048780488,
-     "stderr": 0.06544589202438408,
-     "release_date": "2026-10-13"
     },
     {
      "lab": "mistral",
      "model": "mistral-large-4-0_high",
-     "score": 0.2682926829268293,
-     "stderr": 0.07005564203095158,
+     "score": 0.4,
+     "stderr": 0.10640841753710711,
      "release_date": "2026-10-06"
     },
     {
-     "lab": "meta",
-     "model": "muse-wonder-1.0_max",
-     "score": 0.7073170731707317,
-     "stderr": 0.07194088392074452,
-     "release_date": "2026-10-12"
+     "lab": "anthropic",
+     "model": "claude-fable-5_max",
+     "score": 0.7,
+     "stderr": 0.10440053112638316,
+     "release_date": "2026-06-09"
+    },
+    {
+     "lab": "anthropic",
+     "model": "claude-opus-4-7_max",
+     "score": 0.43333333333333335,
+     "stderr": 0.0959497222838566,
+     "release_date": "2026-04-16"
+    },
+    {
+     "lab": "anthropic",
+     "model": "claude-opus-5-5_max",
+     "score": 0.9555555555555556,
+     "stderr": 0.025545201491160446,
+     "release_date": "2026-09-22"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-6.1-terra_max",
+     "score": 0.7666666666666667,
+     "stderr": 0.09315175080076958,
+     "release_date": "2026-10-26"
+    },
+    {
+     "lab": "alibaba",
+     "model": "qwen3.7-max",
+     "score": 0.1111111111111111,
+     "stderr": 0.07213058900001121,
+     "release_date": "2026-05-19"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-6-sol_max",
+     "score": 0.4888888888888889,
+     "stderr": 0.11205944504585896,
+     "release_date": "2026-09-22"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.6-sol_max",
+     "score": 0.5555555555555556,
+     "stderr": 0.1099141881096131,
+     "release_date": "2026-07-09"
+    },
+    {
+     "lab": "xai",
+     "model": "grok-4.7_xhigh",
+     "score": 0.5444444444444444,
+     "stderr": 0.11439589045541113,
+     "release_date": "2026-09-21"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.4-2026-03-05_xhigh",
+     "score": 0.23333333333333334,
+     "stderr": 0.08099905283919412,
+     "release_date": "2026-03-05"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-6-astra_max",
+     "score": 0.6,
+     "stderr": 0.11818736805705578,
+     "release_date": "2026-09-03"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.5_xhigh",
+     "score": 0.23333333333333334,
+     "stderr": 0.10131411680782823,
+     "release_date": "2026-04-23"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-6.2-astra_max",
+     "score": 0.6777777777777778,
+     "stderr": 0.11668556158405784,
+     "release_date": "2026-11-17"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.2-2025-12-11_xhigh",
+     "score": 0.32222222222222224,
+     "stderr": 0.09955810654328077,
+     "release_date": "2025-12-11"
     },
     {
      "lab": "deepseek",
      "model": "deepseek-v4.1-flash_max",
-     "score": 0.2682926829268293,
-     "stderr": 0.07005564203095158,
+     "score": 0.6444444444444445,
+     "stderr": 0.11369999821616648,
      "release_date": "2026-09-09"
+    },
+    {
+     "lab": "google",
+     "model": "gemini-3.7-flash_high",
+     "score": 0.4111111111111111,
+     "stderr": 0.12157113738962926,
+     "release_date": "2026-08-13"
+    },
+    {
+     "lab": "xai",
+     "model": "grok-4.5_high",
+     "score": 0.32222222222222224,
+     "stderr": 0.10723394129558436,
+     "release_date": "2026-07-08"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.6-luna_max",
+     "score": 0.2111111111111111,
+     "stderr": 0.09822049844066655,
+     "release_date": "2026-07-09"
+    },
+    {
+     "lab": "alibaba",
+     "model": "qwen3.8-max-0902_xhigh",
+     "score": 0.4777777777777778,
+     "stderr": 0.10269730869601149,
+     "release_date": "2026-09-01"
     },
     {
      "lab": "anthropic",
      "model": "claude-haiku-5-5_max",
-     "score": 0.4634146341463415,
-     "stderr": 0.07884502378168105,
+     "score": 0.7888888888888889,
+     "stderr": 0.08045286284110595,
      "release_date": "2026-10-07"
+    },
+    {
+     "lab": "google",
+     "model": "gemini-3.6-flash_high",
+     "score": 0.23333333333333334,
+     "stderr": 0.09315175080076958,
+     "release_date": "2026-07-21"
+    },
+    {
+     "lab": "xai",
+     "model": "grok-4.6_xhigh",
+     "score": 0.4111111111111111,
+     "stderr": 0.1101546131612538,
+     "release_date": "2026-08-12"
+    },
+    {
+     "lab": "anthropic",
+     "model": "claude-opus-4-6_max",
+     "score": 0.3333333333333333,
+     "stderr": 0.10026420125303973,
+     "release_date": "2026-02-05"
+    },
+    {
+     "lab": "anthropic",
+     "model": "claude-sonnet-5_max",
+     "score": 0.6333333333333333,
+     "stderr": 0.10690449676496976,
+     "release_date": "2026-06-30"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-6-luna_max",
+     "score": 0.26666666666666666,
+     "stderr": 0.09026709338484401,
+     "release_date": "2026-09-22"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5-2025-08-07_high",
+     "score": 0.044444444444444446,
+     "stderr": 0.034375250520170986,
+     "release_date": "2025-08-07"
+    },
+    {
+     "lab": "alibaba",
+     "model": "qwen3.8-max_xhigh",
+     "score": 0.5222222222222223,
+     "stderr": 0.10894718232315695,
+     "release_date": "2026-08-02"
+    },
+    {
+     "lab": "anthropic",
+     "model": "claude-opus-4-8_max",
+     "score": 0.6555555555555556,
+     "stderr": 0.10846044638639055,
+     "release_date": "2026-05-28"
+    },
+    {
+     "lab": "meta",
+     "model": "muse-spark-1.3_max",
+     "score": 0.5444444444444444,
+     "stderr": 0.10846044638639055,
+     "release_date": "2026-09-02"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.6-terra_max",
+     "score": 0.4111111111111111,
+     "stderr": 0.12372809695177825,
+     "release_date": "2026-07-09"
+    },
+    {
+     "lab": "anthropic",
+     "model": "claude-opus-5_max",
+     "score": 0.8777777777777778,
+     "stderr": 0.07176288606639566,
+     "release_date": "2026-07-24"
+    },
+    {
+     "lab": "deepseek",
+     "model": "deepseek-v4-pro-0813_max",
+     "score": 0.3333333333333333,
+     "stderr": 0.10026420125303973,
+     "release_date": "2026-08-13"
+    },
+    {
+     "lab": "meta",
+     "model": "muse-wonder-1.0_max",
+     "score": 0.45555555555555555,
+     "stderr": 0.10599324460188285,
+     "release_date": "2026-10-12"
+    },
+    {
+     "lab": "google",
+     "model": "gemini-4-argon_high",
+     "score": 0.5888888888888889,
+     "stderr": 0.1171381252539371,
+     "release_date": "2026-10-13"
     },
     {
      "lab": "openai",
      "model": "gpt-6.1-sol_max",
-     "score": 1.0,
-     "stderr": 0.0,
+     "score": 0.6111111111111112,
+     "stderr": 0.11346708571848581,
      "release_date": "2026-09-29"
     },
     {
      "lab": "anthropic",
      "model": "claude-sonnet-5-5_max",
-     "score": 0.8048780487804879,
-     "stderr": 0.06265967111543964,
+     "score": 0.9777777777777777,
+     "stderr": 0.015141892085983264,
      "release_date": "2026-09-28"
     },
     {
-     "lab": "openai",
-     "model": "gpt-6-luna_max",
-     "score": 0.5609756097560976,
-     "stderr": 0.07846686801046543,
-     "release_date": "2026-09-22"
-    },
-    {
-     "lab": "xai",
-     "model": "grok-4.7_xhigh",
-     "score": 0.17073170731707318,
-     "stderr": 0.05949419959829495,
-     "release_date": "2026-09-21"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-6-sol_max",
-     "score": 0.9,
-     "stderr": 0.051739520574625435,
+     "lab": "anthropic",
+     "model": "claude-opus-5-5_high",
+     "score": 0.7889,
+     "stderr": 0.0788,
      "release_date": "2026-09-22"
     },
     {
      "lab": "anthropic",
-     "model": "claude-opus-5-5_max",
-     "score": 0.95,
-     "stderr": 0.041175470771058854,
-     "release_date": "2026-09-22"
+     "model": "claude-fable-5-1_high",
+     "score": 0.733,
+     "stderr": 0.0917,
+     "release_date": "2026-09-01"
     },
     {
-     "lab": "meta",
-     "model": "muse-spark-1.3_max",
-     "score": 0.4634146341463415,
-     "stderr": 0.07884502378168105,
-     "release_date": "2026-09-02"
-    },
-    {
-     "lab": "meta",
-     "model": "muse-spark-1.3_xhigh",
-     "score": 0.4146341463414634,
-     "stderr": 0.07789619230571372,
-     "release_date": "2026-09-02"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.8-max-0902_xhigh",
-     "score": 0.34146341463414637,
-     "stderr": 0.07497768853141171,
+     "lab": "anthropic",
+     "model": "claude-fable-5-1_max",
+     "score": 0.9333333333333333,
+     "stderr": 0.03917131009286688,
      "release_date": "2026-09-01"
     },
     {
      "lab": "google",
      "model": "gemini-3.8-flash_high",
-     "score": 0.21951219512195122,
-     "stderr": 0.06544589202438408,
+     "score": 0.3888888888888889,
+     "stderr": 0.11915339216404011,
      "release_date": "2026-09-02"
-    },
-    {
-     "lab": "anthropic",
-     "model": "claude-fable-5-1_max",
-     "score": 0.8780487804878049,
-     "stderr": 0.051739520574625435,
-     "release_date": "2026-09-01"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-6-astra_none",
-     "score": 0.8292682926829268,
-     "stderr": 0.05949419959829497,
-     "release_date": "2026-09-03"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-6-astra_low",
-     "score": 0.8780487804878049,
-     "stderr": 0.051739520574625435,
-     "release_date": "2026-09-03"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-6-astra_medium",
-     "score": 0.975609756097561,
-     "stderr": 0.024390243902439022,
-     "release_date": "2026-09-03"
     },
     {
      "lab": "openai",
      "model": "gpt-6-astra_high",
-     "score": 0.976,
-     "stderr": 0.024,
+     "score": 0.467,
+     "stderr": 0.1186,
      "release_date": "2026-09-03"
     },
     {
-     "lab": "openai",
-     "model": "gpt-6-astra_xhigh",
-     "score": 0.976,
-     "stderr": 0.024,
-     "release_date": "2026-09-03"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-6-astra_max",
-     "score": 0.976,
-     "stderr": 0.024,
-     "release_date": "2026-09-03"
-    },
-    {
-     "lab": "deepseek",
-     "model": "deepseek-v4-pro-0813_max",
-     "score": 0.2682926829268293,
-     "stderr": 0.07005564203095158,
-     "release_date": "2026-08-13"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-3.7-flash_high",
-     "score": 0.36585365853658536,
-     "stderr": 0.07615851217559022,
-     "release_date": "2026-08-13"
-    },
-    {
-     "lab": "xai",
-     "model": "grok-4.6_xhigh",
-     "score": 0.3170731707317073,
-     "stderr": 0.07357611282438223,
-     "release_date": "2026-08-12"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.8-max_xhigh",
-     "score": 0.4634146341463415,
-     "stderr": 0.07884502378168105,
-     "release_date": "2026-08-02"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.5-instant",
-     "score": 0.024390243902439025,
-     "stderr": 0.024390243902439022,
-     "release_date": "2026-05-05"
-    },
-    {
-     "lab": "deepseek",
-     "model": "deepseek-v4-flash-0731_max",
-     "score": 0.24390243902439024,
-     "stderr": 0.06789956540036612,
-     "release_date": "2026-07-31"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-3.5-flash-lite_high",
-     "score": 0.0,
-     "stderr": 0.0,
-     "release_date": "2026-07-21"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-3.6-flash_high",
-     "score": 0.21951219512195122,
-     "stderr": 0.06544589202438408,
-     "release_date": "2026-07-21"
-    },
-    {
      "lab": "anthropic",
-     "model": "claude-opus-5_max",
-     "score": 0.7317073170731707,
-     "stderr": 0.07005564203095158,
-     "release_date": "2026-07-24"
-    },
-    {
-     "lab": "xai",
-     "model": "grok-4.20-0309-reasoning",
-     "score": 0.17073170731707318,
-     "stderr": 0.05949419959829495,
-     "release_date": "2026-02-17"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.6-sol_promax",
-     "score": 0.8048780487804879,
-     "stderr": 0.06265967111543964,
-     "release_date": "2026-07-09"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.6-terra_max",
-     "score": 0.7073170731707317,
-     "stderr": 0.07194088392074452,
-     "release_date": "2026-07-09"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.6-luna_max",
-     "score": 0.6097560975609756,
-     "stderr": 0.07712872341874097,
-     "release_date": "2026-07-09"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.6-sol_max",
-     "score": 0.8292682926829268,
-     "stderr": 0.05949419959829497,
-     "release_date": "2026-07-09"
-    },
-    {
-     "lab": "xai",
-     "model": "grok-4.5_high",
-     "score": 0.24390243902439024,
-     "stderr": 0.06789956540036612,
-     "release_date": "2026-07-08"
-    },
-    {
-     "lab": "anthropic",
-     "model": "claude-sonnet-5_max",
-     "score": 0.2926829268292683,
-     "stderr": 0.07194088392074452,
-     "release_date": "2026-06-30"
-    },
-    {
-     "lab": "xai",
-     "model": "grok-4.3_high",
-     "score": 0.14634146341463414,
-     "stderr": 0.055885069450680974,
-     "release_date": "2026-04-17"
-    },
-    {
-     "lab": "deepseek",
-     "model": "deepseek-v4-pro_max",
-     "score": 0.024390243902439025,
-     "stderr": 0.024390243902439025,
-     "release_date": "2026-04-24"
-    },
-    {
-     "lab": "alibaba",
-     "model": "qwen3.7-max",
-     "score": 0.34146341463414637,
-     "stderr": 0.07497768853141171,
-     "release_date": "2026-05-19"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.4-pro-2026-03-05_xhigh",
-     "score": 0.5853658536585366,
-     "stderr": 0.07789619230571372,
-     "release_date": "2026-03-05"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.2-pro-2025-12-11_xhigh",
-     "score": 0.46,
-     "stderr": 0.07789619230571372,
-     "release_date": "2025-12-11"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.5-pro_xhigh",
-     "score": 0.7804878048780488,
-     "stderr": 0.06544589202438408,
-     "release_date": "2026-04-23"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-pro-2025-10-06_high",
-     "score": 0.1951219512195122,
-     "stderr": 0.06265967111543964,
-     "release_date": "2025-10-07"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-mini-2025-08-07_high",
-     "score": 0.12195121951219512,
-     "stderr": 0.051739520574625435,
-     "release_date": "2025-08-07"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.4-nano-2026-03-17_high",
-     "score": 0.12195121951219512,
-     "stderr": 0.051739520574625435,
-     "release_date": "2026-03-17"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-nano-2025-08-07_high",
-     "score": 0.024390243902439025,
-     "stderr": 0.024390243902439025,
-     "release_date": "2025-08-07"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.4-mini-2026-03-17_xhigh",
-     "score": 0.0975609756097561,
-     "stderr": 0.04691557088212523,
-     "release_date": "2026-03-17"
-    },
-    {
-     "lab": "google",
-     "model": "gdm-ai-co-mathematician",
-     "score": 0.756,
-     "stderr": 0.067,
-     "release_date": "2026-05-08"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-2.5-pro",
-     "score": 0.0,
-     "stderr": 0.0,
-     "release_date": "2025-06-17"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-3-flash-preview",
-     "score": 0.17073170731707318,
-     "stderr": 0.05949419959829497,
-     "release_date": "2025-12-17"
-    },
-    {
-     "lab": "google",
-     "model": "gemini-3.1-pro-preview",
-     "score": 0.2682926829268293,
-     "stderr": 0.07005564203095158,
-     "release_date": "2026-02-19"
-    },
-    {
-     "lab": "anthropic",
-     "model": "claude-opus-4-1-20250805_32K",
-     "score": 0.024390243902439025,
-     "stderr": 0.024390243902439022,
-     "release_date": "2025-08-05"
-    },
-    {
-     "lab": "anthropic",
-     "model": "claude-sonnet-4-5-20250929_32K",
-     "score": 0.024390243902439025,
-     "stderr": 0.024390243902439022,
-     "release_date": "2025-09-29"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.4-2026-03-05_xhigh",
-     "score": 0.49,
-     "stderr": 0.08,
-     "release_date": "2026-03-05"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.5_xhigh",
-     "score": 0.725,
-     "stderr": 0.07149950690165274,
-     "release_date": "2026-04-23"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5.2-2025-12-11_xhigh",
-     "score": 0.317,
-     "stderr": 0.073,
-     "release_date": "2025-12-11"
-    },
-    {
-     "lab": "openai",
-     "model": "o3-mini-2025-01-31_high",
-     "score": 0.0,
-     "stderr": 0.0,
-     "release_date": "2025-01-31"
-    },
-    {
-     "lab": "openai",
-     "model": "o4-mini-2025-04-16_high",
-     "score": 0.04878048780487805,
-     "stderr": 0.03405912205797303,
-     "release_date": "2025-04-16"
-    },
-    {
-     "lab": "anthropic",
-     "model": "claude-opus-4-5-20251101_32K",
-     "score": 0.04878048780487805,
-     "stderr": 0.03405912205797303,
-     "release_date": "2025-11-24"
-    },
-    {
-     "lab": "openai",
-     "model": "gpt-5-2025-08-07_high",
-     "score": 0.21951219512195122,
-     "stderr": 0.06544589202438408,
-     "release_date": "2025-08-07"
-    },
-    {
-     "lab": "anthropic",
-     "model": "claude-opus-4-6_max",
-     "score": 0.2682926829268293,
-     "stderr": 0.07005564203095158,
-     "release_date": "2026-02-05"
-    },
-    {
-     "lab": "anthropic",
-     "model": "claude-opus-4-7_max",
-     "score": 0.3170731707317073,
-     "stderr": 0.07357611282438223,
+     "model": "claude-opus-4-7_high",
+     "score": 0.3111111111111111,
+     "stderr": 0.09036473223803354,
      "release_date": "2026-04-16"
     },
     {
      "lab": "google",
-     "model": "gemini-3.5-flash_high",
-     "score": 0.2682926829268293,
-     "stderr": 0.07005564203095158,
-     "release_date": "2026-05-19"
+     "model": "gemini-3.1-pro-preview_high",
+     "score": 0.08888888888888888,
+     "stderr": 0.04561939004190448,
+     "release_date": "2026-02-19"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.5_high",
+     "score": 0.1,
+     "stderr": 0.06042179781166438,
+     "release_date": "2026-04-23"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.4-2026-03-05_high",
+     "score": 0.15555555555555556,
+     "stderr": 0.0770945044100374,
+     "release_date": "2026-03-05"
+    },
+    {
+     "lab": "openai",
+     "model": "gpt-5.6-sol_high",
+     "score": 0.2,
+     "stderr": 0.09229582069908972,
+     "release_date": "2026-07-09"
     },
     {
      "lab": "anthropic",
-     "model": "claude-opus-4-8_max",
-     "score": 0.5609756097560976,
-     "stderr": 0.07846686801046543,
-     "release_date": "2026-05-28"
-    },
-    {
-     "lab": "anthropic",
-     "model": "claude-fable-5_max",
-     "score": 0.902,
-     "stderr": 0.046,
+     "model": "claude-fable-5_high",
+     "score": 0.638888888888889,
+     "stderr": 0.10404092940368063,
      "release_date": "2026-06-09"
     }
    ]
+  }
+ },
+ "lead": {
+  "method": "calculated",
+  "draws": 500,
+  "interval_gap": 0.363,
+  "beats": {
+   "openai": {
+    "anthropic": 0.856,
+    "google": 1.0,
+    "meta": 1.0,
+    "mistral": 1.0,
+    "alibaba": 1.0,
+    "deepseek": 1.0,
+    "xai": 1.0
+   },
+   "anthropic": {
+    "openai": 0.144,
+    "google": 0.99,
+    "meta": 1.0,
+    "mistral": 1.0,
+    "alibaba": 1.0,
+    "deepseek": 1.0,
+    "xai": 1.0
+   },
+   "google": {
+    "openai": 0.0,
+    "anthropic": 0.01,
+    "meta": 1.0,
+    "mistral": 1.0,
+    "alibaba": 1.0,
+    "deepseek": 1.0,
+    "xai": 1.0
+   },
+   "meta": {
+    "openai": 0.0,
+    "anthropic": 0.0,
+    "google": 0.0,
+    "mistral": 0.92,
+    "alibaba": 0.982,
+    "deepseek": 0.998,
+    "xai": 1.0
+   },
+   "mistral": {
+    "openai": 0.0,
+    "anthropic": 0.0,
+    "google": 0.0,
+    "meta": 0.08,
+    "alibaba": 0.698,
+    "deepseek": 0.868,
+    "xai": 0.992
+   },
+   "alibaba": {
+    "openai": 0.0,
+    "anthropic": 0.0,
+    "google": 0.0,
+    "meta": 0.018,
+    "mistral": 0.302,
+    "deepseek": 0.762,
+    "xai": 0.966
+   },
+   "deepseek": {
+    "openai": 0.0,
+    "anthropic": 0.0,
+    "google": 0.0,
+    "meta": 0.002,
+    "mistral": 0.132,
+    "alibaba": 0.238,
+    "xai": 0.864
+   },
+   "xai": {
+    "openai": 0.0,
+    "anthropic": 0.0,
+    "google": 0.0,
+    "meta": 0.0,
+    "mistral": 0.008,
+    "alibaba": 0.034,
+    "deepseek": 0.136
+   }
   }
  }
 }

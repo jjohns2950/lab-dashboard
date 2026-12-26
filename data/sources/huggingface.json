@@ -4,7 +4,7 @@
   "url": "https://huggingface.co/docs/hub/api",
   "license": "Free public data; no license published",
   "credit": "Hugging Face",
-  "fetched_at": "2026-12-26T00:07:30+00:00",
+  "fetched_at": "2026-12-26T00:28:17+00:00",
   "as_of": null,
   "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
  },
@@ -110,7 +110,7 @@
    },
    "models": 107,
    "downloads_30d": 25601917,
-   "likes": 91358,
+   "likes": 91361,
    "top_model": {
     "id": "deepseek-ai/DeepSeek-V3.2",
     "downloads": 13714879
@@ -128,7 +128,7 @@
    },
    "models": 545,
    "downloads_30d": 193075448,
-   "likes": 171139,
+   "likes": 171142,
    "top_model": {
     "id": "Alibaba-NLP/gte-multilingual-base",
     "downloads": 17061333
