@@ -39,8 +39,14 @@ def validate(name, res, cfg):
         checks = [("ECI labs", len(_labs(res["eci"])), n_labs - 1)]
         checks += [(k + " labs", len(_labs(b["rows"])), n_labs - 2) for k, b in res["benchmarks"].items()]
         checks += [(k + " scores between 0 and 1", int(all(0 <= r["score"] <= 1 for r in b["rows"])), 1) for k, b in res["benchmarks"].items()]
+        checks += [("ECI rows that state model access", sum(1 for r in res["eci"] if r["access"]), int(0.9 * len(res["eci"]))),
+                   ("mirrorcode standard errors", sum(1 for r in res["benchmarks"]["mirrorcode"]["rows"] if r["stderr"] is not None and 0 <= r["stderr"] < 0.5),
+                    len(res["benchmarks"]["mirrorcode"]["rows"]))]
         checks += [("apex_agents standard errors", sum(1 for r in res["benchmarks"]["apex_agents"]["rows"] if r["stderr"] and 0 < r["stderr"] < 0.5),
                     len(res["benchmarks"]["apex_agents"]["rows"]))]
+        checks += [("ECI draws", res["lead"]["draws"], 100),
+                   ("ECI draws match the published intervals", int(res["lead"]["interval_gap"] < 1), 1),
+                   ("labs with chances of being ahead", len(res["lead"]["beats"]), len(_labs(res["eci"])))]
     elif name == "epoch_models":
         checks = [("release labs", len(_labs(res["releases"])), n_labs - 1)]
     elif name == "epoch_companies":

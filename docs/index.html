@@ -4,98 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Lab Monitor</title>
-<meta name="description" content="Performance, economic and adoption KPIs for eight AI labs, refreshed daily from public data.">
+<meta name="description" content="Capability, money and use KPIs for eight AI labs, refreshed daily from public data.">
 <meta name="color-scheme" content="light dark">
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <h1>AI Lab Monitor</h1>
-  <nav aria-label="Sections">
-    <a href="#capability">Capability</a>
-    <a href="#gaps">Gaps</a>
-    <a href="#spending">Spending</a>
-    <a href="#scores">Table</a>
-    <a href="#src">Sources</a>
-  </nav>
+  <h1><a href="#overview">AI Lab Monitor</a></h1>
+  <nav id="tabs" aria-label="Views"></nav>
   <p class="meta" id="meta"></p>
 </header>
 <div id="status" class="status-row" role="status"></div>
-
-<main>
-  <section class="tiles" id="tiles" aria-label="The eight labs, highest capability score first"></section>
-  <p class="wrap note tiles-note">The large number is the lab's best score on the Epoch Capabilities Index, with the model that set it. The shaded area is that best score since January 2025. Revenue is annualized and reported, not audited; "n/a" means no separate figure, because the lab reports as part of a larger company. Output price is US$ per million tokens for the flagship model. <span id="tiles-src"></span></p>
-
-  <section class="wrap" id="capability" aria-labelledby="h-cap">
-    <h2 id="h-cap">Who is ahead?</h2>
-    <p class="lede">Each line steps up when a lab releases a model that beats its own previous best on the Epoch Capabilities Index. Higher is more capable.</p>
-    <div class="controls">
-      <div class="seg" role="group" aria-label="Time range">
-        <button type="button" id="range-2025" aria-pressed="true">Since 2025</button>
-        <button type="button" id="range-2023" aria-pressed="false">Since 2023</button>
-      </div>
-      <div class="legend" id="eci-legend" role="group" aria-label="Show or hide labs"></div>
-    </div>
-    <div class="chart" id="eci-chart"></div>
-    <p class="note">Models that Epoch lists without an organization (mostly from 2023 and earlier) are not attributed to any lab. <span id="eci-src"></span></p>
-    <details><summary>Scores, confidence intervals and models</summary><div class="table-wrap"><table id="eci-table" class="data"></table></div></details>
-  </section>
-
-  <section class="wrap" id="gaps" aria-labelledby="h-gaps">
-    <h2 id="h-gaps">How far apart are they?</h2>
-    <p class="lede">Each line runs from the lowest to the highest value on that measure. Point at a dot, or tap it, for its exact figure.</p>
-    <ul class="key" id="key"></ul>
-
-    <h3 class="group">Performance</h3>
-    <div class="strip"><div><h4>Arena text rating</h4><p>Style control on; top model per lab. Dots show the rating; ranks are on the tiles above.</p></div><div id="bar-arena"></div></div>
-    <div class="strip"><div><h4>APEX-Agents</h4><p>Share of multi-step banking, consulting and law tasks passed on one attempt. Scores are Mercor's, as collected by Epoch, and graded by a language model. Standard errors are about 4 to 6 points, so small gaps are not meaningful.</p></div><div id="bar-apex"></div></div>
-    <div class="strip"><div><h4>FrontierMath, Tier 4</h4><p>Epoch's hardest research-level math set (43 problems); Epoch's own runs.</p></div><div id="bar-fm"></div></div>
-    <div class="strip"><div><h4>Flagship maximum input</h4><p>Most input tokens accepted per request. The advertised context window can be larger, because it may include output.</p></div><div id="bar-context"></div></div>
-
-    <h3 class="group">Economics</h3>
-    <div class="strip"><div><h4>Latest valuation</h4><p>Post-money at the last closed round; for a lab that has listed, its value at the IPO price. Labs inside a larger company are not shown.</p></div><div id="bar-val"></div></div>
-    <div class="strip"><div><h4>Annualized revenue</h4><p>Latest reported figure. Labs inside a larger company are not shown.</p></div><div id="bar-rev"></div></div>
-    <div class="strip"><div><h4>Equity raised</h4><p>Total to date, including IPO proceeds. Labs inside a larger company are not shown.</p></div><div id="bar-fund"></div></div>
-    <div class="strip"><div><h4>Flagship API price</h4><p>US$ per million output tokens. DeepSeek is shown at its peak rate; off-peak is half.</p></div><div id="bar-price"></div></div>
-    <div class="strip"><div><h4 id="h-compute">AI compute in use</h4><p>Epoch's estimates, not disclosures, in H100 equivalents: the number of Nvidia H100 chips that would do the same work. Dots show the median; bands show the 90% range.</p></div><div id="bar-compute"></div></div>
-    <div class="strip"><div><h4>Open job postings</h4><p>Calculated by adding up Epoch's counts for each type of work. Epoch tracks only Anthropic and OpenAI, and publishes counts seven days late.</p></div><div id="bar-hiring"></div></div>
-
-    <h3 class="group">Adoption and output</h3>
-    <div class="strip"><div><h4>Businesses paying each lab</h4><p>Share of U.S. businesses on Ramp, a corporate card and bill payment service, that paid the lab in the month. Ramp customers only, and a business can pay several labs.</p></div><div id="bar-ramp"></div></div>
-    <div class="strip"><div><h4>SDK downloads, last 7 days</h4><p>Official PyPI and npm packages combined.</p></div><div id="bar-sdk"></div></div>
-    <div class="strip"><div><h4>Open-weight downloads, last 30 days</h4><p>All models under the lab's Hugging Face organizations, including research organizations.</p></div><div id="bar-hf"></div></div>
-    <div class="strip"><div><h4>Share of OpenRouter tokens, last 30 days</h4><p>Calculated. OpenRouter traffic only, not the whole market. Shares are minimums: only each day's top 50 models are named.</p></div><div id="bar-tokens"></div></div>
-    <div class="strip"><div><h4>Notable model releases, last 12 months</h4><p>Models that meet Epoch's notability criteria.</p></div><div id="bar-rel"></div></div>
-  </section>
-
-  <section class="wrap" id="spending" aria-labelledby="h-spend">
-    <h2 id="h-spend">Capital spending behind the labs</h2>
-    <p class="lede">Capital expenditure by the labs' parents, backers and main chip supplier, compared with the cash their businesses generate and by quarter.</p>
-    <h3 class="group">Share of operating cash flow</h3>
-    <p class="note ratio-note">Calculated: capital expenditure divided by operating cash flow over the latest four quarters. Above 100%, a company spent more than its business generated in cash. Covers all capital spending, not only AI, and leaves out assets acquired through leases.</p>
-    <div class="ratios" id="ratio-chart"></div>
-    <h3 class="group">Spending by quarter</h3>
-    <p class="note ratio-note">All companies on one scale. Hollow columns are calculated from year-to-date filings rather than reported for the quarter.</p>
-    <div class="multiples" id="sec-chart"></div>
-    <p class="note" id="sec-src"></p>
-    <details><summary>Quarterly revenue, capital expenditure and operating cash flow</summary><div class="table-wrap"><table id="sec-table" class="data"></table></div></details>
-  </section>
-
-  <section class="wrap" id="scores" aria-labelledby="h-score">
-    <h2 id="h-score">All the numbers</h2>
-    <p class="lede">Best model per lab for each measure. Hover a cell for the model and date.</p>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="All the numbers, scrolls sideways"><table id="scorecard" class="data"></table></div>
-  </section>
-
-  <section class="wrap" id="src" aria-labelledby="h-src">
-    <h2 id="h-src">Sources and definitions</h2>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Sources, scrolls sideways"><table id="sources" class="data"></table></div>
-    <p class="note">Labs tracked, SDK packages, Hugging Face and OpenRouter organizations, and flagship price entries are set in <code>config/labs.json</code>. Flagship = the model listed for the lab there. Data is fetched by scheduled scripts in GitHub Actions; no AI agent collects or edits it.</p>
-  </section>
-</main>
-
-<footer class="wrap foot" id="foot"></footer>
+<main id="view" tabindex="-1"><noscript><p class="page">This page needs JavaScript to draw its charts.</p></noscript></main>
+<footer class="foot" id="foot"></footer>
 <div id="tip" class="tip" role="tooltip" hidden></div>
 <script src="app.js"></script>
 </body>

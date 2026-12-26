@@ -48,7 +48,13 @@ def build_table(cfg, src):
     bench = src.get("epoch_benchmarks")
     if bench:
         for lab, r in _best(bench["eci"], "eci", "date").items():
-            labs[lab]["eci"] = {"value": r["eci"], "model": r["model"], "ci": [r["ci_low"], r["ci_high"]], "date": r["date"]}
+            labs[lab]["eci"] = {"value": r["eci"], "model": r["model"], "ci": [r["ci_low"], r["ci_high"]], "date": r["date"],
+                                "access": r.get("access")}
+        # the index score of the model whose price is shown, which is not always the lab's best model
+        for lab in cfg["labs"]:
+            for r in bench["eci"]:
+                if r["lab"] == lab["id"] and r["model"] == lab["flagship_eci_name"]:
+                    labs[lab["id"]]["flagship_eci"] = {"value": r["eci"], "model": r["model"], "ci": [r["ci_low"], r["ci_high"]], "date": r["date"]}
         for key, b in bench["benchmarks"].items():
             for lab, r in _best(b["rows"], "score", "release_date").items():
                 labs[lab][key] = {"value": r["score"], "model": r["model"], "date": r["release_date"], "stderr": r["stderr"]}
@@ -136,7 +142,7 @@ HISTORY_KPIS = {
     "eci": lambda l: l.get("eci", {}).get("value"),
     "arena": lambda l: l.get("arena", {}).get("value"),
     "apex_agents": lambda l: l.get("apex_agents", {}).get("value"),
-    "frontiermath_t4": lambda l: l.get("frontiermath", {}).get("value"),
+    "mirrorcode": lambda l: l.get("mirrorcode", {}).get("value"),
     "releases_12m": lambda l: l.get("releases_12m", {}).get("value"),
     "price_input": lambda l: l.get("price", {}).get("input"),
     "price_output": lambda l: l.get("price", {}).get("output"),
@@ -188,6 +194,7 @@ def main():
         "generated_at": now_iso(),
         "labs": table,
         "eci_series": (src["epoch_benchmarks"] or {}).get("eci", []),
+        "lead": (src["epoch_benchmarks"] or {}).get("lead"),
         "releases": [r for r in (src["epoch_models"] or {}).get("releases", []) if r["date"] >= "2023-01-01"],
         "sec": (src["sec"] or {}).get("companies", []),
         "history": history,

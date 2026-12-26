@@ -1,17 +1,20 @@
 # AI Lab Monitor
 
-A static dashboard of performance, economic and adoption KPIs for eight AI labs (OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral AI, DeepSeek, Alibaba/Qwen). It is built from free public data, openly licensed except where the table says otherwise, and refreshed daily by scripts in GitHub Actions. No AI agent fetches or edits the data.
+A static dashboard of capability, money and use KPIs for eight AI labs (OpenAI, Anthropic, Google DeepMind, Meta, xAI, Mistral AI, DeepSeek, Alibaba/Qwen). It is built from free public data, openly licensed except where the table says otherwise, and refreshed daily by scripts in GitHub Actions. No AI agent fetches or edits the data.
 
-The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` folder). It reads one file, `docs/data/kpis.json`.
+The site is `docs/` (served by GitHub Pages from the `main` branch, `/docs` folder). It reads one file, `docs/data/kpis.json`, and shows one view at a time, chosen by the address: `#overview`, `#capability`, `#compare-<measure>`, `#spending`, `#numbers`, `#sources` and a page per lab, such as `#lab-anthropic`.
+
+Every measure on the page is one entry in `MEASURES` in `docs/app.js`. To swap a benchmark, change its entry there and in `BENCHMARKS` in `pipeline/fetch_epoch.py`; the Compare view, lab pages, table and CSV follow. `TILE_ROWS` sets the small figures on the lab tiles.
 
 ## KPIs and sources
 
 | KPI | Source | License |
 |---|---|---|
-| Epoch Capabilities Index (best model per lab, with confidence interval; frontier over time) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
+| Epoch Capabilities Index (best model per lab, with 90% credible interval; every scored model over time) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
 | APEX-Agents (Mercor's scores, collected by Epoch) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
-| FrontierMath Tier 4 (Epoch's own runs) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
-| Arena text rating and rank (style control, overall) | [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) | CC BY 4.0 |
+| Time behind the frontier; chance of one lab being ahead of another (both calculated) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
+| MirrorCode (Epoch's own runs) | [Epoch AI benchmark data](https://epoch.ai/data) | CC BY 4.0 |
+| User preference: Arena text rating (style control, overall) | [lmarena-ai/leaderboard-dataset](https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset) | CC BY 4.0 |
 | Notable model releases, last 12 months | [Epoch AI models data](https://epoch.ai/data/ai-models) | CC BY 4.0 |
 | Valuation, annualized revenue, equity raised (private labs) | [Epoch AI companies data](https://epoch.ai/data) | CC BY 4.0 |
 | AI compute in use at year-end, with 90% range (estimate) | [Epoch AI chip users data](https://epoch.ai/data/ai-chip-users) | CC BY 4.0 |
@@ -34,7 +37,13 @@ Definitions and caveats:
 - **SEC quarters**: 10-Q cash-flow lines are year-to-date, so single-quarter capex is often calculated as one year-to-date figure minus the previous one. The page marks these quarters as calculated.
 - **Capex as a share of operating cash flow** is calculated: capex divided by operating cash flow (`NetCashProvidedByUsedInOperatingActivities`), both summed over the latest four consecutive quarters. The table also gives single quarters, which swing with the seasons. No ratio is shown if an input is missing, the quarters are not consecutive or cash flow is not positive. It covers all capital spending, not only AI, and only cash paid, so assets acquired through leases are left out.
 - **APEX-Agents** is Mercor's test of multi-step work in investment banking, consulting and corporate law. The score is Pass@1, the share of tasks passed on one attempt, read from `apex_agents_external.csv` in Epoch's download and never from Mercor's site. Epoch's license note covers its data as a whole and does not separately address scores collected from others. A single language model grades the test, and [Epoch's review](https://epoch.ai/benchmarks/apex-agents-1-1/review) rates it "Verified" while noting some scoring errors.
-- **FrontierMath scores** are Epoch's own runs (`mean_score`), excluding runs where a fallback model answers filtered questions. Models that Epoch lists without an organization are not attributed to any lab. When several of a lab's models tie exactly on its best score, all are named, newest first; labs that tie with each other are listed alphabetically (this applies to every benchmark). FrontierMath uses Tier 4 (v2), the variant Epoch's FrontierMath page shows by default.
+- **Time behind the frontier** is calculated: the months since any lab's model first matched the lab's best index score. The lab with the top score shows "level". Labs can tie, because the top score moves in steps. The range carries through the 90% interval of the lab's own score, not the uncertainty in the frontier.
+- **Chance of being ahead** is calculated from the joint draws Epoch publishes with the index (`eci_bootstraps.json`): the share of draws in which one lab's best model beats another lab's. The best model can differ between draws, so the figure is slightly different from comparing two named models. The page calls a pair too close to call below 95%.
+- **Intervals** for APEX-Agents and MirrorCode are 90% intervals, calculated as the score plus or minus 1.645 published standard errors. Where a measure has intervals but no joint draws, the page treats two labs as separated only if their gap exceeds the two half-intervals combined (root sum of squares).
+- **Model matching.** Models that Epoch lists without an organization are not attributed to any lab. When several of a lab's models tie exactly on its best score, all are named, newest first. Runs where a fallback model answers filtered questions are left out.
+- **Price against capability** compares the same model: the flagship's price with the flagship's own index score (`flagship_eci_name` in `config/labs.json`), which is not always the lab's best.
+- **MirrorCode** is Epoch's test, built with METR, of rebuilding a whole program without its source code. The score is Epoch's own (`mean_score`): the share of attempts that pass every test, over 30 tasks tried three times each. Standard errors reach about 12 points, so small gaps are not meaningful.
+- **Model access** (`eci.access`) is Epoch's own label for the model behind each lab's best index score, such as "API access" or "Limited access". A limited-access model is not open to all customers.
 - **Hugging Face downloads** sum every public model under the organizations listed in `config/labs.json`, research organizations included (for Meta, `meta-llama` and `facebook`; for Alibaba, `Qwen` and `Alibaba-NLP`).
 - **SDK downloads** count only the official packages listed in `config/labs.json`. DeepSeek has none.
 - **Share of OpenRouter tokens** is calculated: a lab's prompt and completion tokens over the last 30 complete days, divided by all public tokens on OpenRouter. It covers OpenRouter traffic, not the whole market. OpenRouter names only each day's top 50 models and groups the rest as "other", so every share is a minimum, and a lab with no model in the top 50 shows "not in daily top 50" rather than 0%. Each provider counts tokens with its own tokenizer, so counts are not perfectly comparable. Labs are matched by `openrouter_orgs` in `config/labs.json`.
