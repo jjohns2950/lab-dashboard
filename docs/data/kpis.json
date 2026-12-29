@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-27T22:28:15+00:00",
+ "generated_at": "2026-12-29T01:59:37+00:00",
  "labs": [
   {
    "id": "openai",
    "name": "OpenAI",
    "eci": {
-    "value": 177.25,
+    "value": 177.3,
     "model": "GPT-Ada",
     "ci": [
-     172.55,
+     172.58,
      182.73
     ],
     "date": "2026-12-21",
     "access": "Limited access"
    },
    "flagship_eci": {
-    "value": 174.66,
+    "value": 174.77,
     "model": "GPT-6.3 Astra",
     "ci": [
-     170.54,
-     179.24
+     170.83,
+     179.43
     ],
     "date": "2026-12-11"
    },
@@ -83,35 +83,35 @@
     "model": "gpt-6.3-astra"
    },
    "sdk_week": {
-    "value": 156421587,
+    "value": 158798518,
     "pypi": {
-     "openai": 94786437
+     "openai": 96392619
     },
     "npm": {
-     "openai": 61635150
+     "openai": 62405899
     }
    },
    "hf_30d": {
-    "value": 48034186,
+    "value": 47813954,
     "models": 39,
-    "likes": 32202,
+    "likes": 32242,
     "orgs": [
      "openai"
     ],
     "top": {
      "id": "openai/clip-vit-base-patch32",
-     "downloads": 14135741
+     "downloads": 13953985
     }
    },
    "token_share": {
-    "value": 0.057625,
-    "tokens": 66666986608552,
+    "value": 0.056688,
+    "tokens": 66474732941882,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "openai/gpt-6-luna-20260922",
-     "tokens": 33303771228572
+     "tokens": 33659556687353
     }
    },
    "paying_businesses": {
@@ -152,14 +152,14 @@
     "previous_date": "2024-12-31"
    },
    "open_roles": {
-    "value": 906,
-    "date": "2026-12-20",
+    "value": 905,
+    "date": "2026-12-21",
     "method": "calculated",
     "categories": {
-     "Go-to-market": 350,
-     "Product": 177,
+     "Go-to-market": 349,
+     "Product": 176,
      "Corporate": 158,
-     "Research": 125,
+     "Research": 126,
      "Compute": 96,
      "Other": 0
     }
@@ -169,21 +169,21 @@
    "id": "anthropic",
    "name": "Anthropic",
    "eci": {
-    "value": 174.7,
+    "value": 175.79,
     "model": "Claude Opus 5.6",
     "ci": [
-     169.98,
-     180.18
+     171.18,
+     181.27
     ],
     "date": "2026-12-21",
     "access": "API access"
    },
    "flagship_eci": {
-    "value": 172.09,
+    "value": 172.07,
     "model": "Claude Fable 5.2",
     "ci": [
-     168.64,
-     175.92
+     168.79,
+     175.84
     ],
     "date": "2026-11-09"
    },
@@ -236,23 +236,23 @@
     "model": "claude-fable-5-2"
    },
    "sdk_week": {
-    "value": 132087148,
+    "value": 133707353,
     "pypi": {
-     "anthropic": 50002151
+     "anthropic": 50100779
     },
     "npm": {
-     "@anthropic-ai/sdk": 82084997
+     "@anthropic-ai/sdk": 83606574
     }
    },
    "token_share": {
-    "value": 0.061265,
-    "tokens": 70878049799354,
+    "value": 0.060251,
+    "tokens": 70653227513966,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "anthropic/claude-opus-5.5-20260921",
-     "tokens": 36403371664587
+     "tokens": 35996128069418
     }
    },
    "paying_businesses": {
@@ -296,11 +296,11 @@
     "previous_date": "2024-12-31"
    },
    "open_roles": {
-    "value": 727,
-    "date": "2026-12-20",
+    "value": 724,
+    "date": "2026-12-21",
     "method": "calculated",
     "categories": {
-     "Go-to-market": 265,
+     "Go-to-market": 262,
      "Corporate": 226,
      "Research": 121,
      "Product": 62,
@@ -313,21 +313,21 @@
    "id": "google",
    "name": "Google DeepMind",
    "eci": {
-    "value": 170.89,
+    "value": 170.86,
     "model": "Gemini 4 Neon",
     "ci": [
-     167.62,
-     174.55
+     167.81,
+     174.36
     ],
     "date": "2026-11-18",
     "access": "API access"
    },
    "flagship_eci": {
-    "value": 169.61,
+    "value": 169.59,
     "model": "Gemini 4 Carbon",
     "ci": [
-     166.55,
-     173.11
+     166.58,
+     172.98
     ],
     "date": "2026-11-10"
    },
@@ -379,35 +379,35 @@
     "model": "gemini/gemini-4-carbon"
    },
    "sdk_week": {
-    "value": 73469302,
+    "value": 73206424,
     "pypi": {
-     "google-genai": 37982273
+     "google-genai": 37250729
     },
     "npm": {
-     "@google/genai": 35487029
+     "@google/genai": 35955695
     }
    },
    "hf_30d": {
-    "value": 48231247,
+    "value": 47998126,
     "models": 1145,
-    "likes": 92447,
+    "likes": 92584,
     "orgs": [
      "google"
     ],
     "top": {
      "id": "google/gemma-4-31B-it",
-     "downloads": 4269265
+     "downloads": 4185218
     }
    },
    "token_share": {
-    "value": 0.030312,
-    "tokens": 35068535165708,
+    "value": 0.029082,
+    "tokens": 34102567004009,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "google/gemini-4-neon-20261118",
-     "tokens": 14689195099289
+     "tokens": 14179863719495
     }
    },
    "compute": {
@@ -430,8 +430,8 @@
     "value": 161.66,
     "model": "Muse Wonder",
     "ci": [
-     159.39,
-     164.2
+     159.43,
+     164.11
     ],
     "date": "2026-10-12",
     "access": "API access"
@@ -440,8 +440,8 @@
     "value": 161.66,
     "model": "Muse Wonder",
     "ci": [
-     159.39,
-     164.2
+     159.43,
+     164.11
     ],
     "date": "2026-10-12"
    },
@@ -489,30 +489,30 @@
     "model": "meta/muse-wonder-1.0"
    },
    "sdk_week": {
-    "value": 48886,
+    "value": 44232,
     "pypi": {
-     "llama-api-client": 47715
+     "llama-api-client": 42546
     },
     "npm": {
-     "llama-api-client": 1171
+     "llama-api-client": 1686
     }
    },
    "hf_30d": {
-    "value": 60131098,
-    "models": 2445,
-    "likes": 136051,
+    "value": 60219530,
+    "models": 2446,
+    "likes": 136753,
     "orgs": [
      "meta-llama",
      "facebook"
     ],
     "top": {
      "id": "facebook/contriever",
-     "downloads": 8143974
+     "downloads": 8143023
     }
    },
    "token_share": {
-    "value": 0.040996,
-    "tokens": 47429090387380,
+    "value": 0.040806,
+    "tokens": 47850631525723,
     "method": "calculated",
     "days": 30,
     "window": 30,
@@ -541,18 +541,18 @@
     "value": 157.62,
     "model": "Grok 4.6",
     "ci": [
-     155.66,
-     159.79
+     155.72,
+     159.72
     ],
     "date": "2026-08-12",
     "access": "API access"
    },
    "flagship_eci": {
-    "value": 156.2,
+    "value": 156.21,
     "model": "Grok 4.7",
     "ci": [
-     154.32,
-     158.23
+     154.37,
+     158.19
     ],
     "date": "2026-09-21"
    },
@@ -597,26 +597,26 @@
     "model": "xai/grok-4.7"
    },
    "sdk_week": {
-    "value": 730714,
+    "value": 713289,
     "pypi": {
-     "xai-sdk": 730714
+     "xai-sdk": 713289
     },
     "npm": {}
    },
    "hf_30d": {
-    "value": 5680,
+    "value": 5750,
     "models": 2,
-    "likes": 3685,
+    "likes": 3686,
     "orgs": [
      "xai-org"
     ],
     "top": {
      "id": "xai-org/grok-2",
-     "downloads": 3270
+     "downloads": 3244
     }
    },
    "token_share": {
-    "value": 5.2e-05,
+    "value": 5.1e-05,
     "tokens": 59974329979,
     "method": "calculated",
     "days": 1,
@@ -668,21 +668,21 @@
    "id": "mistral",
    "name": "Mistral AI",
    "eci": {
-    "value": 160.13,
+    "value": 160.12,
     "model": "Mistral 5 Flash Preview",
     "ci": [
-     157.7,
-     162.71
+     157.73,
+     162.73
     ],
     "date": "2026-12-17",
     "access": "Open weights (restricted use)"
    },
    "flagship_eci": {
-    "value": 153.9,
+    "value": 153.91,
     "model": "Mistral Large 4",
     "ci": [
-     151.34,
-     156.51
+     151.38,
+     156.47
     ],
     "date": "2026-10-29"
    },
@@ -728,35 +728,35 @@
     "model": "mistral/mistral-large-4"
    },
    "sdk_week": {
-    "value": 7527627,
+    "value": 7483558,
     "pypi": {
-     "mistralai": 2725158
+     "mistralai": 2691704
     },
     "npm": {
-     "@mistralai/mistralai": 4802469
+     "@mistralai/mistralai": 4791854
     }
    },
    "hf_30d": {
-    "value": 8907727,
+    "value": 8885208,
     "models": 88,
-    "likes": 50439,
+    "likes": 50648,
     "orgs": [
      "mistralai"
     ],
     "top": {
      "id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
-     "downloads": 1537988
+     "downloads": 1569442
     }
    },
    "token_share": {
-    "value": 0.005208,
-    "tokens": 6025206463847,
+    "value": 0.005862,
+    "tokens": 6873522330996,
     "method": "calculated",
-    "days": 12,
+    "days": 13,
     "window": 30,
     "top": {
      "id": "mistralai/mistral-5-flash-20261217",
-     "tokens": 3728275547783
+     "tokens": 4416873258706
     }
    },
    "paying_businesses": {
@@ -792,8 +792,8 @@
     "value": 158.75,
     "model": "DeepSeek V4.1 Flash 1017",
     "ci": [
-     156.64,
-     161.14
+     156.7,
+     161.05
     ],
     "date": "2026-10-17",
     "access": "Open weights (unrestricted)"
@@ -802,16 +802,16 @@
     "value": 158.75,
     "model": "DeepSeek V4.1 Flash 1017",
     "ci": [
-     156.64,
-     161.14
+     156.7,
+     161.05
     ],
     "date": "2026-10-17"
    },
    "apex_agents": {
-    "value": 0.698,
-    "model": "DeepSeek-V4.1-Flash-1017",
-    "date": "2026-10-17",
-    "stderr": 0.025000000000000005
+    "value": 0.74,
+    "model": "DeepSeek-V4.1-Flash-1214",
+    "date": "2026-12-14",
+    "stderr": 0.026020408163265306
    },
    "mirrorcode": {
     "value": 0.6444444444444445,
@@ -849,26 +849,26 @@
     "model": "deepseek/deepseek-flash"
    },
    "hf_30d": {
-    "value": 24949252,
+    "value": 24763705,
     "models": 107,
-    "likes": 91611,
+    "likes": 91787,
     "orgs": [
      "deepseek-ai"
     ],
     "top": {
      "id": "deepseek-ai/DeepSeek-V3.2",
-     "downloads": 13224596
+     "downloads": 13126426
     }
    },
    "token_share": {
-    "value": 0.497789,
-    "tokens": 575897891558628,
+    "value": 0.502463,
+    "tokens": 589207546824025,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "deepseek/deepseek-v4.1-flash-20261017",
-     "tokens": 295902362797067
+     "tokens": 271803447992393
     }
    },
    "paying_businesses": {
@@ -901,21 +901,21 @@
    "id": "alibaba",
    "name": "Alibaba",
    "eci": {
-    "value": 159.55,
+    "value": 159.53,
     "model": "Qwen4-Max",
     "ci": [
-     157.32,
-     162.06
+     157.39,
+     161.91
     ],
     "date": "2026-11-16",
     "access": "API access"
    },
    "flagship_eci": {
-    "value": 159.55,
+    "value": 159.53,
     "model": "Qwen4-Max",
     "ci": [
-     157.32,
-     162.06
+     157.39,
+     161.91
     ],
     "date": "2026-11-16"
    },
@@ -970,34 +970,34 @@
     "model": "dashscope/qwen4-max"
    },
    "sdk_week": {
-    "value": 352500,
+    "value": 352317,
     "pypi": {
-     "dashscope": 352500
+     "dashscope": 352317
     },
     "npm": {}
    },
    "hf_30d": {
-    "value": 190503830,
+    "value": 189735269,
     "models": 545,
-    "likes": 171622,
+    "likes": 171999,
     "orgs": [
      "Qwen",
      "Alibaba-NLP"
     ],
     "top": {
      "id": "Alibaba-NLP/gte-multilingual-base",
-     "downloads": 17030876
+     "downloads": 17010503
     }
    },
    "token_share": {
-    "value": 0.009089,
-    "tokens": 10515422300430,
+    "value": 0.009177,
+    "tokens": 10761011819074,
     "method": "calculated",
     "days": 30,
     "window": 30,
     "top": {
      "id": "qwen/qwen4-35b-a3b-20261203",
-     "tokens": 6070232763402
+     "tokens": 6638239050307
     }
    }
   }
@@ -1006,8 +1006,8 @@
   {
    "lab": "openai",
    "model": "GPT-Ada",
-   "eci": 177.25,
-   "ci_low": 172.55,
+   "eci": 177.3,
+   "ci_low": 172.58,
    "ci_high": 182.73,
    "date": "2026-12-21",
    "access": "Limited access"
@@ -1015,54 +1015,54 @@
   {
    "lab": "anthropic",
    "model": "Claude Opus 5.6",
-   "eci": 174.7,
-   "ci_low": 169.98,
-   "ci_high": 180.18,
+   "eci": 175.79,
+   "ci_low": 171.18,
+   "ci_high": 181.27,
    "date": "2026-12-21",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-6.3 Astra",
-   "eci": 174.66,
-   "ci_low": 170.54,
-   "ci_high": 179.24,
+   "eci": 174.77,
+   "ci_low": 170.83,
+   "ci_high": 179.43,
    "date": "2026-12-11",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Fable 5.2",
-   "eci": 172.09,
-   "ci_low": 168.64,
-   "ci_high": 175.92,
+   "eci": 172.07,
+   "ci_low": 168.79,
+   "ci_high": 175.84,
    "date": "2026-11-09",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-6.2 Astra",
-   "eci": 171.04,
-   "ci_low": 167.78,
-   "ci_high": 174.69,
+   "eci": 171.05,
+   "ci_low": 167.82,
+   "ci_high": 174.66,
    "date": "2026-11-17",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 4 Neon",
-   "eci": 170.89,
-   "ci_low": 167.62,
-   "ci_high": 174.55,
+   "eci": 170.86,
+   "ci_low": 167.81,
+   "ci_high": 174.36,
    "date": "2026-11-18",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 4 Carbon",
-   "eci": 169.61,
-   "ci_low": 166.55,
-   "ci_high": 173.11,
+   "eci": 169.59,
+   "ci_low": 166.58,
+   "ci_high": 172.98,
    "date": "2026-11-10",
    "access": "API access"
   },
@@ -1070,44 +1070,44 @@
    "lab": "openai",
    "model": "GPT-6 Astra",
    "eci": 169.43,
-   "ci_low": 166.37,
-   "ci_high": 172.84,
+   "ci_low": 166.43,
+   "ci_high": 172.73,
    "date": "2026-09-03",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-6.2 Sol",
-   "eci": 169.33,
-   "ci_low": 166.13,
-   "ci_high": 172.89,
+   "eci": 169.38,
+   "ci_low": 166.3,
+   "ci_high": 172.78,
    "date": "2026-11-17",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Sonnet 5.6",
-   "eci": 168.94,
-   "ci_low": 165.36,
-   "ci_high": 172.79,
+   "eci": 169.04,
+   "ci_low": 165.71,
+   "ci_high": 172.82,
    "date": "2026-12-21",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 5.5",
-   "eci": 168.29,
-   "ci_low": 165.35,
-   "ci_high": 171.53,
+   "eci": 168.27,
+   "ci_low": 165.45,
+   "ci_high": 171.41,
    "date": "2026-09-22",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-6.1 Sol",
-   "eci": 168.0,
-   "ci_low": 165.1,
-   "ci_high": 171.29,
+   "eci": 168.02,
+   "ci_low": 165.15,
+   "ci_high": 171.27,
    "date": "2026-09-29",
    "access": "API access"
   },
@@ -1115,8 +1115,8 @@
    "lab": "openai",
    "model": "GPT-6.1 Terra",
    "eci": 167.52,
-   "ci_low": 164.51,
-   "ci_high": 170.79,
+   "ci_low": 164.73,
+   "ci_high": 170.69,
    "date": "2026-10-26",
    "access": "API access"
   },
@@ -1124,71 +1124,71 @@
    "lab": "google",
    "model": "Gemini Helium",
    "eci": 166.72,
-   "ci_low": 163.64,
-   "ci_high": 170.2,
+   "ci_low": 163.65,
+   "ci_high": 170.12,
    "date": "2026-12-18",
    "access": "Unknown"
   },
   {
    "lab": "google",
    "model": "Gemini 4 Argon",
-   "eci": 166.5,
-   "ci_low": 163.8,
-   "ci_high": 169.61,
+   "eci": 166.44,
+   "ci_low": 163.76,
+   "ci_high": 169.4,
    "date": "2026-10-13",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Fable 5.1",
-   "eci": 166.26,
-   "ci_low": 163.52,
-   "ci_high": 169.16,
+   "eci": 166.24,
+   "ci_low": 163.57,
+   "ci_high": 169.22,
    "date": "2026-09-01",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Sonnet 5.5",
-   "eci": 165.94,
-   "ci_low": 163.25,
-   "ci_high": 168.92,
+   "eci": 165.91,
+   "ci_low": 163.28,
+   "ci_high": 168.82,
    "date": "2026-09-28",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 4 Hydrogen",
-   "eci": 165.63,
-   "ci_low": 162.99,
-   "ci_high": 168.51,
+   "eci": 165.59,
+   "ci_low": 163.03,
+   "ci_high": 168.52,
    "date": "2026-11-12",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 5",
-   "eci": 164.26,
-   "ci_low": 161.76,
-   "ci_high": 166.94,
+   "eci": 164.24,
+   "ci_low": 161.86,
+   "ci_high": 166.88,
    "date": "2026-07-24",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-6 Sol",
-   "eci": 163.85,
-   "ci_low": 161.35,
-   "ci_high": 166.57,
+   "eci": 163.84,
+   "ci_low": 161.55,
+   "ci_high": 166.56,
    "date": "2026-09-22",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Fable 5",
-   "eci": 163.62,
-   "ci_low": 161.18,
-   "ci_high": 166.31,
+   "eci": 163.6,
+   "ci_low": 161.3,
+   "ci_high": 166.2,
    "date": "2026-06-09",
    "access": "API access"
   },
@@ -1196,8 +1196,8 @@
    "lab": "openai",
    "model": "GPT-5.5 Pro",
    "eci": 163.01,
-   "ci_low": 160.22,
-   "ci_high": 166.08,
+   "ci_low": 160.26,
+   "ci_high": 166.13,
    "date": "2026-04-23",
    "access": "API access"
   },
@@ -1205,8 +1205,8 @@
    "lab": "openai",
    "model": "GPT-5.6 Sol",
    "eci": 162.92,
-   "ci_low": 160.6,
-   "ci_high": 165.55,
+   "ci_low": 160.77,
+   "ci_high": 165.42,
    "date": "2026-07-09",
    "access": "API access"
   },
@@ -1214,80 +1214,80 @@
    "lab": "meta",
    "model": "Muse Wonder",
    "eci": 161.66,
-   "ci_low": 159.39,
-   "ci_high": 164.2,
+   "ci_low": 159.43,
+   "ci_high": 164.11,
    "date": "2026-10-12",
+   "access": "API access"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.4 Pro",
+   "eci": 160.94,
+   "ci_low": 158.35,
+   "ci_high": 163.95,
+   "date": "2026-03-05",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-5.6 Terra",
    "eci": 160.56,
-   "ci_low": 158.35,
-   "ci_high": 163.09,
+   "ci_low": 158.46,
+   "ci_high": 162.89,
    "date": "2026-07-09",
-   "access": "API access"
-  },
-  {
-   "lab": "openai",
-   "model": "GPT-5.4 Pro",
-   "eci": 160.3,
-   "ci_low": 157.78,
-   "ci_high": 163.12,
-   "date": "2026-03-05",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Muse Ember 1.1",
-   "eci": 160.28,
-   "ci_low": 157.86,
-   "ci_high": 162.97,
+   "eci": 160.29,
+   "ci_low": 157.85,
+   "ci_high": 162.99,
    "date": "2026-12-08",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-5.5",
-   "eci": 160.16,
-   "ci_low": 158.06,
-   "ci_high": 162.5,
+   "eci": 160.18,
+   "ci_low": 158.24,
+   "ci_high": 162.41,
    "date": "2026-04-23",
    "access": "API access"
   },
   {
    "lab": "mistral",
    "model": "Mistral 5 Flash Preview",
-   "eci": 160.13,
-   "ci_low": 157.7,
-   "ci_high": 162.71,
+   "eci": 160.12,
+   "ci_low": 157.73,
+   "ci_high": 162.73,
    "date": "2026-12-17",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "anthropic",
    "model": "Claude Haiku 5.5",
-   "eci": 160.05,
-   "ci_low": 157.88,
-   "ci_high": 162.42,
+   "eci": 160.04,
+   "ci_low": 157.93,
+   "ci_high": 162.34,
    "date": "2026-10-07",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4.8",
-   "eci": 159.6,
-   "ci_low": 157.59,
-   "ci_high": 161.84,
+   "eci": 159.61,
+   "ci_low": 157.58,
+   "ci_high": 161.79,
    "date": "2026-05-28",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen4-Max",
-   "eci": 159.55,
-   "ci_low": 157.32,
-   "ci_high": 162.06,
+   "eci": 159.53,
+   "ci_low": 157.39,
+   "ci_high": 161.91,
    "date": "2026-11-16",
    "access": "API access"
   },
@@ -1295,52 +1295,52 @@
    "lab": "deepseek",
    "model": "DeepSeek V4.1 Flash 1017",
    "eci": 158.75,
-   "ci_low": 156.64,
-   "ci_high": 161.14,
+   "ci_low": 156.7,
+   "ci_high": 161.05,
    "date": "2026-10-17",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
    "model": "Gemini 3.7 Flash",
-   "eci": 158.32,
-   "ci_low": 156.33,
-   "ci_high": 160.48,
+   "eci": 158.36,
+   "ci_low": 156.36,
+   "ci_high": 160.51,
    "date": "2026-08-13",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 3.8 Flash",
-   "eci": 158.17,
-   "ci_low": 156.17,
-   "ci_high": 160.26,
+   "eci": 158.15,
+   "ci_low": 156.25,
+   "ci_high": 160.21,
    "date": "2026-09-02",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Muse Spark 1.3",
-   "eci": 158.15,
-   "ci_low": 156.19,
-   "ci_high": 160.35,
+   "eci": 158.14,
+   "ci_low": 156.16,
+   "ci_high": 160.33,
    "date": "2026-09-02",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Muse Ember",
-   "eci": 158.09,
-   "ci_low": 155.96,
-   "ci_high": 160.36,
+   "eci": 158.07,
+   "ci_low": 155.97,
+   "ci_high": 160.4,
    "date": "2026-11-09",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-5.4",
-   "eci": 157.69,
-   "ci_low": 155.85,
+   "eci": 157.73,
+   "ci_low": 155.9,
    "ci_high": 159.75,
    "date": "2026-03-05",
    "access": "API access"
@@ -1349,52 +1349,52 @@
    "lab": "xai",
    "model": "Grok 4.6",
    "eci": 157.62,
-   "ci_low": 155.66,
-   "ci_high": 159.79,
+   "ci_low": 155.72,
+   "ci_high": 159.72,
    "date": "2026-08-12",
    "access": "API access"
   },
   {
    "lab": "mistral",
    "model": "Mistral 5 Nano Preview",
-   "eci": 157.43,
-   "ci_low": 155.23,
-   "ci_high": 159.89,
+   "eci": 157.41,
+   "ci_low": 155.21,
+   "ci_high": 159.85,
    "date": "2026-12-17",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.8 Max",
-   "eci": 157.4,
-   "ci_low": 155.3,
-   "ci_high": 159.59,
+   "eci": 157.38,
+   "ci_low": 155.41,
+   "ci_high": 159.52,
    "date": "2026-08-02",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-5.2 Pro",
-   "eci": 157.21,
-   "ci_low": 154.89,
-   "ci_high": 159.72,
+   "eci": 157.23,
+   "ci_low": 154.98,
+   "ci_high": 159.76,
    "date": "2025-12-11",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4.7",
-   "eci": 156.92,
-   "ci_low": 155.07,
-   "ci_high": 158.92,
+   "eci": 156.93,
+   "ci_low": 155.14,
+   "ci_high": 158.85,
    "date": "2026-04-16",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-6 Luna",
-   "eci": 156.86,
-   "ci_low": 154.96,
+   "eci": 156.85,
+   "ci_low": 155.03,
    "ci_high": 158.83,
    "date": "2026-09-22",
    "access": "API access"
@@ -1402,81 +1402,81 @@
   {
    "lab": "meta",
    "model": "Muse Glimmer 1.5",
-   "eci": 156.81,
-   "ci_low": 154.58,
-   "ci_high": 159.18,
+   "eci": 156.82,
+   "ci_low": 154.64,
+   "ci_high": 159.15,
    "date": "2026-12-18",
    "access": "Open weights (unrestricted)"
-  },
-  {
-   "lab": "openai",
-   "model": "GPT-5.6 Luna",
-   "eci": 156.71,
-   "ci_low": 154.85,
-   "ci_high": 158.73,
-   "date": "2026-07-09",
-   "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Sonnet 5",
    "eci": 156.7,
-   "ci_low": 154.79,
-   "ci_high": 158.81,
+   "ci_low": 154.8,
+   "ci_high": 158.83,
    "date": "2026-06-30",
+   "access": "API access"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-5.6 Luna",
+   "eci": 156.66,
+   "ci_low": 154.86,
+   "ci_high": 158.6,
+   "date": "2026-07-09",
    "access": "API access"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek V4.1 Flash",
-   "eci": 156.66,
-   "ci_low": 154.74,
-   "ci_high": 158.67,
+   "eci": 156.6,
+   "ci_low": 154.71,
+   "ci_high": 158.66,
    "date": "2026-09-09",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "xai",
    "model": "Grok 4.7",
-   "eci": 156.2,
-   "ci_low": 154.32,
-   "ci_high": 158.23,
+   "eci": 156.21,
+   "ci_low": 154.37,
+   "ci_high": 158.19,
    "date": "2026-09-21",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4.6",
-   "eci": 155.96,
-   "ci_low": 154.23,
-   "ci_high": 157.84,
+   "eci": 155.99,
+   "ci_low": 154.28,
+   "ci_high": 157.87,
    "date": "2026-02-05",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 3.1 Pro",
-   "eci": 155.75,
-   "ci_low": 154.06,
-   "ci_high": 157.61,
+   "eci": 155.76,
+   "ci_low": 154.09,
+   "ci_high": 157.56,
    "date": "2026-02-19",
    "access": "API access"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek V4 Pro 0813",
-   "eci": 155.68,
-   "ci_low": 153.8,
-   "ci_high": 157.71,
+   "eci": 155.7,
+   "ci_low": 153.95,
+   "ci_high": 157.67,
    "date": "2026-08-13",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.8 Max (0902)",
-   "eci": 155.64,
-   "ci_low": 153.58,
-   "ci_high": 157.84,
+   "eci": 155.67,
+   "ci_low": 153.67,
+   "ci_high": 157.89,
    "date": "2026-09-01",
    "access": "API access"
   },
@@ -1484,80 +1484,80 @@
    "lab": "meta",
    "model": "Muse Spark Open",
    "eci": 155.25,
-   "ci_low": 153.21,
-   "ci_high": 157.47,
+   "ci_low": 153.27,
+   "ci_high": 157.4,
    "date": "2026-10-15",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
    "model": "Gemini 3.5 Flash",
-   "eci": 154.94,
-   "ci_low": 153.12,
-   "ci_high": 156.85,
+   "eci": 154.98,
+   "ci_low": 153.23,
+   "ci_high": 156.89,
    "date": "2026-05-19",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 3.6 Flash",
-   "eci": 154.83,
-   "ci_low": 153.04,
-   "ci_high": 156.74,
+   "eci": 154.87,
+   "ci_low": 153.09,
+   "ci_high": 156.78,
    "date": "2026-07-21",
    "access": "API access"
   },
   {
-   "lab": "meta",
-   "model": "Muse Glimmer 1.5 INT4",
-   "eci": 154.76,
-   "ci_low": 152.44,
-   "ci_high": 157.09,
-   "date": "2026-12-18",
-   "access": "Open weights (unrestricted)"
-  },
-  {
    "lab": "xai",
    "model": "Grok 4.5",
-   "eci": 154.74,
-   "ci_low": 152.99,
+   "eci": 154.75,
+   "ci_low": 153.04,
    "ci_high": 156.67,
    "date": "2026-07-08",
    "access": "API access"
   },
   {
    "lab": "meta",
+   "model": "Muse Glimmer 1.5 INT4",
+   "eci": 154.73,
+   "ci_low": 152.53,
+   "ci_high": 157.05,
+   "date": "2026-12-18",
+   "access": "Open weights (unrestricted)"
+  },
+  {
+   "lab": "meta",
    "model": "Muse Spark 1.2",
    "eci": 154.69,
-   "ci_low": 152.41,
-   "ci_high": 157.12,
+   "ci_low": 152.43,
+   "ci_high": 157.06,
    "date": "2026-08-05",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Muse Spark 1.1",
-   "eci": 154.59,
-   "ci_low": 152.13,
-   "ci_high": 157.27,
+   "eci": 154.54,
+   "ci_low": 152.02,
+   "ci_high": 157.3,
    "date": "2026-07-09",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.7-Max",
-   "eci": 154.38,
-   "ci_low": 152.49,
-   "ci_high": 156.32,
+   "eci": 154.39,
+   "ci_low": 152.5,
+   "ci_high": 156.43,
    "date": "2026-05-19",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-5.2",
-   "eci": 154.37,
+   "eci": 154.38,
    "ci_low": 152.76,
-   "ci_high": 156.16,
+   "ci_high": 156.13,
    "date": "2025-12-11",
    "access": "API access"
   },
@@ -1566,115 +1566,115 @@
    "model": "DeepSeek V4 Flash 0731",
    "eci": 154.09,
    "ci_low": 152.28,
-   "ci_high": 156.08,
+   "ci_high": 156.04,
    "date": "2026-07-31",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "mistral",
    "model": "Mistral Large 4",
-   "eci": 153.9,
-   "ci_low": 151.34,
-   "ci_high": 156.51,
+   "eci": 153.91,
+   "ci_low": 151.38,
+   "ci_high": 156.47,
    "date": "2026-10-29",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
    "model": "Gemini 3 Pro",
-   "eci": 152.7,
-   "ci_low": 151.13,
-   "ci_high": 154.37,
+   "eci": 152.68,
+   "ci_low": 151.17,
+   "ci_high": 154.32,
    "date": "2025-11-18",
    "access": "API access"
   },
   {
    "lab": "mistral",
    "model": "Mistral Large 4 Preview",
-   "eci": 152.47,
-   "ci_low": 150.69,
-   "ci_high": 154.28,
+   "eci": 152.46,
+   "ci_low": 150.67,
+   "ci_high": 154.34,
    "date": "2026-10-06",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
    "model": "Gemini 3 Flash",
-   "eci": 152.17,
-   "ci_low": 150.64,
-   "ci_high": 153.79,
+   "eci": 152.19,
+   "ci_low": 150.67,
+   "ci_high": 153.8,
    "date": "2025-12-17",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Muse Spark",
-   "eci": 151.93,
-   "ci_low": 150.05,
-   "ci_high": 153.91,
+   "eci": 151.91,
+   "ci_low": 150.08,
+   "ci_high": 153.9,
    "date": "2026-04-08",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Sonnet 4.6",
-   "eci": 151.88,
-   "ci_low": 150.28,
-   "ci_high": 153.66,
+   "eci": 151.87,
+   "ci_low": 150.27,
+   "ci_high": 153.56,
    "date": "2026-02-17",
    "access": "API access"
   },
   {
    "lab": "xai",
    "model": "Grok 4.20",
-   "eci": 151.69,
-   "ci_low": 150.01,
-   "ci_high": 153.42,
+   "eci": 151.71,
+   "ci_low": 150.04,
+   "ci_high": 153.47,
    "date": "2026-02-17",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-5 Pro",
-   "eci": 151.48,
-   "ci_low": 149.49,
-   "ci_high": 153.5,
+   "eci": 151.47,
+   "ci_low": 149.52,
+   "ci_high": 153.55,
    "date": "2025-10-07",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4.5",
-   "eci": 151.12,
-   "ci_low": 149.63,
-   "ci_high": 152.71,
+   "eci": 151.11,
+   "ci_low": 149.56,
+   "ci_high": 152.77,
    "date": "2025-11-24",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen4-35B-A3B",
-   "eci": 150.88,
-   "ci_low": 148.81,
-   "ci_high": 152.96,
+   "eci": 150.87,
+   "ci_low": 148.85,
+   "ci_high": 152.91,
    "date": "2026-12-04",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.8 27B",
-   "eci": 150.7,
-   "ci_low": 148.92,
-   "ci_high": 152.58,
+   "eci": 150.76,
+   "ci_low": 149.03,
+   "ci_high": 152.56,
    "date": "2026-08-14",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
    "model": "GPT-5.1",
-   "eci": 150.67,
-   "ci_low": 149.17,
-   "ci_high": 152.28,
+   "eci": 150.69,
+   "ci_low": 149.22,
+   "ci_high": 152.22,
    "date": "2025-11-13",
    "access": "API access"
   },
@@ -1690,27 +1690,27 @@
   {
    "lab": "deepseek",
    "model": "DeepSeek-V4-Pro",
-   "eci": 149.94,
-   "ci_low": 148.26,
-   "ci_high": 151.7,
+   "eci": 149.9,
+   "ci_low": 148.17,
+   "ci_high": 151.68,
    "date": "2026-04-24",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "xai",
    "model": "Grok 4.3 Beta",
-   "eci": 149.62,
-   "ci_low": 147.82,
-   "ci_high": 151.55,
+   "eci": 149.59,
+   "ci_low": 147.74,
+   "ci_high": 151.53,
    "date": "2026-04-17",
    "access": "Hosted access (no API)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.6 Max (Preview)",
-   "eci": 149.23,
-   "ci_low": 147.41,
-   "ci_high": 151.13,
+   "eci": 149.24,
+   "ci_low": 147.47,
+   "ci_high": 151.14,
    "date": "2026-04-20",
    "access": "API access"
   },
@@ -1718,142 +1718,142 @@
    "lab": "openai",
    "model": "GPT-5.4 Mini",
    "eci": 149.23,
-   "ci_low": 147.53,
-   "ci_high": 150.89,
+   "ci_low": 147.59,
+   "ci_high": 150.92,
    "date": "2026-03-17",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.6 Plus",
-   "eci": 148.59,
-   "ci_low": 146.69,
-   "ci_high": 150.51,
+   "eci": 148.53,
+   "ci_low": 146.62,
+   "ci_high": 150.43,
    "date": "2026-03-31",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.7-Plus",
-   "eci": 147.6,
-   "ci_low": 145.6,
-   "ci_high": 149.7,
+   "eci": 147.61,
+   "ci_low": 145.62,
+   "ci_high": 149.67,
    "date": "2026-06-02",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.5 397B-A17B",
-   "eci": 147.58,
-   "ci_low": 145.45,
-   "ci_high": 149.79,
+   "eci": 147.6,
+   "ci_low": 145.55,
+   "ci_high": 149.74,
    "date": "2026-02-13",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
    "model": "o3-pro",
-   "eci": 147.32,
-   "ci_low": 145.31,
-   "ci_high": 149.33,
+   "eci": 147.31,
+   "ci_low": 145.34,
+   "ci_high": 149.41,
    "date": "2025-06-10",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Sonnet 4.5",
-   "eci": 147.14,
-   "ci_low": 145.71,
-   "ci_high": 148.59,
+   "eci": 147.11,
+   "ci_low": 145.68,
+   "ci_high": 148.53,
    "date": "2025-09-29",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "o3",
-   "eci": 146.89,
-   "ci_low": 145.4,
-   "ci_high": 148.42,
+   "eci": 146.88,
+   "ci_low": 145.38,
+   "ci_high": 148.38,
    "date": "2025-04-16",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
-   "eci": 146.86,
-   "ci_low": 145.03,
-   "ci_high": 148.67,
+   "eci": 146.83,
+   "ci_low": 144.97,
+   "ci_high": 148.66,
    "date": "2026-02-16",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3.6 27B",
-   "eci": 146.67,
-   "ci_low": 144.55,
-   "ci_high": 148.83,
+   "eci": 146.62,
+   "ci_low": 144.5,
+   "ci_high": 148.73,
    "date": "2026-04-22",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V4-Flash",
-   "eci": 146.65,
-   "ci_low": 143.42,
-   "ci_high": 150.1,
+   "eci": 146.59,
+   "ci_low": 143.44,
+   "ci_high": 149.85,
    "date": "2026-04-24",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
    "model": "GPT-5.4 Nano",
-   "eci": 146.61,
-   "ci_low": 144.85,
-   "ci_high": 148.36,
+   "eci": 146.59,
+   "ci_low": 144.89,
+   "ci_high": 148.28,
    "date": "2026-03-17",
    "access": "API access"
   },
   {
    "lab": "xai",
    "model": "Grok 4",
-   "eci": 146.56,
-   "ci_low": 145.02,
-   "ci_high": 148.11,
+   "eci": 146.55,
+   "ci_low": 145.05,
+   "ci_high": 148.04,
    "date": "2025-07-09",
    "access": "API access"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V3.2",
-   "eci": 145.95,
+   "eci": 145.99,
    "ci_low": 144.4,
-   "ci_high": 147.46,
+   "ci_high": 147.48,
    "date": "2025-12-01",
    "access": "Open weights (unrestricted)"
   },
   {
+   "lab": "google",
+   "model": "Gemma 4 31B IT",
+   "eci": 145.87,
+   "ci_low": 143.93,
+   "ci_high": 147.74,
+   "date": "2026-04-02",
+   "access": "Open weights (restricted use)"
+  },
+  {
    "lab": "openai",
    "model": "GPT-5 mini",
-   "eci": 145.87,
-   "ci_low": 144.2,
-   "ci_high": 147.49,
+   "eci": 145.85,
+   "ci_low": 144.21,
+   "ci_high": 147.46,
    "date": "2025-08-07",
    "access": "API access"
   },
   {
    "lab": "google",
-   "model": "Gemma 4 31B IT",
-   "eci": 145.85,
-   "ci_low": 144.02,
-   "ci_high": 147.66,
-   "date": "2026-04-02",
-   "access": "Open weights (restricted use)"
-  },
-  {
-   "lab": "google",
    "model": "Gemini 3.5 Flash-Lite",
-   "eci": 145.51,
-   "ci_low": 143.87,
+   "eci": 145.55,
+   "ci_low": 143.91,
    "ci_high": 147.2,
    "date": "2026-07-21",
    "access": "API access"
@@ -1861,18 +1861,18 @@
   {
    "lab": "google",
    "model": "Gemma 4 31B IT QAT",
-   "eci": 145.34,
-   "ci_low": 143.16,
-   "ci_high": 147.55,
+   "eci": 145.33,
+   "ci_low": 143.02,
+   "ci_high": 147.65,
    "date": "2026-06-05",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
    "model": "o4-mini",
-   "eci": 145.06,
-   "ci_low": 143.53,
-   "ci_high": 146.58,
+   "eci": 145.02,
+   "ci_low": 143.47,
+   "ci_high": 146.56,
    "date": "2025-04-16",
    "access": "API access"
   },
@@ -1881,52 +1881,52 @@
    "model": "Gemini 2.5 Pro (Jun 2025)",
    "eci": 144.76,
    "ci_low": 143.26,
-   "ci_high": 146.22,
+   "ci_high": 146.24,
    "date": "2025-06-05",
+   "access": "API access"
+  },
+  {
+   "lab": "alibaba",
+   "model": "Qwen3.7 Flash",
+   "eci": 144.43,
+   "ci_low": 142.1,
+   "ci_high": 146.76,
+   "date": "2026-07-27",
    "access": "API access"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V3.2-Exp",
-   "eci": 144.44,
-   "ci_low": 142.18,
-   "ci_high": 146.82,
+   "eci": 144.42,
+   "ci_low": 142.13,
+   "ci_high": 146.8,
    "date": "2025-09-29",
    "access": "Open weights (unrestricted)"
   },
   {
-   "lab": "alibaba",
-   "model": "Qwen3.7 Flash",
-   "eci": 144.41,
-   "ci_low": 142.08,
-   "ci_high": 146.73,
-   "date": "2026-07-27",
+   "lab": "xai",
+   "model": "Grok 4 Fast",
+   "eci": 144.27,
+   "ci_low": 142.13,
+   "ci_high": 146.41,
+   "date": "2025-09-19",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Pro (Mar 2025)",
-   "eci": 144.29,
+   "eci": 144.25,
    "ci_low": 142.28,
-   "ci_high": 146.3,
+   "ci_high": 146.19,
    "date": "2025-03-31",
-   "access": "API access"
-  },
-  {
-   "lab": "xai",
-   "model": "Grok 4 Fast",
-   "eci": 144.29,
-   "ci_low": 142.09,
-   "ci_high": 146.47,
-   "date": "2025-09-19",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4.1",
-   "eci": 144.23,
-   "ci_low": 142.47,
-   "ci_high": 145.93,
+   "eci": 144.22,
+   "ci_low": 142.42,
+   "ci_high": 145.98,
    "date": "2025-08-05",
    "access": "API access"
   },
@@ -1934,188 +1934,188 @@
    "lab": "google",
    "model": "Gemini 3.1 Flash-Lite",
    "eci": 144.2,
-   "ci_low": 142.21,
-   "ci_high": 146.19,
+   "ci_low": 142.22,
+   "ci_high": 146.22,
    "date": "2026-03-03",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
-   "eci": 144.06,
-   "ci_low": 142.07,
-   "ci_high": 146.11,
+   "eci": 144.05,
+   "ci_low": 142.02,
+   "ci_high": 146.09,
    "date": "2026-02-25",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen 3.6 Flash",
-   "eci": 143.98,
-   "ci_low": 142.0,
-   "ci_high": 145.99,
+   "eci": 143.96,
+   "ci_low": 141.88,
+   "ci_high": 145.95,
    "date": "2026-04-27",
    "access": "API access"
   },
   {
    "lab": "alibaba",
-   "model": "Qwen 3.6 35B-A3B",
-   "eci": 143.91,
-   "ci_low": 142.05,
-   "ci_high": 145.77,
-   "date": "2026-04-14",
+   "model": "Qwen3.5-35B-A3B",
+   "eci": 143.92,
+   "ci_low": 141.31,
+   "ci_high": 146.55,
+   "date": "2026-02-24",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
-   "model": "Qwen3.5-35B-A3B",
-   "eci": 143.87,
-   "ci_low": 141.31,
-   "ci_high": 146.5,
-   "date": "2026-02-24",
+   "model": "Qwen 3.6 35B-A3B",
+   "eci": 143.83,
+   "ci_low": 142.06,
+   "ci_high": 145.6,
+   "date": "2026-04-14",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
    "eci": 143.58,
-   "ci_low": 141.64,
-   "ci_high": 145.55,
+   "ci_low": 141.68,
+   "ci_high": 145.47,
    "date": "2025-07-25",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "anthropic",
    "model": "Claude Opus 4",
-   "eci": 143.14,
-   "ci_low": 141.5,
-   "ci_high": 144.69,
+   "eci": 143.13,
+   "ci_low": 141.53,
+   "ci_high": 144.72,
    "date": "2025-05-22",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-Max",
-   "eci": 142.19,
-   "ci_low": 140.0,
-   "ci_high": 144.33,
+   "eci": 142.2,
+   "ci_low": 140.13,
+   "ci_high": 144.26,
    "date": "2025-09-24",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Sonnet 4",
-   "eci": 142.0,
-   "ci_low": 140.37,
-   "ci_high": 143.56,
+   "eci": 141.95,
+   "ci_low": 140.36,
+   "ci_high": 143.53,
    "date": "2025-05-22",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Flash (Sep 2025)",
-   "eci": 141.9,
-   "ci_low": 139.12,
-   "ci_high": 144.56,
+   "eci": 141.91,
+   "ci_low": 139.2,
+   "ci_high": 144.52,
    "date": "2025-09-25",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude Haiku 4.5",
-   "eci": 141.9,
-   "ci_low": 140.08,
-   "ci_high": 143.65,
+   "eci": 141.88,
+   "ci_low": 140.12,
+   "ci_high": 143.59,
    "date": "2025-10-15",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Flash (Jun 2025)",
-   "eci": 141.48,
-   "ci_low": 139.08,
-   "ci_high": 143.81,
+   "eci": 141.47,
+   "ci_low": 139.1,
+   "ci_high": 143.77,
    "date": "2025-06-17",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Flash (May 2025)",
-   "eci": 141.39,
-   "ci_low": 139.0,
-   "ci_high": 143.58,
+   "eci": 141.3,
+   "ci_low": 138.86,
+   "ci_high": 143.55,
    "date": "2025-05-20",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude 3.7 Sonnet",
-   "eci": 141.26,
-   "ci_low": 139.54,
-   "ci_high": 142.88,
+   "eci": 141.23,
+   "ci_low": 139.58,
+   "ci_high": 142.85,
    "date": "2025-02-24",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemma 4 26B A4B",
-   "eci": 141.17,
+   "eci": 141.15,
    "ci_low": 138.9,
-   "ci_high": 143.41,
+   "ci_high": 143.39,
    "date": "2026-04-02",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
    "model": "o1",
-   "eci": 141.02,
-   "ci_low": 139.37,
-   "ci_high": 142.65,
+   "eci": 141.01,
+   "ci_low": 139.34,
+   "ci_high": 142.62,
    "date": "2024-12-17",
    "access": "API access"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-R1 (May 2025)",
-   "eci": 140.85,
-   "ci_low": 138.95,
-   "ci_high": 142.63,
+   "eci": 140.81,
+   "ci_low": 139.03,
+   "ci_high": 142.57,
    "date": "2025-05-28",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V3.1",
-   "eci": 140.72,
-   "ci_low": 137.51,
-   "ci_high": 143.9,
+   "eci": 140.69,
+   "ci_low": 137.52,
+   "ci_high": 143.77,
    "date": "2025-08-21",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Pro (May 2025)",
-   "eci": 140.63,
-   "ci_low": 138.28,
-   "ci_high": 142.93,
+   "eci": 140.55,
+   "ci_low": 138.17,
+   "ci_high": 142.96,
    "date": "2025-05-06",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Flash (Apr 2025)",
-   "eci": 140.51,
-   "ci_low": 137.97,
-   "ci_high": 142.86,
+   "eci": 140.45,
+   "ci_low": 137.82,
+   "ci_high": 142.93,
    "date": "2025-04-17",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "o3-mini",
-   "eci": 140.43,
-   "ci_low": 138.6,
-   "ci_high": 142.11,
+   "eci": 140.35,
+   "ci_low": 138.55,
+   "ci_high": 142.03,
    "date": "2025-01-31",
    "access": "API access"
   },
@@ -2123,116 +2123,116 @@
    "lab": "xai",
    "model": "Grok-3 mini",
    "eci": 140.31,
-   "ci_low": 138.35,
-   "ci_high": 142.14,
+   "ci_low": 138.36,
+   "ci_high": 142.2,
    "date": "2025-06-24",
    "access": "API access"
-  },
-  {
-   "lab": "openai",
-   "model": "gpt-oss-120b",
-   "eci": 139.69,
-   "ci_low": 137.82,
-   "ci_high": 141.55,
-   "date": "2025-08-05",
-   "access": "Open weights (unrestricted)"
   },
   {
    "lab": "mistral",
    "model": "Mistral Medium 3.5",
    "eci": 139.62,
-   "ci_low": 136.69,
-   "ci_high": 142.57,
+   "ci_low": 136.71,
+   "ci_high": 142.53,
    "date": "2026-04-28",
    "access": "Open weights (restricted use)"
   },
   {
+   "lab": "openai",
+   "model": "gpt-oss-120b",
+   "eci": 139.49,
+   "ci_low": 137.54,
+   "ci_high": 141.32,
+   "date": "2025-08-05",
+   "access": "Open weights (unrestricted)"
+  },
+  {
    "lab": "alibaba",
    "model": "Qwen3.5-9B",
-   "eci": 139.42,
+   "eci": 139.38,
    "ci_low": 137.12,
-   "ci_high": 141.67,
+   "ci_high": 141.5,
    "date": "2026-02-24",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "openai",
    "model": "GPT-5 nano",
-   "eci": 138.89,
-   "ci_low": 136.84,
-   "ci_high": 140.82,
+   "eci": 138.81,
+   "ci_low": 136.73,
+   "ci_high": 140.68,
    "date": "2025-08-07",
    "access": "API access"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-R1",
-   "eci": 138.64,
-   "ci_low": 136.73,
-   "ci_high": 140.49,
+   "eci": 138.57,
+   "ci_low": 136.58,
+   "ci_high": 140.41,
    "date": "2025-01-20",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-235B-A22B",
-   "eci": 138.4,
-   "ci_low": 136.04,
-   "ci_high": 140.67,
+   "eci": 138.39,
+   "ci_low": 136.14,
+   "ci_high": 140.72,
    "date": "2025-04-28",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-235B-A22B-Instruct (Jul 2025)",
-   "eci": 138.35,
-   "ci_low": 135.92,
-   "ci_high": 140.63,
+   "eci": 138.34,
+   "ci_low": 135.94,
+   "ci_high": 140.61,
    "date": "2025-07-25",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "xai",
    "model": "Grok 3",
-   "eci": 138.18,
-   "ci_low": 136.2,
-   "ci_high": 140.13,
+   "eci": 138.15,
+   "ci_low": 136.08,
+   "ci_high": 140.06,
    "date": "2025-04-09",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
-   "eci": 138.09,
-   "ci_low": 135.63,
-   "ci_high": 140.49,
+   "eci": 138.08,
+   "ci_low": 135.48,
+   "ci_high": 140.54,
    "date": "2025-07-30",
-   "access": "Open weights (unrestricted)"
-  },
-  {
-   "lab": "alibaba",
-   "model": "Qwen3-32B",
-   "eci": 136.71,
-   "ci_low": 134.3,
-   "ci_high": 138.93,
-   "date": "2025-04-29",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
    "model": "GPT-4.5",
-   "eci": 136.7,
-   "ci_low": 134.68,
-   "ci_high": 138.71,
+   "eci": 136.69,
+   "ci_low": 134.66,
+   "ci_high": 138.66,
    "date": "2025-02-27",
    "access": "API access"
   },
   {
    "lab": "alibaba",
+   "model": "Qwen3-32B",
+   "eci": 136.69,
+   "ci_low": 134.31,
+   "ci_high": 139.0,
+   "date": "2025-04-29",
+   "access": "Open weights (unrestricted)"
+  },
+  {
+   "lab": "alibaba",
    "model": "QwQ-32B",
-   "eci": 136.35,
-   "ci_low": 133.78,
-   "ci_high": 138.84,
+   "eci": 136.37,
+   "ci_low": 133.71,
+   "ci_high": 138.89,
    "date": "2025-03-05",
    "access": "Open weights (unrestricted)"
   },
@@ -2240,98 +2240,98 @@
    "lab": "openai",
    "model": "GPT-4.1",
    "eci": 136.27,
-   "ci_low": 134.3,
-   "ci_high": 138.14,
+   "ci_low": 134.35,
+   "ci_high": 138.18,
    "date": "2025-04-14",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-14B",
-   "eci": 135.9,
-   "ci_low": 133.31,
-   "ci_high": 138.3,
+   "eci": 135.88,
+   "ci_low": 133.33,
+   "ci_high": 138.32,
    "date": "2025-04-29",
    "access": "Open weights (unrestricted)"
   },
   {
-   "lab": "deepseek",
-   "model": "DeepSeek-V3 (Mar 2025)",
-   "eci": 135.35,
-   "ci_low": 133.16,
-   "ci_high": 137.4,
-   "date": "2025-03-24",
-   "access": "Open weights (restricted use)"
-  },
-  {
    "lab": "google",
    "model": "Gemini 2.0 Pro",
-   "eci": 135.34,
-   "ci_low": 132.67,
-   "ci_high": 137.92,
+   "eci": 135.31,
+   "ci_low": 132.57,
+   "ci_high": 137.94,
    "date": "2025-02-05",
    "access": "Hosted access (no API)"
   },
   {
+   "lab": "deepseek",
+   "model": "DeepSeek-V3 (Mar 2025)",
+   "eci": 135.31,
+   "ci_low": 133.16,
+   "ci_high": 137.31,
+   "date": "2025-03-24",
+   "access": "Open weights (restricted use)"
+  },
+  {
    "lab": "openai",
    "model": "o1-mini",
-   "eci": 135.18,
-   "ci_low": 132.94,
-   "ci_high": 137.29,
+   "eci": 135.16,
+   "ci_low": 132.85,
+   "ci_high": 137.32,
    "date": "2024-09-12",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "gpt-oss-20b",
-   "eci": 134.74,
-   "ci_low": 132.17,
-   "ci_high": 137.17,
+   "eci": 134.76,
+   "ci_low": 132.15,
+   "ci_high": 137.13,
    "date": "2025-08-05",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
    "model": "GPT-4.1 mini",
-   "eci": 134.56,
-   "ci_low": 132.27,
-   "ci_high": 136.63,
+   "eci": 134.58,
+   "ci_low": 132.42,
+   "ci_high": 136.61,
    "date": "2025-04-14",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
-   "eci": 134.52,
-   "ci_low": 131.72,
-   "ci_high": 137.25,
+   "eci": 134.51,
+   "ci_low": 131.7,
+   "ci_high": 137.3,
    "date": "2025-07-29",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-30B-A3B",
-   "eci": 134.06,
-   "ci_low": 131.36,
-   "ci_high": 136.56,
+   "eci": 134.03,
+   "ci_low": 131.37,
+   "ci_high": 136.46,
    "date": "2025-04-29",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
    "model": "Gemini 2.0 Flash (Feb 2025)",
-   "eci": 133.8,
-   "ci_low": 131.43,
-   "ci_high": 136.0,
+   "eci": 133.76,
+   "ci_low": 131.38,
+   "ci_high": 135.99,
    "date": "2025-02-05",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 2.0 Flash Thinking (Jan 2025)",
-   "eci": 133.46,
+   "eci": 133.51,
    "ci_low": 130.49,
-   "ci_high": 136.13,
+   "ci_high": 136.2,
    "date": "2025-01-21",
    "access": "API access"
   },
@@ -2339,80 +2339,80 @@
    "lab": "openai",
    "model": "o1-preview",
    "eci": 133.42,
-   "ci_low": 130.94,
-   "ci_high": 135.8,
+   "ci_low": 130.84,
+   "ci_high": 135.82,
    "date": "2024-09-12",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude 3.5 Sonnet (October 2024)",
-   "eci": 133.12,
-   "ci_low": 130.81,
-   "ci_high": 135.33,
-   "date": "2024-10-22",
-   "access": "API access"
-  },
-  {
-   "lab": "mistral",
-   "model": "Mistral Medium 3",
    "eci": 133.09,
-   "ci_low": 130.32,
-   "ci_high": 135.63,
-   "date": "2025-05-07",
+   "ci_low": 130.75,
+   "ci_high": 135.3,
+   "date": "2024-10-22",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 2.5 Flash-Lite (Jun 2025)",
-   "eci": 133.07,
-   "ci_low": 129.31,
-   "ci_high": 136.65,
+   "eci": 133.08,
+   "ci_low": 129.25,
+   "ci_high": 136.63,
    "date": "2025-06-17",
+   "access": "API access"
+  },
+  {
+   "lab": "mistral",
+   "model": "Mistral Medium 3",
+   "eci": 133.07,
+   "ci_low": 130.27,
+   "ci_high": 135.66,
+   "date": "2025-05-07",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Llama 4 Maverick",
-   "eci": 132.27,
-   "ci_low": 129.85,
-   "ci_high": 134.52,
+   "eci": 132.23,
+   "ci_low": 129.8,
+   "ci_high": 134.44,
    "date": "2025-04-06",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen3-8B",
-   "eci": 132.0,
-   "ci_low": 128.96,
-   "ci_high": 134.71,
+   "eci": 131.99,
+   "ci_low": 128.97,
+   "ci_high": 134.76,
    "date": "2025-04-28",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V3",
-   "eci": 131.74,
-   "ci_low": 129.15,
-   "ci_high": 134.19,
+   "eci": 131.53,
+   "ci_low": 129.05,
+   "ci_high": 133.86,
    "date": "2024-12-26",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2.5-Max",
-   "eci": 131.24,
-   "ci_low": 128.39,
-   "ci_high": 133.86,
+   "eci": 131.28,
+   "ci_low": 128.46,
+   "ci_high": 133.84,
    "date": "2025-01-25",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 1.5 Pro (Sept 2024)",
-   "eci": 130.47,
-   "ci_low": 127.92,
-   "ci_high": 132.9,
+   "eci": 130.45,
+   "ci_low": 127.78,
+   "ci_high": 132.89,
    "date": "2024-09-24",
    "access": "API access"
   },
@@ -2428,71 +2428,71 @@
   {
    "lab": "xai",
    "model": "Grok-2 (Dec 2024)",
-   "eci": 129.86,
-   "ci_low": 127.06,
-   "ci_high": 132.46,
+   "eci": 129.87,
+   "ci_low": 127.02,
+   "ci_high": 132.47,
    "date": "2024-12-12",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-4o (May 2024)",
-   "eci": 128.56,
+   "eci": 128.58,
    "ci_low": 125.79,
-   "ci_high": 131.16,
+   "ci_high": 131.17,
    "date": "2024-05-13",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-4o (Nov 2024)",
-   "eci": 128.45,
-   "ci_low": 125.58,
-   "ci_high": 131.04,
+   "eci": 128.5,
+   "ci_low": 125.64,
+   "ci_high": 131.15,
    "date": "2024-11-20",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Llama 3.1-405B",
-   "eci": 128.24,
-   "ci_low": 125.28,
-   "ci_high": 130.93,
+   "eci": 128.23,
+   "ci_low": 125.4,
+   "ci_high": 130.82,
    "date": "2024-07-23",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
    "model": "Llama 4 Scout",
-   "eci": 128.19,
-   "ci_low": 125.14,
-   "ci_high": 130.88,
+   "eci": 128.23,
+   "ci_low": 125.28,
+   "ci_high": 130.91,
    "date": "2025-04-05",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "mistral",
    "model": "Mistral Large 2 (Nov 2024)",
-   "eci": 127.82,
-   "ci_low": 124.69,
-   "ci_high": 130.62,
+   "eci": 127.83,
+   "ci_low": 124.73,
+   "ci_high": 130.65,
    "date": "2024-11-18",
    "access": "Open weights (non-commercial)"
   },
   {
    "lab": "openai",
    "model": "GPT-4o (Aug 2024)",
-   "eci": 127.6,
-   "ci_low": 124.66,
-   "ci_high": 130.34,
+   "eci": 127.61,
+   "ci_low": 124.58,
+   "ci_high": 130.41,
    "date": "2024-08-06",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2.5-72B",
-   "eci": 127.56,
-   "ci_low": 124.84,
+   "eci": 127.58,
+   "ci_low": 124.78,
    "ci_high": 130.11,
    "date": "2024-09-19",
    "access": "Open weights (unrestricted)"
@@ -2500,171 +2500,171 @@
   {
    "lab": "google",
    "model": "Gemma 3 27B",
-   "eci": 127.43,
-   "ci_low": 124.27,
-   "ci_high": 130.25,
+   "eci": 127.45,
+   "ci_low": 124.45,
+   "ci_high": 130.26,
    "date": "2025-03-12",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
    "model": "Gemini 1.5 Flash (Sep 2024)",
-   "eci": 127.16,
-   "ci_low": 124.05,
-   "ci_high": 130.11,
+   "eci": 127.2,
+   "ci_low": 124.01,
+   "ci_high": 130.1,
    "date": "2024-09-24",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-4.1 nano",
-   "eci": 127.02,
-   "ci_low": 123.8,
-   "ci_high": 129.92,
+   "eci": 127.05,
+   "ci_low": 124.07,
+   "ci_high": 129.78,
    "date": "2025-04-14",
    "access": "API access"
   },
   {
    "lab": "mistral",
    "model": "Mistral Large 2 (Jul 2024)",
-   "eci": 126.93,
-   "ci_low": 123.7,
-   "ci_high": 129.82,
+   "eci": 126.94,
+   "ci_low": 123.62,
+   "ci_high": 129.9,
    "date": "2024-07-24",
    "access": "Open weights (non-commercial)"
   },
   {
    "lab": "meta",
    "model": "Llama 3.3 70B",
-   "eci": 126.55,
-   "ci_low": 123.49,
-   "ci_high": 129.34,
+   "eci": 126.62,
+   "ci_low": 123.56,
+   "ci_high": 129.35,
    "date": "2024-12-06",
    "access": "Open weights (restricted use)"
   },
   {
-   "lab": "mistral",
-   "model": "Mistral Small 3.1",
-   "eci": 126.31,
-   "ci_low": 123.02,
-   "ci_high": 129.3,
-   "date": "2025-03-17",
-   "access": "Open weights (unrestricted)"
-  },
-  {
    "lab": "openai",
    "model": "GPT-4 Turbo (Apr 2024)",
-   "eci": 126.25,
-   "ci_low": 123.16,
-   "ci_high": 129.09,
+   "eci": 126.42,
+   "ci_low": 123.51,
+   "ci_high": 129.19,
    "date": "2024-04-09",
    "access": "API access"
   },
   {
+   "lab": "mistral",
+   "model": "Mistral Small 3.1",
+   "eci": 126.38,
+   "ci_low": 123.08,
+   "ci_high": 129.4,
+   "date": "2025-03-17",
+   "access": "Open weights (unrestricted)"
+  },
+  {
    "lab": "anthropic",
    "model": "Claude 3 Opus",
-   "eci": 125.91,
-   "ci_low": 123.03,
-   "ci_high": 128.6,
+   "eci": 125.96,
+   "ci_low": 123.07,
+   "ci_high": 128.68,
    "date": "2024-02-29",
    "access": "API access"
   },
   {
    "lab": "google",
    "model": "Gemini 1.5 Pro (May 2024)",
-   "eci": 125.91,
-   "ci_low": 122.7,
-   "ci_high": 128.86,
+   "eci": 125.87,
+   "ci_low": 122.62,
+   "ci_high": 128.9,
    "date": "2024-05-14",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Llama 3.1-70B",
-   "eci": 125.07,
-   "ci_low": 121.92,
-   "ci_high": 128.02,
+   "eci": 125.11,
+   "ci_low": 121.95,
+   "ci_high": 127.99,
    "date": "2024-07-23",
    "access": "Open weights (restricted use)"
   },
   {
-   "lab": "openai",
-   "model": "GPT-4 Turbo (Nov 2023)",
-   "eci": 124.97,
-   "ci_low": 121.78,
-   "ci_high": 128.0,
-   "date": "2024-01-25",
-   "access": "API access"
-  },
-  {
    "lab": "anthropic",
    "model": "Claude 3.5 Haiku",
-   "eci": 124.62,
-   "ci_low": 121.3,
-   "ci_high": 127.71,
+   "eci": 124.69,
+   "ci_low": 121.31,
+   "ci_high": 127.75,
    "date": "2024-10-22",
    "access": "API access"
   },
   {
    "lab": "openai",
+   "model": "GPT-4 Turbo (Nov 2023)",
+   "eci": 124.33,
+   "ci_low": 120.78,
+   "ci_high": 127.55,
+   "date": "2024-01-25",
+   "access": "API access"
+  },
+  {
+   "lab": "openai",
    "model": "GPT-4o mini",
-   "eci": 123.4,
-   "ci_low": 119.91,
-   "ci_high": 126.51,
+   "eci": 123.49,
+   "ci_low": 120.01,
+   "ci_high": 126.57,
    "date": "2024-07-18",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Llama 3.2 90B",
-   "eci": 123.34,
-   "ci_low": 119.52,
-   "ci_high": 126.83,
+   "eci": 123.35,
+   "ci_low": 119.47,
+   "ci_high": 126.84,
    "date": "2024-09-24",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "openai",
    "model": "GPT-4 (Mar 2023)",
-   "eci": 122.77,
-   "ci_low": 118.86,
-   "ci_high": 126.3,
+   "eci": 122.72,
+   "ci_low": 118.84,
+   "ci_high": 126.33,
    "date": "2023-03-14",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2-72B",
-   "eci": 122.73,
-   "ci_low": 119.13,
-   "ci_high": 126.08,
+   "eci": 122.72,
+   "ci_low": 119.14,
+   "ci_high": 125.93,
    "date": "2024-06-07",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "meta",
    "model": "Llama 3-70B",
-   "eci": 121.59,
-   "ci_low": 117.78,
-   "ci_high": 125.01,
+   "eci": 121.63,
+   "ci_low": 117.69,
+   "ci_high": 125.2,
    "date": "2024-04-18",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
    "model": "Gemini 1.5 Flash (May 2024)",
-   "eci": 120.79,
-   "ci_low": 116.79,
-   "ci_high": 124.27,
+   "eci": 120.81,
+   "ci_low": 116.63,
+   "ci_high": 124.53,
    "date": "2024-05-23",
    "access": "API access"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek-V2 (MoE-236B, May 2024)",
-   "eci": 120.66,
-   "ci_low": 113.66,
-   "ci_high": 127.73,
+   "eci": 120.67,
+   "ci_low": 113.34,
+   "ci_high": 127.78,
    "date": "2024-05-07",
    "access": "Open weights (restricted use)"
   },
@@ -2672,17 +2672,17 @@
    "lab": "google",
    "model": "Gemma 3 12B",
    "eci": 120.61,
-   "ci_low": 115.89,
-   "ci_high": 124.75,
+   "ci_low": 116.07,
+   "ci_high": 124.69,
    "date": "2025-03-12",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "mistral",
    "model": "Mistral Large",
-   "eci": 120.36,
-   "ci_low": 116.19,
-   "ci_high": 124.11,
+   "eci": 120.46,
+   "ci_low": 116.31,
+   "ci_high": 124.15,
    "date": "2024-02-26",
    "access": "API access"
   },
@@ -2690,26 +2690,26 @@
    "lab": "anthropic",
    "model": "Claude 3 Sonnet",
    "eci": 120.13,
-   "ci_low": 116.24,
-   "ci_high": 123.83,
+   "ci_low": 116.03,
+   "ci_high": 123.82,
    "date": "2024-02-29",
    "access": "API access"
   },
   {
    "lab": "openai",
    "model": "GPT-4 (Jun 2023)",
-   "eci": 119.91,
-   "ci_low": 116.01,
-   "ci_high": 123.41,
+   "eci": 119.99,
+   "ci_low": 116.11,
+   "ci_high": 123.63,
    "date": "2023-06-13",
    "access": "API access"
   },
   {
    "lab": "mistral",
    "model": "Mixtral 8x22B",
-   "eci": 119.09,
-   "ci_low": 114.93,
-   "ci_high": 122.84,
+   "eci": 119.12,
+   "ci_low": 114.91,
+   "ci_high": 122.9,
    "date": "2024-04-17",
    "access": "Open weights (unrestricted)"
   },
@@ -2717,7 +2717,7 @@
    "lab": "google",
    "model": "Gemma 2 27B",
    "eci": 119.05,
-   "ci_low": 114.74,
+   "ci_low": 114.79,
    "ci_high": 122.88,
    "date": "2024-06-24",
    "access": "Open weights (restricted use)"
@@ -2725,63 +2725,63 @@
   {
    "lab": "alibaba",
    "model": "Qwen2.5-Coder-32B",
-   "eci": 118.88,
-   "ci_low": 109.95,
-   "ci_high": 127.46,
+   "eci": 118.86,
+   "ci_low": 109.7,
+   "ci_high": 127.83,
    "date": "2024-09-18",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "anthropic",
    "model": "Claude 3 Haiku",
-   "eci": 118.14,
-   "ci_low": 113.89,
-   "ci_high": 121.93,
+   "eci": 118.21,
+   "ci_low": 113.92,
+   "ci_high": 122.02,
    "date": "2024-03-07",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude 2",
-   "eci": 117.43,
-   "ci_low": 112.81,
-   "ci_high": 121.53,
+   "eci": 117.58,
+   "ci_low": 113.2,
+   "ci_high": 121.46,
    "date": "2023-07-11",
    "access": "API access"
   },
   {
    "lab": "anthropic",
    "model": "Claude 2.1",
-   "eci": 116.5,
-   "ci_low": 111.38,
-   "ci_high": 121.03,
+   "eci": 116.58,
+   "ci_low": 111.58,
+   "ci_high": 120.98,
    "date": "2023-11-21",
    "access": "API access"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2.5-7B",
-   "eci": 116.37,
-   "ci_low": 111.19,
-   "ci_high": 121.0,
+   "eci": 116.39,
+   "ci_low": 111.38,
+   "ci_high": 120.82,
    "date": "2024-09-19",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "google",
    "model": "Gemini 1.0 Pro",
-   "eci": 114.58,
-   "ci_low": 109.25,
-   "ci_high": 119.11,
+   "eci": 114.72,
+   "ci_low": 109.53,
+   "ci_high": 119.26,
    "date": "2023-12-13",
    "access": "API access"
   },
   {
    "lab": "mistral",
    "model": "Mistral NeMo",
-   "eci": 114.31,
-   "ci_low": 109.19,
-   "ci_high": 118.75,
+   "eci": 114.35,
+   "ci_low": 109.02,
+   "ci_high": 118.94,
    "date": "2024-07-18",
    "access": "Open weights (unrestricted)"
   },
@@ -2789,224 +2789,215 @@
    "lab": "anthropic",
    "model": "Claude Instant",
    "eci": 114.31,
-   "ci_low": 107.53,
-   "ci_high": 120.22,
+   "ci_low": 107.55,
+   "ci_high": 120.16,
    "date": "2023-08-09",
+   "access": "API access"
+  },
+  {
+   "lab": "openai",
+   "model": "GPT-3.5 Turbo (Nov 2023)",
+   "eci": 113.9,
+   "ci_low": 108.81,
+   "ci_high": 118.31,
+   "date": "2023-11-06",
    "access": "API access"
   },
   {
    "lab": "mistral",
    "model": "Mixtral 8x7B",
-   "eci": 113.41,
-   "ci_low": 108.44,
-   "ci_high": 117.88,
+   "eci": 113.63,
+   "ci_low": 108.57,
+   "ci_high": 118.15,
    "date": "2023-12-11",
    "access": "Open weights (unrestricted)"
   },
   {
-   "lab": "openai",
-   "model": "GPT-3.5 Turbo (Nov 2023)",
-   "eci": 112.23,
-   "ci_low": 106.45,
-   "ci_high": 117.27,
-   "date": "2023-11-06",
-   "access": "API access"
-  },
-  {
    "lab": "google",
    "model": "Gemma 2 9B",
-   "eci": 112.06,
-   "ci_low": 105.67,
-   "ci_high": 117.54,
+   "eci": 112.11,
+   "ci_low": 105.86,
+   "ci_high": 117.46,
    "date": "2024-06-24",
    "access": "Open weights (restricted use)"
   },
   {
-   "lab": "openai",
-   "model": "GPT-3.5 Turbo (Jan 2024)",
-   "eci": 111.42,
-   "ci_low": 105.61,
-   "ci_high": 116.59,
-   "date": "2024-01-25",
-   "access": "API access"
-  },
-  {
    "lab": "meta",
    "model": "Llama 3.1-8B",
-   "eci": 110.83,
-   "ci_low": 104.48,
-   "ci_high": 116.41,
+   "eci": 111.0,
+   "ci_low": 104.92,
+   "ci_high": 116.26,
    "date": "2024-07-23",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
    "model": "Llama 3-8B",
-   "eci": 109.8,
-   "ci_low": 103.93,
-   "ci_high": 115.09,
+   "eci": 110.11,
+   "ci_low": 104.24,
+   "ci_high": 115.15,
    "date": "2024-04-18",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2.5-Coder (7B)",
-   "eci": 107.28,
-   "ci_low": 97.49,
-   "ci_high": 116.22,
+   "eci": 107.26,
+   "ci_low": 97.52,
+   "ci_high": 115.91,
    "date": "2024-09-18",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "openai",
    "model": "GPT-3.5 Turbo (Jun 2023)",
-   "eci": 105.36,
-   "ci_low": 96.36,
-   "ci_high": 112.98,
+   "eci": 105.41,
+   "ci_low": 96.7,
+   "ci_high": 113.06,
    "date": "2023-06-13",
    "access": "API access"
   },
   {
    "lab": "meta",
    "model": "Llama 2-70B",
-   "eci": 104.6,
-   "ci_low": 97.33,
-   "ci_high": 111.04,
+   "eci": 104.63,
+   "ci_low": 97.45,
+   "ci_high": 110.88,
    "date": "2023-07-18",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
    "model": "Gemma 7B",
-   "eci": 102.62,
-   "ci_low": 94.59,
-   "ci_high": 109.62,
+   "eci": 102.8,
+   "ci_low": 94.71,
+   "ci_high": 109.93,
    "date": "2024-02-21",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "mistral",
    "model": "Mistral 7B v0.1",
-   "eci": 102.19,
-   "ci_low": 93.83,
-   "ci_high": 109.27,
+   "eci": 102.43,
+   "ci_low": 94.47,
+   "ci_high": 109.22,
    "date": "2023-09-27",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen-14B",
-   "eci": 101.09,
-   "ci_low": 92.0,
-   "ci_high": 109.0,
+   "eci": 101.12,
+   "ci_low": 91.98,
+   "ci_high": 108.84,
    "date": "2023-09-24",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
    "model": "LLaMA-65B",
-   "eci": 100.69,
-   "ci_low": 91.85,
-   "ci_high": 108.37,
+   "eci": 100.72,
+   "ci_low": 91.89,
+   "ci_high": 108.28,
    "date": "2023-02-24",
    "access": "Open weights (non-commercial)"
   },
   {
    "lab": "meta",
    "model": "LLaMA-33B",
-   "eci": 95.51,
-   "ci_low": 85.53,
-   "ci_high": 104.03,
+   "eci": 95.69,
+   "ci_low": 85.96,
+   "ci_high": 104.19,
    "date": "2023-02-24",
    "access": "Open weights (non-commercial)"
   },
   {
    "lab": "meta",
    "model": "Llama 2-13B",
-   "eci": 94.53,
-   "ci_low": 84.62,
-   "ci_high": 103.24,
+   "eci": 94.74,
+   "ci_low": 84.86,
+   "ci_high": 103.39,
    "date": "2023-07-18",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
    "model": "Llama 2-34B",
-   "eci": 93.12,
-   "ci_low": 82.61,
-   "ci_high": 101.99,
+   "eci": 93.09,
+   "ci_low": 82.16,
+   "ci_high": 101.86,
    "date": "2023-07-18",
    "access": "Unreleased"
   },
   {
    "lab": "alibaba",
    "model": "Qwen2.5-Coder (1.5B)",
-   "eci": 88.25,
-   "ci_low": 74.96,
-   "ci_high": 99.29,
+   "eci": 88.13,
+   "ci_low": 74.1,
+   "ci_high": 99.47,
    "date": "2024-09-18",
    "access": "Open weights (unrestricted)"
   },
   {
    "lab": "alibaba",
    "model": "Qwen-7B",
-   "eci": 87.81,
-   "ci_low": 75.93,
-   "ci_high": 97.85,
+   "eci": 87.99,
+   "ci_low": 76.34,
+   "ci_high": 98.21,
    "date": "2023-09-28",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
    "model": "LLaMA-13B",
-   "eci": 84.08,
-   "ci_low": 72.01,
-   "ci_high": 94.43,
+   "eci": 84.02,
+   "ci_low": 71.22,
+   "ci_high": 94.83,
    "date": "2023-02-24",
    "access": "Open weights (non-commercial)"
   },
   {
    "lab": "meta",
    "model": "Llama 2-7B",
-   "eci": 81.91,
-   "ci_low": 69.16,
-   "ci_high": 92.81,
+   "eci": 82.01,
+   "ci_low": 68.99,
+   "ci_high": 93.16,
    "date": "2023-07-18",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "meta",
    "model": "LLaMA-7B",
-   "eci": 75.63,
-   "ci_low": 61.41,
-   "ci_high": 87.75,
+   "eci": 75.85,
+   "ci_low": 61.38,
+   "ci_high": 88.14,
    "date": "2023-02-24",
    "access": "Open weights (non-commercial)"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek Coder 33B",
-   "eci": 74.63,
-   "ci_low": 58.14,
-   "ci_high": 88.29,
+   "eci": 74.8,
+   "ci_low": 58.41,
+   "ci_high": 88.36,
    "date": "2023-11-02",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "google",
    "model": "Gemma 2B",
-   "eci": 74.27,
-   "ci_low": 59.32,
-   "ci_high": 86.76,
+   "eci": 74.29,
+   "ci_low": 59.1,
+   "ci_high": 87.43,
    "date": "2024-02-21",
    "access": "Open weights (restricted use)"
   },
   {
    "lab": "deepseek",
    "model": "DeepSeek Coder 6.7B",
-   "eci": 65.53,
-   "ci_low": 46.62,
-   "ci_high": 81.21,
+   "eci": 65.58,
+   "ci_low": 45.77,
+   "ci_high": 81.71,
    "date": "2023-11-02",
    "access": "Open weights (restricted use)"
   }
@@ -3014,10 +3005,10 @@
  "lead": {
   "method": "calculated",
   "draws": 500,
-  "interval_gap": 0.363,
+  "interval_gap": 0.51,
   "beats": {
    "openai": {
-    "anthropic": 0.856,
+    "anthropic": 0.716,
     "google": 1.0,
     "meta": 1.0,
     "mistral": 1.0,
@@ -3026,8 +3017,8 @@
     "xai": 1.0
    },
    "anthropic": {
-    "openai": 0.144,
-    "google": 0.99,
+    "openai": 0.284,
+    "google": 0.998,
     "meta": 1.0,
     "mistral": 1.0,
     "alibaba": 1.0,
@@ -3036,7 +3027,7 @@
    },
    "google": {
     "openai": 0.0,
-    "anthropic": 0.01,
+    "anthropic": 0.002,
     "meta": 1.0,
     "mistral": 1.0,
     "alibaba": 1.0,
@@ -3047,26 +3038,26 @@
     "openai": 0.0,
     "anthropic": 0.0,
     "google": 0.0,
-    "mistral": 0.92,
-    "alibaba": 0.982,
-    "deepseek": 0.998,
+    "mistral": 0.894,
+    "alibaba": 0.988,
+    "deepseek": 1.0,
     "xai": 1.0
    },
    "mistral": {
     "openai": 0.0,
     "anthropic": 0.0,
     "google": 0.0,
-    "meta": 0.08,
-    "alibaba": 0.698,
+    "meta": 0.106,
+    "alibaba": 0.712,
     "deepseek": 0.868,
-    "xai": 0.992
+    "xai": 0.986
    },
    "alibaba": {
     "openai": 0.0,
     "anthropic": 0.0,
     "google": 0.0,
-    "meta": 0.018,
-    "mistral": 0.302,
+    "meta": 0.012,
+    "mistral": 0.288,
     "deepseek": 0.762,
     "xai": 0.966
    },
@@ -3074,19 +3065,19 @@
     "openai": 0.0,
     "anthropic": 0.0,
     "google": 0.0,
-    "meta": 0.002,
+    "meta": 0.0,
     "mistral": 0.132,
     "alibaba": 0.238,
-    "xai": 0.864
+    "xai": 0.882
    },
    "xai": {
     "openai": 0.0,
     "anthropic": 0.0,
     "google": 0.0,
     "meta": 0.0,
-    "mistral": 0.008,
+    "mistral": 0.014,
     "alibaba": 0.034,
-    "deepseek": 0.136
+    "deepseek": 0.118
    }
   }
  },
@@ -5630,8 +5621,8 @@
  ],
  "hardware": {
   "gpus": {
-   "week": "2026-12-21",
-   "week_end": "2026-12-27",
+   "week": "2026-12-28",
+   "week_end": "2027-01-03",
    "min_providers": 5,
    "gpus": [
     {
@@ -5902,6 +5893,11 @@
        "week": "2026-12-21",
        "value": 3.72,
        "providers": 51
+      },
+      {
+       "week": "2026-12-28",
+       "value": 3.835,
+       "providers": 48
       }
      ],
      "spot": [
@@ -6124,28 +6120,33 @@
        "week": "2026-12-21",
        "value": 2.57,
        "providers": 13
+      },
+      {
+       "week": "2026-12-28",
+       "value": 2.4653,
+       "providers": 14
       }
      ],
      "reserved": [
       {
        "months": 1,
-       "value": 3.5149,
-       "providers": 10
+       "value": 3.6097,
+       "providers": 9
       },
       {
        "months": 3,
-       "value": 3.39,
-       "providers": 9
+       "value": 3.391,
+       "providers": 8
       },
       {
        "months": 6,
-       "value": 3.09,
-       "providers": 9
+       "value": 2.9106,
+       "providers": 8
       },
       {
        "months": 12,
-       "value": 3.21,
-       "providers": 15
+       "value": 3.1571,
+       "providers": 14
       },
       {
        "months": 24,
@@ -6427,6 +6428,11 @@
        "week": "2026-12-21",
        "value": 4.5913,
        "providers": 42
+      },
+      {
+       "week": "2026-12-28",
+       "value": 4.59,
+       "providers": 41
       }
      ],
      "spot": [
@@ -6594,6 +6600,11 @@
        "week": "2026-12-21",
        "value": 3.095,
        "providers": 11
+      },
+      {
+       "week": "2026-12-28",
+       "value": 3.19,
+       "providers": 13
       }
      ],
      "reserved": [
@@ -6897,6 +6908,11 @@
        "week": "2026-12-21",
        "value": 8.5,
        "providers": 34
+      },
+      {
+       "week": "2026-12-28",
+       "value": 8.5,
+       "providers": 33
       }
      ],
      "spot": [
@@ -7064,12 +7080,17 @@
        "week": "2026-12-21",
        "value": 4.7505,
        "providers": 9
+      },
+      {
+       "week": "2026-12-28",
+       "value": 4.65,
+       "providers": 9
       }
      ],
      "reserved": [
       {
        "months": 1,
-       "value": 6.8938,
+       "value": 7.83,
        "providers": 5
       },
       {
@@ -7079,17 +7100,17 @@
       },
       {
        "months": 6,
-       "value": 7.5731,
-       "providers": 2
+       "value": 7.67,
+       "providers": 3
       },
       {
        "months": 12,
-       "value": 8.975,
-       "providers": 7
+       "value": 8.0013,
+       "providers": 8
       },
       {
        "months": 24,
-       "value": 5.0938,
+       "value": 5.0913,
        "providers": 5
       },
       {
@@ -7099,7 +7120,7 @@
       },
       {
        "months": 48,
-       "value": 4.0769,
+       "value": 4.0756,
        "providers": 2
       },
       {
@@ -7307,6 +7328,11 @@
        "week": "2026-12-21",
        "value": 9.9,
        "providers": 26
+      },
+      {
+       "week": "2026-12-28",
+       "value": 9.9,
+       "providers": 27
       }
      ],
      "spot": [
@@ -7389,6 +7415,11 @@
        "week": "2026-12-21",
        "value": 6.355,
        "providers": 9
+      },
+      {
+       "week": "2026-12-28",
+       "value": 6.355,
+       "providers": 9
       }
      ],
      "reserved": [
@@ -7399,12 +7430,12 @@
       },
       {
        "months": 3,
-       "value": 9.8815,
+       "value": 9.8828,
        "providers": 2
       },
       {
        "months": 6,
-       "value": 5.065,
+       "value": 5.0613,
        "providers": 3
       },
       {
@@ -7442,7 +7473,7 @@
     "type": "spot",
     "item": "DDR5 16Gb (2Gx8) 4800/5600",
     "gb": null,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "value": 49.167,
     "low": 34.5,
     "high": 62.0,
@@ -7450,6 +7481,10 @@
     "history": [
      {
       "date": "2026-12-24",
+      "value": 49.167
+     },
+     {
+      "date": "2026-12-28",
       "value": 49.167
      }
     ]
@@ -7459,15 +7494,19 @@
     "type": "spot",
     "item": "DDR4 16Gb (2Gx8) 3200",
     "gb": null,
-    "date": "2026-12-24",
-    "value": 64.875,
-    "low": 36.5,
+    "date": "2026-12-28",
+    "value": 64.5,
+    "low": 36.0,
     "high": 93.0,
     "period": null,
     "history": [
      {
       "date": "2026-12-24",
       "value": 64.875
+     },
+     {
+      "date": "2026-12-28",
+      "value": 64.5
      }
     ]
    },
@@ -7493,7 +7532,7 @@
     "type": "spot",
     "item": "DDR4 8Gb (1Gx8) 3200",
     "gb": null,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "value": 38.1,
     "low": 23.5,
     "high": 60.0,
@@ -7501,6 +7540,10 @@
     "history": [
      {
       "date": "2026-12-24",
+      "value": 38.1
+     },
+     {
+      "date": "2026-12-28",
       "value": 38.1
      }
     ]
@@ -7527,15 +7570,19 @@
     "type": "spot",
     "item": "DDR5 RDIMM 32GB 4800/5600",
     "gb": 32,
-    "date": "2026-12-14",
-    "value": 1320.0,
-    "low": 1150.0,
-    "high": 1400.0,
+    "date": "2026-12-21",
+    "value": 1235.0,
+    "low": 1100.0,
+    "high": 1300.0,
     "period": null,
     "history": [
      {
       "date": "2026-12-14",
       "value": 1320.0
+     },
+     {
+      "date": "2026-12-21",
+      "value": 1235.0
      }
     ]
    },
@@ -7544,15 +7591,19 @@
     "type": "spot",
     "item": "GDDR6 8Gb",
     "gb": null,
-    "date": "2026-12-14",
-    "value": 12.683,
-    "low": 10.8,
+    "date": "2026-12-21",
+    "value": 12.731,
+    "low": 11.0,
     "high": 18.0,
     "period": null,
     "history": [
      {
       "date": "2026-12-14",
       "value": 12.683
+     },
+     {
+      "date": "2026-12-21",
+      "value": 12.731
      }
     ]
    }
@@ -14103,646 +14154,1294 @@
    "date": "2026-12-27",
    "lab": "openai",
    "kpi": "eci",
-   "value": 177.25
+   "value": "177.25"
   },
   {
    "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "arena",
+   "value": "1551.563928533007"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "apex_agents",
+   "value": "0.799"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "mirrorcode",
+   "value": "0.9111111111111111"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "releases_12m",
+   "value": "22"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "price_input",
+   "value": "8.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "price_output",
+   "value": "40.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "sdk_week",
+   "value": "156421587"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "hf_30d",
+   "value": "48034186"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "token_share_30d",
+   "value": "0.057625"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "ramp_paying_share",
+   "value": "0.406434"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "max_input_tokens",
+   "value": "922000"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "valuation",
+   "value": "1250000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "revenue",
+   "value": "50000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "compute_h100e",
+   "value": "1743439.8493869188"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "openai",
+   "kpi": "open_roles",
+   "value": "906"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "eci",
+   "value": "174.7"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "arena",
+   "value": "1505.2851623440074"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "apex_agents",
+   "value": "0.8009999999999999"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "mirrorcode",
+   "value": "0.9888888888888889"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "releases_12m",
+   "value": "11"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "price_input",
+   "value": "8.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "price_output",
+   "value": "40.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "sdk_week",
+   "value": "132087148"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "token_share_30d",
+   "value": "0.061265"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "ramp_paying_share",
+   "value": "0.455514"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "max_input_tokens",
+   "value": "1000000"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "valuation",
+   "value": "1500000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "revenue",
+   "value": "81000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "compute_h100e",
+   "value": "1189573.8857074357"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "anthropic",
+   "kpi": "open_roles",
+   "value": "727"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "eci",
+   "value": "170.89"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "arena",
+   "value": "1528.6040757822723"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "apex_agents",
+   "value": "0.8420000000000001"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "mirrorcode",
+   "value": "0.6111111111111112"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "releases_12m",
+   "value": "10"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "price_input",
+   "value": "4.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "price_output",
+   "value": "20.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "sdk_week",
+   "value": "73469302"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "hf_30d",
+   "value": "48231247"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "token_share_30d",
+   "value": "0.030312"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "max_input_tokens",
+   "value": "1048576"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "google",
+   "kpi": "compute_h100e",
+   "value": "1583429.9538668268"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "eci",
+   "value": "161.66"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "arena",
+   "value": "1514.7963102120937"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "apex_agents",
+   "value": "0.6609999999999999"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "mirrorcode",
+   "value": "0.5444444444444444"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "releases_12m",
+   "value": "6"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "price_input",
+   "value": "4.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "price_output",
+   "value": "20.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "sdk_week",
+   "value": "48886"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "hf_30d",
+   "value": "60131098"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "token_share_30d",
+   "value": "0.040996"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "max_input_tokens",
+   "value": "1048576"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "meta",
+   "kpi": "compute_h100e",
+   "value": "996228.0602346028"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "eci",
+   "value": "157.62"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "arena",
+   "value": "1474.9726470382357"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "apex_agents",
+   "value": "0.7000000000000001"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "mirrorcode",
+   "value": "0.5444444444444444"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "releases_12m",
+   "value": "3"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "price_input",
+   "value": "2.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "price_output",
+   "value": "6.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "sdk_week",
+   "value": "730714"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "hf_30d",
+   "value": "5680"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "token_share_30d",
+   "value": "5.2e-05"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "ramp_paying_share",
+   "value": "0.082328"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "max_input_tokens",
+   "value": "500000"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "valuation",
+   "value": "230000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "revenue",
+   "value": "428000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "xai",
+   "kpi": "compute_h100e",
+   "value": "634792.6058833487"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "eci",
+   "value": "160.13"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "arena",
+   "value": "1443.223412683312"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "apex_agents",
+   "value": "0.516"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "mirrorcode",
+   "value": "0.4"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "releases_12m",
+   "value": "4"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "price_input",
+   "value": "0.7"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "price_output",
+   "value": "2.1"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "sdk_week",
+   "value": "7527627"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "hf_30d",
+   "value": "8907727"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "token_share_30d",
+   "value": "0.005208"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "ramp_paying_share",
+   "value": "0.002399"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "max_input_tokens",
+   "value": "1048576"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "valuation",
+   "value": "24000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "mistral",
+   "kpi": "revenue",
+   "value": "1000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "eci",
+   "value": "158.75"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "arena",
+   "value": "1463.946964232151"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "apex_agents",
+   "value": "0.698"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "mirrorcode",
+   "value": "0.6444444444444445"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "releases_12m",
+   "value": "4"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "price_input",
+   "value": "0.3"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "price_output",
+   "value": "1.2"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "hf_30d",
+   "value": "24949252"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "token_share_30d",
+   "value": "0.497789"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "ramp_paying_share",
+   "value": "0.001977"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "max_input_tokens",
+   "value": "1000000"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "valuation",
+   "value": "90000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "deepseek",
+   "kpi": "revenue",
+   "value": "1000000000.0"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "eci",
+   "value": "159.55"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "arena",
+   "value": "1484.8674074754485"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "apex_agents",
+   "value": "0.674"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "mirrorcode",
+   "value": "0.5222222222222223"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "releases_12m",
+   "value": "13"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "price_input",
+   "value": "1.5"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "price_output",
+   "value": "4.5"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "sdk_week",
+   "value": "352500"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "hf_30d",
+   "value": "190503830"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "token_share_30d",
+   "value": "0.009089"
+  },
+  {
+   "date": "2026-12-27",
+   "lab": "alibaba",
+   "kpi": "max_input_tokens",
+   "value": "991808"
+  },
+  {
+   "date": "2026-12-29",
+   "lab": "openai",
+   "kpi": "eci",
+   "value": 177.3
+  },
+  {
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "arena",
    "value": 1551.563928533007
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "apex_agents",
    "value": 0.799
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "mirrorcode",
    "value": 0.9111111111111111
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "releases_12m",
    "value": 22
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "price_input",
    "value": 8.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "price_output",
    "value": 40.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "sdk_week",
-   "value": 156421587
+   "value": 158798518
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "hf_30d",
-   "value": 48034186
+   "value": 47813954
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "token_share_30d",
-   "value": 0.057625
+   "value": 0.056688
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "ramp_paying_share",
    "value": 0.406434
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "max_input_tokens",
    "value": 922000
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "valuation",
    "value": 1250000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "revenue",
    "value": 50000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "compute_h100e",
    "value": 1743439.8493869188
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "openai",
    "kpi": "open_roles",
-   "value": 906
+   "value": 905
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "eci",
-   "value": 174.7
+   "value": 175.79
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "arena",
    "value": 1505.2851623440074
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "apex_agents",
    "value": 0.8009999999999999
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "mirrorcode",
    "value": 0.9888888888888889
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "releases_12m",
    "value": 11
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "price_input",
    "value": 8.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "price_output",
    "value": 40.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "sdk_week",
-   "value": 132087148
+   "value": 133707353
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "token_share_30d",
-   "value": 0.061265
+   "value": 0.060251
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "ramp_paying_share",
    "value": 0.455514
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "max_input_tokens",
    "value": 1000000
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "valuation",
    "value": 1500000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "revenue",
    "value": 81000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "compute_h100e",
    "value": 1189573.8857074357
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "anthropic",
    "kpi": "open_roles",
-   "value": 727
+   "value": 724
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "eci",
-   "value": 170.89
+   "value": 170.86
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "arena",
    "value": 1528.6040757822723
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "apex_agents",
    "value": 0.8420000000000001
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "mirrorcode",
    "value": 0.6111111111111112
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "releases_12m",
    "value": 10
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "price_input",
    "value": 4.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "price_output",
    "value": 20.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "sdk_week",
-   "value": 73469302
+   "value": 73206424
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "hf_30d",
-   "value": 48231247
+   "value": 47998126
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "token_share_30d",
-   "value": 0.030312
+   "value": 0.029082
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "max_input_tokens",
    "value": 1048576
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "google",
    "kpi": "compute_h100e",
    "value": 1583429.9538668268
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "eci",
    "value": 161.66
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "arena",
    "value": 1514.7963102120937
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "apex_agents",
    "value": 0.6609999999999999
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "mirrorcode",
    "value": 0.5444444444444444
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "releases_12m",
    "value": 6
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "price_input",
    "value": 4.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "price_output",
    "value": 20.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "sdk_week",
-   "value": 48886
+   "value": 44232
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "hf_30d",
-   "value": 60131098
+   "value": 60219530
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "token_share_30d",
-   "value": 0.040996
+   "value": 0.040806
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "max_input_tokens",
    "value": 1048576
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "meta",
    "kpi": "compute_h100e",
    "value": 996228.0602346028
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "eci",
    "value": 157.62
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "arena",
    "value": 1474.9726470382357
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "apex_agents",
    "value": 0.7000000000000001
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "mirrorcode",
    "value": 0.5444444444444444
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "releases_12m",
    "value": 3
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "price_input",
    "value": 2.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "price_output",
    "value": 6.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "sdk_week",
-   "value": 730714
+   "value": 713289
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "hf_30d",
-   "value": 5680
+   "value": 5750
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "token_share_30d",
-   "value": 5.2e-05
+   "value": 5.1e-05
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "ramp_paying_share",
    "value": 0.082328
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "max_input_tokens",
    "value": 500000
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "valuation",
    "value": 230000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "revenue",
    "value": 428000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "xai",
    "kpi": "compute_h100e",
    "value": 634792.6058833487
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "eci",
-   "value": 160.13
+   "value": 160.12
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "arena",
    "value": 1443.223412683312
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "apex_agents",
    "value": 0.516
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "mirrorcode",
    "value": 0.4
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "releases_12m",
    "value": 4
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "price_input",
    "value": 0.7
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "price_output",
    "value": 2.1
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "sdk_week",
-   "value": 7527627
+   "value": 7483558
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "hf_30d",
-   "value": 8907727
+   "value": 8885208
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "token_share_30d",
-   "value": 0.005208
+   "value": 0.005862
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "ramp_paying_share",
    "value": 0.002399
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "max_input_tokens",
    "value": 1048576
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "valuation",
    "value": 24000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "mistral",
    "kpi": "revenue",
    "value": 1000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "eci",
    "value": 158.75
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "arena",
    "value": 1463.946964232151
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "apex_agents",
-   "value": 0.698
+   "value": 0.74
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "mirrorcode",
    "value": 0.6444444444444445
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "releases_12m",
    "value": 4
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "price_input",
    "value": 0.3
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "price_output",
    "value": 1.2
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "hf_30d",
-   "value": 24949252
+   "value": 24763705
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "token_share_30d",
-   "value": 0.497789
+   "value": 0.502463
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "ramp_paying_share",
    "value": 0.001977
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "max_input_tokens",
    "value": 1000000
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "valuation",
    "value": 90000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "deepseek",
    "kpi": "revenue",
    "value": 1000000000.0
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "eci",
-   "value": 159.55
+   "value": 159.53
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "arena",
    "value": 1484.8674074754485
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "apex_agents",
    "value": 0.674
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "mirrorcode",
    "value": 0.5222222222222223
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "releases_12m",
    "value": 13
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "price_input",
    "value": 1.5
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "price_output",
    "value": 4.5
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "sdk_week",
-   "value": 352500
+   "value": 352317
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "hf_30d",
-   "value": 190503830
+   "value": 189735269
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "token_share_30d",
-   "value": 0.009089
+   "value": 0.009177
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "lab": "alibaba",
    "kpi": "max_input_tokens",
    "value": 991808
@@ -14754,8 +15453,8 @@
    "url": "https://epoch.ai/data/benchmark_data.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data); APEX-Agents by Mercor",
-   "fetched_at": "2026-12-27T22:28:08+00:00",
-   "as_of": "2026-12-27",
+   "fetched_at": "2026-12-29T01:59:29+00:00",
+   "as_of": "2026-12-29",
    "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column); their published margins are read as 95% margins, which Mercor does not state. ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's posterior draws."
   },
   "epoch_models": {
@@ -14763,8 +15462,8 @@
    "url": "https://epoch.ai/data/ai_models.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-27T22:28:08+00:00",
-   "as_of": "2026-12-27",
+   "fetched_at": "2026-12-29T01:59:29+00:00",
+   "as_of": "2026-12-29",
    "notes": "Models that meet Epoch's notability criteria, by publication date."
   },
   "epoch_companies": {
@@ -14772,8 +15471,8 @@
    "url": "https://epoch.ai/data/ai_companies.zip",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-27T22:28:08+00:00",
-   "as_of": "2026-12-27",
+   "fetched_at": "2026-12-29T01:59:29+00:00",
+   "as_of": "2026-12-29",
    "notes": "Compiled by Epoch from company statements and media reports; figures are reported, not audited. For a lab that has listed, valuation is its value at the IPO price and equity raised includes IPO proceeds."
   },
   "epoch_compute": {
@@ -14781,7 +15480,7 @@
    "url": "https://epoch.ai/data/ai-chip-users",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-27T22:28:08+00:00",
+   "fetched_at": "2026-12-29T01:59:29+00:00",
    "as_of": "2025-12-31",
    "notes": "Epoch's model estimates (file dated 2026-09-09), not disclosures: median and 90% range of the compute each lab was using, owned or rented, in H100 equivalents. Google DeepMind and Meta Superintelligence Labs exclude their parents' other uses. xAI is listed as SpaceXAI. Epoch publishes no estimate for the other labs."
   },
@@ -14790,8 +15489,8 @@
    "url": "https://epoch.ai/data/frontier-lab-hiring",
    "license": "CC BY 4.0",
    "credit": "Epoch AI, Data on AI (epoch.ai/data)",
-   "fetched_at": "2026-12-27T22:28:08+00:00",
-   "as_of": "2026-12-20",
+   "fetched_at": "2026-12-29T01:59:29+00:00",
+   "as_of": "2026-12-21",
    "notes": "Calculated: job postings open on the lab's own careers site, summed over Epoch's categories. Epoch publishes counts seven days late and tracks only Anthropic and OpenAI. A posting is not always one job, and a language model assigns the categories."
   },
   "arena": {
@@ -14799,7 +15498,7 @@
    "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
    "license": "CC BY 4.0",
    "credit": "Arena (lmarena-ai), leaderboard-dataset on Hugging Face",
-   "fetched_at": "2026-12-27T22:28:08+00:00",
+   "fetched_at": "2026-12-29T01:59:29+00:00",
    "as_of": "2026-12-24",
    "notes": "Bradley-Terry rating with style control; rank is Arena's own rank across all models."
   },
@@ -14808,7 +15507,7 @@
    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
    "license": "Public domain (US government)",
    "credit": "U.S. Securities and Exchange Commission, EDGAR",
-   "fetched_at": "2026-12-27T22:28:09+00:00",
+   "fetched_at": "2026-12-29T01:59:31+00:00",
    "as_of": "2026-10-25",
    "notes": "Quarter values marked 'calculated' are year-to-date filings minus the prior year-to-date filing. Capex as a percentage of operating cash flow is calculated from the two reported lines."
   },
@@ -14817,7 +15516,7 @@
    "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
    "license": "MIT",
    "credit": "BerriAI/litellm contributors",
-   "fetched_at": "2026-12-27T22:28:09+00:00",
+   "fetched_at": "2026-12-29T01:59:31+00:00",
    "as_of": null,
    "notes": "Third-party price file, not the labs' own pricing pages. US$ per million tokens, standard tier."
   },
@@ -14826,8 +15525,8 @@
    "url": "https://pypistats.org/",
    "license": "Free public data; no license published",
    "credit": "pypistats.org (PyPI BigQuery data) and npm, Inc.",
-   "fetched_at": "2026-12-27T22:28:11+00:00",
-   "as_of": "2026-12-26",
+   "fetched_at": "2026-12-29T01:59:32+00:00",
+   "as_of": "2026-12-27",
    "notes": "Official SDK packages only, listed in config/labs.json. Last 7 days."
   },
   "huggingface": {
@@ -14835,7 +15534,7 @@
    "url": "https://huggingface.co/docs/hub/api",
    "license": "Free public data; no license published",
    "credit": "Hugging Face",
-   "fetched_at": "2026-12-27T22:28:11+00:00",
+   "fetched_at": "2026-12-29T01:59:33+00:00",
    "as_of": null,
    "notes": "All public models under each lab's organizations (config/labs.json); downloads are the last 30 days."
   },
@@ -14844,8 +15543,8 @@
    "url": "https://openrouter.ai/rankings",
    "license": "CC BY 4.0",
    "credit": "OpenRouter",
-   "fetched_at": "2026-12-27T22:28:11+00:00",
-   "as_of": "2026-12-26",
+   "fetched_at": "2026-12-29T01:59:33+00:00",
+   "as_of": "2026-12-28",
    "notes": "Calculated: each lab's prompt and completion tokens over 30 days, divided by all public OpenRouter tokens. Shares are minimums, because models outside a day's top 50 are only reported as \"other\". Covers OpenRouter traffic, not the whole market. Each provider counts tokens with its own tokenizer."
   },
   "ramp": {
@@ -14853,7 +15552,7 @@
    "url": "https://ramp.com/data/ai-index",
    "license": "No license published",
    "credit": "Ramp AI Index",
-   "fetched_at": "2026-12-27T22:28:13+00:00",
+   "fetched_at": "2026-12-29T01:59:35+00:00",
    "as_of": "2026-11-30",
    "notes": "Copyright Ramp Business Corporation. Share of U.S. businesses on Ramp with a payment to the lab in the month. Ramp customers only, not all businesses. A business can pay several labs. Ramp does not report Google, Meta or Alibaba in this table."
   },
@@ -14862,8 +15561,8 @@
    "url": "https://getdeploying.com/dataset/gpu-prices",
    "license": "CC BY 4.0",
    "credit": "GetDeploying",
-   "fetched_at": "2026-12-27T22:28:14+00:00",
-   "as_of": "2026-12-21",
+   "fetched_at": "2026-12-29T01:59:37+00:00",
+   "as_of": "2026-12-28",
    "notes": "Advertised prices per GPU per hour, not confirmed as available. Median of the providers' medians, by week starting Monday; the latest week can still change. Weeks and terms with fewer than 5 providers are left out."
   },
   "trendforce": {
@@ -14871,94 +15570,94 @@
    "url": "https://www.trendforce.com/price/dram/dram_spot",
    "license": "All rights reserved (\u00a9 TrendForce)",
    "credit": "TrendForce",
-   "fetched_at": "2026-12-27T22:28:15+00:00",
-   "as_of": "2026-12-24",
+   "fetched_at": "2026-12-29T01:59:37+00:00",
+   "as_of": "2026-12-28",
    "notes": "Session averages in US$ per chip or module. Spot prices are for immediate purchase; contract prices are what large buyers negotiate. Tables update on different days, so each price has its own date."
   }
  },
  "status": {
   "epoch_benchmarks": {
-   "last_attempt": "2026-12-27T22:28:07+00:00",
+   "last_attempt": "2026-12-29T01:59:29+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:07+00:00",
+   "last_success": "2026-12-29T01:59:29+00:00",
    "error": null
   },
   "epoch_models": {
-   "last_attempt": "2026-12-27T22:28:08+00:00",
+   "last_attempt": "2026-12-29T01:59:29+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:08+00:00",
+   "last_success": "2026-12-29T01:59:29+00:00",
    "error": null
   },
   "epoch_companies": {
-   "last_attempt": "2026-12-27T22:28:08+00:00",
+   "last_attempt": "2026-12-29T01:59:29+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:08+00:00",
+   "last_success": "2026-12-29T01:59:29+00:00",
    "error": null
   },
   "arena": {
-   "last_attempt": "2026-12-27T22:28:08+00:00",
+   "last_attempt": "2026-12-29T01:59:29+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-27T22:28:08+00:00"
+   "last_success": "2026-12-29T01:59:29+00:00"
   },
   "sec": {
-   "last_attempt": "2026-12-27T22:28:08+00:00",
+   "last_attempt": "2026-12-29T01:59:29+00:00",
    "ok": true,
    "error": null,
-   "last_success": "2026-12-27T22:28:08+00:00"
+   "last_success": "2026-12-29T01:59:29+00:00"
   },
   "prices": {
-   "last_attempt": "2026-12-27T22:28:09+00:00",
+   "last_attempt": "2026-12-29T01:59:31+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:09+00:00",
+   "last_success": "2026-12-29T01:59:31+00:00",
    "error": null
   },
   "downloads": {
-   "last_attempt": "2026-12-27T22:28:09+00:00",
+   "last_attempt": "2026-12-29T01:59:31+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:09+00:00",
+   "last_success": "2026-12-29T01:59:31+00:00",
    "error": null
   },
   "huggingface": {
-   "last_attempt": "2026-12-27T22:28:11+00:00",
+   "last_attempt": "2026-12-29T01:59:32+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:11+00:00",
+   "last_success": "2026-12-29T01:59:32+00:00",
    "error": null
   },
   "openrouter": {
-   "last_attempt": "2026-12-27T22:28:11+00:00",
+   "last_attempt": "2026-12-29T01:59:33+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:11+00:00",
+   "last_success": "2026-12-29T01:59:33+00:00",
    "error": null
   },
   "epoch_compute": {
-   "last_attempt": "2026-12-27T22:28:08+00:00",
+   "last_attempt": "2026-12-29T01:59:29+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:08+00:00",
+   "last_success": "2026-12-29T01:59:29+00:00",
    "error": null
   },
   "epoch_hiring": {
-   "last_attempt": "2026-12-27T22:28:08+00:00",
+   "last_attempt": "2026-12-29T01:59:29+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:08+00:00",
+   "last_success": "2026-12-29T01:59:29+00:00",
    "error": null
   },
   "ramp": {
-   "last_attempt": "2026-12-27T22:28:11+00:00",
+   "last_attempt": "2026-12-29T01:59:33+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:11+00:00",
+   "last_success": "2026-12-29T01:59:33+00:00",
    "error": null
   },
   "gpu_prices": {
-   "last_attempt": "2026-12-27T22:28:13+00:00",
+   "last_attempt": "2026-12-29T01:59:35+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:13+00:00",
+   "last_success": "2026-12-29T01:59:35+00:00",
    "error": null
   },
   "trendforce": {
-   "last_attempt": "2026-12-27T22:28:14+00:00",
+   "last_attempt": "2026-12-29T01:59:37+00:00",
    "ok": true,
-   "last_success": "2026-12-27T22:28:14+00:00",
+   "last_success": "2026-12-29T01:59:37+00:00",
    "error": null
   },
   "memory_index": {

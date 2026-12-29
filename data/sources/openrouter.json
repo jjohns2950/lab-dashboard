@@ -4,33 +4,33 @@
   "url": "https://openrouter.ai/rankings",
   "license": "CC BY 4.0",
   "credit": "OpenRouter",
-  "fetched_at": "2026-12-27T22:28:11+00:00",
-  "as_of": "2026-12-26",
+  "fetched_at": "2026-12-29T01:59:33+00:00",
+  "as_of": "2026-12-28",
   "notes": "Calculated: each lab's prompt and completion tokens over 30 days, divided by all public OpenRouter tokens. Shares are minimums, because models outside a day's top 50 are only reported as \"other\". Covers OpenRouter traffic, not the whole market. Each provider counts tokens with its own tokenizer."
  },
- "first_day": "2026-11-27",
- "last_day": "2026-12-26",
+ "first_day": "2026-11-29",
+ "last_day": "2026-12-28",
  "days": 30,
  "days_with_other": 30,
  "daily_share_sum_range": [
   1.0,
   1.0
  ],
- "total_tokens": 1156911114558629,
- "untracked_share": 0.240721,
- "other_share": 0.056942,
+ "total_tokens": 1172639264259910,
+ "untracked_share": 0.238558,
+ "other_share": 0.057063,
  "rows": [
   {
    "lab": "openai",
    "orgs": [
     "openai"
    ],
-   "tokens_30d": 66666986608552,
-   "share": 0.057625,
+   "tokens_30d": 66474732941882,
+   "share": 0.056688,
    "days_in_top50": 30,
    "top_model": {
     "id": "openai/gpt-6-luna-20260922",
-    "tokens": 33303771228572
+    "tokens": 33659556687353
    }
   },
   {
@@ -38,12 +38,12 @@
    "orgs": [
     "anthropic"
    ],
-   "tokens_30d": 70878049799354,
-   "share": 0.061265,
+   "tokens_30d": 70653227513966,
+   "share": 0.060251,
    "days_in_top50": 30,
    "top_model": {
     "id": "anthropic/claude-opus-5.5-20260921",
-    "tokens": 36403371664587
+    "tokens": 35996128069418
    }
   },
   {
@@ -51,12 +51,12 @@
    "orgs": [
     "google"
    ],
-   "tokens_30d": 35068535165708,
-   "share": 0.030312,
+   "tokens_30d": 34102567004009,
+   "share": 0.029082,
    "days_in_top50": 30,
    "top_model": {
     "id": "google/gemini-4-neon-20261118",
-    "tokens": 14689195099289
+    "tokens": 14179863719495
    }
   },
   {
@@ -64,8 +64,8 @@
    "orgs": [
     "meta"
    ],
-   "tokens_30d": 47429090387380,
-   "share": 0.040996,
+   "tokens_30d": 47850631525723,
+   "share": 0.040806,
    "days_in_top50": 30,
    "top_model": {
     "id": "meta/muse-ember-1.1-20261208:free",
@@ -78,7 +78,7 @@
     "x-ai"
    ],
    "tokens_30d": 59974329979,
-   "share": 5.2e-05,
+   "share": 5.1e-05,
    "days_in_top50": 1,
    "top_model": {
     "id": "x-ai/grok-4.7-20260916",
@@ -90,12 +90,12 @@
    "orgs": [
     "mistralai"
    ],
-   "tokens_30d": 6025206463847,
-   "share": 0.005208,
-   "days_in_top50": 12,
+   "tokens_30d": 6873522330996,
+   "share": 0.005862,
+   "days_in_top50": 13,
    "top_model": {
     "id": "mistralai/mistral-5-flash-20261217",
-    "tokens": 3728275547783
+    "tokens": 4416873258706
    }
   },
   {
@@ -103,12 +103,12 @@
    "orgs": [
     "deepseek"
    ],
-   "tokens_30d": 575897891558628,
-   "share": 0.497789,
+   "tokens_30d": 589207546824025,
+   "share": 0.502463,
    "days_in_top50": 30,
    "top_model": {
     "id": "deepseek/deepseek-v4.1-flash-20261017",
-    "tokens": 295902362797067
+    "tokens": 271803447992393
    }
   },
   {
@@ -116,12 +116,12 @@
    "orgs": [
     "qwen"
    ],
-   "tokens_30d": 10515422300430,
-   "share": 0.009089,
+   "tokens_30d": 10761011819074,
+   "share": 0.009177,
    "days_in_top50": 30,
    "top_model": {
     "id": "qwen/qwen4-35b-a3b-20261203",
-    "tokens": 6070232763402
+    "tokens": 6638239050307
    }
   }
  ]

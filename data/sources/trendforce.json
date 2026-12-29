@@ -4,8 +4,8 @@
   "url": "https://www.trendforce.com/price/dram/dram_spot",
   "license": "All rights reserved (\u00a9 TrendForce)",
   "credit": "TrendForce",
-  "fetched_at": "2026-12-27T22:28:15+00:00",
-  "as_of": "2026-12-24",
+  "fetched_at": "2026-12-29T01:59:37+00:00",
+  "as_of": "2026-12-28",
   "notes": "Session averages in US$ per chip or module. Spot prices are for immediate purchase; contract prices are what large buyers negotiate. Tables update on different days, so each price has its own date."
  },
  "items": [
@@ -14,7 +14,7 @@
    "type": "spot",
    "item": "DDR5 16Gb (2Gx8) 4800/5600",
    "gb": null,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "value": 49.167,
    "low": 34.5,
    "high": 62.0,
@@ -22,6 +22,10 @@
    "history": [
     {
      "date": "2026-12-24",
+     "value": 49.167
+    },
+    {
+     "date": "2026-12-28",
      "value": 49.167
     }
    ]
@@ -31,15 +35,19 @@
    "type": "spot",
    "item": "DDR4 16Gb (2Gx8) 3200",
    "gb": null,
-   "date": "2026-12-24",
-   "value": 64.875,
-   "low": 36.5,
+   "date": "2026-12-28",
+   "value": 64.5,
+   "low": 36.0,
    "high": 93.0,
    "period": null,
    "history": [
     {
      "date": "2026-12-24",
      "value": 64.875
+    },
+    {
+     "date": "2026-12-28",
+     "value": 64.5
     }
    ]
   },
@@ -65,7 +73,7 @@
    "type": "spot",
    "item": "DDR4 8Gb (1Gx8) 3200",
    "gb": null,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "value": 38.1,
    "low": 23.5,
    "high": 60.0,
@@ -73,6 +81,10 @@
    "history": [
     {
      "date": "2026-12-24",
+     "value": 38.1
+    },
+    {
+     "date": "2026-12-28",
      "value": 38.1
     }
    ]
@@ -99,15 +111,19 @@
    "type": "spot",
    "item": "DDR5 RDIMM 32GB 4800/5600",
    "gb": 32,
-   "date": "2026-12-14",
-   "value": 1320.0,
-   "low": 1150.0,
-   "high": 1400.0,
+   "date": "2026-12-21",
+   "value": 1235.0,
+   "low": 1100.0,
+   "high": 1300.0,
    "period": null,
    "history": [
     {
      "date": "2026-12-14",
      "value": 1320.0
+    },
+    {
+     "date": "2026-12-21",
+     "value": 1235.0
     }
    ]
   },
@@ -116,15 +132,19 @@
    "type": "spot",
    "item": "GDDR6 8Gb",
    "gb": null,
-   "date": "2026-12-14",
-   "value": 12.683,
-   "low": 10.8,
+   "date": "2026-12-21",
+   "value": 12.731,
+   "low": 11.0,
    "high": 18.0,
    "period": null,
    "history": [
     {
      "date": "2026-12-14",
      "value": 12.683
+    },
+    {
+     "date": "2026-12-21",
+     "value": 12.731
     }
    ]
   }

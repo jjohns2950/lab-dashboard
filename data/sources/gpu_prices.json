@@ -4,12 +4,12 @@
   "url": "https://getdeploying.com/dataset/gpu-prices",
   "license": "CC BY 4.0",
   "credit": "GetDeploying",
-  "fetched_at": "2026-12-27T22:28:14+00:00",
-  "as_of": "2026-12-21",
+  "fetched_at": "2026-12-29T01:59:37+00:00",
+  "as_of": "2026-12-28",
   "notes": "Advertised prices per GPU per hour, not confirmed as available. Median of the providers' medians, by week starting Monday; the latest week can still change. Weeks and terms with fewer than 5 providers are left out."
  },
- "week": "2026-12-21",
- "week_end": "2026-12-27",
+ "week": "2026-12-28",
+ "week_end": "2027-01-03",
  "min_providers": 5,
  "gpus": [
   {
@@ -280,6 +280,11 @@
      "week": "2026-12-21",
      "value": 3.72,
      "providers": 51
+    },
+    {
+     "week": "2026-12-28",
+     "value": 3.835,
+     "providers": 48
     }
    ],
    "spot": [
@@ -502,28 +507,33 @@
      "week": "2026-12-21",
      "value": 2.57,
      "providers": 13
+    },
+    {
+     "week": "2026-12-28",
+     "value": 2.4653,
+     "providers": 14
     }
    ],
    "reserved": [
     {
      "months": 1,
-     "value": 3.5149,
-     "providers": 10
+     "value": 3.6097,
+     "providers": 9
     },
     {
      "months": 3,
-     "value": 3.39,
-     "providers": 9
+     "value": 3.391,
+     "providers": 8
     },
     {
      "months": 6,
-     "value": 3.09,
-     "providers": 9
+     "value": 2.9106,
+     "providers": 8
     },
     {
      "months": 12,
-     "value": 3.21,
-     "providers": 15
+     "value": 3.1571,
+     "providers": 14
     },
     {
      "months": 24,
@@ -805,6 +815,11 @@
      "week": "2026-12-21",
      "value": 4.5913,
      "providers": 42
+    },
+    {
+     "week": "2026-12-28",
+     "value": 4.59,
+     "providers": 41
     }
    ],
    "spot": [
@@ -972,6 +987,11 @@
      "week": "2026-12-21",
      "value": 3.095,
      "providers": 11
+    },
+    {
+     "week": "2026-12-28",
+     "value": 3.19,
+     "providers": 13
     }
    ],
    "reserved": [
@@ -1275,6 +1295,11 @@
      "week": "2026-12-21",
      "value": 8.5,
      "providers": 34
+    },
+    {
+     "week": "2026-12-28",
+     "value": 8.5,
+     "providers": 33
     }
    ],
    "spot": [
@@ -1442,12 +1467,17 @@
      "week": "2026-12-21",
      "value": 4.7505,
      "providers": 9
+    },
+    {
+     "week": "2026-12-28",
+     "value": 4.65,
+     "providers": 9
     }
    ],
    "reserved": [
     {
      "months": 1,
-     "value": 6.8938,
+     "value": 7.83,
      "providers": 5
     },
     {
@@ -1457,17 +1487,17 @@
     },
     {
      "months": 6,
-     "value": 7.5731,
-     "providers": 2
+     "value": 7.67,
+     "providers": 3
     },
     {
      "months": 12,
-     "value": 8.975,
-     "providers": 7
+     "value": 8.0013,
+     "providers": 8
     },
     {
      "months": 24,
-     "value": 5.0938,
+     "value": 5.0913,
      "providers": 5
     },
     {
@@ -1477,7 +1507,7 @@
     },
     {
      "months": 48,
-     "value": 4.0769,
+     "value": 4.0756,
      "providers": 2
     },
     {
@@ -1685,6 +1715,11 @@
      "week": "2026-12-21",
      "value": 9.9,
      "providers": 26
+    },
+    {
+     "week": "2026-12-28",
+     "value": 9.9,
+     "providers": 27
     }
    ],
    "spot": [
@@ -1767,6 +1802,11 @@
      "week": "2026-12-21",
      "value": 6.355,
      "providers": 9
+    },
+    {
+     "week": "2026-12-28",
+     "value": 6.355,
+     "providers": 9
     }
    ],
    "reserved": [
@@ -1777,12 +1817,12 @@
     },
     {
      "months": 3,
-     "value": 9.8815,
+     "value": 9.8828,
      "providers": 2
     },
     {
      "months": 6,
-     "value": 5.065,
+     "value": 5.0613,
      "providers": 3
     },
     {
