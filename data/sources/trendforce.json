@@ -4,8 +4,8 @@
   "url": "https://www.trendforce.com/price/dram/dram_spot",
   "license": "All rights reserved (\u00a9 TrendForce)",
   "credit": "TrendForce",
-  "fetched_at": "2026-12-29T01:59:37+00:00",
-  "as_of": "2026-12-28",
+  "fetched_at": "2026-12-29T23:46:38+00:00",
+  "as_of": "2026-12-29",
   "notes": "Session averages in US$ per chip or module. Spot prices are for immediate purchase; contract prices are what large buyers negotiate. Tables update on different days, so each price has its own date."
  },
  "items": [
@@ -14,10 +14,10 @@
    "type": "spot",
    "item": "DDR5 16Gb (2Gx8) 4800/5600",
    "gb": null,
-   "date": "2026-12-28",
-   "value": 49.167,
-   "low": 34.5,
-   "high": 62.0,
+   "date": "2026-12-29",
+   "value": 49.141,
+   "low": 34.0,
+   "high": 61.0,
    "period": null,
    "history": [
     {
@@ -27,6 +27,10 @@
     {
      "date": "2026-12-28",
      "value": 49.167
+    },
+    {
+     "date": "2026-12-29",
+     "value": 49.141
     }
    ]
   },
@@ -35,10 +39,10 @@
    "type": "spot",
    "item": "DDR4 16Gb (2Gx8) 3200",
    "gb": null,
-   "date": "2026-12-28",
-   "value": 64.5,
+   "date": "2026-12-29",
+   "value": 63.625,
    "low": 36.0,
-   "high": 93.0,
+   "high": 92.0,
    "period": null,
    "history": [
     {
@@ -48,6 +52,10 @@
     {
      "date": "2026-12-28",
      "value": 64.5
+    },
+    {
+     "date": "2026-12-29",
+     "value": 63.625
     }
    ]
   },
@@ -73,10 +81,10 @@
    "type": "spot",
    "item": "DDR4 8Gb (1Gx8) 3200",
    "gb": null,
-   "date": "2026-12-28",
-   "value": 38.1,
-   "low": 23.5,
-   "high": 60.0,
+   "date": "2026-12-29",
+   "value": 37.9,
+   "low": 23.45,
+   "high": 59.0,
    "period": null,
    "history": [
     {
@@ -86,6 +94,10 @@
     {
      "date": "2026-12-28",
      "value": 38.1
+    },
+    {
+     "date": "2026-12-29",
+     "value": 37.9
     }
    ]
   },
