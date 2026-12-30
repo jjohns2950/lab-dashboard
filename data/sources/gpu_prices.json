@@ -4,7 +4,7 @@
   "url": "https://getdeploying.com/dataset/gpu-prices",
   "license": "CC BY 4.0",
   "credit": "GetDeploying",
-  "fetched_at": "2026-12-29T23:46:38+00:00",
+  "fetched_at": "2026-12-30T23:47:10+00:00",
   "as_of": "2026-12-28",
   "notes": "Advertised prices per GPU per hour, not confirmed as available. Median of the providers' medians, by week starting Monday; the latest week can still change. Weeks and terms with fewer than 5 providers are left out."
  },
@@ -283,8 +283,8 @@
     },
     {
      "week": "2026-12-28",
-     "value": 3.9025,
-     "providers": 50
+     "value": 3.95,
+     "providers": 51
     }
    ],
    "spot": [
@@ -510,8 +510,8 @@
     },
     {
      "week": "2026-12-28",
-     "value": 2.3689,
-     "providers": 14
+     "value": 2.2725,
+     "providers": 15
     }
    ],
    "reserved": [
@@ -527,7 +527,7 @@
     },
     {
      "months": 6,
-     "value": 2.906,
+     "value": 2.9013,
      "providers": 8
     },
     {
@@ -818,7 +818,7 @@
     },
     {
      "week": "2026-12-28",
-     "value": 4.675,
+     "value": 4.7463,
      "providers": 42
     }
    ],
@@ -997,12 +997,12 @@
    "reserved": [
     {
      "months": 1,
-     "value": 4.6225,
+     "value": 4.745,
      "providers": 4
     },
     {
      "months": 3,
-     "value": 4.84,
+     "value": 4.7,
      "providers": 6
     },
     {
@@ -1298,7 +1298,7 @@
     },
     {
      "week": "2026-12-28",
-     "value": 8.4954,
+     "value": 8.4909,
      "providers": 32
     }
    ],
@@ -1470,8 +1470,8 @@
     },
     {
      "week": "2026-12-28",
-     "value": 4.695,
-     "providers": 8
+     "value": 4.65,
+     "providers": 9
     }
    ],
    "reserved": [
@@ -1492,12 +1492,12 @@
     },
     {
      "months": 12,
-     "value": 7.9148,
+     "value": 7.8284,
      "providers": 8
     },
     {
      "months": 24,
-     "value": 5.075,
+     "value": 5.0588,
      "providers": 5
     },
     {
@@ -1507,7 +1507,7 @@
     },
     {
      "months": 48,
-     "value": 4.0703,
+     "value": 4.065,
      "providers": 2
     },
     {
@@ -1805,24 +1805,24 @@
     },
     {
      "week": "2026-12-28",
-     "value": 6.5175,
+     "value": 6.68,
      "providers": 9
     }
    ],
    "reserved": [
     {
      "months": 1,
-     "value": 10.1904,
+     "value": 10.1447,
      "providers": 2
     },
     {
      "months": 3,
-     "value": 9.8439,
+     "value": 9.805,
      "providers": 2
     },
     {
      "months": 6,
-     "value": 5.0456,
+     "value": 5.03,
      "providers": 3
     },
     {
@@ -1832,7 +1832,7 @@
     },
     {
      "months": 24,
-     "value": 8.6482,
+     "value": 8.62,
      "providers": 4
     },
     {
