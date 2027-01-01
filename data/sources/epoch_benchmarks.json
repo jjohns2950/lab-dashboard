@@ -4,8 +4,8 @@
   "url": "https://epoch.ai/data/benchmark_data.zip",
   "license": "CC BY 4.0",
   "credit": "Epoch AI, Data on AI (epoch.ai/data); APEX-Agents by Mercor",
-  "fetched_at": "2026-12-31T23:44:05+00:00",
-  "as_of": "2026-12-31",
+  "fetched_at": "2027-01-01T23:51:34+00:00",
+  "as_of": "2027-01-01",
   "notes": "MirrorCode scores are Epoch's own runs, excluding runs with a fallback model. APEX-Agents scores are Mercor's, as collected in Epoch's file (Pass@1 column); their published margins are read as 95% margins, which Mercor does not state. ECI shown with Epoch's 90% credible interval. Chances of one lab being ahead of another are calculated from Epoch's posterior draws."
  },
  "eci": [
@@ -2439,6 +2439,13 @@
    "label": "MirrorCode",
    "file": "mirrorcode.csv",
    "rows": [
+    {
+     "lab": "mistral",
+     "model": "mistral-5-0-flash_max",
+     "score": 0.43333333333333335,
+     "stderr": 0.10515798142890086,
+     "release_date": "2026-12-17"
+    },
     {
      "lab": "google",
      "model": "gemini-4-hydrogen_xhigh",

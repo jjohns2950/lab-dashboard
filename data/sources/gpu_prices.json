@@ -4,7 +4,7 @@
   "url": "https://getdeploying.com/dataset/gpu-prices",
   "license": "CC BY 4.0",
   "credit": "GetDeploying",
-  "fetched_at": "2026-12-31T23:44:11+00:00",
+  "fetched_at": "2027-01-01T23:51:39+00:00",
   "as_of": "2026-12-28",
   "notes": "Advertised prices per GPU per hour, not confirmed as available. Median of the providers' medians, by week starting Monday; the latest week can still change. Weeks and terms with fewer than 5 providers are left out."
  },
@@ -283,7 +283,7 @@
     },
     {
      "week": "2026-12-28",
-     "value": 3.8925,
+     "value": 3.835,
      "providers": 51
     }
    ],
@@ -510,7 +510,7 @@
     },
     {
      "week": "2026-12-28",
-     "value": 2.2712,
+     "value": 2.27,
      "providers": 15
     }
    ],
@@ -527,7 +527,7 @@
     },
     {
      "months": 6,
-     "value": 2.906,
+     "value": 2.9106,
      "providers": 8
     },
     {
@@ -818,8 +818,8 @@
     },
     {
      "week": "2026-12-28",
-     "value": 4.7532,
-     "providers": 42
+     "value": 4.76,
+     "providers": 43
     }
    ],
    "spot": [
@@ -1002,7 +1002,7 @@
     },
     {
      "months": 3,
-     "value": 4.6975,
+     "value": 4.7,
      "providers": 6
     },
     {
@@ -1298,8 +1298,8 @@
     },
     {
      "week": "2026-12-28",
-     "value": 8.3982,
-     "providers": 32
+     "value": 8.4909,
+     "providers": 33
     }
    ],
    "spot": [
@@ -1492,12 +1492,12 @@
     },
     {
      "months": 12,
-     "value": 7.7454,
+     "value": 7.6623,
      "providers": 8
     },
     {
      "months": 24,
-     "value": 5.0569,
+     "value": 5.0575,
      "providers": 5
     },
     {
@@ -1805,24 +1805,24 @@
     },
     {
      "week": "2026-12-28",
-     "value": 6.5175,
+     "value": 6.355,
      "providers": 9
     }
    ],
    "reserved": [
     {
      "months": 1,
-     "value": 10.1067,
+     "value": 10.0687,
      "providers": 2
     },
     {
      "months": 3,
-     "value": 9.7672,
+     "value": 9.7739,
      "providers": 2
     },
     {
      "months": 6,
-     "value": 5.0275,
+     "value": 5.03,
      "providers": 3
     },
     {
@@ -1832,7 +1832,7 @@
     },
     {
      "months": 24,
-     "value": 8.5919,
+     "value": 8.5638,
      "providers": 4
     },
     {
